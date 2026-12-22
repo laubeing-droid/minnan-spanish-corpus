@@ -1,0 +1,40 @@
+{
+ "schema_version": "m1_v2_backfill_receipt_v1.0",
+ "version": "1.0",
+ "policy": "D7_M1_HOLLOW_BACKFILL_v1.0",
+ "generated_utc": "2026-12-22T16:14:01.365554+00:00",
+ "l12_copyright_firewall": "ZERO_UST_TEXT_IN_RECEIPT; BACKFILLED_JSON_LOCAL_ONLY_GITIGNORED",
+ "sources": {
+  "m1_master_file": "DHS_p0835_1140_M1_FULL_5762.json",
+  "m1_master_sha256": "e79fdfd7387b0ed61b65da5a8cf6469408327c9130821b0b8b2162d5034e5291",
+  "m1_master_sha256_unchanged": true,
+  "hollow_queue_file": "M1_HOLLOW_BACKFILL_QUEUE.json",
+  "hollow_queue_sha256": "9a3cc9d9605933348f4a4b0cbeb78669ad43a18371ede53d10f521b228ceefc7",
+  "v2_pages_loaded": 305,
+  "ink_read_pages_loaded": 305
+ },
+ "output": {
+  "backfilled_file": "DHS_p0835_1140_M1_V2_BACKFILLED.json",
+  "backfilled_sha256": "d79b0ec5b68d2c517e9ae1c990acb7d3c54fd58a175125acba3688e60f9eb748",
+  "gitignored_per_l12": true
+ },
+ "counts": {
+  "total": 5762,
+  "untouched_disambiguated": 654,
+  "hollow_detected": 5108,
+  "queue_total_entries": 5108,
+  "queue_matches_hollow_detected": true,
+  "backfilled_from_teacher": 4821,
+  "backfilled_with_ink_witness": 4776,
+  "backfilled_placeholder_cleared": 4819,
+  "unresolved_unaligned": 287,
+  "remaining_placeholder_on_backfilled": 0
+ },
+ "unresolved_breakdown": {
+  "DUPLICATE_M1_ANCHOR_COLLISION": 4,
+  "NO_V2_POSITION_MATCH": 50,
+  "STRUCTURAL_ALIGN_PENDING": 103,
+  "TEACHER_UNCOVERED_ENTRY_PENDING_VISUAL": 130
+ },
+ "architect_gatekeeper_unaffected": true
+}
