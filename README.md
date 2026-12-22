@@ -54,6 +54,7 @@ DHS 四栏分别记录西班牙语词头（L）、汉字（H）、闽南语原�
 | `literature/tools/` | 确定性引擎：切片、17c 净化与音系推导、西语缩写展开、封存管线 |
 | `architect_gatekeeper.py` | 首席架构师不可改验收门禁 |
 | `.zcode/workflow-drafts/` | 盲读施工协议实录（工作流脚本） |
+| `archive/` | 历史档案：历代交接书、构架宪章、Codex/ZCode 时代回执与审计、试点产物、构建脚本（清单见 [archive/README.md](archive/README.md)） |
 | `literature/source22_actual_mapping.json` 等 | 源清单、完整性校验、移交与技能索引等元数据 |
 
 > 注：源 PDF 与页面扫描切图**不在库中**（版权），本地另行保管；语料坐标以 PDF 页号为准。
@@ -71,6 +72,8 @@ python literature/tools/zcode_m2_pipeline.py slice --start 845 --end 849   # 从
 字段结构、施工三步法、校对队列用法等见 **[docs/USAGE.md](docs/USAGE.md)**（[英](docs/USAGE.en.md) / [西](docs/USAGE.es.md)）。
 
 ## 6. 状态
+
+> **最新（2026-12-22）**：施工移交 Google Antigravity（Gemini）接任视觉裁决主力；现状、在途事项与推进路线见 [ZCODE_TO_ANTIGRAVITY_HANDOFF_20261222.md](ZCODE_TO_ANTIGRAVITY_HANDOFF_20261222.md)。下文为 2026-11-15 收官时点状态。
 
 回填收官（2026-11-15）：M2 盲读封存覆盖辞典全书可校页——**1,103 封存页 / 21,235 条**（含 166 页回填段），收官门禁 PASS（`[PASS] M2 Gate: 1103`，覆盖不变量 1,103/1,103）；8 页现代出版页登记排除。释义层（AI 提案）全册 1,103 页逐页与封存件对齐。工程进入**机器终检**阶段：全量矩阵对碰（K 版独立盲产 + 多数决，见方法论 §6.5）待点火；不设人工校对环节（2026-11-13 裁定）。
 文件存在、门禁 PASS 与哈希一致不等于语言内容验收完成；完成宣称以对碰台账为准。
