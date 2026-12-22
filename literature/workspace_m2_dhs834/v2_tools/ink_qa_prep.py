@@ -230,11 +230,12 @@ def refresh_manifests_for_keys(updated_keys: dict[int, dict], qa_dir: Path | Non
     return touched
 
 
-def page_top_pt(doc, pdf_page: int) -> float:
+def page_top_pt(doc, pdf_page: int, x0: float | None = None) -> float:
     """跳过页首题字区：返回正文起始 y（pt），按顶部 1/4 处暗像素行定位并封顶于 MAX_TOP_PT，防止裁切 L01。"""
+    left_x = X0 if x0 is None else float(x0)
     page = doc[pdf_page - 1]
     zoom = 2.0
-    pix = page.get_pixmap(matrix=fitz.Matrix(zoom, zoom), clip=fitz.Rect(X0, 0, X1, page.rect.height / 4), alpha=False)
+    pix = page.get_pixmap(matrix=fitz.Matrix(zoom, zoom), clip=fitz.Rect(left_x, 0, X1, page.rect.height / 4), alpha=False)
     w, h = pix.width, pix.height
     img = np.frombuffer(pix.samples, dtype=np.uint8).reshape(h, w, pix.n)[:, :, :3].astype(int)
     dark = (img[:, :, 0] < 110) & (img[:, :, 1] < 110) & (img[:, :, 2] < 110)
@@ -245,8 +246,9 @@ def page_top_pt(doc, pdf_page: int) -> float:
     return min(max(0.0, body[0] / zoom - 4), MAX_TOP_PT)
 
 
-def reslice_pages(pages: list[int]) -> list[Path]:
+def reslice_pages(pages: list[int], x0: float | None = None) -> list[Path]:
     """仅对指定 MAIN_4COL_BODY 页重切条带并刷新其所属 manifest 的 strips 与 total_strips，绝不触碰其他页。"""
+    left_x = X0 if x0 is None else float(x0)
     folio_map = load_folio_map()
     strips_dir = QA_DIR / "strips"
     strips_dir.mkdir(parents=True, exist_ok=True)
@@ -258,20 +260,20 @@ def reslice_pages(pages: list[int]) -> list[Path]:
             if meta is None:
                 continue
             page = doc[pdf_page - 1]
-            top = page_top_pt(doc, pdf_page)
+            top = page_top_pt(doc, pdf_page, x0=left_x)
             y = top
             seg_idx = 0
             page_strips = []
             while y < page.rect.height - 20:
                 y1 = min(y + SEG_PT, page.rect.height - 8)
-                clip = fitz.Rect(X0, y, X1, y1)
+                clip = fitz.Rect(left_x, y, X1, y1)
                 pix = page.get_pixmap(matrix=fitz.Matrix(ZOOM, ZOOM), clip=clip, alpha=False)
                 name = f"p{pdf_page:04d}_s{seg_idx + 1}.png"
                 out = strips_dir / name
                 pix.save(str(out))
                 page_strips.append({
                     "file": name,
-                    "clip_pt": [X0, round(y, 1), X1, round(y1, 1)],
+                    "clip_pt": [left_x, round(y, 1), X1, round(y1, 1)],
                     "pixels": [pix.width, pix.height],
                     "sha256": sha256_file(out),
                 })
@@ -302,7 +304,7 @@ def reslice_pages(pages: list[int]) -> list[Path]:
                 encoding="utf-8",
             )
             touched.append(mpath)
-    print(f"[RESLICE] pages={sorted(updated_strips)} refreshed_manifests={[p.name for p in touched]}")
+    print(f"[RESLICE] pages={sorted(updated_strips)} x0={left_x} refreshed_manifests={[p.name for p in touched]}")
     return touched
 
 
@@ -419,10 +421,16 @@ def main() -> int:
         default="",
         help="逗号分隔的指定 PDF 页列表（如 717,987,999），仅重切这些页的条带并刷新其所属清单",
     )
+    ap.add_argument(
+        "--x0",
+        type=float,
+        default=None,
+        help="可选左边界 X0（pt，默认 240.0），用于倾斜扫描页的外科重切（如 --reslice-pages 753 --x0 195）",
+    )
     args = ap.parse_args()
     if args.reslice_pages:
         pages = [int(x.strip()) for x in args.reslice_pages.split(",") if x.strip()]
-        reslice_pages(pages)
+        reslice_pages(pages, x0=args.x0)
         return 0
     if args.pdf_from is None or args.pdf_to is None:
         ap.error("--from and --to are required unless --reslice-pages is specified")

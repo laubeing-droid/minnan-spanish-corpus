@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-全量墨迹对账 · 逐页质检 v1.4 (ink_qa_pagecheck.py)
+全量墨迹对账 · 逐页质检 v1.5 (ink_qa_pagecheck.py)
 ===================================================
+v1.5 (2026-12-22 RSI 修复)：
+  - 同步 ink_qa_diff.py v1.5：支持 vu-↔u- 变体（family:vu）；--align-dp 在等长页刚性合格率 < 70% 时亦自动对齐。
 v1.4 (2026-12-22 RSI 修复)：
   - 与 ink_qa_diff.py v1.4 同步：空教师目标罗马字计入 no_teacher_rom（不计入 judged 分母）；
   - 支持 17 世纪首字母 v↔u 变体（family:vu），与 gqu 统一计入 variant_known（同时保留 strict_rate 与 rate）；
@@ -34,6 +36,7 @@ from ink_qa_diff import (  # noqa: E402
     gqu_equiv,
     is_empty_target,
     norm_row,
+    should_align_dp,
     split_syl,
     vu_equiv,
 )
@@ -133,12 +136,11 @@ def main() -> int:
         key_rows = key.get("rows") or []
         total_trows = len(key_rows)
 
-        pos_read_count = sum(1 for k in rows if k > 0)
         aligned_by_dp = False
         unmatched_teacher: list[int] = []
         unmatched_reader: list[int] = []
         active_rows = rows
-        if args.align_dp and pos_read_count > 0 and pos_read_count != total_trows:
+        if args.align_dp and should_align_dp(key_rows, rows):
             active_rows, unmatched_teacher, unmatched_reader = align_rows_dp(key_rows, rows)
             aligned_by_dp = True
 
@@ -196,7 +198,7 @@ def main() -> int:
         pages_out.append(entry)
 
     bad_pages = [p["pdf_page"] for p in pages_out if p.get("bad")]
-    print(json.dumps({"schema_version": "ink_qa_pagecheck_v1.4",
+    print(json.dumps({"schema_version": "ink_qa_pagecheck_v1.5",
                       "range": [args.pdf_from, args.pdf_to], "threshold": args.threshold,
                       "parse_errors_count": len(parse_errors_total),
                       "parse_errors": parse_errors_total[:20],

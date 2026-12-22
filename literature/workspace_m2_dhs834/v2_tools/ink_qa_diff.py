@@ -1,8 +1,12 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-DHS v2 — 全量墨迹对账生产线 · 判卷引擎 v1.4 (ink_qa_diff.py)
+DHS v2 — 全量墨迹对账生产线 · 判卷引擎 v1.5 (ink_qa_diff.py)
 ==============================================================
+v1.5 (2026-12-22 RSI 修复)：
+  - 扩展 family:vu：除 v-↔u- 外同时放行 vu-↔u-（如 vù↔ù、cán vǔ↔cán ǔ），前提 (total_c, total_n) 一致；
+  - 增强 --align-dp：除正行号数不等外，等长页若刚性按行号合格率 < 70% 亦自动启用单调 DP 对齐
+    （解决如 p0757 教师多出幽灵行且底行淡墨导致等长错位问题）。
 v1.4 (2026-12-22 RSI 修复)：
   - 空教师目标豁免：教师目标罗马字剥离标点/空白后为空（如 p0726 L05 "; ; "）时计入
     no_teacher_rom（与 unclear 同理，不计入 judged 分母，不再误判为 NEW）；
@@ -118,10 +122,17 @@ def gqu_equiv(a: str, b: str) -> bool:
 
 
 def vu_equiv(a: str, b: str) -> bool:
-    """17 世纪西式拼写首字母 v↔u 变体（[u] 声母常作 v，如 vân↔uân、vy↔uy、vān↔uān）。"""
-    def canon(x: str) -> str:
-        return ("u" + x[1:]) if x.startswith("v") else x
-    return a != b and canon(a) == canon(b)
+    """17 世纪西式拼写首字母 v↔u 与 vu↔u 变体（[u] 声母常作 v/vu，如 vân↔uân、vy↔uy、vù↔ù）。"""
+    if a == b:
+        return False
+    def variants(x: str) -> set[str]:
+        out = {x}
+        if x.startswith("vu") and len(x) > 1:
+            out.add(x[1:])
+        if x.startswith("v"):
+            out.add("u" + x[1:])
+        return out
+    return bool(variants(a) & variants(b))
 
 
 def row_verdict(ink: str, teacher: str) -> tuple[str, list[str]]:
@@ -155,6 +166,34 @@ def row_verdict(ink: str, teacher: str) -> tuple[str, list[str]]:
     if mi != mt:
         diffs.append(f"marks(c,n):{mi}≠{mt}")
     return "MISMATCH_NEW", diffs
+
+
+DP_EQUAL_LEN_TRIGGER_RATE = 70.0
+
+
+def should_align_dp(key_rows: list[dict], rows_read: dict[int, dict]) -> bool:
+    """判断是否应触发单调 DP 对齐：正行号数量不等，或等长页刚性按行号合格率 < 70%。"""
+    pos_read_count = sum(1 for k in rows_read if k > 0)
+    if pos_read_count == 0 or not key_rows:
+        return False
+    if pos_read_count != len(key_rows):
+        return True
+    judged = 0
+    ok = 0
+    for trow in key_rows:
+        rr = rows_read.get(int(trow["line"]))
+        if rr is None or (rr.get("verdict") or "").strip() == "unclear":
+            continue
+        target = trow.get("readings_all") or trow.get("romanization") or ""
+        v, _ = row_verdict((rr.get("ink") or "").strip(), target)
+        if v == "NO_TEACHER_ROM":
+            continue
+        judged += 1
+        if v in ("MATCH", "VARIANT_KNOWN"):
+            ok += 1
+    if judged == 0:
+        return False
+    return (ok / judged * 100.0) < DP_EQUAL_LEN_TRIGGER_RATE
 
 
 def align_rows_dp(
@@ -299,12 +338,11 @@ def main() -> int:
                     continue
 
         key_rows = key.get("rows") or []
-        pos_read_count = sum(1 for k in rows_read if k > 0)
         aligned_by_dp = False
         unmatched_teacher: list[int] = []
         unmatched_reader: list[int] = []
         active_read_map = rows_read
-        if args.align_dp and pos_read_count > 0 and pos_read_count != len(key_rows):
+        if args.align_dp and should_align_dp(key_rows, rows_read):
             active_read_map, unmatched_teacher, unmatched_reader = align_rows_dp(key_rows, rows_read)
             aligned_by_dp = True
 
@@ -351,7 +389,7 @@ def main() -> int:
     judged = tot["match"] + tot["variant"] + tot["new"]
     rate = round((tot["match"] + tot["variant"]) / judged * 100, 1) if judged > 0 else -1.0
     batch_summary = {
-        "schema_version": "ink_qa_diff_v1.4",
+        "schema_version": "ink_qa_diff_v1.5",
         "ts": now, "batch": batch_key, "tag": args.tag,
         "totals": {k: tot[k] for k in ("rows", "match", "variant", "new", "unclear", "no_teacher_rom", "pending")},
         "parse_errors_count": len(parse_errors_total),
@@ -373,14 +411,14 @@ def main() -> int:
 
     if not args.tag:
         with (QA_DIR / "dashboard.jsonl").open("a", encoding="utf-8") as f:
-            f.write(json.dumps({"schema_version": "ink_qa_diff_v1.4", "ts": now, "batch": batch_key,
+            f.write(json.dumps({"schema_version": "ink_qa_diff_v1.5", "ts": now, "batch": batch_key,
                                 "totals": batch_summary["totals"], "parse_errors_count": len(parse_errors_total),
                                 "match_rate": rate, "pages": page_results}, ensure_ascii=False) + "\n")
         with (QA_DIR / "new_cases_queue.jsonl").open("a", encoding="utf-8") as f:
             for r in all_new:
                 f.write(json.dumps(r, ensure_ascii=False) + "\n")
 
-    print(f"[DIFF v1.4] batch {batch_key} tag={args.tag or '-'}: "
+    print(f"[DIFF v1.5] batch {batch_key} tag={args.tag or '-'}: "
           f"rows={tot['rows']} MATCH={tot['match']} VARIANT_KNOWN={tot['variant']} "
           f"NEW={tot['new']} UNCLEAR={tot['unclear']} NO_TROM={tot['no_teacher_rom']} PENDING={tot['pending']} "
           f"PARSE_ERR={len(parse_errors_total)} RATE={rate}%")

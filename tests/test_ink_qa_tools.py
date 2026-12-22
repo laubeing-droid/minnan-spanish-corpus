@@ -574,6 +574,67 @@ class TestInkQaToolsRSI(unittest.TestCase):
             self.assertTrue(dash["pages"][0]["aligned_by_dp"])
             self.assertEqual(dash["pages"][0]["unmatched_reader_lines"], [2])
 
+    # 17. ink_qa_diff/pagecheck v1.5: vu-↔u- 变体（vù↔ù、cán vǔ↔cán ǔ），上标错配不放过
+    def test_v15_vu_to_u_variant_family(self):
+        for ink, teacher in (("vù", "ù"), ("ù", "vù"), ("cán vǔ", "cán ǔ"), ("vûn", "ûn")):
+            v, d = diff_mod.row_verdict(ink, teacher)
+            self.assertEqual(v, "VARIANT_KNOWN", f"failed for {ink} vs {teacher}")
+            self.assertEqual(d, ["family:vu"])
+            pv, _ = pagecheck_mod.row_cmp(ink, teacher)
+            self.assertEqual(pv, "vu")
+        # 上标不一致时不得放过
+        v_bad, _ = diff_mod.row_verdict("vùⁿ", "ù")
+        self.assertEqual(v_bad, "MISMATCH_NEW")
+
+    # 18. ink_qa_diff/pagecheck v1.5: 等长页刚性合格率 < 70% 时 --align-dp 自动对齐（如 p0757 幽灵行+尾行）
+    def test_v15_dp_alignment_on_equal_length_shifted_page(self):
+        import io
+        from contextlib import redirect_stdout
+
+        with tempfile.TemporaryDirectory() as tmp:
+            qa = Path(tmp) / "ink_qa"
+            (qa / "keys").mkdir(parents=True)
+            (qa / "reads").mkdir(parents=True)
+            # 教师键 5 行（L2 为幽灵行），读者也 5 行（L2..L4 对应教师 L3..L5，L5 为底行淡墨 unclear）
+            (qa / "keys" / "teacher_key_p9983.json").write_text(json.dumps({
+                "pdf_page": 9983, "folio": 983,
+                "rows": [
+                    {"line": 1, "readings_all": "gīn choà"},
+                    {"line": 2, "readings_all": "quím choà"},
+                    {"line": 3, "readings_all": "cᶜáng choà"},
+                    {"line": 4, "readings_all": "hū choà"},
+                    {"line": 5, "readings_all": "tō choà"},
+                ],
+            }), encoding="utf-8")
+            (qa / "reads" / "read_p9983.jsonl").write_text(
+                "\n".join([
+                    json.dumps({"pdf_page": 9983, "line": 1, "ink": "gīn choà", "verdict": "ok"}),
+                    json.dumps({"pdf_page": 9983, "line": 2, "ink": "cᶜáng choà", "verdict": "ok"}),
+                    json.dumps({"pdf_page": 9983, "line": 3, "ink": "hū choà", "verdict": "ok"}),
+                    json.dumps({"pdf_page": 9983, "line": 4, "ink": "tō choà", "verdict": "ok"}),
+                    json.dumps({"pdf_page": 9983, "line": 5, "ink": "", "verdict": "unclear"}),
+                ]) + "\n",
+                encoding="utf-8",
+            )
+            orig_qa, orig_argv = pagecheck_mod.QA_DIR, sys.argv
+            try:
+                pagecheck_mod.QA_DIR = qa
+                sys.argv = ["ink_qa_pagecheck.py", "--from", "9983", "--to", "9983", "--align-dp", "--strict-exit"]
+                buf = io.StringIO()
+                with redirect_stdout(buf):
+                    rc = pagecheck_mod.main()
+            finally:
+                pagecheck_mod.QA_DIR = orig_qa
+                sys.argv = orig_argv
+            p = json.loads(buf.getvalue())["pages"][0]
+            self.assertEqual(rc, 0)
+            self.assertTrue(p["aligned_by_dp"])
+            self.assertEqual(p["unmatched_teacher_lines"], [2])
+            self.assertEqual(p["unmatched_reader_lines"], [5])
+            self.assertEqual(p["good"], 4)
+            self.assertEqual(p["rate"], 100.0)
+            self.assertFalse(p["bad"])
+
 
 if __name__ == "__main__":
     unittest.main()
