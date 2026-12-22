@@ -22,6 +22,7 @@ if str(V2_TOOLS) not in sys.path:
 import ink_qa_diff as diff_mod  # noqa: E402
 import ink_qa_pagecheck as pagecheck_mod  # noqa: E402
 import ink_qa_prep as prep_mod  # noqa: E402
+import ink_qa_status as status_mod  # noqa: E402
 
 
 class TestInkQaToolsRSI(unittest.TestCase):
@@ -314,6 +315,131 @@ class TestInkQaToolsRSI(unittest.TestCase):
         self.assertEqual(v6, "MATCH")
         v7, _ = diff_mod.row_verdict("quêng⁶", "quêng")
         self.assertEqual(v7, "MATCH")
+
+    # 13. ink_qa_status: 只读统计覆盖率/未读区间/严宽合格率/达标页数/--range/--json，零写盘
+    def test_status_coverage_rates_range_and_readonly(self):
+        import io
+        from contextlib import redirect_stdout
+
+        with tempfile.TemporaryDirectory() as tmp:
+            tpath = Path(tmp)
+            qa = tpath / "ink_qa"
+            (qa / "keys").mkdir(parents=True)
+            (qa / "reads").mkdir(parents=True)
+            fmap = tpath / "folio_pdf_map_v2.json"
+            fmap.write_text(json.dumps({
+                "pages": {
+                    "0100": {"pdf_page": 100, "page_class": "MAIN_4COL_BODY", "resolved_folio": 71},
+                    "0101": {"pdf_page": 101, "page_class": "MAIN_4COL_BODY", "resolved_folio": 72},
+                    "0102": {"pdf_page": 102, "page_class": "NON_LEXICOGRAPHIC_MODERN_INSERT", "resolved_folio": None},
+                    "0103": {"pdf_page": 103, "page_class": "MAIN_4COL_BODY", "resolved_folio": 73},
+                    "0104": {"pdf_page": 104, "page_class": "MAIN_4COL_BODY", "resolved_folio": 74},
+                }
+            }), encoding="utf-8")
+            # p0100: 1 MATCH (²), 1 VARIANT_KNOWN (gqu), 1 UNCLEAR -> strict=50%, with_variant=100% (>=90%)
+            (qa / "keys" / "teacher_key_p0100.json").write_text(json.dumps({
+                "pdf_page": 100, "folio": 71,
+                "rows": [
+                    {"line": 1, "readings_all": "tá²"},
+                    {"line": 2, "readings_all": "quéng⁴"},
+                    {"line": 3, "readings_all": "pa"},
+                ],
+            }), encoding="utf-8")
+            (qa / "reads" / "read_p0100.jsonl").write_text(
+                "\n".join([
+                    json.dumps({"type": "coverage", "pdf_page": 100, "strips": ["p0100_s1.png"]}),
+                    json.dumps({"pdf_page": 100, "line": 1, "ink": "tᶜaⁿ", "verdict": "ok"}),
+                    json.dumps({"pdf_page": 100, "line": 2, "ink": "guêng⁴", "verdict": "variant"}),
+                    json.dumps({"pdf_page": 100, "line": 3, "ink": "", "verdict": "unclear"}),
+                ]) + "\n",
+                encoding="utf-8",
+            )
+            # p0101: 1 NEW + 1 MISSING -> 0% (<90%)
+            (qa / "keys" / "teacher_key_p0101.json").write_text(json.dumps({
+                "pdf_page": 101, "folio": 72,
+                "rows": [
+                    {"line": 1, "readings_all": "pᶜa"},
+                    {"line": 2, "readings_all": "bo"},
+                ],
+            }), encoding="utf-8")
+            (qa / "reads" / "read_p0101.jsonl").write_text(
+                json.dumps({"pdf_page": 101, "line": 1, "ink": "paⁿ", "verdict": "ok"}) + "\n",
+                encoding="utf-8",
+            )
+
+            before_files = sorted(str(p.relative_to(tpath)) for p in tpath.rglob("*"))
+            orig_qa, orig_fmap = status_mod.QA_DIR, status_mod.FOLIO_MAP_PATH
+            try:
+                status_mod.QA_DIR = qa
+                status_mod.FOLIO_MAP_PATH = fmap
+                buf = io.StringIO()
+                with redirect_stdout(buf):
+                    rc = status_mod.main(["--json"])
+                full = json.loads(buf.getvalue())
+
+                buf_rng = io.StringIO()
+                with redirect_stdout(buf_rng):
+                    rc_rng = status_mod.main(["--range", "100-101", "--json"])
+                ranged = json.loads(buf_rng.getvalue())
+            finally:
+                status_mod.QA_DIR = orig_qa
+                status_mod.FOLIO_MAP_PATH = orig_fmap
+
+            after_files = sorted(str(p.relative_to(tpath)) for p in tpath.rglob("*"))
+            self.assertEqual(before_files, after_files)
+            self.assertEqual(rc, 0)
+            self.assertEqual(rc_rng, 0)
+            self.assertEqual(full["corpus_main_pages"], 4)
+            self.assertEqual(full["read_pages"], 2)
+            self.assertEqual(full["unread_pages"], 2)
+            self.assertEqual(full["unread_ranges"], ["0103-0104"])
+            self.assertEqual(full["totals"], {
+                "rows": 5, "judged": 3, "MATCH": 1, "VARIANT_KNOWN": 1, "NEW": 1, "UNCLEAR": 1, "MISSING": 1
+            })
+            self.assertEqual(full["strict_rate"], 33.33)
+            self.assertEqual(full["rate_with_variant"], 66.67)
+            self.assertEqual(full["pages_ge_threshold"], 1)
+            self.assertEqual(full["pages_lt_threshold"], 1)
+            self.assertEqual(full["parse_errors_count"], 0)
+            self.assertEqual(ranged["corpus_main_pages"], 2)
+            self.assertEqual(ranged["unread_pages"], 0)
+
+    # 14. ink_qa_status: 解析错误必返回退出码 2
+    def test_status_parse_error_exits_2(self):
+        import io
+        from contextlib import redirect_stdout
+
+        with tempfile.TemporaryDirectory() as tmp:
+            tpath = Path(tmp)
+            qa = tpath / "ink_qa"
+            (qa / "keys").mkdir(parents=True)
+            (qa / "reads").mkdir(parents=True)
+            fmap = tpath / "folio_pdf_map_v2.json"
+            fmap.write_text(json.dumps({
+                "pages": {"0200": {"pdf_page": 200, "page_class": "MAIN_4COL_BODY", "resolved_folio": 171}}
+            }), encoding="utf-8")
+            (qa / "keys" / "teacher_key_p0200.json").write_text(json.dumps({
+                "pdf_page": 200, "folio": 171, "rows": [{"line": 1, "readings_all": "pa"}]
+            }), encoding="utf-8")
+            (qa / "reads" / "read_p0200.jsonl").write_text(
+                '{"pdf_page":200,"strips":["p0200_s1.png"]}\n'
+                '{"pdf_page":200,"line":1,"ink":"pa","verdict":"ok"}\n',
+                encoding="utf-8",
+            )
+            orig_qa, orig_fmap = status_mod.QA_DIR, status_mod.FOLIO_MAP_PATH
+            try:
+                status_mod.QA_DIR = qa
+                status_mod.FOLIO_MAP_PATH = fmap
+                buf = io.StringIO()
+                with redirect_stdout(buf):
+                    rc = status_mod.main(["--json"])
+                rep = json.loads(buf.getvalue())
+            finally:
+                status_mod.QA_DIR = orig_qa
+                status_mod.FOLIO_MAP_PATH = orig_fmap
+
+            self.assertEqual(rc, 2)
+            self.assertEqual(rep["parse_errors_count"], 1)
 
 
 if __name__ == "__main__":
