@@ -1,6 +1,6 @@
 # ZCode 施工规约（第一书 DHS，2026-11-19 起）
 
-本文件是 ZCode 接手 Codex 后的施工规约，经用户 2026-11-19 批准。与 `CODEX_TO_ZCODE_HANDOFF_20261119.md` 配套阅读；冲突时以用户最新指示为准。
+本文件是 ZCode 接手 Codex 后的施工规约，经用户 2026-11-19 批准。与 `archive/handovers/CODEX_TO_ZCODE_HANDOFF_20261119.md` 配套阅读；冲突时以用户最新指示为准。
 
 ## 一、授权与边界
 
@@ -114,7 +114,7 @@
 
 - 队列：冻结 1,101 页 / 26,814 项；台账 `literature/workspace_m2_dhs834/collision_mr/ADK_ADJUDICATION_LEDGER.json`；
 - 修复账 `codex_ledgers/REPAIR_LEDGER.json`、残余账 `RESIDUAL_LEDGER.json`、互证账 `INTERBOOK_FILL_LEDGER.json`；`python codex_ledgers/verify.py` 为例行检查；
-- 每批更新 `zcode_progress.md`（延续 codex_progress_M1.md 口径，数字口径沿用：范围重叠不可相加）。
+- 每批更新 `zcode_progress.md`（延续 archive/codex_era/codex_progress_M1.md 口径，数字口径沿用：范围重叠不可相加）。
 
 ## 九、教师模式（知识补强循环，2026-11-19 注册）
 

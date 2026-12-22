@@ -1,6 +1,6 @@
 # ZCode 决策与指令台账（2026-11-19 晚，主会话落盘）
 
-本文件是 2026-11-19 晚主会话中用户决策、失控反制与体系修订的总记录。与 `zcode_workflow_protocol.md`（操作规约）、`CODEX_TO_ZCODE_HANDOFF_20261119.md`（Codex 交接）配套；冲突时以本台账时间序最新者为准。
+本文件是 2026-11-19 晚主会话中用户决策、失控反制与体系修订的总记录。与 `zcode_workflow_protocol.md`（操作规约）、`archive/handovers/CODEX_TO_ZCODE_HANDOFF_20261119.md`（Codex 交接）配套；冲突时以本台账时间序最新者为准。
 
 ## 一、总目标与执行顺序
 

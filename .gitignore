@@ -10,6 +10,10 @@ literature/reference_bibliography/
 literature/workspace_m2_dhs834/tmp_*/
 literature/workspace_m2_dhs834/scratch_*/
 
+# 版权研究文献（吴洁论文全文及其附录转写=教师样本 UST.md，仅存本地不入库）
+docs/《西班牙—华语辞典》(Dictionario Hispánico Sinicum, UST).md
+docs/四百年前的漳州方言文献《西班牙-华语辞典》音系研究_吴洁_附录校订版_最终版.md
+
 # ==== 协作隐私（含个人邮箱与内部链接，仅存本地）====
 literature/slack*
 
@@ -19,3 +23,10 @@ literature/slack*
 __pycache__/
 _scratch_*/
 .zcode_scratch/
+
+# ==== 本地参照库（甘字典等，红线不提交）====
+_external_refs/
+
+# ==== 读者核图残片（会话级临时裁片；历史件已归档 archive/reader_residue/）====
+_tmp_*.png
+_tmp_*/
