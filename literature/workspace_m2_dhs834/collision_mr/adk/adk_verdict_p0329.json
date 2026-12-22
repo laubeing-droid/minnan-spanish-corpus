@@ -1,0 +1,384 @@
+{
+ "page": 329,
+ "arbiter": "lean-adjudicator",
+ "method": "拼条+按需放大+反拼互证",
+ "verdicts": [
+  {
+   "position": 8,
+   "field": "source_R",
+   "v1": "huàng fàng",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos8 R 墨迹 hùàng fàng.：huàng/fàng 两 token 字母全合；f 声母墨迹属实（f 带 c形起笔+下伸环，与 item3/26 的 f 同形）。记号两 token 均有，方向（降斜/升斜）300dpi 下难辨但数量位置与 v1 一致。"
+  },
+  {
+   "position": 9,
+   "field": "source_R",
+   "v1": "chò fâng",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "pos9 R 墨迹 chō fâng.：ch/f/ng 字母全合，f 属实。但首 token o 上墨迹近平横（macron），v1 记降斜 T02；第二 token a 上尖帽与 v1 T03 合。放大 z2_pos9R 确认。"
+  },
+  {
+   "position": 13,
+   "field": "source_R",
+   "v1": "fān jīn",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos13 R 墨迹 fān xîn.：f 声母属实（放大 z_pos13R，f 与 fàng/fōng 同形）。首音节 fān+长音与 v1 全合；第二音节墨迹为 x 非 j，该差异由 item16 判 rr 对，此处 fv 旗以 f 属实计 V1对。"
+  },
+  {
+   "position": 20,
+   "field": "source_R",
+   "v1": "sān chiēn fōng",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "pos20 R 墨迹 tǎn chiěn fǒng.：第三音节 fǒng 的 f 属实（c形起笔+下伸环，同 fàng/fān），fv 旗成立计 V1对；但首音节墨迹为带平顶横的 t 形（与同页 M 栏 tāū 的 7 形 t 全同，g1 放大），v1 的 s 不合——整串裁定见 item26（两皆误）。三 token 记号均为凹角，与 v1 平横不合。"
+  },
+  {
+   "position": 8,
+   "field": "M",
+   "v1": "hōozī",
+   "rr": "",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "存疑",
+   "ink": "hōng hōng.",
+   "tone_marks_new": [
+    "T05 (平橫)",
+    "T05 (平橫)"
+   ],
+   "tone_basis": "同页放大 z2_pos8M：两 token 皆 h-ō-n-g，o 上平横；稀有韵母 -oozi 不成立（rr 空，v1 hōozī 系对 n 的误读）。第二 token 记号被墨污部分遮挡，按同形补平横，存疑。"
+  },
+  {
+   "position": 9,
+   "field": "M",
+   "v1": "hōozī",
+   "rr": "",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "存疑",
+   "ink": "chô chô hōng.",
+   "tone_marks_new": [
+    "T03 (尖頂帽)",
+    "T03 (尖頂帽)",
+    "T05 (平橫)"
+   ],
+   "tone_basis": "z2_pos9M：两个 chô（o 上尖顶帽^，同页 siê 同形）+ hōng（长音）。v1 只记一个 chò 且 hōozī 误。墨迹 chô 与 v1 降斜记号不合，故给 new；-oozi 旗不成立。"
+  },
+  {
+   "position": 2,
+   "field": "M",
+   "v1": "siān sū",
+   "rr": "niāmsū",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "存疑",
+   "ink": "siām fū. fū.",
+   "tone_marks_new": [
+    "T05 (平橫)",
+    "T05 (平橫)",
+    "T05 (平橫)"
+   ],
+   "tone_basis": "my_pos2 放大：首字母为长 s（无下伸环，与 siāng/siê 同形），韵尾双峰 m（非 v1 的 n、亦非 rr 的首字母 n）；后两 token ū 带下伸环，属本页 f 家族字形（fān/fàng/fōng 同形），反拼蟾蜍口语 siām-hū 相合。v1 siān sū、rr niāmsū 皆不合；三 token 均长音。"
+  },
+  {
+   "position": 3,
+   "field": "M",
+   "v1": "siāng tāu chōā",
+   "rr": "siāng thāū chōā",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "pos3 M 墨迹 Siāng tāū chōā.：第二音节为 7 形 t（平顶横+下伸环），无 h——rr 的 thāū 误；v1 tāu 字母合。u 上另有一小钩形记号（或为 ū 长音变体/或 â），v1 未记，存疑。行首 S 大写。"
+  },
+  {
+   "position": 3,
+   "field": "R",
+   "v1": "svâng ĥeu siê",
+   "rr": "zpāng teì siē",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "存疑",
+   "ink": "zpâng ĥeu siê.",
+   "tone_marks_new": [
+    "T04 (凹角)",
+    "T03 (尖頂帽)",
+    "T03 (尖頂帽)"
+   ],
+   "tone_basis": "my_pos3R_t12/t3 放大：token1 墨迹 z+p（3 形 z+p 起笔）a 上凹角——v1 的 sv 不合、rr 字母合但记平横；token2 墨迹 h-e-u 合 v1 ĥeu，rr teì 全误；token3 墨迹长 s+i+e 上尖帽，v1 siê 全合、rr siē 记号不合。合而两皆误。"
+  },
+  {
+   "position": 5,
+   "field": "R",
+   "v1": "zǒ chěn",
+   "rr": "zǒ chěi",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "一致",
+   "ink": "zǒ chěu.",
+   "tone_marks_new": [
+    "T04 (凹角)",
+    "T04 (凹角)"
+   ],
+   "tone_basis": "z_pos5R 放大：第二 token 尾字母为带尾的 u（同 guiū 的 u 形），非 v1 的 n 亦非 rr 的 i；两 token 凹角与 v1 首 token T04 同形（v1 次 token 记 T03 不合）。"
+  },
+  {
+   "position": 6,
+   "field": "M",
+   "v1": "mōng chōā",
+   "rr": "mōchōā",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "一致",
+   "ink": "nēch nē chōā.",
+   "tone_marks_new": [
+    "T05 (平橫)",
+    "T05 (平橫)",
+    "T05 (平橫)"
+   ],
+   "tone_basis": "z_pos6M 放大：首字母单拱 n（非 v1/rr 的 m），token2 为独立的 nē（rr 漏），token3 chōā；三 token 长音，与 v1 记号类型一致但字面全不合。"
+  },
+  {
+   "position": 7,
+   "field": "M",
+   "v1": "guiū cūy gù",
+   "rr": "guīū. cuī guī",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "存疑",
+   "ink": "guīū guǐū. cúy gǔi.",
+   "tone_marks_new": [
+    "T03 (尖頂帽)",
+    "T04 (凹角)",
+    "T01 (升斜)",
+    "T04 (凹角)"
+   ],
+   "tone_basis": "z_pos7M 放大：四 token——guīū（i 上尖帽）/guǐū（i 上凹角）+句点/cúy（u 上升斜）/gǔi（u 上凹角，含 i）。v1 漏倍写、cūy 缺升斜、gù 缺 i；rr 得倍写但 cuī 缺 y、guī 缺凹角。"
+  },
+  {
+   "position": 8,
+   "field": "M",
+   "v1": "hōozī",
+   "rr": "hōzg",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "存疑",
+   "ink": "hōng hōng.",
+   "tone_marks_new": [
+    "T05 (平橫)",
+    "T05 (平橫)"
+   ],
+   "tone_basis": "同 item5：墨迹 h-ō-n-g 两 token，v1 hōozī、rr hōzg 皆系对 n 的误读；-oozi 稀有韵母不成立。第二 token 记号被墨污遮挡，按同形补。"
+  },
+  {
+   "position": 9,
+   "field": "M",
+   "v1": "chò hōozī",
+   "rr": "chò hōzg",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "存疑",
+   "ink": "chô chô hōng.",
+   "tone_marks_new": [
+    "T03 (尖頂帽)",
+    "T03 (尖頂帽)",
+    "T05 (平橫)"
+   ],
+   "tone_basis": "同 item6：墨迹两 chô + hōng；v1 只记一 chò 且 hōozī 误，rr chò hōzg 亦不合。"
+  },
+  {
+   "position": 11,
+   "field": "M",
+   "v1": "cūy gūiū",
+   "rr": "cuī guī",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "位置差",
+   "note": "pos11 M 墨迹 cūy guīū.（外加圈）：字母序列 c-u-y / g-u-i-u 与 v1 全合；长音在 i（guīū）而 v1 记 gūiū（长音在 u），位置差。rr cuī guī 缺 y、缺 u，误。"
+  },
+  {
+   "position": 13,
+   "field": "R",
+   "v1": "fān jīn",
+   "rr": "fān xîn",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "一致",
+   "note": "pos13 R 墨迹 fān xîn.：rr 逐字母全合（x 起、î 尖帽）；v1 的 jīn 字母与记号均不合。长音 ā+尖帽与 v1 原记 T05/T03 相同，声调沿用。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 14,
+   "field": "R",
+   "v1": "hŷ mīn",
+   "rr": "hǔ mîn",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "pos14 R 墨迹 hŷ mîn.（z_pos14R 放大）：字母 h-y-m-i-n 与 v1 全合；rr 的 hǔ（凹角在 h）不合。但 y 上墨迹为凹角（T04 形，同 zǒ），v1 记尖帽 T03；i 上墨迹尖帽，v1 记长音 T05 亦不合——记号形状两处存疑，字面 V1 对。"
+  },
+  {
+   "position": 15,
+   "field": "M",
+   "v1": "hú chī",
+   "rr": "hú chȳ",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "存疑",
+   "tone_marks_new": [
+    "T01 (升斜)",
+    "T02 (降斜)"
+   ],
+   "tone_basis": "z_pos15M 放大：墨迹 hú chỳ.——尾字母为 y（非 v1 的 i，rr 字母合）；ú 升斜 T01 与 v1 同，但 ỳ 为降斜 T02，v1/rr 所记长音 T05 均不合，故给 new。"
+  },
+  {
+   "position": 15,
+   "field": "R",
+   "v1": "hŷ chùi",
+   "rr": "hǔ chùi",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "pos15 R 墨迹 hŷ chǔi.（z_pos15R 放大）：字母 h-y / ch-u-i 与 v1 全合；rr 的 hǔ 不合。y 上与 u 上墨迹均近凹角，v1 记 T03/T02 不合，形状存疑。"
+  },
+  {
+   "position": 16,
+   "field": "M",
+   "v1": "gūey cāy gūey cū",
+   "rr": "guēi lāī guēi cài",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "一致",
+   "ink": "guēy cāy guēy cāy.",
+   "tone_marks_new": [
+    "T05 (平橫)",
+    "T05 (平橫)",
+    "T05 (平橫)",
+    "T05 (平橫)"
+   ],
+   "tone_basis": "z_pos16M 放大（外加圈）：四 token 末 token 为 cāy（a 上长音），v1 末 token cū 缺 ay；rr 的 lāī（l）与 cài 拼式不合。四 token 均长音。"
+  },
+  {
+   "position": 16,
+   "field": "R",
+   "v1": "guāy ĥāy guāy gūīⁿ: guīay",
+   "rr": "guīaylây guīay guī: guīayś",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "存疑",
+   "ink": "guiāy ĥāy guiāy gūīⁿ: guiāy",
+   "tone_marks_new": [
+    "T05 (平橫)",
+    "T03 (尖頂帽)",
+    "T05 (平橫)",
+    "T05 (平橫)",
+    "T05 (平橫)"
+   ],
+   "tone_basis": "z_pos16R2 放大：墨迹含 i 的 guiāy（三见，v1 系统性漏 i）、ĥāy（a 上尖帽）、gūīⁿ（上点+钩鼻音符号）、冒号后 guiāy。rr 的 lây、ś、token 合并不合。第五 token 行末稍出界但可读 guiāy。"
+  },
+  {
+   "position": 17,
+   "field": "R",
+   "v1": "bǔey",
+   "rr": "bruěy",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "pos17 R 墨迹 buey（z_pos17R 放大）：b-u-e-y 全合 v1；rr 的 bruěy 无中生 r，误。u 上小记号（锐斜+点）方向难辨，与 v1 凹角记法存疑。"
+  },
+  {
+   "position": 18,
+   "field": "M",
+   "v1": "tāu",
+   "rr": "thāū",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "pos18 M 墨迹 tāū tāū.（z_pos18M 放大，倍写两 token）：7 形 t 无 h——rr thāū 误；v1 tāu 字母合。a 上平横、u 上另有钩形小记号（ū 变体或 â），v1 仅记一长音，存疑。"
+  },
+  {
+   "position": 18,
+   "field": "R",
+   "v1": "têû",
+   "rr": "teî",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos18 R 墨迹 têû.（z_pos18R 放大）：e 上尖帽、u 上长音，与 v1 têû 逐字母逐记号全合；rr teî 的 î 误。"
+  },
+  {
+   "position": 20,
+   "field": "M",
+   "v1": "sōa chiām hōng",
+   "rr": "zoā chǐam bōzg",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "存疑",
+   "ink": "zōaⁿ chiām hōng.",
+   "tone_marks_new": [
+    "T05 (平橫)",
+    "T05 (平橫)"
+   ],
+   "tone_basis": "z_pos20M 放大：首字母 3 形 z（v1 的 s 不合；rr 的 zoā 字母合但 chǐam 凹角、bōzg 的 b 不合）。zoa 上另有小钩状上标，判为鼻音 ⁿ（反拼 山 soaⁿ）；zōa 本身未见独立调号，chiām/hōng 长音。"
+  },
+  {
+   "position": 20,
+   "field": "R",
+   "v1": "sān chiēn fōng",
+   "rr": "taǐn chiěn stǒng",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "存疑",
+   "ink": "tǎn chiěn fǒng.",
+   "tone_marks_new": [
+    "T04 (凹角)",
+    "T04 (凹角)",
+    "T04 (凹角)"
+   ],
+   "tone_basis": "g1/g2/g3b 放大：token1 为带平顶横的 7 形 t（与 M 栏 tāū 全同），v1 的 s、非也非 rr 的 ti 元音记法；token2 chiěn 字母两读皆合，凹角；token3 为 c 形起笔+下伸环的 f（同 fàng/fān），v1 f 合、rr stǒng 不合。三 token 凹角，v1 所记平横全不合。"
+  },
+  {
+   "position": 21,
+   "field": "M",
+   "v1": "soa tāu hōng soa chiam",
+   "rr": "zoā thāū chǐam",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "存疑",
+   "ink": "zōa tāū sōa hōng: zōa chiām.",
+   "tone_marks_new": [
+    "T05 (平橫)",
+    "T05 (平橫)",
+    "T05 (平橫)",
+    "T05 (平橫)",
+    "T05 (平橫)",
+    "T05 (平橫)"
+   ],
+   "tone_basis": "z_pos21M：zōa（3 形 z）+ tāū（7 形 t 无 h，rr thāū 误）+ 第三 token 遭墨污仅见 -oa（声母据残笔与反拼 记 s）+ hōng + 冒号 + 次行 zōa chiām——共六 token，v1 仅记五且 hōng 次序错位，rr 缺大半。诸 token 长音；tāū 的 u 上钩形记号存疑同 item23。"
+  },
+  {
+   "position": 21,
+   "field": "R",
+   "v1": "sān têû",
+   "rr": "zoān teî",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "存疑",
+   "ink": "zoǎn têû.",
+   "tone_marks_new": [
+    "T04 (凹角)",
+    "T03 (尖頂帽)"
+   ],
+   "tone_basis": "z_pos21R 放大：token1 3 形 z+oa+n，o 上凹角——v1 的 sān 字母误、rr 的 zoān 字母合但记平横；token2 têû（尖帽+长音）与 v1 全合、rr teî 误。合而两皆误。"
+  }
+ ]
+}

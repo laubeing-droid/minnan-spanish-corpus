@@ -1,0 +1,454 @@
+{
+ "page": 313,
+ "arbiter": "lean-adjudicator",
+ "method": "拼条+按需放大+反拼互证",
+ "verdicts": [
+  {
+   "position": 6,
+   "field": "source_M",
+   "v1": "fūe hǒng.",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos6 M 墨迹 'Fūe hong.'：首字母有横杠、为真 f（与 pos11/14 所字之长 ſ 无横杠可辨），写出即录；hong 凹角与锚 T04 合。"
+  },
+  {
+   "position": 6,
+   "field": "source_R",
+   "v1": "fúi [疑:fúi/fūi]",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos6 R 小字 fui，锚 T01 升斜；rr 之 fūi 平横与锚调类不合。"
+  },
+  {
+   "position": 8,
+   "field": "source_M",
+   "v1": "fūe hǒng",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos8 M 圈内 'fūe hong'，f 真迹，hong 凹角与锚合。"
+  },
+  {
+   "position": 8,
+   "field": "source_R",
+   "v1": "fūi hǒng",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos8 R 'fūi hong'：第二词首为 h（高升部），rr 之 kōng 无据。"
+  },
+  {
+   "position": 11,
+   "field": "source_M",
+   "v1": "fǒñ guīa",
+   "rr": "",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "存疑",
+   "ink": "sou guia",
+   "note": "pos11 M 首词首字母为无横杠长 ſ（=s，同页互证：pos1 所費 'ſou huy'、pos14 'ſou uy' 同手同形），v1 之 f 误读；亦无 n，v1 之 ñ 系将调纹并字；rr 之 soû qià 后词 qià 与墨迹 guia 不合。guia 上另有波浪小纹 v1/rr 均未录，归属待核。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 13,
+   "field": "source_R",
+   "v1": "hěng fǎng",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos13 R 'ħeng fang'：ħ 字族四见（pos11/13/17/18 R 同形），rr 一律误 k；fang 首字母 f 真迹。"
+  },
+  {
+   "position": 14,
+   "field": "source_M",
+   "v1": "foǔ uy",
+   "rr": "",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "存疑",
+   "ink": "sou uy",
+   "note": "pos14 M 'ſou uy'：首字母长 ſ=s 非 f；uy 上另见横杠一条，锚调数组仅 [T04]，该横杠归属待核。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 2,
+   "field": "M",
+   "v1": "chaǔp",
+   "rr": "",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "一致",
+   "ink": "chǎp",
+   "note": "pos2 M 放大无 u：'chaǔp' 之 u 系将凹角调标误并成字母；反拼 雜=chap，rr 同读。稀有韵母 -aup 旗标为误报。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 6,
+   "field": "M",
+   "v1": "fūe",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos6 M 首字母 F/f 有横杠真迹，写出即录（规约四·5），音系非法 f 旗标由 initial_confirmed 通道处理，字面不改。"
+  },
+  {
+   "position": 8,
+   "field": "M",
+   "v1": "fūe",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos8 M 同上，f 真迹。"
+  },
+  {
+   "position": 9,
+   "field": "M",
+   "v1": "l",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos9 M 墨迹 'lỳ'（l 起首、y 收尾半元音），无 -l 韵尾；-l 旗标为音系层误报，字面不动。"
+  },
+  {
+   "position": 11,
+   "field": "M",
+   "v1": "fǒ",
+   "rr": "",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "一致",
+   "ink": "sou",
+   "note": "pos11 M 首词实为 ſ(=s)oǔ，非 fǒ；同页互证 pos1/pos14 所字同手写法。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 14,
+   "field": "M",
+   "v1": "foǔ",
+   "rr": "",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "存疑",
+   "ink": "sou",
+   "note": "pos14 M 同 pos7：ſ=s 非 f；uy 上横杠归属待核。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 3,
+   "field": "R",
+   "v1": "cheiacang",
+   "rr": "",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "一致",
+   "ink": "cheiacng",
+   "note": "pos3 R 放大：acng 直连，v1 之 cheiacang 衍一 a；-eiacang 全库1次旗标随拼写修正消解。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 3,
+   "field": "R",
+   "v1": "chemni",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos3 R 'chemni' 与墨迹合；ni 后另有小点撇，见 item 21 处置。"
+  },
+  {
+   "position": 4,
+   "field": "R",
+   "v1": "cūt",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos4 R 韵尾 t 真迹（竖笔加横），'cūt' 如 v1；官话存疑 -t 旗标不改正字面。"
+  },
+  {
+   "position": 1,
+   "field": "M",
+   "v1": "soǔ hǔi",
+   "rr": "soû hûy",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "一致",
+   "note": "pos1 M 墨迹 'sou huy'：費 M 栏收笔为 y（长降笔），v1 之 hǔi 以 i 代 y 不忠于墨迹；rr 字母 soû hûy 全合。调标两层同为凹角（锚 T04,T04），rr 之 circumflex 记法不采，调号数组以封存锚为准不动。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 1,
+   "field": "R",
+   "v1": "zǒ hūy",
+   "rr": "zò hīng",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos1 R 'zo huy'：第二音节 macron+huy、无 -ng，rr 之 hīng 无据；首音节调标细小，按锚 T04 凹角取 zǒ。"
+  },
+  {
+   "position": 2,
+   "field": "M",
+   "v1": "chaǔp hǔi",
+   "rr": "châp hûy",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "一致",
+   "note": "pos2 M 墨迹 'chap huy'：无 u（见 item 8）；huy 收 y。调标均为凹角（锚 T04,T04），circumflex 记法不采。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 2,
+   "field": "R",
+   "v1": "chā hūi",
+   "rr": "chō hūi",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos2 R 'chō hūi'：墨迹 macron 两条与 v1/rr 之 chā hūi 皆合，字母同，取 v1。"
+  },
+  {
+   "position": 3,
+   "field": "R",
+   "v1": "cheiacang chemni`ÿ). Hěng",
+   "rr": "cheiacng chemnì . Hěng",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "一致",
+   "ink": "cheiacng chemni`). Hěng",
+   "note": "pos3 R 整行：v1 cheiacang 衍 a、'`ÿ' 之 ÿ 无墨迹（小点撇系 ni 后独立记号，真迹）；rr 之 cheiacng 字母对，但将点撇并入 chemnì 且漏记独立撇；括号与句点真迹。Hěng 凹角与锚 T04 合。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 4,
+   "field": "R",
+   "v1": "ħeng cūt [疑:ħeng/ħreng]",
+   "rr": "ręng cūi",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "缺失",
+   "note": "pos4 R 'ħeng cūt' 如 v1；rr 之 ręng/cūi 无据。但墨迹 ħeng 上另有凹角标，锚数组仅 [T05] 一条，缺一条，修复涉此行时须补齐。",
+   "tone_marks_new": [
+    "T04 (凹角)",
+    "T05 (平橫)"
+   ]
+  },
+  {
+   "position": 5,
+   "field": "R",
+   "v1": "ħěng",
+   "rr": "nēng",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos5 R 墨迹 ħ 字族（同 pos4），caron 真迹；rr 之 nēng 无据。"
+  },
+  {
+   "position": 6,
+   "field": "R",
+   "v1": "fúi [疑:fúi/fūi]",
+   "rr": "fūi",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos6 R 同 item 2，fúi 升斜如锚。"
+  },
+  {
+   "position": 7,
+   "field": "R",
+   "v1": "gỳ [疑:bỳ]",
+   "rr": "pŷ",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos7 R 首字母降部带环为 g（p 应为升部碗形），v1 之疑 bỳ 不成立；rr 之 pŷ 与墨迹不合。"
+  },
+  {
+   "position": 8,
+   "field": "R",
+   "v1": "fūi hǒng",
+   "rr": "fūi kōng",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos8 R 第二词首 h 高升部真迹，rr kōng 无据。"
+  },
+  {
+   "position": 9,
+   "field": "M",
+   "v1": "lỳ",
+   "rr": "ŷ",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos9 M 墨迹 'lỳ' 清楚（l + y 凹角标），rr 之 ŷ 缺 l。"
+  },
+  {
+   "position": 9,
+   "field": "R",
+   "v1": "lī",
+   "rr": "ŷ",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos9 R 墨迹高升部+平横标，读 lī（R 栏官话体例 例=lì 相合）；下延长尾为花笔非字母，rr 之 ŷ 缺 l 与平横。"
+  },
+  {
+   "position": 10,
+   "field": "M",
+   "v1": "hǒng sǐoh quǐang:",
+   "rr": "hōng sīōg ē hiāng",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "存疑",
+   "ink": "hong sǐog l hiāng:",
+   "note": "pos10 M 墨迹四段：hong(带花笔)+sǐog(韵尾 g 真迹，v1 之 -h 误)+中间细小孤立一笔(似 l，rr 记 ē，字形存疑待终审放大)+hiang(首字母 h 真迹，v1 之 qu- 误)。v1 漏记中间小字且 sǐoh 韵尾误；rr 分段与 hiāng 对但平横记法与墨迹 caron 有差。声调处置缺（token 数与锚数组 3 条不符、中间字调属不明）→ 自动延迟待核。"
+  },
+  {
+   "position": 11,
+   "field": "M",
+   "v1": "fǒñ guīa",
+   "rr": "soû qià",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "存疑",
+   "ink": "sou guia",
+   "note": "同 item 5：首词 ſ(=s)oǔ（首字调标被墨渍盖，按锚 T04）；rr 之 qià 误。guia 上波浪小纹待核。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 11,
+   "field": "R",
+   "v1": "zǒ hěng",
+   "rr": "zò kěng",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos11 R 'zò ħeng'：ħ 字族第四见，rr 之 kěng 无据；R 栏官话体例（所行=suǒ xíng→zǒ hěng）互证。首音节调标细小按锚 T04。"
+  },
+  {
+   "position": 13,
+   "field": "M",
+   "v1": "guīa pǎng",
+   "rr": "qià pàng",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos13 M 'guia pang'：rr 之 qià 误读 g/q；pang 凹角与锚 T04 合。"
+  },
+  {
+   "position": 13,
+   "field": "R",
+   "v1": "hěng fǎng",
+   "rr": "kiēng fāng",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos13 R 同 item 6，ħ 非 k；fang 如 v1（官话 fàng 体例互证）。"
+  },
+  {
+   "position": 14,
+   "field": "M",
+   "v1": "foǔ uy",
+   "rr": "soû quy",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "存疑",
+   "ink": "sou uy",
+   "note": "pos14 M：v1 之 f 应为 ſ(=s)；rr 之 quy 之 q 无墨迹（放大确认为 uy）。uy 上横杠归属待核。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 14,
+   "field": "R",
+   "v1": "zǒ uy",
+   "rr": "zò quy",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos14 R 'zo uy' 无 q；官话体例 所為=suǒ wèi→zǒ uy 互证。"
+  },
+  {
+   "position": 16,
+   "field": "M",
+   "v1": "chūn chaǔ [残]",
+   "rr": "chuy chaû",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos16 M 大墨渍盖行中段：可见残笔与 v1 'chūn chaǔ' 不相矛盾，同行 R 栏 'chūn chau'（同行互证）支持 chūn；rr 之 chuy 与 R 栏互证不合。"
+  },
+  {
+   "position": 16,
+   "field": "R",
+   "v1": "chūn chaǔ",
+   "rr": "chūn châi",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos16 R 墨迹 'chūn chau'：第二词收 u/w 非 i，rr 之 châi 误。chau 上叠有平横+小记两条，归属按锚 [T05,T04]，待核留痕。"
+  },
+  {
+   "position": 17,
+   "field": "M",
+   "v1": "gūi hěng.",
+   "rr": "gūy hēng",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "一致",
+   "note": "pos17 M 墨迹 'guy heng.'：危 M 栏收 y（同 huy 体例），v1 之 gūi 以 i 代 y；rr 字母 gūy hēng 合。调标按锚 [T05,T04]（凹角在 heng 上，真迹可见），circumflex 记法不采。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 17,
+   "field": "R",
+   "v1": "ngūi hěng",
+   "rr": "ngûi kēng",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos17 R 'ngūi ħeng'：ħ 字族第三见，rr 之 kēng 无据。"
+  },
+  {
+   "position": 18,
+   "field": "M",
+   "v1": "hēng tǒg.",
+   "rr": "heng tū",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos18 M 'heng tug'：第二词韵尾 g 降部环真迹（毒 tǒg），排除 rr 之 tū；元音字形介于 o/u，按锚与反拼取 o。首词调标按锚 T05。"
+  },
+  {
+   "position": 18,
+   "field": "R",
+   "v1": "hěng tū",
+   "rr": "kiēng tō",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos18 R 'ħeng tū'：ħ 字族（rr 之 kiēng 无据）；第二词按 R 栏官话体例 行毒=xíng dú→heng tu 取 tū（v1），墨迹元音小而圆但 R 栏四处同例互证；rr 之 tō 与体例不合。"
+  },
+  {
+   "position": 20,
+   "field": "M",
+   "v1": "hiong sioh [残]",
+   "rr": "hiang sīōg",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "存疑",
+   "ink": "hiang sǐog",
+   "note": "pos20 M 圈内大墨渍：第二词韵尾 g 真迹（v1 之 sioh 误），首词元音 i-a 可见、与同行 R 栏 'hiàng zō' 同行互证取 hiang（v1 之 hiong 改）。首词调标被墨渍盖（锚 T99），声调处置缺→自动延迟待核。"
+  }
+ ]
+}

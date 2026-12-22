@@ -1,0 +1,365 @@
+{
+ "page": 365,
+ "arbiter": "lean-adjudicator",
+ "method": "拼条+按需放大+反拼互证",
+ "verdicts": [
+  {
+   "position": 5,
+   "field": "source_R",
+   "v1": "fù téu mū cut",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos5 R 行：墨迹首字母确为带横杠的 f（fù téu mū cut 全行可辨）；f 写出即录，末词 cut（骨 kut，c=k 反拼一致）非 cun。rr『fu ten min cun』tēu/mū 皆误。"
+  },
+  {
+   "position": 1,
+   "field": "M",
+   "v1": "dison",
+   "rr": "",
+   "verdict": "墨迹不明",
+   "letters": "待核",
+   "tone_mark": "存疑",
+   "note": "pos1 M：『siâ.』后词段被人反复涂改覆写（明显有意划销），放大后可辨『dson』，v1 所记 i 无独立墨迹支撑，其后『q…』段在覆写墨团下不可辨；反拼无法解码；无同页同形可互证。真不可判读，落墨迹不明待核。"
+  },
+  {
+   "position": 2,
+   "field": "M",
+   "v1": "xio",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos2：墨迹确为 x 起头（xio/xioŋ），x 写出即录；非法声母旗为门禁层提示，非墨迹错误。"
+  },
+  {
+   "position": 3,
+   "field": "M",
+   "v1": "pur",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos3 M『+pūr』：末字母为带降部笔锋的 r 形（同手 n 为连续驼峰形，如 chīn，显然不同）；字母层忠于墨迹录 pur，-r 旗留给门禁层（音系门禁旁路另议），不据现代音系改写。"
+  },
+  {
+   "position": 4,
+   "field": "M",
+   "v1": "xīn",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos4 M 第二词墨迹 xīn（x+平横），x 写出即录。"
+  },
+  {
+   "position": 18,
+   "field": "M",
+   "v1": "quier",
+   "rr": "",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "一致",
+   "ink": "liam guien",
+   "note": "与 queueIndex 33 同格同墨迹：v1『quier』的 q 与 -r 均无墨迹支撑（-r 旗随之消解）；墨迹为 guièn（g+u+i+e+n，i 上平横）。rr 空无候选，故按两皆误给修复候选；调号墨迹清楚（liām 平横、guien 平横）且与封存数组同位，unchanged 放行。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 5,
+   "field": "R",
+   "v1": "cut",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos5 R 末词墨迹 cut（-t 写出即录，官话式入声尾为抄手原文）；反拼骨=kut 亦合。"
+  },
+  {
+   "position": 7,
+   "field": "R",
+   "v1": "guiòia",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos7 R：墨迹单词『guiòia』（g-u-i-o-a，o 上 ˘ 状调号；-ia 连写判读，i 之短竖实在）。rr『gui sze』与此格墨迹全然不符（R 栏此处为单词，无 sze）。"
+  },
+  {
+   "position": 17,
+   "field": "R",
+   "v1": "sim",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos17 R 墨迹『tā ſy ſim』，-m 尾写出即录；闽南 -m 本为合法韵尾，旗属门禁层提示。"
+  },
+  {
+   "position": 1,
+   "field": "M",
+   "v1": "siâ. dison q[残]",
+   "rr": "sio sia",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "存疑",
+   "ink": "sio sia",
+   "note": "pos1 M 格实含两读：窄栏『sio』（v1 漏录）+ 宽栏『ſiā.』，其后词段为有意涂销的删除笔迹（见 queueIndex 2），不属有效读法。rr『sio sia』恰合两处有效墨迹；v1 把删除笔迹转写为『dison q[残]』且漏 sio。窄栏 sio 之调号小而不清，声调处置缺省（自动延迟）。"
+  },
+  {
+   "position": 2,
+   "field": "M",
+   "v1": "xioŋ",
+   "rr": "xiońg",
+   "verdict": "等价",
+   "letters": "等价",
+   "tone_mark": "一致",
+   "note": "pos2 M：墨迹 xio+降部 g（g 形实在），o/i 上方另有覆写状小记号（封存已记 T99 污损难辨）。v1『xioŋ』以 ŋ 记 ng、rr『xiońg』以 n+记号记之，属记法之差，字母所指（n+g）一致。"
+  },
+  {
+   "position": 3,
+   "field": "M",
+   "v1": "+pur chiàng chīn",
+   "rr": "pun chiang chin",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "同 queueIndex 4：墨迹『+pūr chiàng chīn』，末字母 r 形有降部，n 说无据；v1 忠实。rr『pun』误。"
+  },
+  {
+   "position": 3,
+   "field": "R",
+   "v1": "pîn chiàng chīn",
+   "rr": "gin chiang chin",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "位置差",
+   "note": "pos3 R 首字母放大为 p（降部碗形，同手 p 如 puē；无 g 之闭合碗），v1『pîn』字母层正确，rr『gin』误。唯首音节上墨迹为平横（macron），封存记 T03 尖顶帽——记号在但形类存差，声调层建议核。"
+  },
+  {
+   "position": 4,
+   "field": "M",
+   "v1": "+siâ xīn bī̃ puē̃",
+   "rr": "fia xin bin pue",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos4 M 墨迹『+ſiâ xīn bĩ̃ puē̃』逐词逐号与 v1 相合（放大核过 siâ 尖顶帽、xīn 平横、bĩ̃/puē̃ 鼻化记号）。rr 仅无调号且拆写，字母无新增信息。"
+  },
+  {
+   "position": 4,
+   "field": "R",
+   "v1": "siè xīn mièn pg",
+   "rr": "jie xin mien gui",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "存疑",
+   "ink": "sie xin mien py",
+   "note": "pos4 R 末词放大为『py』（p 降碗+y 降尾，同手 y 如 chay）；v1『pg』末字母误，rr『gui』两字母皆无墨迹。该词调号封存原记 T99 污损难辨，改拼后声调处置缺省（自动延迟待核）。"
+  },
+  {
+   "position": 5,
+   "field": "M",
+   "v1": "+pē tāu bó cut",
+   "rr": "pe tau bo cun",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos5 M『+pē tāu bó cut』逐词合墨迹（放大核过）；rr『cun』误（墨迹 cut）。"
+  },
+  {
+   "position": 5,
+   "field": "R",
+   "v1": "fù téu mū cut",
+   "rr": "fu ten min cun",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos5 R『fù téu mū cut』全行合墨迹；rr『ten min cun』三词皆误。"
+  },
+  {
+   "position": 6,
+   "field": "M",
+   "v1": "siâ bī̃ puē̃",
+   "rr": "sia bin pue",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos6 M 圈记『ſiā bĩ̃ puē̃』与 v1 合（放大核过尖顶帽+鼻化号）。"
+  },
+  {
+   "position": 6,
+   "field": "R",
+   "v1": "siè mièn pg",
+   "rr": "jie mien gui",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "存疑",
+   "ink": "sie mien py",
+   "note": "pos6 R 末词同 pos4 R：墨迹『py』；v1『pg』、rr『gui』皆不合。调号同属 T99 污损原记，声调处置缺省（自动延迟）。"
+  },
+  {
+   "position": 7,
+   "field": "R",
+   "v1": "guiòia",
+   "rr": "gui sze",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "同 queueIndex 8：v1『guiòia』合墨迹（单词）；rr『gui sze』全误。"
+  },
+  {
+   "position": 8,
+   "field": "M",
+   "v1": "(ia) hōng ia",
+   "rr": "ya kong ya",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos8 M 墨迹『yá hong yá』（前词圈记=俗读，后词 hong 第二词首为 h 非 k）；rr『kong』误；v1『(ia)』之括注=圈记转写，可。"
+  },
+  {
+   "position": 9,
+   "field": "R",
+   "v1": "pièn pg",
+   "rr": "pien gui",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "存疑",
+   "ink": "pien py",
+   "note": "pos9 R 末词同前两案：墨迹『py』（放大核过）；v1『pg』、rr『gui』皆误。调号待核（原 T99）。"
+  },
+  {
+   "position": 11,
+   "field": "M",
+   "v1": "(hōng ia)",
+   "rr": "hingia",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "存疑",
+   "ink": "hiong ia",
+   "note": "pos11 M 圈记放大为『hiong ia』：h-i-o-n-g（i 点实在，ng 降部实在）+ia。v1『hōng ia』漏 i；rr『hingia』漏 o 且误并词。反拼：荒野 hong/hiong-iá。调号墨迹小而形类难断，声调处置缺省（自动延迟）。"
+  },
+  {
+   "position": 12,
+   "field": "M",
+   "v1": "+ia soi chai",
+   "rr": "ya so chay",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos12 M 放大『+yá ſoi chai』：中词为 ſ-o-i 三字母（i 点实在），v1『soi』合，rr『so』漏 i；末词 chai（i）v1 合。soi 上调号为浓墨团状（封存似记 T99），字母层不受影响。"
+  },
+  {
+   "position": 12,
+   "field": "R",
+   "v1": "yè zo chai",
+   "rr": "ye zo chay",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "一致",
+   "note": "pos12 R 墨迹『ye zo chāy』末字母为 y（降尾，同手 i 无降部）；v1『chai』末字母误，rr『ye zo chay』合。调号（è 降斜、zo 降斜、chāy 平横）墨迹清楚且与改后拼法同位，unchanged 放行。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 13,
+   "field": "R",
+   "v1": "sè guāy",
+   "rr": "se guang",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "位置差",
+   "note": "pos13 R 墨迹『ſē guāy』：字母层 v1『sè guāy』全合（含末字母 y），rr『guang』末尾 ng 误。唯首词 e 上墨迹为平横（T05），封存记降斜（T02）——记号在而形类差，声调层建议核。"
+  },
+  {
+   "position": 14,
+   "field": "M",
+   "v1": "tāng toān, gng tay",
+   "rr": "tiang toan, ng tey",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "存疑",
+   "ink": "tiang toan, gng tey",
+   "note": "pos14 M 放大：『tiāng toān, gŋg⁴ tey⁴』。v1『tāng』漏 i、『tay』末字母 e-y 误作 a-y；rr『tiang toan』合而『ng tey』漏首 g（墨迹 gng 三字母，g 降部两个实在）。gng/tey 上的上标小 4/2 形似核数笔记，非调号。声调处置缺省（自动延迟）。"
+  },
+  {
+   "position": 14,
+   "field": "R",
+   "v1": "chiàng coān",
+   "rr": "chiang toan",
+   "verdict": "等价",
+   "letters": "等价",
+   "tone_mark": "一致",
+   "note": "pos14 R『chiàng coān』两读字母一致（c=k、rr 无调号），无实质差。"
+  },
+  {
+   "position": 16,
+   "field": "M",
+   "v1": "tuâ sêy pēng, lit tēy",
+   "rr": "toa sey peng, li pei",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "一致",
+   "ink": "toa sey peng, lit tey py",
+   "note": "pos16 M 放大：首词为『toā』（圆 o 实在），v1『tuâ』u 误；同页互证：pos17 同手同词首『toā ſey ſim』同形（大细～）。尾段墨迹『lit tēy py』（py 同前案 y 降尾），v1 漏 py，rr『li pei』不合；片语在 M 栏内有一次重复书写，第二次贴近栏界（画外不定罪，候选取单次）。调号墨迹清楚（toā 平横、ſey ˆ、peng 平横、tēy 平横）与原数组同位，unchanged 放行。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 16,
+   "field": "R",
+   "v1": "tā sy piēn",
+   "rr": "ta jy pien",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos16 R『tā ſy piēn』合墨迹（ſ 长体；v1 sy 忠实）；rr『jy』误（长 ſ 非 j）。"
+  },
+  {
+   "position": 17,
+   "field": "M",
+   "v1": "tuâ sêy sīm.",
+   "rr": "toa sey sim",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "一致",
+   "note": "pos17 M 放大『toā ſey ſim.』：v1『tuâ』u 误（同页互证 pos16 toā）；rr『toa sey sim』字母层全合。调号（平横/ˆ/平横）墨迹清楚同位，unchanged 放行。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 17,
+   "field": "R",
+   "v1": "tā sy sim",
+   "rr": "ta jy sim",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos17 R『tā ſy ſim』v1 合；rr『jy』误。"
+  },
+  {
+   "position": 18,
+   "field": "M",
+   "v1": "+liām quier.",
+   "rr": "liam guien",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "一致",
+   "note": "pos18 M 墨迹『+liām guièn.』（放大：q 无墨迹，末字母为 n 驼峰非 r/v）；v1『quier』误，rr『liam guien』合（-r 旗消解）。调号墨迹清楚（liām 平横、guien 的 i 平横）与原数组同位，unchanged 放行。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 18,
+   "field": "R",
+   "v1": "liên gūe",
+   "rr": "lien gui",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "一致",
+   "ink": "lien guie",
+   "note": "pos18 R 放大『liên guīe』：v1『gūe』漏 i，rr『gui』漏 e，两读皆不全；墨迹 g-u-i-e 四字母（i 上平横）。调号墨迹清楚（liên 的 e 尖顶帽、guie 的 i 平横），据原图给新数组放行。",
+   "tone_marks_new": [
+    "T03 (尖頂帽)",
+    "T05 (平橫)"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,386 @@
+{
+ "page": 295,
+ "arbiter": "lean-adjudicator",
+ "method": "拼条+按需放大+反拼互证",
+ "verdicts": [
+  {
+   "position": 4,
+   "field": "source_M",
+   "v1": "vy.",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "M4 墨迹 'vy'+重墨下顿势（T02）于 y 上，忠实；v 为实写字母（f/v 写出即录）。反拼：慰=wi，vy 合此手正字法（v 表 /w- glide）。"
+  },
+  {
+   "position": 4,
+   "field": "source_R",
+   "v1": "vy.",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "缺失",
+   "note": "R4 墨迹 'vȳ'：字母 vy 实写，y 上平横清晰（zoom c3_p0295_R_870）。封存 tone_marks_R=[] 漏记该平横，建议补 ['T05 (平横)']（非修复候选，仅提示）。"
+  },
+  {
+   "position": 6,
+   "field": "source_M",
+   "v1": "vy hoy.",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "M6 墨迹 'vy hoy:'（zoom c3_p0295_M_1150 3x/自写9x）。vy 下顿=T02 一致；hoy 的 o 上小∨形标记封存记 T99——经放大可辨为凹角形（T04 族），同页互证：R7 sǐm、R5 iǔ、R16 guiaǔ 同形∨。建议封存 T99 升级 T04（V1对不触发修复，仅提示）。"
+  },
+  {
+   "position": 6,
+   "field": "source_R",
+   "v1": "vy hō.",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "缺失",
+   "note": "R6 墨迹 'vȳ hō' 两词均有平横（zoom c3_p0295_R_1140）。封存仅 [T05] 一枚，词2 hō 的平横漏记，建议补 ['T05 (平横)','T05 (平横)']。"
+  },
+  {
+   "position": 7,
+   "field": "source_M",
+   "v1": "vy sim.",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "M7 墨迹 'vy sim'：y 上重墨下顿=T02、i 上升斜=T01、尾字母双拱 m（zoom c3_p0295_M_1240），全合封存。"
+  },
+  {
+   "position": 7,
+   "field": "source_R",
+   "v1": "vy sīn.",
+   "rr": "",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "位置差",
+   "ink": "vy sǐm.",
+   "note": "R7 墨迹（zoom c3_p0295_R_1270 3x）：词1 'vy' 干净无 ei（rr 之 vēi 无据）；词2 长s+i+双拱 m 收尾（sǐm），非 n。v1 之 sīn 尾字母误；rr 之 vēi 误、ī 平横亦不合（墨迹为 ∨ 形凹角，同页互证 T04 家族）。词2 标记位置在 im 上方，封存漏记位置——按位置差记。",
+   "tone_marks_new": [
+    "T05 (平橫)",
+    "T04 (凹角)"
+   ]
+  },
+  {
+   "position": 12,
+   "field": "source_R",
+   "v1": "chō viù.",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "R12 墨迹 'chō viu.'（8x full_1700_2230：v 双笔成 V、i 有点、u 折尾）。字母 viù 合 v1；rr 之 sìn 双误（s 非墨、尾 n 非墨）。词1 平横=T05 一致；词2 标记为短促下顿小撇，方向两可，暂认封存 T02。"
+  },
+  {
+   "position": 4,
+   "field": "M",
+   "v1": "vy",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "本项为音系标记（v 非法声母），字面层只核字母段：墨迹 vy 实写无疑。音系合法性属第2/3层对照，不归字面裁决；v 实写出即录。"
+  },
+  {
+   "position": 6,
+   "field": "M",
+   "v1": "vy",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "同 q3：字母段 vy 实写；hoy 词2 标记 T99 建议升级 T04（凹角），同页互证见 q3。"
+  },
+  {
+   "position": 7,
+   "field": "M",
+   "v1": "vy",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "同 q5：vy sim 字母与双标记（T02 下顿、T01 升斜）均合封存。"
+  },
+  {
+   "position": 16,
+   "field": "M",
+   "v1": "còri",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "M16 词2 墨迹 'cori' 形（9x full_1160_2890：c+o+r 肩折+短尾，重墨坨标记在上=T02 重按降势）。-ori 全库仅此 1 例：反拼 固=kò͘，此或为 o͘ 之特殊写法「or」，r 肩折在墨可见，字母层 c-o-r-i 忠实成立；音系奇特留观，不影响字面。"
+  },
+  {
+   "position": 4,
+   "field": "R",
+   "v1": "vy",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "缺失",
+   "note": "同 q2：R4 墨迹 vȳ 实写；官话 w- 音以此手 v 拼出属惯例，字母如实录；封存漏 y 上平横，建议补 T05。"
+  },
+  {
+   "position": 6,
+   "field": "R",
+   "v1": "vy",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "缺失",
+   "note": "同 q4：R6 vȳ hō 两平横，封存缺词2标记。"
+  },
+  {
+   "position": 7,
+   "field": "R",
+   "v1": "vy",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "词段任务（读图纪律3）：本项只核声母段 v——墨迹 vy 实写，放行声母段。注意同行整串 sīn 与墨迹 sǐm 不符，已由 queueIndex 6/25 以两皆误处理，勿以本项放行整串。"
+  },
+  {
+   "position": 12,
+   "field": "R",
+   "v1": "viù",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "词段任务：核 v 起首词 'viù'——墨迹 viu 实写（8x full_1700_2230），v/i/u 全合；rr 之 sìn 无据。词2 标记短撇方向两可（暂认 T02），词1 平横一致。"
+  },
+  {
+   "position": 1,
+   "field": "R",
+   "v1": "chûn zàng.",
+   "rr": "chīn ǎng",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "R1 墨迹 'chûn zàng'（3x c3_p0295_R_300；16x full_1822_538）：u 上尖顶帽清晰=T03；词2 确以 z 起笔（带降尾花笔），a 上长斜标记 16x 下确认为下降斜势=T02——初看似升斜，放大后否定。rr 之 chīn（ū）与 ǎng（丢 z）双误。"
+  },
+  {
+   "position": 2,
+   "field": "M",
+   "v1": "câm.",
+   "rr": "cân",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "M2 墨迹 'Câm'（10x c3_M_540 独立3x裁片）：a 上尖顶帽=T03；尾字母双拱=m（同页互证：R1 chûn 单拱 n）。rr 之 cân 尾字母误。墨迹首字母大写 C，按项目转写惯例不视为字母差异。"
+  },
+  {
+   "position": 2,
+   "field": "R",
+   "v1": "guiân.",
+   "rr": "giâm",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "存疑",
+   "ink": "guiam.",
+   "note": "R2 墨迹（10x full_1560_770）：g 降环起、u-i（i 点在）、a、尾双拱=m。v1 'guiân' 尾字母 n 误（墨为双拱 m）；rr 'giâm' 丢 u 误（m 对）。标记为长平横（微翘尾），录 T05；封存 T03 尖顶帽形状不合。",
+   "tone_marks_new": [
+    "T05 (平橫)"
+   ]
+  },
+  {
+   "position": 3,
+   "field": "M",
+   "v1": "gūm chān.",
+   "rr": "gûn châi",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "位置差",
+   "ink": "guín chan.",
+   "note": "M3 墨迹（10x full_1130_830）：词1 'guin'——i 有点清晰、尾单拱 n（非 m）；词1 标记为升斜 /（T01），非封存 T05；词2 'chan.' 尾 n，上为重墨坨（走向不可辨，T99 维持）。v1 gūm 双误（丢 i、m）；rr gûn 丢 i（châi 之 i 亦误）。反拼旁证：根據 音节无 -um 韵，guin/chan 成词形。",
+   "tone_marks_new": [
+    "T01 (升斜)",
+    "T99 (污損難辨)"
+   ]
+  },
+  {
+   "position": 3,
+   "field": "R",
+   "v1": "quîn chiē.",
+   "rr": "gǔn chiē",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "存疑",
+   "ink": "guǐn chiē.",
+   "note": "R3 墨迹（3x c3_p0295_R_680）：首字母 g 左降环（同页 g 家族互证），非 q——v1 之 q 误；u-i-n 中 i 在（rr 'gǔn' 丢 i）；词1 标记小∨形=凹角 T04（封存尖顶帽不合）；词2 chiē 平横一致两读同。",
+   "tone_marks_new": [
+    "T04 (凹角)",
+    "T05 (平橫)"
+   ]
+  },
+  {
+   "position": 5,
+   "field": "M",
+   "v1": "cāng ī guey iú būn.",
+   "rr": "cōng ī güeỳ iū bûn",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "M5 墨迹 'cang ī guey iú būn.'（2x zoom_M_980；10x full_1380_1195）：词1 元音确为 a（rr 之 cōng o 无据）；词5 首字母环形顶笔+底碗=b（与 M8 būn 之 b 同形家族互证）。词1 标记波状横（~形）暂认 T05；词2 封存 T05 与墨迹疑升斜两可；词3 T99 可再核；词4 T01、词5 T05 一致。"
+  },
+  {
+   "position": 5,
+   "field": "R",
+   "v1": "công ǐ guày iù men.",
+   "rr": "cōng ī guàiy iū mûn",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "存疑",
+   "ink": "cōng yǔ guiày iǔ mūn.",
+   "note": "R5 逐词放大（3x c3_R_1000；10x/12x/14x full_1795_1195、full_1900_1195、full_1740_1195、full_1945_1200）：词1 cōng 平横（v1 尖顶帽误）；词2 14x 确认为字母 y+∨凹角（v1 ǐ、rr ī 之 i 皆不合墨）；词3 'guiay'——i 有点在 a 前（v1 丢 i；rr guàiy 之 i 位序亦不合），标记为下降 \\=T02；词4 iu+∨凹角（两读之 ù/ū 标记均不合）；词5 mūn——元音 u 非 e（v1 'men' 误；rr 字母合、其 ∨/平横之辨：墨为平横，rr 之 û 亦不合）。词2 y 之读以 14x 长降尾笔定。",
+   "tone_marks_new": [
+    "T05 (平橫)",
+    "T04 (凹角)",
+    "T02 (降斜)",
+    "T04 (凹角)",
+    "T05 (平橫)"
+   ]
+  },
+  {
+   "position": 6,
+   "field": "M",
+   "v1": "vy hoy.",
+   "rr": "vŷ hǒ",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "M6 'vy hoy'：hoy 之 y 实写（rr 'hǒ' 丢 y 误）；标记 T02+T99，T99 可升级 T04（同 q3 互证）。"
+  },
+  {
+   "position": 6,
+   "field": "R",
+   "v1": "vy hō.",
+   "rr": "vēi hō",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "缺失",
+   "note": "R6 'vȳ hō'：词1 干净 vy，无 ei（rr vēi 双字母无据）；两平横封存只记一（缺失，同 q4）。"
+  },
+  {
+   "position": 7,
+   "field": "R",
+   "v1": "vy sīn.",
+   "rr": "vēi sīm",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "位置差",
+   "ink": "vy sǐm.",
+   "note": "同 queueIndex 6（同一行同一字符串的两读差条目），判定与墨迹依据一致：尾字母双拱 m、词1 无 ei、词2 标记 ∨ 形凹角。",
+   "tone_marks_new": [
+    "T05 (平橫)",
+    "T04 (凹角)"
+   ]
+  },
+  {
+   "position": 8,
+   "field": "M",
+   "v1": "yn būn.",
+   "rr": "ym ûn",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "M8 墨迹 'yn būn.'（6x full_1080_1620）：词1 尾单拱=n（'ym' 非闽南合法音节，反拼排除 rr；同页 m/n 互证）；词2 高环顶笔 b 实在（rr 'ûn' 丢 b 误）；būn 上标记为勾形凹角（∨，T04 族）而非封存 T05 平横——位置一致、类型不合，故存疑；建议升级 T04。minnan 栏裁片在本行左缘切字，已用整页原图复核。"
+  },
+  {
+   "position": 11,
+   "field": "M",
+   "v1": "sy ūn.",
+   "rr": "sī ûn",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "M11 墨迹（3x c3_M_1880）：词1 'ſy'（长s+y，rr 'sī' 之 i 不合墨）；词2 'ūn'。标记：ſy 后升斜 /=T01、ūn 上勾形凹角=∨（T04 族）——封存 T05+T05 类型均不合，位置一致，故存疑；建议改 [T01, T04]。"
+  },
+  {
+   "position": 12,
+   "field": "R",
+   "v1": "chō viù.",
+   "rr": "chò sìn",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "R12 'chō viu.'：词1 平横=T05 一致；词2 字母 v-i-u 全合 v1（rr 'chò sìn' 之 sìn 双误）；词2 短撇两可暂认 T02（同 q7）。"
+  },
+  {
+   "position": 13,
+   "field": "M",
+   "v1": "ǔ sīa.",
+   "rr": "ṽŷ sîn",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "M13 基线墨迹 'Ṽ ſïa'（6x full_1100_2380、8x/9x/16x）：词1 V 形字母+∨凹角=T04（合封存）；词2 长s+i(点)+a，尾为 a——rr 'sîn' 尾 n 误、'ṽŷ' 之 y 无墨据。行上方另有一组环+折形浓墨（约字大、悬浮无基线、9x/16x 下不成此手任何词形），v1/rr 均未收录：性质待核（记号或附加墨），建议入残余账，不影响本两读字母判定。词2 ſïa 上双点：一点为 i 点，另一点性质两可，封存 T05 存疑。"
+  },
+  {
+   "position": 14,
+   "field": "M",
+   "v1": "liě̃",
+   "rr": "liēv",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "M14 墨迹 'lie'+尾小折笔（8x full_1080_2540）：e 上勾形凹角=T04 一致；尾小折笔形小、附于 e 后、同行 R 栏（'Līe.'）无对应字母——按附加鼻化记号录（v1 之 ě̃ 合理）；rr 'liēv' 双误（平横不合墨、字母 v 使 liev 成非法音节，反拼排除；同页互证 R 栏无此尾笔）。"
+  },
+  {
+   "position": 15,
+   "field": "M",
+   "v1": "gien peg [残] py pia.",
+   "rr": "gien pēgl. pī pià",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "存疑",
+   "ink": "gien peg. l. py pia.",
+   "note": "M15（4x full_1080_2660；8x full_1230_2680）：'peg' 句点后有一独立高笔画、两侧各一点、再接 'py pia'——8x 下笔画清晰，非残墨（v1 '[残]' 误），亦非 'pēgl.' 连写（rr 误连）；忠实录为独立 'l.'（或为分隔/缩略符，性质可再核）。'py' 之 y 降尾实在（rr 'pī' 之 i 不合）。标记两枚交叉入声号+两枚污损难辨与封存一致（tone_marks_unchanged）。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 15,
+   "field": "R",
+   "v1": "giên gȳ.",
+   "rr": "gien gī",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "R15 墨迹 'gien gȳ.'（3x c3_R_2560）：词2 g+y 长降尾+y 上平横——v1 'gȳ' 全合；rr 'gī' 之 i 误（同页互证：R5 词2 ȳ 同形 y）。词1 gien 平横（T05 形）vs 封存尖顶帽（T03）类型不合——字母无误、标记类型存疑。"
+  },
+  {
+   "position": 16,
+   "field": "M",
+   "v1": "caú còri cau chiù búu",
+   "rr": "caū guī cau chìū liū",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "M16（4x full_1080_2850；9x full_1160_2890、full_1390_2890；12x full_1400_2895）：词1 caú 升斜=T01 一致；词2 còri 重墨坨暂认 T02（见 q11）；词3 cau 无标记一致；词4 chiù 标记短斜+点、方向两可；词5 首字母高环顶笔依 b 家族互证（M8 būn）倾向 b，但底碗不明、后接带点短笔（i?ú?）致 búu/liú 两可——rr 词2 'guī' 与墨迹结构确定不符（无 o 无 r），「重读对」不成立，保守维持 V1；词5 首字母建议入残余账复核。"
+  },
+  {
+   "position": 16,
+   "field": "R",
+   "v1": "quiaû cū.",
+   "rr": "giām cū",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "存疑",
+   "ink": "guiaǔ cū.",
+   "note": "R16（3x c3_R_2790；10x full_1585_2970；4x full_1500_2850）：首字母 g 左降环（同页 g 家族互证：guin、gien、guiam）——v1 'q' 误；词1 为 g-u-i-a-u 尾折+出笔长尾，无 m——rr 'giām' 丢 u 且尾 m 误；词1 标记 ∨ 凹角（T04）在尾 au 上（v1 之 û 尖顶帽不合）；词2 cū 平横两读一致。",
+   "tone_marks_new": [
+    "T04 (凹角)",
+    "T05 (平橫)"
+   ]
+  }
+ ]
+}

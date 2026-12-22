@@ -1,0 +1,239 @@
+{
+ "page": 303,
+ "arbiter": "lean-adjudicator",
+ "method": "拼条+按需放大+反拼互证",
+ "verdicts": [
+  {
+   "position": 13,
+   "field": "source_R",
+   "v1": "tà fēng",
+   "rr": "",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "位置差",
+   "ink": "tà sêng",
+   "note": "pos13 R 打繩：第二词首字母为无横杠长s形ſ（放大 R 1985-2060 裁片），非 f；同页互证 pos12 R 同字繩='sěng'，跨页同手 p0304 pos18 R 'sŷ'（树）示该手 R 列 s 系写法；甘字典页606 繩=Sêng5（稳定层）。v1 之 f 为长 s 误读；rr 空。声调：封存锚 tR=[T02,T03]，v1 之 ē(T05) 形不合，故位置差；修复 f→s 随 queueIndex 15 落地，调号数组不变。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 2,
+   "field": "M",
+   "v1": "hōiūy",
+   "rr": "",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "缺失",
+   "ink": "hō sūy.",
+   "note": "pos2 M 稀有韵母旗 -oiuy 系封存连写 'hōiūy' 误断词所致：放大（M 570-645 裁片）见 hō 与第三词间有明确空隙，第三词为小 s 弧+u+y 尾='sūy·'。跨页同手互证 p0304 pos18 珊珊瑚樹 M='san hou su.'（放大 zoom_p0304_M_2560 同形小 s 弧）。该稀有韵母 syllable 不存在，应随 item5 拆为 'hō sūy'；调号锚三 T05 不变。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 4,
+   "field": "M",
+   "v1": "cuYang",
+   "rr": "",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "缺失",
+   "ink": "cuang.",
+   "note": "pos4 M 稀有韵母旗 -uyang 系同段误读：放大（M 890-1000/M 905-965）见 'cu' 后一字母位被不透明墨团盖没，其后清晰 '-ang·'；另有两细长斜笔为作者行间标记/饰笔（同手 p0304 对 'san hou su' 亦有大圈标记）。全库 'cuhang' 0 例、'cuy' 38+ 例为该手龟字标准。v1 之 Y 为存疑占位、rr 之 h 无墨迹与词书支撑。稀有韵母 -uyang 不成立；调号锚 [T03,T99] 不变。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 15,
+   "field": "M",
+   "v1": "coía",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos15 M 羊羔仔：放大（M 2240-2400）c-o-i-a 四字母清晰，升斜号在 a 上（锚 T01=ó ✓）；其上墨团即锚之 T99。稀有韵母 -oia 经反拼+放大确为墨迹原貌，非误读，不改。rr 空。"
+  },
+  {
+   "position": 2,
+   "field": "M",
+   "v1": "sān hōiūy.",
+   "rr": "san ho suy.",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "缺失",
+   "ink": "san hō sūy.",
+   "note": "pos2 M：墨迹三词 'san hō sūy·'（空隙+小s弧+y尾，M 570-645 放大）；跨页同手 p0304 pos18 珊珊瑚樹 M='san hou su.' 同款三词读法。rr 断词与字母全对；v1 误连写为 hōiūy。rr 调号全缺（锚 ā ō ū 三 T05），修复时调号数组不变。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 2,
+   "field": "R",
+   "v1": "jǎ",
+   "rr": "sa",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos2 R 珊：放大（R 530-690）为 J 形下探钩笔+上凹角号，非 s 形。跨页同手互证 p0304 pos14 珊 R='jâ.'（封存锚）。锚 tR=[T04 凹角]=ǎ ✓ v1。rr 之 sa 不合墨迹。"
+  },
+  {
+   "position": 3,
+   "field": "M",
+   "v1": "be to.",
+   "rr": "be io.",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos3 M 瑪瑙：第二词首字母为高笔带底卷之 t 形笔（与 pos1 M 'teg' 竹=tek 同形，放大 M 660-760），单字母+'o·'；rr 之 'io' 结构不成立（i 为短笔，墨迹无）。甘字典瑙=Ló 仅作线索，不据以改字母层（字母层忠于墨迹）。锚 tM=[T99 污损]，两读均未录，一致。"
+  },
+  {
+   "position": 4,
+   "field": "M",
+   "v1": "un cuYang.",
+   "rr": "on cuhang.",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "缺失",
+   "ink": "on cuang.",
+   "note": "pos4 M 隱龜：首词放大（M 905-965）为闭口圆+入笔锋，与 pos10 圈注行 'on cū láng'（封存锚同形）同页互证=o，v1 之 u 误、rr 之 on 对。第二词 'cu' 后一字母位被墨团盖没：v1 之 Y 存疑占位、rr 之 h 无支撑（全库 cuhang 0 例/cuy 38 例），两者字母串均非墨迹原貌，故两皆误，ink 取可见笔迹忠实转写。两读均未录首词上 T03 号与 T99 污损号，缺失；调号锚不变。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 4,
+   "field": "R",
+   "v1": "xǐn cǔi: ǐn",
+   "rr": "xin cui: ia",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos4 R 隱龜：放大（R 870-1020）末词冒号后为 'ǐn'——短 i + n 收笔锋，非 ia；锚 tR 三 T04=ǐ ǔ ǐ ✓ v1。rr 之 'ia' 不合。"
+  },
+  {
+   "position": 5,
+   "field": "M",
+   "v1": "cûy jûe",
+   "rr": "cuy pue.",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "缺失",
+   "ink": "cûy pûe.",
+   "note": "pos5 M 龜背：第二词首字母为 p 形下探笔（放大 M 995-1090），反拼 kui-puè（背）；同页互证 pos8 M 駝背='tō pūe.' 同字背=pue。v1 之 jûe 误（j），rr 之 pue. 对。锚 tM 两 T03（û û）v1 原有、rr 全缺，缺失；修复调号不变。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 7,
+   "field": "R",
+   "v1": "qǔio yǎu",
+   "rr": "quio yan",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos7 R 曲腰：放大（R 1190-1340）第二词 'yǎu'（y 下探笔+au+凹角）——反拼腰=iau，该手以 y 代 i 起音（同 hand 'cuy'=kui、'sy'=si 惯例）；rr 之 yan 不合（腰非 -an）。锚两 T04 ✓ v1。"
+  },
+  {
+   "position": 9,
+   "field": "M",
+   "v1": "ûn yó",
+   "rr": "on yo.",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "缺失",
+   "note": "pos9 M 隱腰：首字母闭口圆+入笔锋（放大 M 1480-1545），与 pos10 封存 'on cū láng' 完全同形，同页互证=o；v1 之 ûn 字母误（u），rr 之 on 对。锚 tM=[T03,T01]（û/ó 号墨迹在），rr 全缺，缺失；修复 u→o 后调号数组不变（û 号随字母移至 o）。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 9,
+   "field": "R",
+   "v1": "xǐn yǎu",
+   "rr": "xin yan",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos9 R 隱腰：第二词 'yǎu'（放大 R 1420-1570），与 pos7 R 同字腰同形，同页互证；rr 之 yan 不合。锚两 T04 ✓ v1。"
+  },
+  {
+   "position": 11,
+   "field": "R",
+   "v1": "zô chàng",
+   "rr": "zo chay",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "缺失",
+   "note": "pos11 R 索仔：第二词放大（R 1705-1795）为 'chay·'——cha 后单一下探钩笔（y），无 n/g 笔画；v1 之 chàng 尾 ng 为幻影，rr 之 chay 对。锚 tR=[T03,T02]：zô 号 ✓ v1、cha 上降斜号两读均未录。修复调号数组不变。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 13,
+   "field": "R",
+   "v1": "tà fēng",
+   "rr": "ta seng.",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "缺失",
+   "note": "pos13 R 打繩：第二词首字母长 s（R 1985-2060 放大无横杠）；同页互证 pos12 R 繩='sěng'；甘字典页606 Sêng5。rr 'ta seng.' 字母对，v1 之 f 误。锚 tR=[T02,T03]：tà 降斜 ✓、sêng 尖顶帽两读均未合（v1 ē T05 形误、rr 无号），缺失；修复 f→s、调号锚不变。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 14,
+   "field": "M",
+   "v1": "sy lūn: tiò chīn.",
+   "rr": "so lun: pio chin.",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos14 M 絲綸：放大（M 2030-2170/M 2040-2135）'sy lūn: tiò chīn.'——首词长s+y（锚 T99 污损号在其上）；第三词首字母 t 形高笔带底卷（同 pos1 teg/pos3 to 笔形），反拼 釣=tiò（L='cordel del anclielo/anzuelo' 钓线义吻合），rr 之 'pio' 无词源支撑。锚 [T99,T05,T02,T05] 与 v1 之 ū ò ī 对应一致。"
+  },
+  {
+   "position": 14,
+   "field": "R",
+   "v1": "sy lǔn",
+   "rr": "so lun.",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos14 R：首词 'ſÿ'（放大 R 2030-2170），y 形合 v1 'sy'；跨页同手 p0304 pos18 R 'sŷ'（树）证该手 R 列 sy 系拼写惯例，rr 之 so 不合。锚 tR 两 T04，v1 之 ǔ 凹角在内；lǔn/lun 字母同。"
+  },
+  {
+   "position": 15,
+   "field": "R",
+   "v1": "yâng cǔn chǎy",
+   "rr": "yang cui chay",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos15 R 羊羔仔：中词放大（R 2240-2400）为 'cǔn'——c-u-n 三字母，u 上凹角小号，无 i 笔画；rr 之 cui 不合。锚 tR=[T03,T04,T04]=â ǔ ǎ ✓ v1 三号俱全。"
+  },
+  {
+   "position": 16,
+   "field": "R",
+   "v1": "caûn kêy",
+   "rr": "cain by",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "位置差",
+   "ink": "caûn bŷ.",
+   "note": "pos16 R 高麗：首词放大（R 2520-2595）'caun' 四字母（u 上凹角）——rr 之 cain 误（i），v1 之 caûn 字母对。第二词两笔：高升环笔+y（y 上横线）——无 e，v1 之 kêy 中 e 为幻影；rr 之 by 结构对（b/k 笔形难分，取 rr 所见 b）。字母层两者均非全对，两皆误；调号按墨迹改：凹角在 au、横线在 y。",
+   "tone_marks_new": [
+    "T04 (凹角)",
+    "T05 (平橫)"
+   ]
+  },
+  {
+   "position": 17,
+   "field": "M",
+   "v1": "tiāu sièn.",
+   "rr": "chiau sien.",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos17 M 朝鮮：放大（M 2600-2760）首词单 t 形高笔+iau（无 c+h 簇），反拼 朝=Tiâu；rr 之 chiau 不合墨迹。第二词 ſ+ien 尖顶帽 ✓ v1 sièn。锚 tM=[T05,T03]=ā è ✓ v1。"
+  },
+  {
+   "position": 17,
+   "field": "R",
+   "v1": "chân pièn",
+   "rr": "chao sien",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "一致",
+   "ink": "châun pièn.",
+   "note": "pos17 R 朝鮮：首词放大（R 2656-2718）五笔 'chaun'（cha 后两拱=u+n），v1 之 chân 缺 u、rr 之 chao 误 o 且缺 u。第二词下探环笔+ien：rr 之 s 弧笔明确不合，v1 取 p 保留（pièn）。v1 调号 â è 与锚 [T03,T02] 及墨迹合，一致；修复补 u，调号数组不变。",
+   "tone_marks_unchanged": true
+  }
+ ]
+}

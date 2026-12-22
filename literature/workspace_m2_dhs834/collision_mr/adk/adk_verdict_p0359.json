@@ -1,0 +1,393 @@
+{
+ "page": 359,
+ "arbiter": "lean-adjudicator",
+ "method": "拼条+按需放大(2x/3x/4x/5x)+反拼互证",
+ "verdicts": [
+  {
+   "position": 1,
+   "field": "M",
+   "v1": "sîer",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "墨迹 lau ſier ſier.（5x：词尾 r 明确写出）。『-r 非法』系音系疑点非字面误：字母层忠于墨迹录 r。R 列同词作 ſie 无 r，两列异拼各自如实。"
+  },
+  {
+   "position": 13,
+   "field": "M",
+   "v1": "s",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "墨迹 ſeng（5x：n 为字母形，非韵尾 -s）。-s 系扫描切分误报，墨迹无 -s 韵尾。"
+  },
+  {
+   "position": 14,
+   "field": "M",
+   "v1": "s",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "墨迹 it ſeng chô lâng，全行无 -s 韵尾；-s 标记为切分误报。"
+  },
+  {
+   "position": 18,
+   "field": "M",
+   "v1": "s",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "墨迹 sÿ chiūng xū it 无 -s 韵尾；首字 sÿ 处墨渍覆盖（锚记 T99），-s 为切分误报。tone_mark 存疑指首字污损。"
+  },
+  {
+   "position": 18,
+   "field": "M",
+   "v1": "xū",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "xū 声母 x 写出即录（2x/放大确认交叉双笔）；非修复项，墨迹即 x。"
+  },
+  {
+   "position": 7,
+   "field": "R",
+   "v1": "m",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "R 列墨迹 m̄（m 上平横）实在；『官话存疑韵尾 -m』为音系疑点，字面照录。"
+  },
+  {
+   "position": 12,
+   "field": "R",
+   "v1": "it",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "墨迹 īt，交叉入声号 + 词尾 t 明确。"
+  },
+  {
+   "position": 14,
+   "field": "R",
+   "v1": "it",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "墨迹 it（交叉入声号），-t 在。"
+  },
+  {
+   "position": 18,
+   "field": "R",
+   "v1": "it",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "墨迹 it（交叉入声号），-t 在。"
+  },
+  {
+   "position": 1,
+   "field": "M",
+   "v1": "laū sîer.",
+   "rr": "lau sic",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "墨迹 lau ſier ſier.；rr『lau sic』之 sic 无墨迹依据（ſier 误读）。v1 录首形，墨迹另有重复形。"
+  },
+  {
+   "position": 2,
+   "field": "R",
+   "v1": "kān gǔi.",
+   "rr": "kîn gúi",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "墨迹 kān guǐ（guǐ 凹角短钩）；rr kîn gúi 无墨迹依据。"
+  },
+  {
+   "position": 3,
+   "field": "M",
+   "v1": "+thaū qǔi oa.",
+   "rr": "laū guǐ oa",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "墨迹 +thaū quy quy oa：M 列首字母为 q 字形（直杆小碗，同页互证 quīm 之 q）；rr laū（t 非 l）、guǐ（R 列 g 字形）均误。v1 录首形。"
+  },
+  {
+   "position": 3,
+   "field": "R",
+   "v1": "thēn qǔi hūa.",
+   "rr": "tēī gúi hōā",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "一致",
+   "ink": "thēn gǔi hūa.",
+   "note": "R 列第二词为 g 字形（圆碗+降尾环，与 pos2 R gui 同形互证），v1 qǔi 之 q 误；rr tēī/gúi/hōā 之 ī/hōā 误（墨迹 thēn/hūa）。；原tone_marks_new含不可机械映射项（['thēn', 'gǔi', 'hūa']），按规约删声调处置→延迟待核；原数组：[\"thēn\", \"gǔi\", \"hūa\"]"
+  },
+  {
+   "position": 4,
+   "field": "R",
+   "v1": "lù têu.",
+   "rr": "hī thèi",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "墨迹 lū têu（lū 上降斜、têu 尖顶帽）；rr hī thèi 无墨迹依据。"
+  },
+  {
+   "position": 5,
+   "field": "R",
+   "v1": "bû chǔ ī.",
+   "rr": "bîn chhī ī",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "墨迹 bû chǔ ī；rr bîn（无 i、墨迹 b-u）、chhī（无双 h）误。"
+  },
+  {
+   "position": 6,
+   "field": "M",
+   "v1": "+puē lī sū.",
+   "rr": "pūn lī sū",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "墨迹 +pue…（e 字形，rr pūn 之 n 未见）；第二词墨迹带 y 尾（ly 形，同页互证 r15 R lȳ），v1/rr 均作 lī，不在本项争议内，注记待后核。"
+  },
+  {
+   "position": 6,
+   "field": "R",
+   "v1": "gūn lī gūn.",
+   "rr": "jīn lī jīn",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "一致",
+   "ink": "gūn lȳ z̄ūn.",
+   "note": "5x：词1斜体大环 g（与 pos16 R guǐn 同形）；词2为 l+y（y 带降尾，非 i）；词3首字母 z 字形（折顶+降尾环，与 pos9/10/18 R 同形互证），非 g 非 j。v1 lī/gūn、rr jīn/lī/jīn 均不合墨迹。反拼无解，纯墨迹转写，语义待后考。；原tone_marks_new含不可机械映射项（['gūn', 'lȳ', 'z̄ūn']），按规约删声调处置→延迟待核；原数组：[\"gūn\", \"lȳ\", \"z̄ūn\"]"
+  },
+  {
+   "position": 7,
+   "field": "M",
+   "v1": "+quǐa hòũ m̄ guīm hȳ.",
+   "rr": "quīa hòuìn guīn hý",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "墨迹 quia hou(m 鼻符) m̄ guīm hy：M 列 q 字形、m̄ 独立词、guīm 词尾 m（三腿，5x/3x）均合 v1；rr hòuìn（墨迹无 in）、guīn（n 非 m）、hý 误。hȳ 上记号短促，从锚 T05。"
+  },
+  {
+   "position": 7,
+   "field": "R",
+   "v1": "quǐ hǔⁿ m̄ guīn chī ill.",
+   "rr": "guí hī pūn chhī ill",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "存疑",
+   "ink": "guǐ hù m̄ guīn chī ill.",
+   "note": "R 列首词 g 字形（同页互证 pos2/3 R），v1 quǐ 之 q 误；rr guí/hī/pūn/chhī 误——墨迹为 m̄+guīn 两词（4x），非 pūn；chī 无双 h。ill. 忠实照录。"
+  },
+  {
+   "position": 9,
+   "field": "M",
+   "v1": "hiō yō.",
+   "rr": "hǔ̃ yō",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "墨迹 hiō yō（o 上平横）；rr hǔ̃ 之 ũ 无墨迹。"
+  },
+  {
+   "position": 9,
+   "field": "R",
+   "v1": "hiàng yàng",
+   "rr": "hiāng zāng",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "一致",
+   "ink": "hiāng zāng",
+   "note": "5x：第二词首字母 z 字形（折顶+降尾环），同页互证 pos10/18 R 同形；第一词 a 上平横。rr hiāng zāng 全合墨迹；v1 hiàng（记号误）/yàng（y 非 z）误。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 10,
+   "field": "M",
+   "v1": "hiō poā yō.",
+   "rr": "hǔ̃ pvān yō",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "墨迹 hiō poā yō（poā 无 n，5x）；行末另见重复形似 poān，v1 录首形。rr pvān 之 v/n 无墨迹。"
+  },
+  {
+   "position": 10,
+   "field": "R",
+   "v1": "hiàng poān yàng",
+   "rr": "hiāng poān zāng",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "一致",
+   "ink": "hiāng poān zāng",
+   "note": "第三词 z 字形（同页互证 pos9 R）；第一词平横。rr 全合；v1 hiàng/yàng 误（词3 y 非 z）。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 11,
+   "field": "R",
+   "v1": "chī",
+   "rr": "chhī",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "墨迹 chī（单 h）；rr chhī 双 h 无墨迹。"
+  },
+  {
+   "position": 13,
+   "field": "M",
+   "v1": "sẽg",
+   "rr": "seng",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "一致",
+   "ink": "seng",
+   "note": "5x：e 与 g 之间为 n 字母（基线字母形，非浮置鼻符），R 列同词 ſeng 互证；v1 sẽg 以鼻符代 n 且漏 n，误。rr seng 全合；墨迹无调号，rr 亦无。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 13,
+   "field": "R",
+   "v1": "sĕng",
+   "rr": "jēng",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "墨迹 ſeng：首字母长 s（顶钩、无降尾环、无点），非 j；rr jēng 误。v1 sĕng 字母调号全合。"
+  },
+  {
+   "position": 14,
+   "field": "M",
+   "v1": "it sẽg chô lâng",
+   "rr": "it seng chô lan",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "一致",
+   "ink": "it seng chô lâng",
+   "note": "5x：第二词 n 字母明确（同 r13 互证），v1 sẽg 误；rr lan 漏词尾 g（lâng 之 ng 明确）。it 交叉入声号、chô/lâng 尖顶帽在。；原tone_marks_new含不可机械映射项（['it', 'seng', 'chô', 'lâng']），按规约删声调处置→延迟待核；原数组：[\"it\", \"seng\", \"chô\", \"lâng\"]"
+  },
+  {
+   "position": 14,
+   "field": "R",
+   "v1": "it sĕng chô çin",
+   "rr": "it jēng chhò xīn",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "一致",
+   "ink": "it sĕng chô xīn",
+   "note": "第四词首字母 x（交叉双笔，同页互证 pos18 M xū），v1 çin 之 ç 误；rr jēng（长 s 非 j）、chhò（无双 h）误。；原tone_marks_new含不可机械映射项（['it', 'sĕng', 'chô', 'xīn']），按规约删声调处置→延迟待核；原数组：[\"it\", \"sĕng\", \"chô\", \"xīn\"]"
+  },
+  {
+   "position": 15,
+   "field": "M",
+   "v1": "chū sè caù tōā",
+   "rr": "chū sèy kaū ta",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "一致",
+   "ink": "chū sèy caū tōā",
+   "note": "5x：第二词 e 后有 y 降尾（sèy），v1 sè 漏 y；第三词首字母 c（非 k，rr kaū 误）上平横 caū（锚记 T01 与墨迹平横不合，依墨迹）；第四词 tōā 双平横，rr ta 失符误。；原tone_marks_new含不可机械映射项（['chū', 'sèy', 'caū', 'tōā']），按规约删声调处置→延迟待核；原数组：[\"chū\", \"sèy\", \"caū\", \"tōā\"]"
+  },
+  {
+   "position": 15,
+   "field": "R",
+   "v1": "chī sy kaū tā",
+   "rr": "chhī sȳ tōū tā",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "一致",
+   "ink": "chī lȳ tōū tā",
+   "note": "5x：第二词为 l+y（l 直杆同 r14 M lāng 互证；非 ſ 非 s），v1 sy、rr sȳ 均误；第三词首字母 t（带横笔，rr 无争议但 v1 kaū 之 k 误）；chī 单 h，rr chhī 误。；原tone_marks_new含不可机械映射项（['chī', 'lȳ', 'tōū', 'tā']），按规约删声调处置→延迟待核；原数组：[\"chī\", \"lȳ\", \"tōū\", \"tā\"]"
+  },
+  {
+   "position": 16,
+   "field": "M",
+   "v1": "chēng quīm",
+   "rr": "chhīng quīn",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "一致",
+   "ink": "chiūng quīm",
+   "note": "5x：第一词 i 点+ū 明确（c-h-i-ū-ng，与 r18 M chiūng 同形互证），v1 chēng 误；词尾 m 三腿明确，rr quīn 之 n 误；rr chhīng 双 h 无墨迹。；原tone_marks_new含不可机械映射项（['chiūng', 'quīm']），按规约删声调处置→延迟待核；原数组：[\"chiūng\", \"quīm\"]"
+  },
+  {
+   "position": 16,
+   "field": "R",
+   "v1": "chòng guǐn",
+   "rr": "chhòng guīn",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "墨迹 chòng guǐn：单 h、guǐn 凹角短钩；rr chhòng/guīn 误。"
+  },
+  {
+   "position": 17,
+   "field": "R",
+   "v1": "gīn hēū",
+   "rr": "guīn hēū",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "一致",
+   "note": "墨迹 guǐn hēū：第一词 u 明确在（g-u-i-n），v1 gīn 漏 u；rr 字母全合，唯调号 rr 作平横、墨迹为凹角，依上据改。",
+   "tone_basis": "原图 p0359 放大(4x fine_R_r17r18r19)+同页互证 pos16 R guǐn：第一词上记号为凹角短钩（T04），非平横；第二词 hēū 平横。"
+  },
+  {
+   "position": 18,
+   "field": "M",
+   "v1": "sÿ chiūng xū it",
+   "rr": "sý chhēng xū it",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "墨迹 [污损]s chiūng xū it：第二词 i-ū 连写合 v1 chiūng，rr chhēng（双 h、ē）误；xū 之 x 在。首字为墨渍覆盖（锚 T99），tone 存疑。"
+  },
+  {
+   "position": 18,
+   "field": "R",
+   "v1": "sÿ chòng xū it",
+   "rr": "zī chhòng xū it",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "存疑",
+   "ink": "zī chòng xū it",
+   "note": "4x/5x：首词 z 字形（折顶+降尾环，与 pos9/10 R zāng 同形互证），v1 sÿ 之 s/ÿ 误；第二词单 h（rr chhòng 误）；xū、it 两读一致。"
+  },
+  {
+   "position": 19,
+   "field": "M",
+   "v1": "chū chiōng",
+   "rr": "chū chhiong",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "墨迹 chū chiōng（5x：i 点明确、词尾 g）；rr chhiong 双 h 无墨迹。"
+  },
+  {
+   "position": 19,
+   "field": "R",
+   "v1": "chī chòng",
+   "rr": "chhī chhòng",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "墨迹 chī chòng：单 h；rr chhī chhòng 双 h 无墨迹。"
+  }
+ ]
+}

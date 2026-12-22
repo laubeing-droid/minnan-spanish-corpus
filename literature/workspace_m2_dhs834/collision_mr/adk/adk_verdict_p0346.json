@@ -1,0 +1,421 @@
+{
+ "page": 346,
+ "arbiter": "lean-adjudicator",
+ "method": "拼条+按需放大(2x/4x/5x)+反拼互证",
+ "verdicts": [
+  {
+   "position": 4,
+   "field": "source_R",
+   "v1": "fāng chíi",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos4 R 放子：4x 放大首字母为 f（带横杠长降笔），非 t；第二音节 chíi 升斜号可见。rr『tōng chì』双误。"
+  },
+  {
+   "position": 12,
+   "field": "source_R",
+   "v1": "fàng chōng",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos12 R 放縱：2x 放大首字母 f 形明确（fàng），rr『tōng chōng』首字母误；chōng 平横号可见。"
+  },
+  {
+   "position": 22,
+   "field": "M",
+   "v1": "lāong",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos22 M 在人『lāong』：5x 放大 a 与 ng 之间确有基线高度圆笔（o），-aong 为真；a 上平横号可见。"
+  },
+  {
+   "position": 2,
+   "field": "R",
+   "v1": "chùt",
+   "rr": "",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "位置差",
+   "ink": "chūrt",
+   "note": "pos2 R 出：4x 放大 u 与 t 之间有清晰 r 肩笔（chūrt），v1『chùt』缺 r；首音节调号为平横（T05）非降斜。韵尾 -t 本身墨迹明确。",
+   "tone_marks_new": [
+    "T05 (平橫)",
+    "T02 (降斜)"
+   ]
+  },
+  {
+   "position": 18,
+   "field": "R",
+   "v1": "gūip",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos18 R 孙『gūip』：2x 放大 p 降笔明确，-p 韵尾为真；ui 上平横号可见。"
+  },
+  {
+   "position": 23,
+   "field": "R",
+   "v1": "zīm",
+   "rr": "",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "一致",
+   "ink": "xīm",
+   "note": "pos23 R 任：首字母为单交叉 x 形（与 ch 连笔 ħ 形截然不同，同页互证 pos22R xīn、pos23M xīm），v1『zīm』声母误；韵尾 m 墨迹依同行 M 栏 xīm 互证（R 栏尾部有墨渍）。修复 z→x，调号数组不动。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 1,
+   "field": "R",
+   "v1": "chù chūy",
+   "rr": "chū chǎy",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "一致",
+   "ink": "chù chāy",
+   "note": "pos1 R 主宰第二音节元音为 a（chāy 平横），v1『chūy』元音误；rr『chū chǎy』首音节（墨迹 chù 降斜）及次音节调符（墨迹平横非撇）皆误。修复后数组 [T02,T05] 不变。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 2,
+   "field": "M",
+   "v1": "chūt chőì",
+   "rr": "chār chōri",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "存疑",
+   "ink": "chūrt chorì",
+   "note": "pos2 M 出祖：4x 放大首词 u 后见 r 肩笔+交叉 t（v1『chūt』缺 r）；次词墨迹为 chorì（4x 下 o 后 r 形肩笔明确，i 上小降撇），rr『chār chōri』首词误。首词调号区被 X 涂改污点遮蔽，声调处置延迟待核。"
+  },
+  {
+   "position": 2,
+   "field": "R",
+   "v1": "chùt chù",
+   "rr": "chūrt chīn",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "位置差",
+   "ink": "chūrt chù",
+   "note": "pos2 R：4x 放大首词 chūrt（u 后 r 明确，u 上平横号），次词 chù（降斜小撇）。v1 缺 r；rr 次词『chīn』多出 n，误。",
+   "tone_marks_new": [
+    "T05 (平橫)",
+    "T02 (降斜)"
+   ]
+  },
+  {
+   "position": 4,
+   "field": "R",
+   "v1": "fāng chíi",
+   "rr": "tōng chì",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos4 R：同 item1，墨迹 fāng chíi；rr『tōng chì』误。"
+  },
+  {
+   "position": 5,
+   "field": "M",
+   "v1": "pǐ ūy",
+   "rr": "pŷ ỷ",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos5 M 避位：墨迹 pǐ ūy（首 y 上凹角号、次 u 上平横），rr『pŷ ỷ』调符与次词字母（ỷ=iy）皆不合。"
+  },
+  {
+   "position": 5,
+   "field": "R",
+   "v1": "pī ūy",
+   "rr": "p̄y ṽy",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "一致",
+   "note": "pos5 R：墨迹 p̄y ūy——首音节元音为 y（带降笔）非 i，2x 放大明确；rr『p̄y ṽy』相符（ṽ=v 形 u 加平横）。修复 pī→p̄y，数组 [T05,T05] 不变。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 6,
+   "field": "M",
+   "v1": "pǐ şia",
+   "rr": "pŷ piā",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos6 M 避邪：次词首字母为 ş 长符形（同页 ş 族字形互证），rr『piā』作 p 误；v1『pǐ şia』相符。"
+  },
+  {
+   "position": 6,
+   "field": "R",
+   "v1": "pī şìe",
+   "rr": "p̄y siè",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "一致",
+   "note": "pos6 R：墨迹 p̄y siè——首音节元音 y 非 i（v1『pī』误）；rr 相符。修复 pī→p̄y，数组不动。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 7,
+   "field": "M",
+   "v1": "pòa cã chiá",
+   "rr": "pûa cay chià",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "一致",
+   "ink": "pòa cãy chiá",
+   "note": "pos7 M 棎工郎：墨迹次词为 c-a-y（y 有降笔），v1『cã』缺 y；rr 首词『pûa』元音 u 误（墨迹 o）。cã 上尖顶帽、chiá 上升斜号同 v1 数组。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 8,
+   "field": "M",
+   "v1": "guēy pōān",
+   "rr": "gūey xān",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos8 M 繼傳：次词首字母 p（长降笔碗形，同页 p̄oa 互证），rr『xān』声母及韵腹皆误；v1『guēy pōān』相符。"
+  },
+  {
+   "position": 9,
+   "field": "R",
+   "v1": "gūi cuōn",
+   "rr": "gūi cāon",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "一致",
+   "ink": "gūi cōan",
+   "note": "pos9 R 棄官：5x 放大次词为 c-o-a-n 四母（o 在前，上有小平横；反拼合漳州腔 koan 官），v1『cuōn』缺 a 次序误、rr『cāon』次序误。数组 [T05,T05] 不变。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 10,
+   "field": "M",
+   "v1": "tuy ūy",
+   "rr": "tūy ỷ",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos10 M 傳位：墨迹 tuy ūy——次词 u+平横+y；rr 次词『ỷ』（i 母）误。"
+  },
+  {
+   "position": 10,
+   "field": "R",
+   "v1": "chûen ūy",
+   "rr": "chuèn ṽy",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "一致",
+   "note": "pos10 R：墨迹 chuèn ūy——尖顶帽在 e 上（2x 明确），v1『chûen』帽位在 u 差；rr『chuèn ṽy』相符（ṽ=v 形 u）。数组 [T03,T05] 不变。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 11,
+   "field": "M",
+   "v1": "m̄ gūin gûiã ý",
+   "rr": "ḿ gūin guià ǐ",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos11 M 不根究伊：墨迹 m̄ gūin guiā(ã) ý——m 上平横、次词 a 上尖顶/浪线，与 v1『m̄ gūin gûiã ý』合；rr『ḿ』『guià』『ǐ』调符误、末词 i 母误（墨迹 y）。"
+  },
+  {
+   "position": 11,
+   "field": "R",
+   "v1": "bīn gūèn gûina ý",
+   "rr": "gūn güèn gūin ǐ",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "一致",
+   "ink": "gūn guièn gūin ý",
+   "note": "pos11 R：4x 放大——首词 g 起笔（v1『bīn』b 误、rr『gūn』合）；次词 guièn 四母俱全（g-u-i-e-n，帽在 e；v1、rr 皆缺 i）；三词 gūin（rr 合，v1 多 a）；末词 ý（y 母，rr『ǐ』误）。两读各半错→两皆误。数组 [T05,T05,T03,T01] 不变。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 12,
+   "field": "R",
+   "v1": "fàng chōng",
+   "rr": "tōng chōng",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos12 R：同 item2，墨迹 fàng chōng；rr『tōng chōng』首字母误。"
+  },
+  {
+   "position": 14,
+   "field": "M",
+   "v1": "lāu mēa şia",
+   "rr": "lān mēa siā",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos14 M 留名聲：首词 u 降笔明确（rr『lān』误）；三词 ş 形长符——与 R 栏同行第三词及 pos13R『siē』字形全同，ş/s 属转写惯例层差异，字母层以 v1 ş 忠录。ş 顶小撇为字形本笔，非调号。"
+  },
+  {
+   "position": 14,
+   "field": "R",
+   "v1": "lèu mîng şèng",
+   "rr": "lèn mēng sēng",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "一致",
+   "note": "pos14 R：墨迹 lèn mēng sēng——首词尾 n（v1『lèu』u 误）、次词 e（v1『mîng』误）；三词 s/ş 与 M 栏同形（转写惯例层，随 rr 录 s）。数组 [T02,T03,T02] 不变。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 15,
+   "field": "M",
+   "v1": "tȳ sū",
+   "rr": "tsû",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "pos15 M 致仕：墨迹 tȳ sū 两音节结构明确（rr『tsû』并词误）；首音节 y 上标记呈小 v 形，与数组 T05 平横不完全合，存疑（不涉字母修复，声调处置自动延迟）。"
+  },
+  {
+   "position": 15,
+   "field": "R",
+   "v1": "chȳ zū",
+   "rr": "chṳ̄ jū",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos15 R：墨迹 chȳ zū——z 平顶折笔形明确（rr『jū』j 误）；y、u 上平横号可见。"
+  },
+  {
+   "position": 16,
+   "field": "R",
+   "v1": "chûen hēū [疑:hēū/hēn]",
+   "rr": "chuèn hēū",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "一致",
+   "ink": "chuèn hēn",
+   "note": "pos16 R 傳后：2x 放大次词尾为 n（hēn），非 ū——v1『hēū』误（其自附疑注 hēū/hēn 之后者为真）、rr『hēū』亦误；首词帽在 e 上（v1 chûen 帽位差、rr chuèn 合）。数组 [T03,T05] 不变。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 17,
+   "field": "M",
+   "v1": "tuy au cey [疑:cey/tēy]",
+   "rr": "tūy āu tāy",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos17 M 傳后代：5x 放大第三词首母为带环小写 c 形（无 t 之高竖笔，与 R 栏同行 tāy 之 t 异形），rr『tāy』声母误；v1『tuy au cey』相符。"
+  },
+  {
+   "position": 18,
+   "field": "M",
+   "v1": "tuy guia guip zun",
+   "rr": "tūy guìa gūn tsûn",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos18 M 傳子及孫：墨迹 tuy guia guip zun——三词 p 降笔明确、四词 z 起笔（rr『gūn tsûn』缺 p、ts 误）。"
+  },
+  {
+   "position": 18,
+   "field": "R",
+   "v1": "chûen chíg gūip zûn",
+   "rr": "chuèn chî gūn tsūn",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos18 R：墨迹 chûen chíg gūip zûn——二词 i 上升斜+g 尾、三词 p 尾、四词 z 起笔皆合 v1；rr『chî gūn tsūn』三处误。"
+  },
+  {
+   "position": 19,
+   "field": "M",
+   "v1": "chiâng pōān [疑:chiang/xiang]",
+   "rr": "xiàng pōà",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "一致",
+   "ink": "xiàng pōān",
+   "note": "pos19 M 讓畔：5x 放大两度书写的首字母均为单交叉 x 形（非 ch 连笔 ħ，同 pos23 互证），v1『chiâng』声母误；rr『xiàng』合但次词『pōà』缺 n（墨迹 o 后有 n/g 降笔，尾部墨渍为 T99）。数组 [T03,T99] 不变。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 20,
+   "field": "R",
+   "v1": "şèg zū",
+   "rr": "sēy zṳ̄",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos20 R 息事：墨迹 şèg zū——首词尾 g 降笔明确（rr『sēy』y 尾误）；z 平顶形+u 平横合 v1。"
+  },
+  {
+   "position": 21,
+   "field": "M",
+   "v1": "cūy ý",
+   "rr": "cî y",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos21 M 拠伊：墨迹 cūy ý（u 上平横）——rr『cî』i 母误。"
+  },
+  {
+   "position": 21,
+   "field": "R",
+   "v1": "gūii ý",
+   "rr": "gūi ǐ",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos21 R：墨迹 gūii ý——2x 下 ui 后另有短 i 笔（双 i），v1 合；rr 末词『ǐ』i 母误（墨迹 y 降笔）。"
+  },
+  {
+   "position": 22,
+   "field": "M",
+   "v1": "chāy lāong",
+   "rr": "chāy lāng",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos22 M：同 item3，墨迹 chāy lāong（o 在）；rr『chāy lāng』缺 o 误。"
+  },
+  {
+   "position": 22,
+   "field": "R",
+   "v1": "chāy zīn",
+   "rr": "chāy xīn",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "一致",
+   "note": "pos22 R 在人：5x 放大次词首字母为单交叉 x 形（同 pos22M ch-连笔 ħ 形异、与 pos23 xīm 同），v1『zīn』声母误；rr『chāy xīn』相符。修复 z→x，数组 [T05,T05] 不变。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 23,
+   "field": "M",
+   "v1": "jīm ý",
+   "rr": "xīn y",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "一致",
+   "ink": "xīm ý",
+   "note": "pos23 M 任伊：4x 放大首字母单交叉 x 形（v1『jīm』j 误），韵尾双峰 m 明确（rr『xīn』n 误）。修复 j→x 且 n→m，数组 [T05,T01] 不变。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 23,
+   "field": "R",
+   "v1": "zīm ý",
+   "rr": "xīn ǐ",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "一致",
+   "ink": "xīm ý",
+   "note": "pos23 R：同 item6/37——首字母 x（v1『zīm』z 误、rr『xīn』合）；韵尾墨渍遮蔽，残笔+同行 M 栏 xīm 互证定为 m（rr『n』误）；rr 末词『ǐ』亦误（墨迹 ý）。数组 [T05,T01] 不变。",
+   "tone_marks_unchanged": true
+  }
+ ]
+}

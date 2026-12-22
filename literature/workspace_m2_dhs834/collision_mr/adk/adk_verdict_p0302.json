@@ -1,0 +1,295 @@
+{
+ "page": 302,
+ "arbiter": "lean-adjudicator",
+ "method": "拼条+按需放大+反拼互证",
+ "verdicts": [
+  {
+   "position": 17,
+   "field": "source_R",
+   "v1": "fān sǐm",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "pos17 R 8x 放大：首字母为实写 f（长 f 环降笔清晰），字母层写出即录，fān sǐm 与墨迹全合；fv声母扫查旗为音系政策旗，非墨迹误。词1上置记号墨迹呈尖顶帽(^)形而封存作 T05，声调层存疑，不随本项（V1对）修，留待声调清理案。"
+  },
+  {
+   "position": 1,
+   "field": "M",
+   "v1": "b",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos1 M 非法韵尾-b 为扫描器伪报：4x 放大墨迹=hăp bĕy（h-a-p / b-e-y，两凹角记号），被切出的孤立「b」实为 bĕy 声母，不是韵尾；封存全值忠实，调号 [T04,T04] 与墨迹合。"
+  },
+  {
+   "position": 2,
+   "field": "M",
+   "v1": "tis",
+   "rr": "",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "存疑",
+   "ink": "tio iong",
+   "note": "pos2 M 4x 放大：ti 后是闭合小 o，全格无 s 形笔——封存「tis」之 s 误（-s 韵尾旗由此而来）。反拼+同页互证：同行 R 栏着=chiō（R pos2），着 tio̍h 系 t 起声母，tio 合。rr 空，无对照读；修复仅字面，调号沿用封存 [T99,T05]（首记号淡笔维持污损判）。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 4,
+   "field": "M",
+   "v1": "b",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos4 M 与 item2 同类 tokenizer 伪报：4x 墨迹=bŏ gìà tāu（b-o / g-ìà / t-āu，记号 凹角\\降斜/平横 各在其位），切出的「b」为 bŏ 声母；封存忠实。"
+  },
+  {
+   "position": 7,
+   "field": "M",
+   "v1": "onobre",
+   "rr": "",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "存疑",
+   "ink": "onombre",
+   "note": "pos7 M 末词 6x 放大（全页幅 z_FULL_pos7_word2）：词形 o-n-o-m-b-r-e，m 拱清晰，封存「onobre」缺 m；末词淡墨但经反拼（西班牙语 hombre 对应拼式）+放大可判。rr（item21）之 onombe 缺 r 亦误。整格修复见 item21；本格词级 ink 如上，调号沿用封存。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 20,
+   "field": "M",
+   "v1": "atontado",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "pos20 M 底行通读+放大：atontado 一词逐字母清晰（西语释义嵌入词，「茫然失智」义，与 L 栏 Coraçon triste 互证）；稀有韵母旗为西语词误报。封存给它挂 T03 调号于西语词无据，声调层存疑，随 pos20 整格声调清理（见 item27 note）另案。"
+  },
+  {
+   "position": 1,
+   "field": "R",
+   "v1": "kāp",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos1 R 8x 放大：词1=k-a-p（k 有斜腿、p 有长降笔），-p 韵尾为闽南入声实写，非笔误；「官话存疑韵尾:-p」为政策旗，墨迹无误。macron 记号在。"
+  },
+  {
+   "position": 10,
+   "field": "R",
+   "v1": "sǐm",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos10 R 4x：sǐm 三字母+凹角记号与封存全合；-m 尾为墨迹实写，官话存疑旗不构成字面误。"
+  },
+  {
+   "position": 13,
+   "field": "R",
+   "v1": "sǐm",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos13 R 4x：sǐm pǔi 全格核对（词2 p-u-i 三要素在，双凹角记号），封存忠实。"
+  },
+  {
+   "position": 15,
+   "field": "R",
+   "v1": "t",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos15 R 非法韵尾-t 为 tokenizer 伪报：8x 墨迹=tȳ güē——「t」是 tȳ 声母（y 带降笔环尾，非 i，重读 tī 无据），güē 上 macron+ü 点在。封存忠实。"
+  },
+  {
+   "position": 16,
+   "field": "R",
+   "v1": "t",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "pos16 R 同上伪报：4x 墨迹=tȳ yǒ（ty+yo），t 为 tȳ 声母。字母层封存忠实；但 yo 上第二记号墨迹呈平横形(T05)而封存作 T04，声调层存疑留清理案。"
+  },
+  {
+   "position": 17,
+   "field": "R",
+   "v1": "sǐm",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos17 R 4x：sǐm+凹角 ✓；同格 fān 见 item1。"
+  },
+  {
+   "position": 18,
+   "field": "R",
+   "v1": "sǐm",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos18 R 4x：chǔn sǐm 全合（词1记号 chevron=凹角，词2 凹角），-m 尾实写。"
+  },
+  {
+   "position": 19,
+   "field": "R",
+   "v1": "sǐm",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "pos19 R 4x：sǐm 记号凹角 ✓ 字母层无误；但同格词1 chǔn 上墨迹为平横(T05)，封存 [T04,T04] 首位不合——声调层存疑，不随本项（V1对）修，留声调清理案。"
+  },
+  {
+   "position": 1,
+   "field": "R",
+   "v1": "kāp māy",
+   "rr": "hān may",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos1 R 8x：词1=kāp 非 hān（无 h 肩拱、无 n 形，见 z_R_pos1_w1_8x；对照 R pos8 hông 之 h 同页互证）；词2 māy ✓ 双 macron。rr「hān may」词1误。"
+  },
+  {
+   "position": 2,
+   "field": "M",
+   "v1": "tis iōng",
+   "rr": "tio iong",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "存疑",
+   "ink": "tio iong",
+   "note": "与 item3 同一墨迹：4x 确认 tio（ti 后闭合小 o，无 s）；rr「tio iong」字面对。rr 转写未带调号，故只采字面——调号沿用封存 [T99,T05]。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 3,
+   "field": "M",
+   "v1": "zǔ tǎy",
+   "rr": "zín toy",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "存疑",
+   "ink": "zǔ toy",
+   "note": "pos3 M 4x/6x：词1=zǔ（u 碗形，无 n、无 i——rr「zín」误）；词2=toy（t 后闭合圆 o+y 环拱尾——封存「tǎy」之 a 误，rr 之 toy 对）。两读各对一词→两皆误，按墨迹整格修复；词2 上记号淡，调号沿用封存 [T04,T04]。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 3,
+   "field": "R",
+   "v1": "zǐ rǎy",
+   "rr": "zū tañg",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos3 R 5x 全格：词1=zǐ（窄点画 i，非 rr 之 zū）；词2=r+a+y——y 为环拱+降尾一笔连体，与 R pos1 māy、R 栏 ray 形同构（同页互证），且起笔为 r（rr「tañg」之 t 无据）；对照 R pos8 hông 之 n+g 分立拱环可区分。双凹角记号各在其位，封存忠实。"
+  },
+  {
+   "position": 4,
+   "field": "R",
+   "v1": "mōn chày têu",
+   "rr": "mō chày têu",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos4 R 4x：m-o-n 三字母清楚（n 拱在，rr「mō」丢 n 误）；chày 降斜、têu 尖顶帽记号均在。封存忠实。"
+  },
+  {
+   "position": 5,
+   "field": "R",
+   "v1": "cīng",
+   "rr": "ông",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "存疑",
+   "ink": "eng",
+   "note": "pos5 R 6x 全幅：词为 [小圆开口元音]+[n 拱]+[g 环] 三要素，无 c 起笔、无 i——封存「cīng」之 c、i 皆无墨迹；首元音小而开口，与同页 güe 之 e 比对为 e（同页互证），非 rr「ông」之 ô。反拼：纓文读 eng 相合。上置记号呈 v 形=凹角(T04)，非封存之 T05，故调号随修复更新为 [T04]。",
+   "tone_marks_new": [
+    "T04 (凹角)"
+   ]
+  },
+  {
+   "position": 7,
+   "field": "M",
+   "v1": "tāū chàng onobre:",
+   "rr": "tiū chàng bo cim chàng onombe",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "存疑",
+   "ink": "tāū chàng onombre:",
+   "note": "pos7 M 全格 3x/6x/全页幅：词1=tāū（a 拱+u，非 rr 之 tiū）；rr 添的「bo cim chàng」四词无墨迹（chàng 后直接淡墨末词）；末词=onombre（m 拱在、r 在 e 前，rr 之 onombe 缺 r，封存之 onobre 缺 m）。淡墨经放大+反拼可判，不落墨迹不明。调号沿用封存 [T05,T05]（tāū、chàng 上 macron 墨迹在）。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 13,
+   "field": "M",
+   "v1": "sím pǒy",
+   "rr": "sím pí",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "存疑",
+   "ink": "sím py",
+   "note": "pos13 M 词2 8x：= p + y（环拱+降尾连体一笔），其 p 与拱间无独立元音碗——对照同页 bey（e=独立小碗）、toy（o=独立圆碗）、may（同构 y）同页互证；封存「pǒy」添 o 误，rr「pí」以 i 代 y 亦非忠实转写（反拼悲=pi，rr 音对但字面不忠于墨迹）。词1 sím（升斜记号）两读皆合。调号沿用封存 [T01,T04]。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 14,
+   "field": "M",
+   "v1": "siāng pǔy",
+   "rr": "siāng pí",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "存疑",
+   "ink": "siāng py",
+   "note": "pos14 M 词2 8x 与 item22 同形同构（p+y，无独立元音）；词1 siang 两读字面皆合。词1 上有墨渍盖记号（封存 T05 存疑），词2 记号细斜划（封存 T04 存疑）——字面修复为主，调号沿用封存，声调细节留清理案。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 15,
+   "field": "R",
+   "v1": "tȳ güē",
+   "rr": "tī güe",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos15 R 4x/8x：tȳ 之 y 降笔明确（rr「tī」误）；güē 上 macron+ü 点在，封存忠实。"
+  },
+  {
+   "position": 16,
+   "field": "M",
+   "v1": "tēy giǒg",
+   "rr": "tèy giō",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "pos16 M 4x：词2=gìog——末 g 环降笔在（rr「giō」丢 g 误），o 上凹角记号 ✓；词1 tey 之 e 上记号被墨渍加厚（封存 T05，无法确证原形），声调层存疑；字母层（含 t-e-y 词1）封存忠实。"
+  },
+  {
+   "position": 16,
+   "field": "R",
+   "v1": "tȳ yǒ",
+   "rr": "tī yò",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "pos16 R 4x：tȳ 之 y 降笔在（rr「tī」误）；yo 字母合。yo 上第二记号墨迹似平横(T05)而封存作 T04，声调层存疑留清理案；字母层封存忠实。"
+  },
+  {
+   "position": 20,
+   "field": "M",
+   "v1": "sîm chiàng sîm būn; atontado sîm bōng tūēng;",
+   "rr": "sim chhiàú, sim bún",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "pos20 M 底行整行通读（全页幅 2x + 头尾 5x/8x）：墨迹=「sîm chiâng, sîm būn; atontado sîm bōng tūēng;」——atontado 前后词序与封存全合；rr「sim chhiàú, sim bún」缺 atontado 及整段后半、chhiàú 非本手字母，全误。字母层末词尾段（tūēng vs tīōng）在现有分辨率两读均不排除，封存 u-e 可容（维持，不扩大改动）；声调层：chiâng 上墨迹呈尖顶帽(^)、būn 上呈凹角(v)，均与封存（T05/T05）不合，且 sîm 诸记号与 atontado 之 T03 需整格复核——不随本项（V1对）修，留声调清理案。"
+  }
+ ]
+}

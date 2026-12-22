@@ -1,0 +1,413 @@
+{
+ "page": 305,
+ "arbiter": "lean-adjudicator",
+ "method": "拼条+按需放大(2x-8x, zoom_rows.py+只读PIL裁片)+反拼(甘字典campbell_lookup)+同页互证",
+ "verdicts": [
+  {
+   "position": 6,
+   "field": "source_M",
+   "v1": "Fôg. [疑:Fôg/Pôg]",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "Fôg：6x下大写为长斜笔+中横杠+底卷尾，无碗形→F非P；o上尖顶帽楔形清晰=T03。反拼旁证不符：甘719督=Tok4(t-)，F为非法声母，按'写出即录'照录F，音系非法声母标记维持。rr=zâŷ明显误读。"
+  },
+  {
+   "position": 18,
+   "field": "source_R",
+   "v1": "hēng guīâ fāt. [疑:fāt/fā]",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "位置差",
+   "note": "f声母确认：R栏此横杠形=f（官话法fǎ）。末尾-t墨迹无（见6）；词二上符墨迹为˘非^，v1写â。"
+  },
+  {
+   "position": 6,
+   "field": "M",
+   "v1": "Fôg",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "音系非法声母f：墨迹确为F（无P碗形），照录不修，旁路不适用（非修复而是墨迹忠实）。甘719督Tok4不符F——旁证存疑如实登记。"
+  },
+  {
+   "position": 11,
+   "field": "M",
+   "v1": "âb",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "âb：b写出即录（DHS b=/p/入声尾），^帽清晰。同页互证pos10 M'â'(押ah)同款帽。"
+  },
+  {
+   "position": 13,
+   "field": "R",
+   "v1": "chēung",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "chēung：4x确认e后u杯形在（cheūng），全库孤例系墨迹如此。rr=cheňg丢u。"
+  },
+  {
+   "position": 18,
+   "field": "R",
+   "v1": "fāt",
+   "rr": "",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "一致",
+   "ink": "fā",
+   "note": "rr空；v1疑注[fāt/fā]第二项得证：6x下fā后无带横杠竖笔（所见卷尾为f自身收笔），官话法fǎ无入声尾，R栏全栏无塞尾互证。词三横杠=macron T05不变。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 1,
+   "field": "M",
+   "v1": "Loh can cōy.",
+   "rr": "Loh can chaỹ",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "存疑",
+   "ink": "Lan can cōy.",
+   "note": "页眉区左缘斜书。8x：词一=L-a-n（短杯形n+尾挑，无h高肩拱），上置斜杠形同此手´/¯难分（调数组T99维持）；v1/rr均作Loh，h无墨迹。词三o部有墨球盖压，盲审已记T05，cōy照录。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 3,
+   "field": "R",
+   "v1": "guīŏy",
+   "rr": "guĩay",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "guīŏy：4x下o为圆碗形（非a），i上横杠、o上短曲符（breve）与v1全合。rr=guĩay元音误。"
+  },
+  {
+   "position": 4,
+   "field": "M",
+   "v1": "àt [疑:àt/à]",
+   "rr": "ă",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "位置差",
+   "note": "疑[àt/à]决：t在（a后带横杠小竖笔，4x）。上符为楔形尖顶帽^非降斜`（同页互证pos10同字'â'帽T03；入声节Fôg/âb/sât均帽）→数组T02应改T03，字串宜作ât。",
+   "tone_marks_new": [
+    "T03 (尖頂帽)"
+   ]
+  },
+  {
+   "position": 4,
+   "field": "R",
+   "v1": "yā [疑:yā/zā]",
+   "rr": "zā",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "yā：词首为y降尾卷钩形（与pos10词二angular ʒ/z形判然有别），横杠在a。rr=zā误。"
+  },
+  {
+   "position": 5,
+   "field": "M",
+   "v1": "toân [疑:toân/hoân]",
+   "rr": "toān̂",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "疑[hoân]否决：甘717斷=Toān(Tuan7)，R栏同行同款字皆此形；本手t可无显横杠变体。^帽位在a=toân。rr=toān̂帽位误。"
+  },
+  {
+   "position": 6,
+   "field": "M",
+   "v1": "Fôg. [疑:Fôg/Pôg]",
+   "rr": "zâŷ",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "Fôg. 6x同item1；rr=zâŷ系系统性误读（DHS长竖笔形）。"
+  },
+  {
+   "position": 6,
+   "field": "R",
+   "v1": "tō",
+   "rr": "fō",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "tō：横杠长竖形=t（官话督dū→tô plausible），横杠在a上为长平杠=macron。rr=fō误。"
+  },
+  {
+   "position": 7,
+   "field": "M",
+   "v1": "Lán hiâg.",
+   "rr": "Lan ŝią",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "一致",
+   "ink": "Lán siâg.",
+   "note": "词二首字母6x为ſ顶左钩无横杠=s，非h肩拱形；L栏corregir libros/pos20同页同手同形词均'ŝiaĝ'（v1 pos20=s），rr亦作ŝ。削甘612siah4/619Siat4反拼s-。词一Lán尖符清晰，数组[T01,T03]与墨合。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 7,
+   "field": "R",
+   "v1": "săn [疑:săn/sīn]",
+   "rr": "sǎn",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "săn：a+˘ breve确认，非sīn。rr=sǎn（caron）符形误，字母层同sǎn。"
+  },
+  {
+   "position": 9,
+   "field": "R",
+   "v1": "guèng gūiŏy.",
+   "rr": "guēng guĩay",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "位置差",
+   "note": "guèng( grave✓) guiŏy：墨迹横杠在i（v1写ū位差），o上breve✓。rr=guĩay元音误。",
+   "tone_marks_new": [
+    "T02 (降斜)",
+    "T05 (平橫)",
+    "T04 (凹角)"
+   ]
+  },
+  {
+   "position": 10,
+   "field": "R",
+   "v1": "īn iā [疑:īn/yn]",
+   "rr": "ŷn zā",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "一致",
+   "ink": "yā zā",
+   "note": "4x两词均短音节：词一=y卷钩形+ā，词二=平顶折角z形+ā；v1'īn iā'两词皆非墨（无n，词二首非y/i）；rr'ŷn zā'词二z对词一误。官话押yā反拼✓。双macron数组不变。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 11,
+   "field": "M",
+   "v1": "âb sât.",
+   "rr": "âb sār",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "âb sât.：词末竖笔带横杠=t（4x清晰），非r（rr=sār）。帽✓。"
+  },
+  {
+   "position": 11,
+   "field": "R",
+   "v1": "iā sā [疑:sā/iā]",
+   "rr": "zā să",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "一致",
+   "ink": "yā sā",
+   "note": "4x词一=y卷钩形+ā（同pos10词一形；v1此处转写iā，与pos4 v1'yā'自相矛盾，忠于墨迹应y）；词二=ſ+ā（macron，rr作să breve误）。语序v1对（rr倒置）。数组双T05不变。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 12,
+   "field": "M",
+   "v1": "câ gìo. [疑:gìo/hio]",
+   "rr": "cà ŷù",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "存疑",
+   "ink": "câ hio.",
+   "note": "词二首字母6x=右肩拱无横杠=h（同页huât/hūi同形）；本手g带降尾环（guē/giēn/guēg）故非g。v1疑注[gìo/hio]第二项得证；rr=cà ŷù崩坏。câ帽✓；hio上置小字污损难辨（数组T99维持）。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 12,
+   "field": "R",
+   "v1": "guiān chiàng [疑:chiàng/chiǎng]",
+   "rr": "guān chiàŋ",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "位置差",
+   "ink": "guiān chiǎng.",
+   "note": "词一guiān（i在，a上横杠）v1对/rr=guān丢i；词二a上符4x为短曲˘=breve（疑[chiàng/chiǎng]第二项得证，盲审数组T04亦同）→chiǎng；rr=chiàŋ grave+ŋ误。",
+   "tone_marks_new": [
+    "T05 (平橫)",
+    "T04 (凹角)"
+   ]
+  },
+  {
+   "position": 13,
+   "field": "M",
+   "v1": "tēng cāy.",
+   "rr": "fēng caŷ",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "位置差",
+   "note": "tēng：首字母横杠形=t✓（rr=fēng误）。cay上符4x=楔形尖顶帽（数组T03已合），v1字串作cāy与T03惯例（Fôg/âb/huât）不合，宜câŷ——同页互证pos9/pos21同形。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 13,
+   "field": "R",
+   "v1": "chēung gūiŏy.",
+   "rr": "cheňg guĩay",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "位置差",
+   "note": "chēung✓（u在）；guiŏy：墨迹为i点+o上长平杠(macron)，v1作ū+ŏ（breve）位/形均差→数组[T05,T05]（e横、o横）。rr=cheňg guĩay误。",
+   "tone_marks_new": [
+    "T05 (平橫)",
+    "T05 (平橫)"
+   ]
+  },
+  {
+   "position": 14,
+   "field": "M",
+   "v1": "biēn chiēh. [疑:biēn/gien]",
+   "rr": "bîñ chièr",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "位置差",
+   "ink": "giēn chiēt.",
+   "note": "词一首字母6x=开口大弧内勾无直立干=capital G形（非B双碗），末二拱=n；v1自疑[gien]之g得证（语义'面'与G形冲突，按墨迹录gien并注）。词二末笔6x=带横杠降尾=t形（本手h皆右肩拱无横杠，r无横杠）→chiēt；词二上符楔形^（入声帽）→T03；词一符区墨块盖压→T99。",
+   "tone_marks_new": [
+    "T99 (污損難辨)",
+    "T03 (尖頂帽)"
+   ]
+  },
+  {
+   "position": 15,
+   "field": "M",
+   "v1": "chīm cūy.",
+   "rr": "chîñ cuỹ́",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "chīm：末三拱=m✓（rr=chîñ误）；cūy：u上斜杠（本手´/¯难分，数组T05维持）+y卷尾✓。"
+  },
+  {
+   "position": 16,
+   "field": "M",
+   "v1": "quēg giēn. [疑:ēg/ec]",
+   "rr": "guēñ gīen",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "位置差",
+   "note": "疑[ēg/ec]决：末笔降尾环=g形（本手g韵尾，cf.Fôg/siâg），c无降笔→ēg。首字母q形（反拼格kek，本手/k/作c/qu）。词一上符4x=楔形尖顶帽（入声帽，同页Fôg/âb/sât/siâg互证）→T03；词二giēn横杠✓T05。字串宜quêg。",
+   "tone_marks_new": [
+    "T03 (尖頂帽)",
+    "T05 (平橫)"
+   ]
+  },
+  {
+   "position": 16,
+   "field": "R",
+   "v1": "giē nguiēn. [疑:nguiēn/ngien]",
+   "rr": "guē nguiēn",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "位置差",
+   "note": "词一vowel 4x=u杯形（rr=guē对，v1=giē误）；词二首有n拱（两读皆作nguiēn✓）。词一上符楔形^→T03，词二e上横杠→T05。",
+   "tone_marks_new": [
+    "T03 (尖頂帽)",
+    "T05 (平橫)"
+   ]
+  },
+  {
+   "position": 18,
+   "field": "M",
+   "v1": "guīa guē huât. [疑:huât/huāt]",
+   "rr": "guīa guē huēr",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "位置差",
+   "note": "疑[huât/huāt]决：6x词三ua上为单一长平杠=macron（非楔形^，同图guīa/guē之横杠同形）→huāt；末笔横杠=t✓。rr=huēr误。字串宜huāt。",
+   "tone_marks_new": [
+    "T05 (平橫)",
+    "T05 (平橫)",
+    "T05 (平橫)"
+   ]
+  },
+  {
+   "position": 18,
+   "field": "R",
+   "v1": "hēng guīâ fāt. [疑:fāt/fā]",
+   "rr": "hēng guīă fā",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "位置差",
+   "note": "rr=hēng guīă fā与墨最合：词二a上4x短曲˘=breve（v1=guīâ^误）；词三=fā无尾（见6）；词一上符墨迹为楔形^（两读均写¯，形差）→T03。",
+   "tone_marks_new": [
+    "T03 (尖頂帽)",
+    "T04 (凹角)",
+    "T05 (平橫)"
+   ]
+  },
+  {
+   "position": 19,
+   "field": "M",
+   "v1": "guīn guīn.",
+   "rr": "guĩñ guīu",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "两词末皆n（本手末笔n常作u杯形：同页互证R栏pos19同词'guīn guīn'、sân之n）；rr=guĩñ guīu把连笔n读裂。词二上符区有大墨块盖压→存疑，数组T05维持。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 20,
+   "field": "M",
+   "v1": "Lân siag. [疑:Lân/Lam]",
+   "rr": "Lan ŝią",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "位置差",
+   "note": "疑[Lân/Lam]决：末单杯+尾挑=n（本手m三拱，cf.chīm）→Lân。a上斜杠形同此手´/¯难分（数组T01维持，字串宜Lán同pos7）。词二ŝiag与墨合（帽✓）。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 20,
+   "field": "R",
+   "v1": "săn siō. [疑:săn/sīn]",
+   "rr": "sǎn ŝō",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "săn（˘在a）+siō（i在、o上横杠）；疑[sīn]否决。rr=ŝō丢i。"
+  },
+  {
+   "position": 21,
+   "field": "R",
+   "v1": "hūi guīoy.",
+   "rr": "hūi guĩay",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "hūi（h肩拱✓）guiōy：o为圆碗形（rr=guĩay误）；横杠位偏o侧与v1记i侧形近难分，按一致录，注存微差。"
+  },
+  {
+   "position": 22,
+   "field": "M",
+   "v1": "tiâu tac. [疑:tiâu/tiāu]",
+   "rr": "ficau foŷ",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "存疑",
+   "ink": "tiau tog.",
+   "note": "词一首字母横杠形=t✓（rr=ficau误）；上符被墨球盖压（盲审T99）。词二6x：t横杠形+圆碗元音+降尾环g→toc/tog；反拼琢=Tok4（甘719，注含'雕琢'）→o，墨迹末笔环=g→tog；v1=tac（a、c误），rr=foŷ（f、ŷ误）。声调处置缺：两词符区均污损，按规约三延迟待核。"
+  },
+  {
+   "position": 22,
+   "field": "R",
+   "v1": "tiǎu tō. [疑:tiǎu/tiāu]",
+   "rr": "fiǎñ fō",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "tiǎu（a上˘=T04✓，疑[tiāu]否决）tō（t横杠形✓，o上横杠✓）。rr=fiǎñ fō系统性误读。"
+  }
+ ]
+}

@@ -1,0 +1,314 @@
+{
+ "page": 351,
+ "arbiter": "lean-adjudicator",
+ "method": "拼条+按需放大+反拼互证",
+ "verdicts": [
+  {
+   "position": 15,
+   "field": "source_R",
+   "v1": "fō [疑:fō/hō]",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "覆 行 R 栏首字母放大后带横穿杠，为 f 形；同页互证 pos19 R 覆盆 'fō'（横杠更清楚）同一字同栏同手，f 确认非 h。墨迹 fō（o 上平橫）。疑:fō/hō 之 h 读法排除。"
+  },
+  {
+   "position": 19,
+   "field": "source_R",
+   "v1": "fō puñ",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "fō 之 f 横杠清楚（4x）；第二音节环形下伸字母=p（同手 poa/put 同形），后接 u-n 连笔，∧c 帽符，v1 puñ 忠实；同页互证 M 栏 hoc puñ。"
+  },
+  {
+   "position": 15,
+   "field": "M",
+   "v1": "hoj",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "覆 行 M 栏 4x：尾字母为带下伸环的 j，清楚非 c。唯墨迹上置符为清楚凹角形（˅），v1 数组记 T99 污損难辨，与墨迹不合，声调数组宜复核（非本队列分歧焦点）。"
+  },
+  {
+   "position": 7,
+   "field": "R",
+   "v1": "zūt",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "率 行 R 栏 zūt：z 起笔曲折形清楚，尾 t 有穿杠，-t 韵尾成立；u 上平横=T05。"
+  },
+  {
+   "position": 7,
+   "field": "R",
+   "v1": "chīt",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "chīt：ch 起笔，尾 t 长竖穿杠清楚，-t 韵尾成立；上平横=T05。"
+  },
+  {
+   "position": 8,
+   "field": "R",
+   "v1": "pūt",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "不偏 行 R 栏第一音节：环形下伸 p 起笔（同手 poa 同形）+ ū 平横 + 尾 t 收笔，pūt 成立。"
+  },
+  {
+   "position": 9,
+   "field": "R",
+   "v1": "chit",
+   "rr": "",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "存疑",
+   "ink": "chī chȳ",
+   "note": "直直 行 R 栏 4x：两音节均无 -t 尾——第一音节收于点 i，第二音节收于长降 y，v1 'chit' 的 t 在墨迹中不存在，rr 空亦无从对。反拼存疑（入声字无 -t 罕见），但字母层忠于墨迹。声调处置：两音节上均为平横+尖点合形，代码归属不明，缺处置自动延迟待核。"
+  },
+  {
+   "position": 3,
+   "field": "R",
+   "v1": "chay quiaⁿ tē",
+   "rr": "chàng gùià tē",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "位置差",
+   "note": "该得 行 R 栏墨迹 'chay guiañ tē'：首词 ch-a-y（非 chàng），第二词 g-u-i-a-ñ（非 gùià），tē 平横。rr 全错。唯 v1 数组 [T03,T05] 将帽类符记于首音节，墨迹凹角形实居 guiañ 之上，位置差。"
+  },
+  {
+   "position": 4,
+   "field": "M",
+   "v1": "sǒi hūy",
+   "rr": "sòu hūi",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "一致",
+   "note": "所費 行 M 栏墨迹 'sou hūy'：首词元音为 u（sou），v1 'sǒi' 之 i 与墨迹不符；rr 'sòu' 之 u 正确，'hūi' 末笔 y 录 i 属封存层常态（同页 tāy hūi 同例）。墨迹调号：首词凹角形（T04）、次词平横（T05），与现数组一致，数组不动。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 4,
+   "field": "R",
+   "v1": "zò hūi",
+   "rr": "zò fūi",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "費 行 R 栏第二音节起笔为环形下伸 h 形、无横穿杠，同形互证 pos12 R 'zò hūi'、pos13 R 'tāy hūy' 之 h 完全同形；rr 'fūi' 之 f（须有横杠，如 pos15/19 之 fō）排除。v1 zò hūi 对。"
+  },
+  {
+   "position": 5,
+   "field": "M",
+   "v1": "chēng quì",
+   "rr": "chēng gìi",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "氣 行 M 栏第二音节墨迹连笔 q-u-e/i-y：起笔为 q 形下伸环，非 g（rr 'gìi' 之初母 g 与 ii 皆与墨迹不符）；v1 'quì' 之 q、u 忠实，末笔 y 与中元 e/i 为本手连笔常态（同页 hūy/cuy 同例）。"
+  },
+  {
+   "position": 5,
+   "field": "R",
+   "v1": "chēng qùi",
+   "rr": "chèng gìi",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "氣 行 R 栏 'chēng qùi'：首词平横（非 rr 之 chèng 抑声），次词 q 起笔环非 g、有 u（非 rr 之 gìi）。v1 对。"
+  },
+  {
+   "position": 7,
+   "field": "M",
+   "v1": "sût tít",
+   "rr": "tút tít",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "率直 行 M 栏首词起笔为长 ſ 形带下伸、无穿杠，非 t（rr 'tút' 之 t 须穿杠，如同词第二音节 tít 之 t）；v1 sût 对。两词上置符均凹角形=T04，与数组合。"
+  },
+  {
+   "position": 8,
+   "field": "M",
+   "v1": "put piā̃",
+   "rr": "pú pién",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "一致",
+   "ink": "put pien",
+   "note": "不偏 行 M 栏第二音节 4x 为 p-i-e-n（pien），非 v1 之 piā̃（a 无墨迹）；rr 首 'pú' 丢尾 t 亦误。反拼佐证：偏 17 世纪多明我文献惯写 pien（e 记 ɛ）。墨迹尖頂帽（^c）与数组 T03 相合，数组不动；帽上另有两小点性质未明，留待复核，不碍本次字母修复。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 8,
+   "field": "R",
+   "v1": "pūt piāⁿ",
+   "rr": "pīng piēn",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "一致",
+   "ink": "pūt pien",
+   "note": "不偏 行 R 栏同 M 栏：第二音节墨迹 pien（非 v1 piāⁿ 之 a），rr 首 'pīng' 之 g 与墨迹无涉（首词 pūt 之 t 收笔在）。数组 [T05,T03] 与墨迹平横+帽形相合，数组不动。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 10,
+   "field": "M",
+   "v1": "ién ién cū [另:汉字栏下方小字 hūn hūn 归属存疑]",
+   "rr": "ién ién cù",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "烟去 行 M 栏确为三音节 ién ién cū，cu 上平横清楚（非 rr 之抑声 cù）。v1 对，数组不动。"
+  },
+  {
+   "position": 10,
+   "field": "R",
+   "v1": "yěn yěn qùi",
+   "rr": "gěn gěn gìi",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "前两音节起笔为 γ 双笔形 y（同页互证 pos16 M 'ya' 同形），非 rr 之 g；第三音节 q 起笔环带 u（非 gìi）。v1 对。唯第三音节上两小点合符与数组 T02 降斜不合，存疑待复核。"
+  },
+  {
+   "position": 11,
+   "field": "R",
+   "v1": "còng chēng",
+   "rr": "tōng chēng",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "通情 行 R 栏首词起笔为 c 形开放弧、无高竖穿杠，非 rr 之 t（同页互证 pos17 R 'tōin' 之 t 为高竖环，迥异）。v1 còng 对；凹角+帽形与数组 [T04,T03] 合。"
+  },
+  {
+   "position": 12,
+   "field": "R",
+   "v1": "zò hūi",
+   "rr": "zò lūi",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "所累 行 R 栏第二音节 h 形环形下伸（同 pos13 'hūy' 同形），非 rr 之 l（l 为素高环无下环）。v1 zò hūi 对。"
+  },
+  {
+   "position": 13,
+   "field": "R",
+   "v1": "tāy hūi",
+   "rr": "pōa",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "帶累 行 R 栏墨迹 'tāy hūy'，t 起笔清楚非 rr 之 p；末笔 y 录 i 属封存层常态。v1 tāy hūi 对，rr 'pōa' 系他行读法。"
+  },
+  {
+   "position": 14,
+   "field": "M",
+   "v1": "poá chúi; hó hōa",
+   "rr": "hók.",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "潑 行 M 栏 'poá chuy; hó hōa' 逐音节对墨迹相符（chuy 末 y、hva 连笔属本手常态）；rr 'hók.' 与本行无涉。"
+  },
+  {
+   "position": 14,
+   "field": "R",
+   "v1": "pōa",
+   "rr": "fō",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "潑 行 R 栏墨迹 'poa'（p 环形下伸起笔清楚），rr 'fō' 误。v1 pōa 对。"
+  },
+  {
+   "position": 15,
+   "field": "M",
+   "v1": "hoj [疑:hoj/hoc]",
+   "rr": "kà cùy.",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "覆 行 M 栏墨迹 'hoj.'：尾字母 j（下伸环）清楚非 c，疑:hoj/hoc 之 hoc 排除；rr 'kà cùy.' 系他行内容（y 形 hò tà 类误植）。上置符凹角形清楚、数组 T99 存疑（同队列 3）。"
+  },
+  {
+   "position": 15,
+   "field": "R",
+   "v1": "fō [疑:fō/hō]",
+   "rr": "pō",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "覆 行 R 栏墨迹 fō，f 横杠经同页互证 pos19 R 确认；rr 'pō' 之 p 环形下伸与墨迹横杠形不符。"
+  },
+  {
+   "position": 16,
+   "field": "M",
+   "v1": "pa cùy [疑:pa/ya]",
+   "rr": "hò tà",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "存疑",
+   "ink": "ya cuy.",
+   "note": "播 行 M 栏首字母 4x 为 γ 双笔 y 形，同页互证 pos10 R 'yěn' 之 y 完全同形，非 p（p 为环形下伸单笔，同手 poa/put 迥异）——v1 已标 疑:pa/ya，墨迹判 y；rr 'hò tà' 系他行误读。声调处置：首词上为凹角形、cuy 上为帽形，与数组 [T99,T01] 均不合且代码归属未稳，缺处置自动延迟待核。"
+  },
+  {
+   "position": 16,
+   "field": "R",
+   "v1": "jo [疑:jo/po]",
+   "rr": "tōn tōn",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "播 行 R 栏起笔为带下环之杆形，同页互证 pos15 M 'hoj' 之 j 同形（本手 j 无点），非 p（环形下伸不同）、非 t（无高竖穿杠）；o 上平横清楚，v1 'jo' 对（macron 在数组 T05 有记），rr 'tōn tōn' 误。"
+  },
+  {
+   "position": 17,
+   "field": "M",
+   "v1": "hō tâ [疑:tâ/ta]",
+   "rr": "eⁿg chúi lāy",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "到棪 行 M 栏 'hō tâ'：首字母 h 形无横杠（非 f），a 上穿杠清楚——疑:tâ/ta 之 ta 排除；rr 'eⁿg chúi lāy' 系 pos18 行内容。v1 对。唯墨迹 o 上符近斜点形、a 上为凹角形，与数组 [T05,T03] 之记法存疑，待复核。"
+  },
+  {
+   "position": 17,
+   "field": "R",
+   "v1": "tōin tōin",
+   "rr": "bēng chūi tāy",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "到棪 行 R 栏墨迹 'tōin tōin'，t 高竖环起笔、o 平横，逐字相符；rr 'bēng chūi tāy' 系 pos18 行内容。"
+  },
+  {
+   "position": 18,
+   "field": "M",
+   "v1": "ẽg chuy lāy [chuy 音节有墨渍]",
+   "rr": "hók pūngⁿ",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "泳出來 行 M 栏 'eñg chuy lāy'：chuy 音节 u 上确有大墨渍压字（v1 标注属实），lāy 平横清楚；首音节上置符凹角形清楚而数组记 T99，存疑待复核。rr 'hók pūngⁿ' 系 pos19 行内容。"
+  },
+  {
+   "position": 18,
+   "field": "R",
+   "v1": "bēng chuy lāy",
+   "rr": "fò pùn",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "泳出來 行 R 栏 'bēng chuy lāy' 逐音节相符，chuy 处同有墨渍（数组 T99 记污損属实）；rr 'fò pùn' 系 pos19 行内容。"
+  }
+ ]
+}

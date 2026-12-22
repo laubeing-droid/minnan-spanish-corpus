@@ -1,0 +1,455 @@
+{
+ "page": 321,
+ "arbiter": "lean-adjudicator",
+ "method": "拼条+按需放大+反拼互证",
+ "verdicts": [
+  {
+   "position": 4,
+   "field": "source_M",
+   "v1": "Vā chap xy hō.",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "pos4 M 首词 Vā 大写 V 忠实写出（fv声母标记成立）；墨上 xy 的 y 上似有小划，封存已记 T99 污損，字符串层未录"
+  },
+  {
+   "position": 6,
+   "field": "source_R",
+   "v1": "fông pî",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos6 R 首词 fông 的 f 忠实写出（fv声母标记成立）；本项只核 f，整行字母差见 #22"
+  },
+  {
+   "position": 3,
+   "field": "M",
+   "v1": "xy",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos3 M xy 放大确认（zoom M 480-640），x 声母忠实；ADK 音系门禁标记走 initial_confirmed 通道，字面无改"
+  },
+  {
+   "position": 4,
+   "field": "M",
+   "v1": "Vā",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos4 M Vā 大写 v 忠实"
+  },
+  {
+   "position": 4,
+   "field": "M",
+   "v1": "xy",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos4 M xy 同 #3 确认"
+  },
+  {
+   "position": 7,
+   "field": "M",
+   "v1": "l",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos7 M 该 l 为 Pēy. l. pē 中缩写 l.（=或/alias），独立词段非韵尾；ADK -l 韵尾标记系词段粒度误报，字母 l 本身忠实"
+  },
+  {
+   "position": 9,
+   "field": "M",
+   "v1": "l",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos9 M cāy ā. l. cūayà. 中 l. 同为缩写非韵尾，误报；字母忠实"
+  },
+  {
+   "position": 9,
+   "field": "M",
+   "v1": "cūayà",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos9 M 末词放大确认为 cūayà（c-ū-a-y-à，grave 在末 a 上），稀有韵母 -uaya 墨迹属实"
+  },
+  {
+   "position": 18,
+   "field": "M",
+   "v1": "l",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos18 M pē. l. pey 中 l. 缩写非韵尾，误报；字母忠实"
+  },
+  {
+   "position": 1,
+   "field": "R",
+   "v1": "tām",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos1 R tām 放大确认 -m 韵尾（双峰形），tām cō 属实"
+  },
+  {
+   "position": 3,
+   "field": "R",
+   "v1": "sīp",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos3 R 第二词放大：长s形起笔+i+末尾小p圈，反拼 tà-sīp-chī-hōn（打十字號），sīp 之 -p 属实；rr 'jî' 漏读末尾"
+  },
+  {
+   "position": 7,
+   "field": "R",
+   "v1": "p",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos7 R 全词为 pȳ，p 为声母非韵尾；ADK -p 韵尾标记系词段粒度误报"
+  },
+  {
+   "position": 8,
+   "field": "R",
+   "v1": "p",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos8 R pȳ 同 #12，p 为声母，误报"
+  },
+  {
+   "position": 13,
+   "field": "R",
+   "v1": "p",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos13 R pȳ pȳ 同 #12，误报"
+  },
+  {
+   "position": 18,
+   "field": "R",
+   "v1": "p",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos18 R pȳ 同 #12，误报"
+  },
+  {
+   "position": 2,
+   "field": "M",
+   "v1": "chān pō̃",
+   "rr": "cham pō",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos2 M 放大确认 chān pō̃（n 单峰、ō 上鼻化符）；rr 'cham pō' 误：m≠n 且漏鼻化符"
+  },
+  {
+   "position": 3,
+   "field": "M",
+   "v1": "pa chāp xy hō.",
+   "rr": "pà chap xī hō",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "pos3 M 放大确认 pa chāp xy hō.；rr 'pà chap xī hō' 误（pa 无调号、xī 应为 xy）；墨上 xy 上方有小划（封存记 T99），v1 串未录"
+  },
+  {
+   "position": 3,
+   "field": "R",
+   "v1": "cà sīp chī hōn",
+   "rr": "ta jî chī hō",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "一致",
+   "ink": "tà sīp chī hōn",
+   "note": "pos3 R 放大 max：首词高升部字形为 t（同页互证 pos1 R tām 之 t 同形，c 无升部）→ v1 'cà' 误；次词 sīp 属实而 rr 'ta jî' 之 jî 漏 -p；三、四词 chī hōn 两读一致",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 4,
+   "field": "M",
+   "v1": "Vā chap xy hō.",
+   "rr": "và chap xī hō",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "pos4 M 放大确认 Vā chap xy hō.（V 大写、y 带降笔）；rr 'và chap xī hō' 误（và 小写+调误、xī 应 xy）；墨上 y 有小划封存记 T99，v1 串未录"
+  },
+  {
+   "position": 5,
+   "field": "R",
+   "v1": "poh.",
+   "rr": "fōng pī",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos5 R poh. 确认；rr 'fōng pī' 系下一行（pos6）串，rr 读串错行"
+  },
+  {
+   "position": 6,
+   "field": "M",
+   "v1": "hōng pūe",
+   "rr": "pēy. l. pē",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos6 M hōng pūe 放大确认；rr 为 pos7 行串，错行"
+  },
+  {
+   "position": 6,
+   "field": "R",
+   "v1": "fông pî",
+   "rr": "pī",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "一致",
+   "ink": "fông pŷ",
+   "note": "pos6 R 次词放大：p 后字母与 pos7/8 pȳ 完全同形（同页互证），带降笔为 y 非 i，且上有调号 → v1 'pî' 之 i 误；rr 'pī' 系 pos7 行串且同为 i 误",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 7,
+   "field": "M",
+   "v1": "Pēy. l. pē",
+   "rr": "pūē",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos7 M Pēy. l. pē 放大确认；rr 'pūē' 错行"
+  },
+  {
+   "position": 7,
+   "field": "R",
+   "v1": "pȳ",
+   "rr": "pī",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos7 R pȳ 放大确认 y 带降笔；rr 'pī' i 误"
+  },
+  {
+   "position": 8,
+   "field": "M",
+   "v1": "Pūe",
+   "rr": "cāy ià l. cuāyà",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos8 M Pūe 确认；rr 错行（pos9 行串）"
+  },
+  {
+   "position": 8,
+   "field": "R",
+   "v1": "pȳ",
+   "rr": "guiōy chāy",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos8 R pȳ 确认；rr 错行"
+  },
+  {
+   "position": 9,
+   "field": "M",
+   "v1": "cāy ā. l. cūayà.",
+   "rr": "lōng",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos9 M cāy ā. l. cūayà. 放大逐词确认；rr 'lōng' 错行（pos10）"
+  },
+  {
+   "position": 9,
+   "field": "R",
+   "v1": "guiāy chày",
+   "rr": "nāng",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos9 R guiāy chày 确认；rr 'nāng' 错行"
+  },
+  {
+   "position": 10,
+   "field": "M",
+   "v1": "lōng",
+   "rr": "hōng",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos10 M lōng 确认；rr 'hōng' 声母误"
+  },
+  {
+   "position": 10,
+   "field": "R",
+   "v1": "nâng",
+   "rr": "pāng",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos10 R nâng 确认；rr 错行"
+  },
+  {
+   "position": 11,
+   "field": "M",
+   "v1": "hōng.",
+   "rr": "sú lōng",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos11 M hōng.（带句点）确认；rr 错行"
+  },
+  {
+   "position": 11,
+   "field": "R",
+   "v1": "pāng",
+   "rr": "sȳ nâng",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos11 R pāng 确认；rr 错行"
+  },
+  {
+   "position": 12,
+   "field": "M",
+   "v1": "sū lōng",
+   "rr": "pēy pūē",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "pos12 M 字母 s-ū-lōng 属实；但放大墨上首词 u 为上扬斜划（锐符，sú），v1 记平横 sū——调值差，建议后续按 sú 复核（tone_basis：本页墨迹直读）"
+  },
+  {
+   "position": 12,
+   "field": "R",
+   "v1": "zȳ nâng",
+   "rr": "pī pī",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos12 R zȳ nâng 字母确认（z-y 连写带调号 + nâng）；rr 错行；调号形近短斜，字形归属由封存 T 码层负责"
+  },
+  {
+   "position": 13,
+   "field": "M",
+   "v1": "pey pūe.",
+   "rr": "pāu",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos13 M pey pūe. 确认；rr 错行"
+  },
+  {
+   "position": 13,
+   "field": "R",
+   "v1": "pȳ pȳ",
+   "rr": "pōn",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos13 R pȳ pȳ 放大确认（两 y 均带降笔+调号）；rr 错行"
+  },
+  {
+   "position": 14,
+   "field": "M",
+   "v1": "Páu.",
+   "rr": "cāy",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "位置差",
+   "note": "pos14 M 字母 P-a-u 属实，但放大墨上斜划（锐符）居 u 上方（Paú），v1 'Páu.' 记于 a 上——调号位置差；rr 错行"
+  },
+  {
+   "position": 14,
+   "field": "R",
+   "v1": "pāu",
+   "rr": "guiōy",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos14 R p-a-u 字母确认，调号在 a-区上方；rr 错行"
+  },
+  {
+   "position": 15,
+   "field": "M",
+   "v1": "cay",
+   "rr": "iāng",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "缺失",
+   "note": "pos15 M 字母 c-a-y 属实，但放大墨上 a 有尖顶帽形调号，v1 'cay' 未录——调号缺失，建议后续补录（同页互证 pos14 M Páu、pos9 M cāy 同手调号写法）"
+  },
+  {
+   "position": 15,
+   "field": "R",
+   "v1": "guiāy",
+   "rr": "yēn",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos15 R guiāy 确认；rr 错行"
+  },
+  {
+   "position": 16,
+   "field": "M",
+   "v1": "iam",
+   "rr": "tā",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "pos16 M i-a-m 放大确认（m 处墨团）；rr 错行；墨上 ia 上方一斜划，或调号或上一行余墨，存疑"
+  },
+  {
+   "position": 16,
+   "field": "R",
+   "v1": "yēn",
+   "rr": "chōn",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos16 R y-ē-n 放大确认（末尾带拖尾峰形，同手 hōn 同形互证）；rr 错行"
+  },
+  {
+   "position": 17,
+   "field": "M",
+   "v1": "tâ",
+   "rr": "pē. l. pēy",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos17 M tâ 放大确认（尖顶帽压 a）；rr 错行"
+  },
+  {
+   "position": 17,
+   "field": "R",
+   "v1": "chāu",
+   "rr": "pī",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "位置差",
+   "ink": "chōn",
+   "note": "pos17 R 放大 max：字形 c-h-o+末尾峰形（同手同页 hōn 同形互证读 n）→ 元音为 o 非 a，v1 'chāu' 之 a 及 -u 均不合墨；rr 'pī' 错行。调号平横在 o 上，v1 记于 a 上，位置差",
+   "tone_marks_new": [
+    "T05 (平橫)"
+   ]
+  }
+ ]
+}

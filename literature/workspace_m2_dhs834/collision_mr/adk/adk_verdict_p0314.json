@@ -1,0 +1,277 @@
+{
+ "page": 314,
+ "arbiter": "lean-adjudicator",
+ "method": "拼条+按需放大+反拼互证",
+ "verdicts": [
+  {
+   "position": 1,
+   "field": "M",
+   "v1": "si cheng",
+   "rr": "sy chēng",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "一致",
+   "note": "M栏行1（世情）墨迹 'sȳ chēng'（圈号内，y 带降尾非 i；两字均平橫）。v1 'si' 首音节错；rr 字母全对。反拼：世 sī。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 1,
+   "field": "R",
+   "v1": "si cheng",
+   "rr": "sy chěng",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "一致",
+   "note": "R栏行1 墨迹 'sȳ chěng'：首字上平橫，次字尖頂帽(T03)清晰（deep_R_r1）。v1 'si cheng' 两字皆错。rr 把 T03 写成 caron(ˇ)，墨迹为上尖帽，代码层一致。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 2,
+   "field": "M",
+   "v1": "siog ho.",
+   "rr": "sios xǒ.",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "M栏行2（俗套）墨迹 'siog ho.'（zoom_M_200 清晰，降斜+交叉入声号+平横）。rr 'sios xǒ.' 两词皆误（g→s、h→x 无墨迹依据）。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 2,
+   "field": "R",
+   "v1": "su tan. [疑:su tan/zo tan]",
+   "rr": "zp tēn",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "存疑",
+   "note": "R栏行2 墨迹 'zp̄ tēn'：词1 为 zp 连写（z形起笔+p圈降尾，上平横；6R 词3 同形连写互证），词2 'tēn'（e 清晰，词尾 wavy-n，v1/rr 双方在本词尾同判 n）。v1 'su tan.' 两词皆错。第二字上记号墨迹似 T04凹角+短横并存，盲读记 T04、rr 只记平横——形状存疑，声调处置延迟。"
+  },
+  {
+   "position": 3,
+   "field": "M",
+   "v1": "hong siog.",
+   "rr": "hong sios",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "M栏行3（風俗）墨迹 'hong siŏg'（凹角+交叉入声号）。rr 'hong sios' 词尾误。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 3,
+   "field": "R",
+   "v1": "hong zo.",
+   "rr": "hong zp",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "缺失",
+   "note": "R栏行3 墨迹 'hong zp̄'：词2 与 R行2 词1 同形 zp 连写（上平横）。v1 'hong zo.' 词2 错。rr 字母对但漏记词2 平横（盲读有 T05）→ rr 声调缺失；v1 声调数组完好。"
+  },
+  {
+   "position": 4,
+   "field": "R",
+   "v1": "hong hua.",
+   "rr": "hong hūn",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "一致",
+   "note": "R栏行4（風化）墨迹 'hong hūn'（deep_R_r4：h+u圈+平横+wavy n；互证：R手 wavy 词尾=n，R行9 封存方自己读 'hon guin'）。v1 'hong hua.' 词2 错。反拼旁证：R 栏为 Mandarin 转写栏，但字母层以墨迹为准录 hun。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 5,
+   "field": "R",
+   "v1": "chay cheu.",
+   "rr": "chây châin.",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "一致",
+   "note": "R栏行5（材草）墨迹 'chây châin'：词2 词尾为 wavy n 非 eu（deep_R_r5；同上 R手 n 互证）。v1 'chay cheu.' 词2 错。两字同形尖记号，代码层与盲读 T04/T04 相容。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 6,
+   "field": "M",
+   "v1": "Ty ca. [疑:Ty/Hy]",
+   "rr": "Ty ca.",
+   "verdict": "等价",
+   "letters": "等价",
+   "tone_mark": "一致",
+   "note": "M栏行6（鐵甲）两读同为 'Ty ca.'，墨迹同（T 上小记号为交叉入声号 T06/T07）。v1 疑 Ty/Hy：墨迹为 T，疑可释。反拼：鐵 Mandarin tiě→ty 相容。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 6,
+   "field": "R",
+   "v1": "ty guia. [疑:guia/guin]",
+   "rr": "t̄y guīn",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "一致",
+   "note": "R栏行6 墨迹 'tȳ guīn'（deep_R_r6：词2 词尾 wavy n，同 R手 n 互证；v1 原疑 guia/guin 取 guin）。v1 'ty guia.' 词2 错。两字平横。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 7,
+   "field": "M",
+   "v1": "pi Peng.",
+   "rr": "py Pèng.",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "一致",
+   "note": "M栏行7（並）墨迹 'pỳ Pèng.'：词1 为 loop-p+y（非 pi）。v1 'pi' 错。两字记号（降斜+凹角）在。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 8,
+   "field": "R",
+   "v1": "pi.",
+   "rr": "p̄",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "一致",
+   "ink": "p̄y",
+   "note": "R栏行8（匹）墨迹单词 'p̄y'：loop-p + y 降尾，上平横（zoom_R_1560 行2 清晰；互证：R手所有 p 后带 y，Mandarin 匹 pǐ→py 相容）。v1 'pi.' 末字母错；rr 'p̄' 漏 y。",
+   "tone_marks_new": [
+    "T05 (平橫)"
+   ]
+  },
+  {
+   "position": 9,
+   "field": "M",
+   "v1": "peng ho guiap.",
+   "rr": "pèng hò guiâ.",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "M栏行9（並好怯）墨迹 'pèng hò guiâp.'：末音节 p 在（zoom_M_1560 第三行，guiâp 带交叉入声号）。rr 'guiâ.' 漏 p。v1 字母全对。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 10,
+   "field": "M",
+   "v1": "Pi tui.",
+   "rr": "py tûy.",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "存疑",
+   "note": "M栏行10（北對）墨迹 'pỳ tūy.'：v1 'Pi tui.' 词1 错（pi≠py），rr 字母对。词2 上记号盲读记 T04 凹角，放大观感近平横——形状存疑，声调处置延迟。"
+  },
+  {
+   "position": 10,
+   "field": "R",
+   "v1": "pi tui.",
+   "rr": "py tūin.",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "一致",
+   "note": "R栏行10 墨迹 'pỳ tūin.'（cmp_p10w2/deep r10：词2 i点+wavy n=tūin，与 15R 词1 无 i 点无 wavy 的 'tūi' 放大对比互证）。v1 'pi tui.' 两处皆错。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 11,
+   "field": "M",
+   "v1": "pi peng.",
+   "rr": "py pèng.",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "一致",
+   "note": "M栏行11（北並）墨迹圈号内 'pỳ pèng'。v1 'pi peng.' 词1 错。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 11,
+   "field": "R",
+   "v1": "pi peng.",
+   "rr": "py pēng.",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "一致",
+   "note": "R栏行11 墨迹 'p̄ỳ pēng'。v1 'pi peng.' 词1 错。记号：词1 降斜+词2 点横。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 12,
+   "field": "R",
+   "v1": "pi yang.",
+   "rr": "p̄ yāng",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "存疑",
+   "ink": "p̄y yāng",
+   "note": "R栏行12（匹樣）墨迹两词 'p̄y yāng'：v1 'pi yang.' 词1 末字母错；rr 'p̄ yāng' 词1 漏 y。词1 上记号（盲读 T05 平横）与词2 上记号（盲读 T03 尖頂帽）放大下形状互见难分，存疑，声调处置延迟（tone_marks_unchanged 不出具）。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 13,
+   "field": "R",
+   "v1": "tui pun.",
+   "rr": "tūn pūn",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "存疑",
+   "ink": "tūin pūn",
+   "note": "R栏行13（對本）墨迹 'tūin pūn'：词1 i点+wavy n（cmp_p13w1 清晰）→ v1 'tui' 漏 n、rr 'tūn' 漏 i，两皆误；词2 loop-p+un（与 R行10 词1 loop-p 同形互证）。反拼：對本 Mandarin tùi-pún 相容。词2 上记号墨迹近降斜而盲读记 T05，存疑，声调处置延迟。"
+  },
+  {
+   "position": 14,
+   "field": "M",
+   "v1": "tuy phun..",
+   "rr": "tûy ghûn.",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "M栏行14（對分）墨迹 'tūy phūn..'：词2 loop-p 之后有独立 h 立笔（zoom_M_1920 行5 清晰），'ph' 为 Mandarin /f/ 旧转写，v1 'phun' 字母全对；rr 'ghûn' 词1 漏 i 状 y 位置错且 gh 无墨迹依据。词1 上交叉墨记（T06/T07）污点状在。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 14,
+   "field": "R",
+   "v1": "tui phun.",
+   "rr": "tūn ghūn",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "R栏行14 墨迹 'tūi phūn'：词1 无 i 点无 wavy（≠13R 词1 'tūin'，放大对比互证）→ 'tui'；词2 loop-p+独立 h+un（stack_13_14_w2 下幅：13R 词2 无 h、14R 词2 有 h，两词不同形）→ v1 'tui phun.' 字母全对；rr 'tūn ghūn' 两词皆错。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 15,
+   "field": "R",
+   "v1": "tui lui..",
+   "rr": "tūn lūi",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "R栏行15（対類）墨迹 'tūi lūi'（cmp_p15full：词1 t+u+i 无 n；词2 l+u+i，两字平横）。v1 'tui lui..' 字母全对；rr 'tūn' 词1 漏 i。反拼：對類 tùi-lūi 相容。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 16,
+   "field": "M",
+   "v1": "ley pe tu.. [疑:tu/gu]",
+   "rr": "ley pè tû.",
+   "verdict": "等价",
+   "letters": "等价",
+   "tone_mark": "一致",
+   "note": "M栏行16（拏庇續，H/L 栏本身带疑）两读字母一致 'ley pe tu'，仅调符差（rr pè/tû）。墨迹 'lēy pè tū..'（M15c：词3 连写圈形，v1 疑 tu/gu——两读一致取 tu；词3 上另有短记号组）。记号组归属存疑但字母层两读同，判等价。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 16,
+   "field": "R",
+   "v1": "pi pi to.",
+   "rr": "by p̄p̄",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "一致",
+   "ink": "pŷ p̄y zp̄",
+   "note": "R栏行16 墨迹三词 'pŷ p̄y zp̄'（deep_R5_r16）：词1 loop-p+y 上尖記号、词2 loop-p+y 上平横、词3 为 zp 连写上平横（与 R行2 词1 同形连写互证；该连写字母身份在现有分辨率下存疑，按形忠实录 zp̄）。v1 'pi pi to.' 三词皆错；rr 'by p̄p̄' 分词与字母皆不合。",
+   "tone_marks_new": [
+    "T03 (尖頂帽)",
+    "T05 (平橫)",
+    "T05 (平橫)"
+   ]
+  }
+ ]
+}

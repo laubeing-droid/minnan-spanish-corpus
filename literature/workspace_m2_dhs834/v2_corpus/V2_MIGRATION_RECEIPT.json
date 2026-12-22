@@ -1,0 +1,19 @@
+{
+  "schema_version": "dhs_v2_migration_receipt_v2.0",
+  "generated_utc": "2026-12-01T10:42:09.083946+00:00",
+  "decision_ref": "D5 (signed 2026-12-01)",
+  "legacy_adk_ledger_path": "literature/workspace_m2_dhs834/collision_mr/ADK_ADJUDICATION_LEDGER.json",
+  "legacy_adk_ledger_sha256": "be4e897dbb3495ef64b68d919e0b031d8b1aa0546699f2f4e392f193329a4e07",
+  "legacy_adk_queue_pages": 1101,
+  "legacy_adk_queue_items": 26814,
+  "legacy_adk_judged_rows_reused": 9065,
+  "legacy_adk_unjudged_items_exempted": 17749,
+  "disposition_for_unjudged_pages": "SUPERSEDED_BY_V2_TEACHER_PIPELINE",
+  "adk_judged_pages_count": 353,
+  "exempted_pages_count": 750,
+  "exempted_pages_range": [
+    31,
+    1140
+  ],
+  "legacy_v1_files_modified": false
+}

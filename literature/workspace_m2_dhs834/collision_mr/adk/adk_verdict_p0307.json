@@ -1,0 +1,461 @@
+{
+ "page": 307,
+ "arbiter": "lean-adjudicator",
+ "method": "拼条+按需放大+反拼互证",
+ "verdicts": [
+  {
+   "position": 5,
+   "field": "source_R",
+   "v1": "moāng fáng",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos5 R 墨迹=moāng fáng（3x 放大 zoom_p0307_R_820）：f 起笔长降笔+横笔，实写 f，写出即录；moāng 上平横、fáng a 上凹角，与封存调号 [T05,T04] 一致。"
+  },
+  {
+   "position": 6,
+   "field": "source_M",
+   "v1": "Foā pūy idem:",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos6 M 墨迹=Foā pūy idem:（zoom_p0307_M_1040），与 H 栏接方行对齐；F 实写。"
+  },
+  {
+   "position": 6,
+   "field": "source_R",
+   "v1": "chiē fáng",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos6 R 墨迹=chiē fáng，f 实写；rr（item17）读的是 pos7 R 行，错行。"
+  },
+  {
+   "position": 6,
+   "field": "M",
+   "v1": "Foā",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos6 M 大写 F 墨迹实写（长竖+双横笔形），写出即录；「音系非法」为现代音系归类，不改动墨迹字母。"
+  },
+  {
+   "position": 13,
+   "field": "M",
+   "v1": "chier",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos13 M 墨迹=chiēr pò（Mcol_1400_2200 放大）：-r 实写（chier 后有明确 r 笔），写出即录；chie 上墨团粗笔与封存 [T06/T07,T06/T07,T02] 对应。"
+  },
+  {
+   "position": 16,
+   "field": "M",
+   "v1": "xun",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos16 M 墨迹=xun（Mcol_2200_end）：x 实写（x 形交叉笔），写出即录；u 上凹角与封存 [T04] 一致。"
+  },
+  {
+   "position": 1,
+   "field": "M",
+   "v1": "sun liū lūi",
+   "rr": "zûn līn Lūî",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "一致",
+   "ink": "zûn liū lūī",
+   "note": "pos1 M 4x 放大：首字母为 z 形降笔（非 s），v1「sun」字母差；token2=liū（末笔为 u 收笔，无 n 隆起），rr「līn」添 n 误；token3 首笔大花饰 L，大小写不计字母差，长横为 T05。rr token3 调符 î 与墨迹平横不合。反拼：順=zūn。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 1,
+   "field": "R",
+   "v1": "sun lêu",
+   "rr": "zūn lûī",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "一致",
+   "ink": "zūn lêu",
+   "note": "pos1 R 4x 放大：首字母 z 形；token2=lêu（l+尖顶帽 e+u 双隆笔），v1「sun」s 差，rr「lûī」元音差（无 i）。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 2,
+   "field": "M",
+   "v1": "tú tú chāu",
+   "rr": "tiú tiú chǎù.",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos2 M 墨迹=tú tú chāu.（zoom_p0307_M_480）：t 卷笔与 pos3 同形，元音 u 明确；ch 有独立 h 环。rr「tiú」元音差。"
+  },
+  {
+   "position": 2,
+   "field": "R",
+   "v1": "chǐn chǐn chěù",
+   "rr": "chǐú chǐú chèi",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos2 R 墨迹=chǐn chǐn chěù（zoom_p0307_R_380）：前两 token 末尾 n 隆笔明确；token3 末尾为 u 非 i，rr「chèi」差。"
+  },
+  {
+   "position": 3,
+   "field": "M",
+   "v1": "tú tú chù",
+   "rr": "tiú tiú chû",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "一致",
+   "ink": "tú tú cû",
+   "note": "pos3 M 4x 放大：tú tú 确（元音 u）；token3=cû 无 h 环（对照 pos2 chau 的 ch 环，同页互证），v1「chù」多 h、rr「tiú tiú chû」元音 i 差且多 h。û 上墨重尖顶形，封存 T03，维持调号数组。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 3,
+   "field": "R",
+   "v1": "chǐn chǐn guì",
+   "rr": "chǐú chǐú qùi",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos3 R token3 起笔与 pos7/14/18 R 同形（封闭环 g，同页互证），录 g；v1「guì」合墨迹。rr「qùi」q 差、前两 token「chǐú」n 差。"
+  },
+  {
+   "position": 4,
+   "field": "R",
+   "v1": "chǎn mà lěù",
+   "rr": "chǎin mà leī",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "一致",
+   "ink": "chaǐn mà lêu",
+   "note": "pos4 R 5x 放大：token1=a 后有带凹角记号的短竖笔（ǐ）再接 n，录 chaǐn，v1「chǎn」缺 i；token3=lêu 末尾 u 双隆笔，rr「leī」末尾 i 差。调号 [T04,T02,T04] 与墨迹记号位置一致。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 5,
+   "field": "M",
+   "v1": "moā pūy.",
+   "rr": "pôa pūÿ idem:",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos5 M 墨迹=moā pūy.（zoom_p0307_M_820）；rr「pôa pūÿ idem:」系下行 Foā pūy idem: 之错行误读（F 误作 p）。"
+  },
+  {
+   "position": 5,
+   "field": "R",
+   "v1": "moāng fáng",
+   "rr": "chiē fang.",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos5 R 墨迹=moāng fáng；rr「chiē fang.」为 pos6 R 行，错行。"
+  },
+  {
+   "position": 6,
+   "field": "M",
+   "v1": "Foā pūy idem:",
+   "rr": "hāng gūè",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos6 M=接方行墨迹 Foā pūy idem:；rr「hāng gūè」为 pos7 行家行圈线（行锚错行）。圈线行经 H 栏对齐属行家（pos7），非接方之第二读。"
+  },
+  {
+   "position": 6,
+   "field": "R",
+   "v1": "chiē fáng",
+   "rr": "hēūng gìûa",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos6 R 墨迹=chiē fáng；rr「hēūng gìûa」为 pos7 R 行，错行。"
+  },
+  {
+   "position": 7,
+   "field": "M",
+   "v1": "hāng que",
+   "rr": "sàng būn sû làng.",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos7 M 圈线行墨迹=hāng que（3x 放大）：a 上平横=封存 [T05]，token2 末 e 明确；起笔 bowl+直降笔与 M 栏 g 形（guīm/guiām 之长环降笔，z_M_pos14/z_M_pos18 互证）有别，且反拼 家=ke、西式正字 qu=/k/（e 前）支持封存 que。rr「sàng būn sû làng.」为 pos8 行，错行。"
+  },
+  {
+   "position": 7,
+   "field": "R",
+   "v1": "hěng quià",
+   "rr": "zōng rûin ẑû xiū.",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "一致",
+   "ink": "hěng guìa",
+   "note": "pos7 R token2 起笔为封闭环 g，与 pos3 R「guì」、pos14 R「guīn」、pos18 R「guiēn」完全同形（同页互证，4x 放大比对），录 g；v1「quià」q 字母差。rr「zōng rûin ẑû xiū.」为 pos8 R 行，错行。调号 [T04,T02] 与墨迹 e 上尖顶、ui 上斜记一致。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 8,
+   "field": "M",
+   "v1": "sang būn sū lâng.",
+   "rr": "chǎù pò làng",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "pos8 M 墨迹=sàng būn sû làng.（3x 放大）：字母层与 v1 sang būn sū lâng 全同（送文書人行，H 栏对齐）。token4 lâng 上记号呈尖顶帽形而封存记 T05 平横，形近难分，维持封存，建议后续专行放大复核。rr「chǎù pò làng」为 pos9 行，错行。"
+  },
+  {
+   "position": 8,
+   "field": "R",
+   "v1": "zōng wên zû xīn",
+   "rr": "chèū poūn",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "一致",
+   "ink": "zōng wūn zû xīn.",
+   "note": "pos8 R token2 元音为 u 双隆笔+长横（z_R_pos8 3x），非 e；v1「wên」字母差。rr「chèū poūn」为 pos9 R 行，错行。调号 [T05,T03,T05,T05] 与墨迹记号一致。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 9,
+   "field": "M",
+   "v1": "chàu pò lâng",
+   "rr": "sīn chè",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos9 M 墨迹=chaù pô lāng（走報人行）：字母与 v1 chàu pò lâng 全同；调号 [T04,T02,T05] 与墨迹三记号一致。rr「sīn chè」为 pos10 行，错行。"
+  },
+  {
+   "position": 9,
+   "field": "R",
+   "v1": "chěù pōn",
+   "rr": "sǐūn chè",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos9 R 墨迹=cheū pōn（Rcol_1400_2300）：字母与 v1 chěù pōn 全同。rr「sǐūn chè」为 pos10 行，错行。"
+  },
+  {
+   "position": 10,
+   "field": "M",
+   "v1": "sīn chě:",
+   "rr": "pōu pīa.",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos10 M 墨迹=sīn chě:（z_M_pos10）：首 token 上墨团为污损记号（封存 T99），字母 s-i-n 清晰；v1 全合。rr「pōu pīa.」为 pos11 行且 n 误作 u，错行。"
+  },
+  {
+   "position": 10,
+   "field": "R",
+   "v1": "sǐn chě",
+   "rr": "pōūn peng",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos10 R 墨迹=sǐn chě：与 v1 全同。rr「pōūn peng」为 pos11 行，错行。"
+  },
+  {
+   "position": 11,
+   "field": "M",
+   "v1": "pōn pia.",
+   "rr": "sàng būn",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos11 M 墨迹=pōn pia.：与 v1 全同；pia 上墨团=封存 T99。rr「sàng būn」为 pos12 圈线行，错行。"
+  },
+  {
+   "position": 11,
+   "field": "R",
+   "v1": "pūn pēng",
+   "rr": "zōng rûin",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos11 R 4x 放大（z_R_pos11）：token1=pūn（u 双隆笔）、token2=pēng，与 v1 全同。rr「zōng rûin」为 pos12 行，错行。"
+  },
+  {
+   "position": 12,
+   "field": "M",
+   "v1": "sang būn",
+   "rr": "chiūe pò.",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "pos12 M 圈线行墨迹=sàng būn（送文行，H 栏对齐）：字母与 v1 sang būn 全同；a 上记号呈尖顶形而封存记 T05 平横（椭圆圈线干扰判读），维持封存，建议后续放大复核。rr「chiūe pò.」为 pos13 行，错行。"
+  },
+  {
+   "position": 12,
+   "field": "R",
+   "v1": "zōng wên",
+   "rr": "chiēr pōūn",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "一致",
+   "ink": "zōng wūn",
+   "note": "pos12 R token2 元音 u 双隆笔+长横，非 e；v1「wên」字母差（与 pos8 R wūn 同形互证）。rr「chiēr pōūn」为 pos13 行，错行。调号 [T05,T03] 与墨迹一致。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 13,
+   "field": "M",
+   "v1": "chier pò",
+   "rr": "guīm chè",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos13 M 墨迹=chiēr pò：字母与 v1 chier pò 全同；chie 上墨团粗记=封存 T06/T07。rr「guīm chè」为 pos14 行，错行。"
+  },
+  {
+   "position": 13,
+   "field": "R",
+   "v1": "chiēr pōn",
+   "rr": "guīm chǎy",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos13 R 墨迹=chiēr pōn：与 v1 全同。rr「guīm chǎy」为 pos14 行，错行。"
+  },
+  {
+   "position": 14,
+   "field": "M",
+   "v1": "guīm chě:",
+   "rr": "sīn chè",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos14 M 墨迹=guīm chě:（z_M_pos14）：g 形起笔，m 韵尾，与 v1 全同。rr「sīn chè」为 pos15 圈线行，错行。"
+  },
+  {
+   "position": 14,
+   "field": "R",
+   "v1": "guīn chǎy",
+   "rr": "sēūng chǎy",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos14 R 墨迹=guīn chǎy（z_R_pos14）：g 形起笔（与 pos3/7/18 同形互证），n 韵尾，与 v1 全同。rr「sēūng chǎy」≈pos15 R 行（zēng）之错行误读。"
+  },
+  {
+   "position": 15,
+   "field": "M",
+   "v1": "sīn chě",
+   "rr": "xùn",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos15 M 圈线行墨迹=sīn chě（承差行，H 栏对齐，Mcol_1400_2200）：与 v1 全同。rr「xùn」为 pos16 行，错行。"
+  },
+  {
+   "position": 15,
+   "field": "R",
+   "v1": "zēng chǎy",
+   "rr": "nūn",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos15 R 墨迹=zēng chǎy：与 v1 全同。rr「nūn」为 pos16 行，错行。"
+  },
+  {
+   "position": 16,
+   "field": "M",
+   "v1": "xun",
+   "rr": "lùn",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos16 M 墨迹=xun：x 实写（写出即录）；v1 全合。rr「lùn」为 pos17 行，错行。"
+  },
+  {
+   "position": 17,
+   "field": "M",
+   "v1": "lun",
+   "rr": "guīam",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos17 M 墨迹=lun（z_M_pos16_17）：u 上凹角=封存 [T04]；v1 全合。rr「guīam」为 pos18 行，错行。"
+  },
+  {
+   "position": 17,
+   "field": "R",
+   "v1": "nūn",
+   "rr": "guīêr",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos17 R 墨迹=nūn（Rcol_2300_end）：与 v1 全同。rr「guīêr」为 pos18 R 行（guiēn）之错行误读。"
+  },
+  {
+   "position": 18,
+   "field": "M",
+   "v1": "guiām",
+   "rr": "ēng.",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos18 M 墨迹=guiām（z_M_pos18）：ia 上长横=封存 [T05]；与 v1 全同。rr「ēng.」为 pos19 行，错行。"
+  },
+  {
+   "position": 18,
+   "field": "R",
+   "v1": "guiēn",
+   "rr": "eūng",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos18 R 墨迹=guiēn（z_R_pos18）：g 形起笔，与 v1 全同。rr「eūng」为 pos19 行，错行。"
+  },
+  {
+   "position": 19,
+   "field": "M",
+   "v1": "eng.",
+   "rr": "chiāp ēng",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos19 M 墨迹=eng.（Mcol_2200_end）：上墨团=封存 T99，字母 e-n-g 合 v1。rr「chiāp ēng」为 pos20 行，错行。"
+  },
+  {
+   "position": 19,
+   "field": "R",
+   "v1": "eng",
+   "rr": "chiē eūng",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos19 R 墨迹=eng：上记号污损=封存 T99；合 v1。rr「chiē eūng」为 pos20 行，错行。"
+  },
+  {
+   "position": 20,
+   "field": "M",
+   "v1": "chiap eng",
+   "rr": "tūi tāng.",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos20 M 墨迹=chiap eng：字母与 v1 全同；chiap/eng 上墨团粗记=封存 T06/T07。rr「tūi tāng.」为 pos21 行，错行。"
+  },
+  {
+   "position": 20,
+   "field": "R",
+   "v1": "chiē eng",
+   "rr": "tūi tôūng",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos20 R 墨迹=chiē eng（Rcol_2300_end）：i-e 上长横=封存 [T05]；合 v1。rr「tūi tôūng」为 pos21 行，错行。"
+  }
+ ]
+}

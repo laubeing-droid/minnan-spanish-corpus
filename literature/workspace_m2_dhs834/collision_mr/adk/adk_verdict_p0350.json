@@ -1,0 +1,268 @@
+{
+ "page": 350,
+ "arbiter": "lean-adjudicator",
+ "method": "拼条+按需放大+反拼互证",
+ "verdicts": [
+  {
+   "position": 8,
+   "field": "M",
+   "v1": "s",
+   "rr": "",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "一致",
+   "note": "pos8 M（三不時）行内放大无孤立字母 s：s̄y 右上方的浮笔画是一条横线（漂浮 macron/调笔），非字母 s；-s 系误读该横笔，删除成立。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 12,
+   "field": "M",
+   "v1": "xū",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos12 M（何如）放大：第二音节首字母为两笔交叉的清晰 x 形（本页 R 栏同字为带下降尾的 j/ſ 形，两栏各自如实），墨迹属实，xū 保留。背书=放大复核。",
+   "initial_confirmed": true
+  },
+  {
+   "position": 17,
+   "field": "R",
+   "v1": "cheēng",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos17 R（正）放大：ch 后见两个元音环（ee 双写），cheēng 忠于墨迹；-eeng 全库罕见但字母层忠于墨迹，保留。"
+  },
+  {
+   "position": 1,
+   "field": "M",
+   "v1": "chū iū",
+   "rr": "chū zū",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "pos1 M（自由）墨迹 chū iū：第二音节 iū 清楚（rr 的 zū 无据）；ch 上方另有一小记号（盲读 T99 污損難辨），首音节调号存疑，数组维持。"
+  },
+  {
+   "position": 1,
+   "field": "R",
+   "v1": "chūn iên",
+   "rr": "chīn ièn",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "一致",
+   "ink": "chīn iên",
+   "note": "pos1 R（自由）放大：首音节 chīn（i 带 macron，v1 的 ūn 母音误），次音节 iên 尖頂帽（rr 的 ièn 调形误）；现值调数组 [T05,T03] 与墨迹一致，不动。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 2,
+   "field": "M",
+   "v1": "quîa",
+   "rr": "gûiâ",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos2 M（寄）墨迹 quîa，q 起笔清楚；rr gûiâ 无据。"
+  },
+  {
+   "position": 3,
+   "field": "M",
+   "v1": "quîa chôc",
+   "rr": "gûiâ hý",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "存疑",
+   "ink": "quîa hý",
+   "note": "pos3 M（寄托）放大：第二音节为 h+ý（上举钩）+上标小 c——该上标 c 与同页 库 字两读（couᶜ/cūᶜ）同款，按页内惯例不入转写。v1 首词 quîa 对而 chôc 无据；rr 首词 gûiâ 误而 hý 合墨迹。调笔形近上举/尖頂帽两可，维持盲读 [T03,T03]。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 3,
+   "field": "R",
+   "v1": "gūi thō",
+   "rr": "gūi tō",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "一致",
+   "note": "pos3 R（寄托）第二音节墨迹为单字母 t+o，无 h 跟随，thō 的 h 无墨迹据；macron 在场（与 t 横杠贴近，轻微歧义，维持盲读 T05）。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 4,
+   "field": "M",
+   "v1": "quîa côu",
+   "rr": "gûiâ cû",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos4 M（寄库）墨迹 quîa cou（o、u 双字母在场+上标小 c 惯例），rr 的 cû 缺 u。"
+  },
+  {
+   "position": 5,
+   "field": "M",
+   "v1": "sēng quîa ûi cāy",
+   "rr": "séng gûiâ hǐ cū",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "pos5 M（先寄）墨迹 sēng quîa ui cāy；rr 的 gûiâ/hǐ/cū 三处皆无据。第三音节调笔为单横（盲读 T05），v1 字母作 ûi 略过详，音值归属存疑但不影响字面四词。"
+  },
+  {
+   "position": 5,
+   "field": "R",
+   "v1": "chiěn gūi",
+   "rr": "sièn gūi",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "一致",
+   "note": "pos5 R（先寄）首字母为长 s（ſ，与本页三不時 R 第三音节同形同笔），ſièn→sièn 合墨迹；v1 chiěn 的 ch 无据。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 6,
+   "field": "M",
+   "v1": "choā̃ it",
+   "rr": "choān it",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "缺失",
+   "ink": "choān it",
+   "note": "pos6 M（專一）放大：词尾 n 字母在场，墨迹 choān it；v1 choā̃ 缺 n，重读 choān it 成立。it 上另见一小记号，形近尖頂帽但未能确证 → 声调处置缺，自动延迟待核。"
+  },
+  {
+   "position": 7,
+   "field": "M",
+   "v1": "cōu î",
+   "rr": "cū ì",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos7 M（故意）墨迹 cou î：cōu 尾 u 在场，次音节 î 型字（本手 i 常作 y 形）；rr 的 cū 缺 u。"
+  },
+  {
+   "position": 7,
+   "field": "R",
+   "v1": "cū ī",
+   "rr": "cūn ī",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos7 R（故意）墨迹两词 cū ī，词间有距、无 n；rr 的 cūn 添字无据。"
+  },
+  {
+   "position": 8,
+   "field": "M",
+   "v1": "sãm pût sȳ",
+   "rr": "sam pût sī",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos8 M（三不時）第三音节元音为 y（带下降尾，sȳ 是；rr sī 误）；首音节调笔形近尖頂帽/鼻化两可，维持盲读 [T03,T03,T05]。"
+  },
+  {
+   "position": 8,
+   "field": "R",
+   "v1": "san pū sī",
+   "rr": "sân pû chī",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos8 R（三不時）第三音节首字母为单笔长 s（同先寄行 ſ 同形），非 ch 二合——v1 sī 是，rr chī 误；首词尾笔 n/m 之间以盲读 san 为准。"
+  },
+  {
+   "position": 9,
+   "field": "R",
+   "v1": "ieû chūn",
+   "rr": "ién chūn",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos9 R（有悼）首词墨迹 i-e-u 三元音连环（有=ieû 反拼合），rr ién 丢 u；ieu 后一小笔判为连笔尾而非字母 n；调笔在场，维持盲读 [T03,T05]。"
+  },
+  {
+   "position": 12,
+   "field": "R",
+   "v1": "hô xūn",
+   "rr": "hô xū",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos12 R（何如）次词词尾 n 字母在场（v1 xūn 是，rr hô xū 缺 n）；唯首字母带下降尾、形近 j/ſ，与同字 M 栏的清晰 x 不同——字母层按盲读 x 记录并注存疑。"
+  },
+  {
+   "position": 13,
+   "field": "M",
+   "v1": "hō côu",
+   "rr": "hō cū",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos13 M（何故）墨迹 hō cou，尾 u 在场；rr cū 缺 u。"
+  },
+  {
+   "position": 14,
+   "field": "M",
+   "v1": "sī mī yō",
+   "rr": "sī nī yō",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos14 M（是也樣）第二词首字母 m（双拱清楚，放大确认）；rr 的 n 误。词中元音作 y 形，按盲读惯例转 i。"
+  },
+  {
+   "position": 14,
+   "field": "R",
+   "v1": "zū moān yāng",
+   "rr": "chīn moān yāng",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos14 R 首词墨迹 zū（z 形折笔起笔），rr chīn 无据；moān yāng 两读同、调号 macron 在场。"
+  },
+  {
+   "position": 15,
+   "field": "R",
+   "v1": "chě chī",
+   "rr": "chi᷾ chī",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos15 R（直）首词元音为 e（chě），rr chi᷾ 的 i 无据；chě 后一长弧笔判为收笔饰线，非字母。"
+  },
+  {
+   "position": 17,
+   "field": "R",
+   "v1": "cheēng",
+   "rr": "chēng",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "同第3条：R 正行 ch 后两个元音环在墨迹，cheēng 忠于墨迹保留；rr chēng 少一 e。"
+  },
+  {
+   "position": 18,
+   "field": "M",
+   "v1": "Toān chiâ",
+   "rr": "Toān chūn",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos18 M（端）墨迹 Toān chiâ（次词 chia+尖頂帽，a 上另有鼻化上标 ⁿ）；rr 的 chūn 无据。"
+  },
+  {
+   "position": 19,
+   "field": "M",
+   "v1": "tī̃ těng",
+   "rr": "tiān tēng",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "一致",
+   "ink": "tiāⁿ těng",
+   "note": "pos19 M（定）墨迹 ti(a)+鼻化上标 ⁿ+těng：定 白读 tiāⁿ 反拼吻合；v1 tī̃ 漏 a，重读 tiān tēng 成立；调数组 [T05,T04] 与墨迹（a 上 macron、e 上凹角）一致，不动。",
+   "tone_marks_unchanged": true
+  }
+ ]
+}

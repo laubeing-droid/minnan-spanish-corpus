@@ -1,0 +1,285 @@
+{
+ "page": 373,
+ "arbiter": "lean-adjudicator",
+ "method": "拼条+按需放大（最高8x）+反拼互证（同页R栏上标同形互证、Campbell甘字典桥接）",
+ "verdicts": [
+  {
+   "position": 2,
+   "field": "source_M",
+   "v1": "fū bī̃ hây",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "位置差",
+   "note": "f 声母墨迹明确（带横划，zoom_p0373_M_pos2_hi 放大确认），写出即录；本项仅就 f/v 声母层判 V1。第三词 hay 上方 ∼ 形为鼻音上标而非调号（同页互证：R 栏 mîeⁿ、lîⁿ 同形上标），v1 把它记成 hây 尖頂帽属标记错位，全串判读见 queueIndex 8。"
+  },
+  {
+   "position": 2,
+   "field": "M",
+   "v1": "fū",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "f 声母（含横划）墨迹清晰，音系非法不构成改写理由（规约四·5：写出即录）。"
+  },
+  {
+   "position": 4,
+   "field": "M",
+   "v1": "xiē",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "x 声母交叉双笔在 z_M_p4_full 放大下明确，写出即录。"
+  },
+  {
+   "position": 6,
+   "field": "M",
+   "v1": "svaccer",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "词尾 r 曲笔明确（z_M_p6w3 八倍放大）；ce 前下置小点（i 点抑或墨点）放大不能定，但不影响 -r 词尾判定。"
+  },
+  {
+   "position": 6,
+   "field": "M",
+   "v1": "svaccer",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "cc 连写形似 ai 致两读分歧；rr 的 suāiś 词尾 ś 无任何墨迹支撑；全库 -accer 唯一性+盲读复核支持 svaccer。ce 前小点存疑同 #4。"
+  },
+  {
+   "position": 11,
+   "field": "M",
+   "v1": "b",
+   "rr": "",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "一致",
+   "ink": "băy.",
+   "note": "墨迹整词为 băy.（圈注内，a 上凹角清晰，zoom_p0373_M_1990）；现值单词段「b」与墨迹不合，疑断词截取错误；rr 缺席无从对照。修复候选按整词 băy.；T04 凹角在 a 上与盲读数组一致。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 12,
+   "field": "M",
+   "v1": "quyāp",
+   "rr": "",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "位置差",
+   "ink": "quīap",
+   "note": "y 无下延笔（zoom_p0373_M_1990）→ 墨迹为 i 非 y；rr 的 g 无支撑（首字母下延圈笔 q/g 同形，配 pa 组合按 q）；v1 的 ā 无平横支撑，词上方为小尖双记号（入声交叉号，同 pos12 pa 上 ✕c 形）。声调处置随 queueIndex 20。"
+  },
+  {
+   "position": 2,
+   "field": "M",
+   "v1": "fū bī̃ hây",
+   "rr": "fū bīn hayⁿ",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "位置差",
+   "note": "六倍放大（zoom_p0373_M_pos2_hi、z_M_w2_big、z_M_w3_big）：bīn 上仅平横、无颚化符；∼ 形上标位于 hay 右上，与同页 R 栏 mîeⁿ、lîⁿ 上标同形（同页互证=鼻音）→ fū bīn hayⁿ；v1 的 bī̃/hây 两处皆不合墨迹。第三词无调号（鼻音上标不入调号数组），原数组第三位 T03 应撤销，新数组只余两平横——若数组定长受限请按延迟处理。",
+   "tone_marks_new": [
+    "T05 (平橫)",
+    "T05 (平橫)"
+   ]
+  },
+  {
+   "position": 2,
+   "field": "R",
+   "v1": "chŷ mîeⁿ hāy",
+   "rr": "chȳ miên hayⁿ",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "zoom_p0373_R_430：chŷ 尖頂帽在 y 上清晰；mie 带 ∼ 上标（mîeⁿ）；hāy 平横。rr 的 chȳ（平横）与 miên（行内 n）均无墨迹支撑。"
+  },
+  {
+   "position": 3,
+   "field": "M",
+   "v1": "liū tū",
+   "rr": "liū tôu",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "z_M_pos3w2 八倍放大：词2 为 t+u，无 o 笔画；rr tôu 的 o 系音理推断（甘字典 徒=tô͘），不能改写墨迹。"
+  },
+  {
+   "position": 3,
+   "field": "R",
+   "v1": "lîⁿ tûⁿ",
+   "rr": "lîn tôû",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "z_R_pos3：lîⁿ/tûⁿ 两处 ∼ 上标清晰（同页互证 mîeⁿ 同形），i/u 上尖頂帽清晰，无 o 笔画；rr 的 lîn（失去上标）、tôû（加 o）均不合。"
+  },
+  {
+   "position": 4,
+   "field": "M",
+   "v1": "lēng xiē̃ qūn hō.",
+   "rr": "lèṅg xiē quīn hōⁿ",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "z_M_p4_full 四词字母层 v1 全合（l-e-n-g/x-i-e/q-u-n/h-o+句点）；rr 三处无墨迹支撑（lèṅg 的重音ˋ与 ṅ、quīn 的 i、hōⁿ 的鼻音上标）。xiē/qūn 上方另有小尖记号，性质（鼻音上标抑或尖頂帽）放大不能定 → 调号存疑。"
+  },
+  {
+   "position": 4,
+   "field": "R",
+   "v1": "lēng xiê qūn hō",
+   "rr": "leṅg xiē quīn hōⁿ",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "位置差",
+   "ink": "lēng xiē qūn hô",
+   "note": "z_R_p4w24、z_R_p4w345 放大：词1-3 平横清晰（xiē 非尖頂帽），词4 尖頂帽在 o 上清晰（非平横、无鼻音上标）。v1 的 xiê/hō 与 rr 的 leṅg/quīn/hōⁿ 均不合墨迹；新调号数组按墨迹逐一对应。",
+   "tone_marks_new": [
+    "T05 (平橫)",
+    "T05 (平橫)",
+    "T05 (平橫)",
+    "T03 (尖頂帽)"
+   ]
+  },
+  {
+   "position": 5,
+   "field": "M",
+   "v1": "tǔy ny ; tǔy lēng.",
+   "rr": "tñg ny̆; tñg leṅg",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "zoom_p0373_M_1040：tǔy 字母层 t-u-y 明确；两处凹角记号（盲读 T04）可见；rr 的 tñg/leṅg 系字母层改写，无墨迹支撑。"
+  },
+  {
+   "position": 5,
+   "field": "R",
+   "v1": "toān [塗改] xūey",
+   "rr": "tōān [残] xuèi",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "toān+塗改段+xūey 与墨迹相符；词尾 y 形（rr 的 xuèi 行内 i 无支撑）；平横在 u。rr 的 [残] 与 v1 的 [塗改] 为同一墨迹事实的两种记法，不构成字母分歧。"
+  },
+  {
+   "position": 6,
+   "field": "M",
+   "v1": "bīn, bīẽ svaccer",
+   "rr": "bīn, biēt, suāiś",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "存疑",
+   "ink": "bīn, biēt svaccer",
+   "note": "词2 墨迹为 bie+曲笔尾+上方小记号：入声体系互证（同页 pos12 pa quīap 带入声交叉号；甘字典 滅=Bia̍t 入声 -t 桥接）支持 biēt，v1 的 bīẽ（鼻音）不合；词3 的 rr 形 suāiś 词尾 ś 无支撑，仍录 svaccer。word2 调号墨迹不明（盲读即记 T99）→ 声调处置延迟待核。"
+  },
+  {
+   "position": 7,
+   "field": "R",
+   "v1": "miên",
+   "rr": "miēt",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "zoom_p0373_R_1300：词尾为 n 形曲笔，且上方另有长 ∼ 上标曲笔；泯非入声（甘字典 泯=Bín 桥接），rr 的 miēt -t 无墨迹与音理支撑；v1 miên 忠实。"
+  },
+  {
+   "position": 8,
+   "field": "M",
+   "v1": "chāu bīẽ",
+   "rr": "chāu biēt",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "存疑",
+   "note": "z_M_p8b：词1 chāu 平横清晰；词2 录 biēt（依据同 #16：曲笔尾+入声体系+甘字典滅=bia̍t 桥接），v1 的 bīẽ 不合。word2 调号墨迹不明（盲读 T99）→ 声调处置延迟。"
+  },
+  {
+   "position": 9,
+   "field": "M",
+   "v1": "pāy hŭay pāy bīẽ",
+   "rr": "pāy huāy pāy biēt",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "存疑",
+   "ink": "pāy hŭay pāy biēt",
+   "note": "词4 录 biēt（同 #16 依据）；词1-3 字母层两读相同（pay/huay/pay）。调号存疑：z_M_p9d 放大下词1 上方见 ∨ 形（凹角）而非数组所记平横，词3 平横未见清晰，词4 记号小；全行声调处置延迟待核（rr 的 huāy 平横亦未见清晰）。"
+  },
+  {
+   "position": 12,
+   "field": "M",
+   "v1": "pa quyāp.",
+   "rr": "pāⁿ guīap",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "位置差",
+   "ink": "pa quīap.",
+   "note": "zoom_p0373_M_1990：词2 y 无下延笔 → 录 i（quīap）；g 无支撑 → 保留 q；rr 的 pāⁿ 鼻音无支撑（pa 上为 ✕c 形交叉记号）。两词上方小尖/交叉双记号为入声交叉号（与盲读 T06/T07 同类），词2 平横未见 → 撤销数组中位 T05。",
+   "tone_marks_new": [
+    "T06/T07 (交叉入聲號)",
+    "T06/T07 (交叉入聲號)"
+   ]
+  },
+  {
+   "position": 12,
+   "field": "R",
+   "v1": "kā guiô",
+   "rr": "fà guīo",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "存疑",
+   "note": "zoom_p0373_R_2100、z_R_p12：首字母 f 明确（横划+下延钩；k 无下延形）→ v1 的 kā 不合，rr 的 fà 合；词2 墨迹 guiō（平横在 o 上，且上方另有小尖记号）——rr 的 guīo（平横在 i）位置不合、v1 的 guiô 字形不合。调号字形/位置与数组均有差 → 声调处置延迟待核。"
+  },
+  {
+   "position": 13,
+   "field": "M",
+   "v1": "bîn bīẽ",
+   "rr": "bīn biēt",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "位置差",
+   "ink": "bîn biēt",
+   "note": "z_M_p13：词1 尖頂帽清晰，v1 的 bîn 合、rr 的 bīn 不合；词2 墨迹 bie+曲笔尾，录 biēt（同 #16 依据），上方交叉双记号=入声交叉号（与 pos12 pa 同形），原 T99 撤换为 T06/T07。",
+   "tone_marks_new": [
+    "T03 (尖頂帽)",
+    "T06/T07 (交叉入聲號)"
+   ]
+  },
+  {
+   "position": 14,
+   "field": "M",
+   "v1": "chāu bīẽ",
+   "rr": "chāu biēt",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "存疑",
+   "note": "z_M_p14：词1 chāu 平横清晰；词2 录 biēt（同 #16 依据），v1 的 bīẽ 不合。word2 调号墨迹不明 → 声调处置延迟。"
+  },
+  {
+   "position": 15,
+   "field": "M",
+   "v1": "cōng pō siā̃ tȳ.",
+   "rr": "cōṅg pū fiā tȳ.",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "一致",
+   "ink": "cōng pō fiā tȳ.",
+   "note": "zoom_p0373_M_2400：词3 首字母 f 明确（横划+下延圈笔；s 无此形）→ v1 的 siā̃ 错、rr 的 fiā 合；词2 pō 平横在 o（rr 的 pū 错）；词1 cōng、词4 tȳ. 两读皆合。四词平横调号与数组一致（tone_marks_unchanged）；pō/fiā 上方另有小尖/拱形记号，性质待核但不影响四平横判定。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 17,
+   "field": "R",
+   "v1": "pō guĭa",
+   "rr": "pō gūē",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "zoom_p0373_R_2780：pō 平横在 o、guĭa 凹角（∨形）在 i，均清晰；rr 的 gūē（o→ē、失 i/a）无墨迹支撑。"
+  }
+ ]
+}

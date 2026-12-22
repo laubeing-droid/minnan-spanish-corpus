@@ -1,0 +1,384 @@
+{
+ "page": 312,
+ "arbiter": "lean-adjudicator",
+ "method": "拼条+按需放大+反拼互证",
+ "verdicts": [
+  {
+   "position": 5,
+   "field": "source_M",
+   "v1": "tiũ v sīu. [疑]",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "M5 墨迹 tiũ ṽ sīu.；中段字母为 v/u 自由变体（拉丁 u/v 通写），写出即录；rr 之 sīñ 无墨迹支撑（尾字母 u 形，无 n）。声调从盲读锚 T05。"
+  },
+  {
+   "position": 11,
+   "field": "source_R",
+   "v1": "guio vāng guīn. [疑]",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "R11 墨迹 guio ṽang guīn.；v/u 形字母写出即录；g 声母有降笔（同页互证：M 列同行作 bān，字形确不同）。"
+  },
+  {
+   "position": 5,
+   "field": "M",
+   "v1": "v",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "同一 ṽ 形字母（有=ū 之 u/v 变体），独立音节非现代 v 声母；字母层忠实，音系旗为现代门禁误报。"
+  },
+  {
+   "position": 5,
+   "field": "M",
+   "v1": "v",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "与 3 同一 token：该 v 形字母自成音节（ū），非韵尾 -v；检查器对同一 token 双重标记，字母忠实保留。"
+  },
+  {
+   "position": 8,
+   "field": "M",
+   "v1": "l",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "M8 'cāp ly chît' 之 l 为 ly 音节声母（露/离），非韵尾 -l；墨迹 l 形清晰（圈注内），忠实保留。"
+  },
+  {
+   "position": 13,
+   "field": "M",
+   "v1": "chur",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "M13 word2 墨迹尾笔为 r 形降钩，录 r；反拼 出=chhut 提示或为草写 t，但墨迹形近 r，字母层从墨迹；词上有交叉入声号（T06/T07）。"
+  },
+  {
+   "position": 14,
+   "field": "M",
+   "v1": "xīp",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "M14 墨迹 xīp：x 双笔交叉清晰（入 字头，写出即录），p 降笔清晰。"
+  },
+  {
+   "position": 8,
+   "field": "R",
+   "v1": "kāp",
+   "rr": "",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "位置差",
+   "ink": "hāp",
+   "note": "R8 word1 墨迹首字母为 h 形（拱肩，与同页 hiên/hiāy/hȳ 之 h 同形互证；本手 R 列无 k 形），v1/rr 皆记 k 误；反拼：合 文读 ha̍p（漳州）相合。p 为真入声尾，旗因字头误读而发。",
+   "tone_marks_new": [
+    "T05 (平橫)"
+   ]
+  },
+  {
+   "position": 11,
+   "field": "R",
+   "v1": "vāng",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "同 2：v/u 形字母写出即录，非现代 v 声母；字母层忠实。"
+  },
+  {
+   "position": 12,
+   "field": "R",
+   "v1": "īsīn",
+   "rr": "",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "位置差",
+   "ink": "hiāy pī sīn.",
+   "note": "R12 并非单 token 'īsīn'：放大见三词 hiāy / pī / sīn（word2 有碗形降笔=p，与官话 鼻 bí→pī 反拼相合；rr 独立亦读 pī）。-isin 稀有韵母旗系断词 artifact，随本修复消解。三词均平横。",
+   "tone_marks_new": [
+    "T05 (平橫)",
+    "T05 (平橫)",
+    "T05 (平橫)"
+   ]
+  },
+  {
+   "position": 13,
+   "field": "R",
+   "v1": "chūm",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "R13 word2 墨迹尾为 m 形三峰，录 chūm；官话存疑旗为音系层，字母层忠实保留。"
+  },
+  {
+   "position": 2,
+   "field": "R",
+   "v1": "būe jỹg [疑]",
+   "rr": "bũe jỹ",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "R2 墨迹 būe jỹg：j 后 ỹ 之 g 降笔圈清晰，rr 脱 g 误；两平横合锚。"
+  },
+  {
+   "position": 3,
+   "field": "M",
+   "v1": "giāng giāp. [疑]",
+   "rr": "giāng giat",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "M3 墨迹 giāng giāp.：word2 尾 p 降笔清晰，rr 之 giat 无支撑。"
+  },
+  {
+   "position": 3,
+   "field": "R",
+   "v1": "quiàng cūn.",
+   "rr": "quiàng tôñ",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "一致",
+   "ink": "quiàng tōñ.",
+   "note": "R3 word2 墨迹为 t 起笔（高笔跨横），v1 之 cūn 误；圆唇元音带平横、尾 n 曲笔（n/ñ 各有一读者记之，曲线存疑但从墨迹录 ñ）；反拼 盜 文读 tō 相合。声调记号（â 尖顶帽+ō 平横）与锚一致。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 4,
+   "field": "M",
+   "v1": "soũ sīu. [疑]",
+   "rr": "soî sīñ.",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "M4 墨迹 soũ sīu.：word1 记号上有墨团污损（v1 [疑] 保留），字母 sou/sīu 清晰；rr 之 sīñ 无墨迹支撑（尾 u 形）。"
+  },
+  {
+   "position": 4,
+   "field": "R",
+   "v1": "so sīn. [疑]",
+   "rr": "iô sǐn",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "R4 墨迹两词 so / sīn（word1 圆 o 清晰，非 rr 之 iô）；i 上记号形近尖顶帽，从锚。"
+  },
+  {
+   "position": 5,
+   "field": "M",
+   "v1": "tiũ v sīu. [疑]",
+   "rr": "tiûⁿ ū sīñ.",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "同 1：字母层 tiu/v/siu 与墨迹合；rr 增 ⁿ、ñ 无墨迹支撑（鼻化读法反拼 田=tiûⁿ 可作解码线索，但墨迹无 ⁿ 记号）。"
+  },
+  {
+   "position": 5,
+   "field": "R",
+   "v1": "tiēn iēn sĩn. [疑:t/h]",
+   "rr": "tiên iên sīñ",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "R5 [疑:t/h] 解为 t：起笔横笔清晰；三词字母 tien/ien/sin 与 v1 合。声调记号 2x 下形近尖顶帽，盲读锚记 T05 平横，从锚记；不影响本次字母裁决。"
+  },
+  {
+   "position": 6,
+   "field": "M",
+   "v1": "lī² [残涂改] zū",
+   "rr": "lip²",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "M6 M 栏整词被涂改笔画团覆盖（2x 放大不可复原），v1 以 [残涂改] 标记录残迹忠实；rr 之 lip² 系对涂改团的过度解读，不予放行。可读的 ly² 上标系 H 栏旁注（对应 20 之词形）。"
+  },
+  {
+   "position": 7,
+   "field": "M",
+   "v1": "Pāng lī². [疑]",
+   "rr": "pāng lip²",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "位置差",
+   "ink": "Pāng ly².",
+   "note": "M7 墨迹 word2 为 ly²（y 带降笔，与 row8 'ly'、row10 'cy'、H 栏旁注 ly² 同形互证），v1 之 lī² 误 y 为 ī；rr 之 lip² 之 p 无墨迹支撑。Pāng 平横保留；ly² 之上标 2 为数字调标，不在 T 码系。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 8,
+   "field": "M",
+   "v1": "cāp lȳ chît [疑]",
+   "rr": "kap lip chit",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "位置差",
+   "ink": "cāp ly chît.",
+   "note": "M8 圈注内墨迹 word2 为 ly（y 降笔清晰），v1 之 lȳ 误；rr 全脱声调记号且 word2 lip 误。墨迹三记号：cā 平横、ly 无记号、chît 尖顶帽。",
+   "tone_marks_new": [
+    "T05 (平橫)",
+    "T00 (無標號)",
+    "T03 (尖頂帽)"
+   ]
+  },
+  {
+   "position": 8,
+   "field": "R",
+   "v1": "kāp hȳ chī. [疑]",
+   "rr": "kāp lip chīn",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "一致",
+   "ink": "hāp hȳ chī.",
+   "note": "R8 墨迹 word1 首字母 h 形（同 8 互证+反拼 文读 ha̍p），word2 亦 h 形（v1 已读 hȳ，字形与 word1 同→word1 非 k），word3 chī 无尾 n（rr 之 chīn 误）；rr word2 'lip' 与墨迹 hȳ 不符。三平横合锚。建议门禁对 h/k 复核一次。",
+   "tone_marks_new": [
+    "T05 (平橫)",
+    "T05 (平橫)",
+    "T05 (平橫)"
+   ]
+  },
+  {
+   "position": 9,
+   "field": "M",
+   "v1": "ỹ ūn chiō [疑]",
+   "rr": "pī ūn chiō",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "存疑",
+   "ink": "ly ūn chiō.",
+   "note": "M9 墨迹 word1 为 l 起笔+y（与 row7/8 'ly' 同形互证；row9 R、row13/14 R 同形再现），v1 之 ỹ 漏起笔字母，rr 之 pī 无支撑（p 碗形无）。word1 上有小记号（形近尖顶帽）而锚仅记二记号，声调存疑，处置延迟待核。"
+  },
+  {
+   "position": 9,
+   "field": "R",
+   "v1": "hiên ỹ chiàng.",
+   "rr": "liên pī chiàng",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "R9 墨迹 hiên ŷ chiâng.：word1 h 形清晰（rr 之 liên 误）；word2 为独立 ŷ（无前位高笔），v1 ỹ 合。"
+  },
+  {
+   "position": 11,
+   "field": "M",
+   "v1": "guio bān quīn. [疑]",
+   "rr": "quîô bān quīn",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "M11 墨迹 guio bān quīn.：g 降笔、b 碗形清晰；rr 之 quîô 误。"
+  },
+  {
+   "position": 11,
+   "field": "R",
+   "v1": "guio vāng guīn. [疑]",
+   "rr": "guīo uàng quīn",
+   "verdict": "等价",
+   "letters": "等价",
+   "tone_mark": "位置差",
+   "note": "R11 word2 首字母为 u/v 自由变体（同一墨迹字形），v1 'vāng' 与 rr 'uàng' 等价；word1 墨迹 i/o 上另有平横一记（v1 未录 guio 之记号），声调层 v1 少记一处，记位置差；字母层不作修复。"
+  },
+  {
+   "position": 12,
+   "field": "M",
+   "v1": "ēy pȳ sīm.",
+   "rr": "gī pī sīm.",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "M12 墨迹 ēy pȳ sīm.：word1 e 起笔（无 g），rr 之 gī 误；三平横合锚。"
+  },
+  {
+   "position": 12,
+   "field": "R",
+   "v1": "hiāy īsīn. [疑]",
+   "rr": "kiāy pī sīm",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "位置差",
+   "ink": "hiāy pī sīn.",
+   "note": "同 10：R12 实为三词，v1 之 'īsīn' 系 pī+sīn 误并；word1 h（rr 之 kiāy 误），word3 尾为 n 形曲笔（本手 n=m 形三峰，与 guīn 同形互证；rr 之 sīm 不取）。",
+   "tone_marks_new": [
+    "T05 (平橫)",
+    "T05 (平橫)",
+    "T05 (平橫)"
+   ]
+  },
+  {
+   "position": 13,
+   "field": "M",
+   "v1": "guio chur chiū [疑]",
+   "rr": "quîô chut chîo",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "M13 墨迹 guio chur chiū：g 起笔清晰（rr 之 quîô 误）；word2 尾 r 形降钩从墨迹（同 6），word1/2 上有交叉入声号。"
+  },
+  {
+   "position": 13,
+   "field": "R",
+   "v1": "ỹ chūm chiàng. [疑]",
+   "rr": "uy chūi chiòng",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "一致",
+   "ink": "ly chūm chiàng.",
+   "note": "R13 墨迹 word1 为 l 起笔+y（同 23 形互证），v1 之 ỹ 漏起笔，rr 之 uy 亦不合（起笔为高笔非 u 碗形）；word2 chūm 尾 m 形三峰从墨迹（rr 之 chūi 无支撑）。三记号（ȳ 平横/ū 平横/â 尖顶帽）v1 已合，不改。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 14,
+   "field": "M",
+   "v1": "guio xīp chō. [疑]",
+   "rr": "quîô xīp chô",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "M14 墨迹 guio xīp chō.：g、x、p 各形清晰；rr 之 quîô/chô 误。"
+  },
+  {
+   "position": 14,
+   "field": "R",
+   "v1": "ỹ xȳ chō. [疑]",
+   "rr": "pī xī chō",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "一致",
+   "ink": "ly xȳ chō.",
+   "note": "R14 墨迹 word1 为 l 起笔+y（同 23/30 三见同形），v1 之 ỹ 漏起笔字母，rr 之 pī 无支撑；word2 xȳ 之 x 交叉笔清晰。三平横 v1 已合，不改。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 16,
+   "field": "M",
+   "v1": "gniaū. [残涂改]",
+   "rr": "gniān.",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "M16 墨迹 gniaū.：尾为 u+句点，无 n（rr 之 gniān 增字误）；其后另有一被划除之词（涂改），v1 [残涂改] 标记忠实。"
+  },
+  {
+   "position": 16,
+   "field": "R",
+   "v1": "bēng [疑:b/h]",
+   "rr": "bêng",
+   "verdict": "等价",
+   "letters": "等价",
+   "tone_mark": "位置差",
+   "note": "R16 墨迹 bêng：b 碗形带墨渍（[疑:b/h] 解为 b，非 h），字母两读等价；e 上记号为尖顶帽（T03，与锚合），v1 之 bēng 平横误记，rr 之 bêng 声调更合墨迹；字母层不作修复，声调层随复核批修正。"
+  }
+ ]
+}

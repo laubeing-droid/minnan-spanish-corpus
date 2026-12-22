@@ -1,40 +1,40 @@
 {
  "status": "IN_PROGRESS",
- "snapshot_utc": "2026-11-20T15:08:06.379076+00:00",
- "git_head_at_snapshot": "3025edddb36348fc91f19f50544765fd03e22c60",
+ "snapshot_utc": "2026-12-22T12:46:37.914233+00:00",
+ "git_head_at_snapshot": "3439db9cd03b415b3648b48e15f00e547af51aae",
  "protocol": "CODEX_INTERBOOK_FILL_LEDGER_IN_PROGRESS_V1",
  "scope": "同书互证；候选皆未执行补齐，不得冒充盲读。",
  "sources": {
   "preview_summary": {
-   "path": "codex_M5_preview/summary.json",
+   "path": "archive/codex_pilots/codex_M5_preview/summary.json",
    "sha256": "089fab85d14333eacc79d692f09073b7dc7edbbe5b9f4e99253ff6d87a82c820"
   },
   "candidate_targets": {
-   "path": "codex_M5_preview/candidate_targets.json",
+   "path": "archive/codex_pilots/codex_M5_preview/candidate_targets.json",
    "sha256": "267025dbc49102f3c10172c8a9f9c9fd604291722f33ecf65e83b4041ea871c5"
   },
   "candidate_sources": {
-   "path": "codex_M5_preview/candidate_sources.json",
+   "path": "archive/codex_pilots/codex_M5_preview/candidate_sources.json",
    "sha256": "e403159134bdd69607bdd88df8c1ff6b2a46430f03c0fdca7106b0a0e3c7db8e"
   },
   "sample_visual_review": {
-   "path": "codex_M5_preview/review_alignment_sample.json",
+   "path": "archive/codex_pilots/codex_M5_preview/review_alignment_sample.json",
    "sha256": "c711c5545fc286701e803f28da5bfad032cc470facd73c5b6608df3697135d06"
   },
   "independent_visual_comparison": {
-   "path": "codex_M5_blind_comparison.json",
+   "path": "archive/codex_era/codex_M5_blind_comparison.json",
    "sha256": "a4a8f6ddd9e6fac691a439b6884ede558955b070f55a0a45abc535e3be8d61a6"
   },
   "late_r_background": {
-   "path": "codex_R_late_background.md",
+   "path": "archive/codex_era/codex_R_late_background.md",
    "sha256": "a95135eb650b42b603fe62614dce3ab0706453d8fe42414de31652ef38dba330"
   },
   "late_r_sample_plan": {
-   "path": "codex_R_late_sample_plan.json",
+   "path": "archive/codex_era/codex_R_late_sample_plan.json",
    "sha256": "1ea8ebfbd3ad5313e6cc6b94228b89fbf9563eeabfdea7eafe907fa3d4f801d2"
   },
   "late_r_sample_comparison": {
-   "path": "codex_R_late_sample_comparison.json",
+   "path": "archive/codex_era/codex_R_late_sample_comparison.json",
    "sha256": "686c464392fdb155ef3b88b15cef0b5abc63704cf395fcfba491b2b62e0aacbe"
   }
  },

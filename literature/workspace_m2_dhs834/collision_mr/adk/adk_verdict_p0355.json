@@ -1,0 +1,228 @@
+{
+ "page": 355,
+ "arbiter": "lean-adjudicator",
+ "method": "拼条+按需放大+反拼互证",
+ "verdicts": [
+  {
+   "position": 5,
+   "field": "source_M",
+   "v1": "zoà : l. sit [疑:fit/sit]",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "row5 M 墨迹 ſit：平滑长ſ无横杠（zoom M_850，对照同页 t 带横杠形），判 sit 非 fit；同页互证 row3 息 同拼 ſit。"
+  },
+  {
+   "position": 19,
+   "field": "source_M",
+   "v1": "sou vàn ong",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "vàn 的 v 两笔清晰（zoom M_2130），与 u 形迥异，写出即录。",
+   "initial_confirmed": true
+  },
+  {
+   "position": 21,
+   "field": "source_R",
+   "v1": "chun fong",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "chun fong 的 f 带下降环+横杠（strip4/cmp 清楚），墨迹即 f，忠实转写；M 栏同词作 hong。墨迹上有双 ˇ 调号可见，封存 tone 数组为 T99——存疑留核。",
+   "initial_confirmed": true
+  },
+  {
+   "position": 5,
+   "field": "M",
+   "v1": "l",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "row5 M 「? .」处放大为 ℓ 形环笔+点（zoom M_850），与 L 栏西班牙文 silla 的 l 同形，录 l.（似缩写号，非词内 -l 韵尾）。rr 的「?」读法不成立。"
+  },
+  {
+   "position": 19,
+   "field": "M",
+   "v1": "vàn",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "同 idx2 格：v 两笔清晰，录 v。",
+   "initial_confirmed": true
+  },
+  {
+   "position": 14,
+   "field": "R",
+   "v1": "it",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "R 栏 row14 墨迹 it 在（strip3）；反拼 一=it，-t 为闽南音节合法韵尾（入声），「官话存疑」不成立。"
+  },
+  {
+   "position": 2,
+   "field": "M",
+   "v1": "cūan : cūã ca…",
+   "rr": "uan: cua oa",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "一致",
+   "note": "row2 M 全行墨迹 cuan : cua oa …（zoom M_460）：token2=cua（非 cūã），token3=oa（非 ca；同页互证 row15 同形 cua oa）。首词初 c 墨迹存在，rr 裁片只见 uan，修复取 rr 读法+补初 c。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 4,
+   "field": "M",
+   "v1": "zoa",
+   "rr": "soa",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "row4 M 首字母 ʒ 带下降环=z（zoom M_730）；同页互证 row18 同字同形 zoà，R 栏同词 zū；对照平滑 ſ 的 sau/sou/sit 排除 soa。"
+  },
+  {
+   "position": 4,
+   "field": "R",
+   "v1": "zu [疑:zu/ju]",
+   "rr": "zū",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "缺失",
+   "note": "zu/zu 疑 j 不成立：R 栏 ʒ 形即 z（zoom R_730）。但 u 上横杠+点清楚（=zū），封存值漏录横杠（tone T99）——如需补可 tone_marks_new [\"T05 (平横)\"]，按 V1对不自动进修复。"
+  },
+  {
+   "position": 5,
+   "field": "M",
+   "v1": "zoà : l. sit [疑:fit/sit]",
+   "rr": "soà: ?. sit",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "同 row5 M 格：首字母 z 形非 soà（idx8 同证）；「? .」实为 ℓ/l.（idx4 同证）；sit 为平滑长ſ（idx1 同证）。"
+  },
+  {
+   "position": 5,
+   "field": "R",
+   "v1": "ze",
+   "rr": "zī",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "缺失",
+   "note": "R 栏 row5 墨迹 z+e+横杠+点=zē（zoom R_730 清楚）：元音字母 e 与 v1 一致，rr 的 zī 元音 i 错。横杠封存未录（T99）——缺失留核。"
+  },
+  {
+   "position": 6,
+   "field": "M",
+   "v1": "zoà ca",
+   "rr": "soà ca",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "row6 M 首字母 z 形（strip1），zoà ca 忠实；同页互证 row4/9/18 同形。"
+  },
+  {
+   "position": 7,
+   "field": "M",
+   "v1": "teng sit",
+   "rr": "fēng sit",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "row7 M 首字母为 t 形（高竖+横杠、无降环，与 row17 ta、row14 tit 同形，cmp_r7M/r17M/r14M 对比）；反拼 停=tēng，fēng 非闽南音节，rr 之 f 不采。第二词平滑 ſ=sit。"
+  },
+  {
+   "position": 7,
+   "field": "R",
+   "v1": "teng ze",
+   "rr": "fēng zī",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "缺失",
+   "note": "R 栏 row7 同词（停息）跨栏互证亦应 tēng；rr 的 fēng 与 zī 均不采（元音墨迹为 e，R_1080）。但两 e 上横杠清楚，封存 T99 漏录——缺失留核。"
+  },
+  {
+   "position": 9,
+   "field": "M",
+   "v1": "zoà cun",
+   "rr": "soà cūn",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "row9 M ʒoà cun（zoom M_1330）：z 形；cun 之上为污渍块（T99），无清楚横杠，rr 的 cūn 不采。"
+  },
+  {
+   "position": 14,
+   "field": "M",
+   "v1": "tit yo chit e",
+   "rr": "sīt yo chit e",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "row14 M 首词 t 带横杠（zoom M_1920，与平滑长ſ对立、与 row17 ta 同形），判 tit 非 sīt；反拼 勒腰一下=tit io chit e 结构自洽。墨迹调号杂（污渍+ˇ），存疑。"
+  },
+  {
+   "position": 16,
+   "field": "M",
+   "v1": "sa [疑:sa/soa]",
+   "rr": "sīa",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "存疑",
+   "ink": "soa",
+   "note": "row16 M（zoom M_2130 高倍）：ſ 后有一上标小字（o 类合体小字）再接 a——既非 sa（中间确有字），亦非 sīa（无 i 无点）。反拼 卸=suà，DHS 拼法 soa 合；上标小字残留歧义（上标 o/鼻化号）已尽量放大仍偏小，判 soa。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 17,
+   "field": "M",
+   "v1": "he ta",
+   "rr": "he tān",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "row17 M 墨迹 he ta.（zoom M_2240）：t 带横杠+a+句点，无 n、无横杠；rr 的 tān 系推断非墨迹。"
+  },
+  {
+   "position": 18,
+   "field": "M",
+   "v1": "zoà chin",
+   "rr": "soà chīn",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "row18 M ʒoà chin（zoom M_2130）：z 形；i 上为 ˇ 调号非横杠，chīn 无据。同页互证 row4/6/9 同形 z。"
+  },
+  {
+   "position": 19,
+   "field": "R",
+   "v1": "zū yèn uang",
+   "rr": "zū yěn vōng",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "一致",
+   "note": "R 栏 row19 尾词首字母 v 两笔形（zoom R_2130 + 高倍裁片 cmp_r19R3），与同行 zū/cun 的 u 形迥异，v 墨迹成立；尾词轮廓 v-o-n-g，v1 的 uang 不采。yèn 上 ˇ 双方同录。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 20,
+   "field": "R",
+   "v1": "zū cun",
+   "rr": "zū cōn",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "位置差",
+   "note": "R 栏 row20 墨迹 zū cōn（zoom R_2560/高倍 cmp_r20R）：元音为 o 非 u，且 o 上横杠清楚（平调号）；封存 zu·cun 之字母与第二调号均须改，故录 tone_marks_new（第二位 T99→T05，首位 zū 横杠本已 T05 不动）。",
+   "tone_marks_new": [
+    "T05 (平橫)",
+    "T05 (平橫)"
+   ]
+  }
+ ]
+}

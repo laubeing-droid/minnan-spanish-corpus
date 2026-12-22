@@ -1,0 +1,476 @@
+{
+ "page": 299,
+ "arbiter": "lean-adjudicator",
+ "method": "拼条+按需放大+反拼互证",
+ "verdicts": [
+  {
+   "position": 3,
+   "field": "source_R",
+   "v1": "fúi lý.",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "fv声母项。R栏非理行 4x 放大：首字母为真 f（有横穿笔及下垂钩，与同页 h 形成对照），墨迹=fúi lý，写出即录。调号：ui 上平横(T05)+y 上升斜(T01) 与 v1 数组一致；ui 调号上方另见一枚小 v 形附加记号（杂记，待核，不影响字母）。rr 为空，重读者未异议。"
+  },
+  {
+   "position": 12,
+   "field": "source_R",
+   "v1": "siāng fàn.",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "fv声母项。R栏相反行 2x 放大：fàn 之 f 横穿笔清晰，真墨迹。siāng fàn 字母与 v1 全合。调号 ia 平横+a 上降斜与 v1 [T05,T02] 相容。rr 为空。"
+  },
+  {
+   "position": 3,
+   "field": "M",
+   "v1": "l",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "音系非法韵尾:-l 项。4x 复核 M 栏非理行=hūy lȳ.：l 为第二音节（理）之声母，全页无独立 l 音节，-l 为分词误报，封存值忠实。调号：hu 上记号 4x 呈升斜形（v1 记 T05 平橫，几何存疑）；第二调号被 lȳ 后墨团遮蔽，不可辨。"
+  },
+  {
+   "position": 14,
+   "field": "M",
+   "v1": "L",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "缺失",
+   "note": "音系非法韵尾:-l 项。4x 复核 M 栏抵撞行=tī tūng; L quy quy:：独立大写 L 真实墨迹（缩略/补记号性质，非音节），封存值忠实，非非法韵尾错误。tūng 上方与第二 quy 上方各有上置「4」形小记号（v1 未录，标注层待核）；两 quy 上之调号（升斜/v 形）v1 数组亦未录，故 tone_mark=缺失。"
+  },
+  {
+   "position": 1,
+   "field": "M",
+   "v1": "bīen siôg.",
+   "rr": "bien siej",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "4x 复核 M 栏绵續行=bīen siôg.：第二音节首字母为长 s（ſ，无横穿笔，与 fúi 之 f 对照）；元音为圆 o 非 e；尾字母 g（下垂环）非 j。rr 同行误读（bien siej 不成立：o≠e、g≠j）。调号：bie 上平横=T05 一致；o 上记号 4x 呈升斜形（v1 记 T03，几何存疑，且该音节为入声，或与 T06/T07 交叉号相关，待核）。"
+  },
+  {
+   "position": 1,
+   "field": "R",
+   "v1": "miên zōg. [刪除線:zōg]",
+   "rr": "mien zo",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "4x 复核 R 栏同行=miên zōg.：g 在（下垂环与 M 栏 siôg 之 g 同形互证）；e 上尖顶帽=T03、o 上平横=T05 与 v1 数组一致。重要：4x 未见任何删除线——v1 之 [刪除線:zōg] 标注不成立，zo 上横线为平声调号（与 M 栏 bīen 调号同形同位互证）。letters 无争议判 V1；该删除线标注建议另案移除。"
+  },
+  {
+   "position": 3,
+   "field": "M",
+   "v1": "hūy lȳ.",
+   "rr": "ngou giej",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "重读错行：rr 读者漏计 pos2「Contra. p̃.」子行，其 position N（N≥2）整体对应实际行 N+1——本项 rr ngou gieg 即 pos4（忤）行读音。M 栏非理行墨迹=hūy lȳ.，V1 忠实。调号：hu 上记号呈升斜形 vs v1 T05（存疑）；第二调号在墨团旁不可辨。"
+  },
+  {
+   "position": 3,
+   "field": "R",
+   "v1": "fúi lý.",
+   "rr": "ngu",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "同上重读错行：rr ngu=pos4 R（ngû）。R 栏非理行墨迹=fúi lý.（f 真实，见 q1），V1 忠实。调号 [T05,T01] 一致。"
+  },
+  {
+   "position": 4,
+   "field": "M",
+   "v1": "ngóu giē̃.",
+   "rr": "chiong",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "一致",
+   "ink": "ngóu giēg.",
+   "note": "rr=错行（pos5 chión→chiong）。M 栏忤行 4x/8x：第二音节韵尾为 g（下垂环清晰；与 pos6/9/10/16/19 之 gieg 同形同页互证），非鼻化 tilde——v1 之 giē̃ 无墨迹据。调号：ou 上升斜=T01 一致；ie 上记号（短横+上钩）与 v1 T03 相容，数组不动。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 4,
+   "field": "R",
+   "v1": "ngû.",
+   "rr": "chong",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "rr=错行（pos5 R chōⁿg→chong）。R 栏忤行墨迹=ngû.（u 上尖顶帽 T03 清晰），V1 忠实。"
+  },
+  {
+   "position": 5,
+   "field": "M",
+   "v1": "chión [残]",
+   "rr": "giej",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "存疑",
+   "ink": "chiong",
+   "note": "rr=错行（pos6 gieg→giej）。M 栏縱行 8x：主词 chiong 完整清晰——n 与 g 两个字母俱在（v1 之 chión 漏 g）；o 上为交叉 X 形记号+上置小钩（v1 记 T03 尖頂帽，几何不符，故不设调号处置，修复自动延迟待核）；主词右上方另有极小上置残字（8x 下似两行微型字迹 ᵃⁿ/ᵉ），真不可判读——v1 之 [残] 标注应移至该残字，主词本身不残。反拼：縱 chiong=tsiong 文读，合。"
+  },
+  {
+   "position": 5,
+   "field": "R",
+   "v1": "chōⁿg.",
+   "rr": "ngue",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "rr=错行（pos6 R ngūe→ngue）。R 栏縱行墨迹=chōⁿg.（o 上平横+上置 ⁿ+尾 g，2x 清晰），V1 忠实，ⁿ 为鼻化符实据。调号 [T03]——主记号平横，v1 记 T03 尖頂帽，2x 下勉强相容，判一致。"
+  },
+  {
+   "position": 6,
+   "field": "M",
+   "v1": "giēg",
+   "rr": "heng huī giej",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "rr=错行（pos7 M hēng: huāⁿ: giēg; →heng huī giej）。M 栏逆行墨迹=giēg（带匠人椭圆圈号，圈非字母），V1 忠实。ie 上调号在，与 v1 [T03,T06/T07] 相容。"
+  },
+  {
+   "position": 6,
+   "field": "R",
+   "v1": "ngūe.",
+   "rr": "heng",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "rr=错行（pos7 R→heng，该 rr 之 e 读法反而佐证 q16 之 hēng 校正）。R 栏逆行墨迹=ngūe.（u 上平横），V1 忠实。"
+  },
+  {
+   "position": 7,
+   "field": "M",
+   "v1": "hēng: hūā̃: giēg;",
+   "rr": "zun",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "位置差",
+   "ink": "hēng: huāⁿ: giēg;",
+   "note": "rr=错行（pos8 zun）。M 栏橫行 6x 全行复核：hēng 之 e 上为清晰平横（v1 数组首码 T03 不符→改 T05）；第二词墨迹=huāⁿ——ua 上平横+其后独立上置 ⁿ（两峰 n 形清晰）——v1 作 hūā̃（tilde 并合式）非忠实形，同页 chōⁿg 同符互证；giēg; 及标点（: : ;）与 v1 合。giēg 上调号几何存疑但无可证伪，维持 v1 后两码。",
+   "tone_marks_new": [
+    "T05 (平橫)",
+    "T05 (平橫)",
+    "T03 (尖頂帽)",
+    "T06/T07 (交叉入聲號)"
+   ]
+  },
+  {
+   "position": 7,
+   "field": "R",
+   "v1": "hāng.",
+   "rr": "zun",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "位置差",
+   "ink": "hêng.",
+   "note": "rr=错行（pos8 R zûn→zun）。R 栏橫行 4x：元音为闭口小环 e（非 a）——与 M 栏同行 hēng 及 R 栏 pos19 hēng 同形同页互证；甘字典桥接：橫=Hêng（页175），hāng 无据。调号 4x 为尖顶帽形（T03），v1 记 T05 平橫不符→改。",
+   "tone_marks_new": [
+    "T03 (尖頂帽)"
+   ]
+  },
+  {
+   "position": 8,
+   "field": "M",
+   "v1": "zūn.",
+   "rr": "ngou giej",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "rr=错行（pos9 M ngóu giēg→ngou gieg）。M 栏徇行墨迹=zūn.（u 上平横），V1 忠实。"
+  },
+  {
+   "position": 8,
+   "field": "R",
+   "v1": "zûn.",
+   "rr": "ngin ngue",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "rr=错行（pos9 R ngûⁿ ngūe→ngin ngue，其 n 尾恰暴露 ⁿ 实有，见 q20）。R 栏徇行墨迹=zûn.（尖顶帽），V1 忠实。"
+  },
+  {
+   "position": 9,
+   "field": "M",
+   "v1": "ngóu giēg",
+   "rr": "pue giej",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "rr=错行（pos10 M pūe giēg→pue giej）。M 栏忤逆行墨迹=ngóu giēg（匠人椭圆圈号，圈非字母），V1 忠实。行内调号被圈线干扰，几何 2x 不可细辨，存疑。"
+  },
+  {
+   "position": 9,
+   "field": "R",
+   "v1": "ngû ngûe.",
+   "rr": "ping ngue",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "存疑",
+   "ink": "ngûⁿ ngūe.",
+   "note": "rr=错行（pos10 R pūiⁿ ngūe→ping ngue）。R 栏忤逆行 2x/4x：首音节 ngû 后上置 ⁿ（两峰 n 形）清晰实有——v1 漏录 ⁿ。次音节 ngūe. 平横一致。首音节调号 2x 呈升斜形 vs v1 T03，存疑，故不设调号处置（修复延迟待核）。反拼：忤 ngóoⁿ，鼻化符合。"
+  },
+  {
+   "position": 10,
+   "field": "M",
+   "v1": "pūe giēg.",
+   "rr": "pue biu",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "rr=错行（pos11 M pūe bīū→pue biu）。M 栏悖逆行墨迹=pūe giēg.，字母与 v1 全合（首字母 P 形偏大写，与 pos11 B、rowA B 同为匠人大小写混用，转写规约层面另案，不构成本项字母差）。调号：ue 上记号 2x 呈 v/caron 形 vs v1 T05 平横，存疑。"
+  },
+  {
+   "position": 10,
+   "field": "R",
+   "v1": "pūi ngūe.",
+   "rr": "ping ngue",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "rr=错行（pos11 R pūiⁿ ngūe→ping ngue）。R 栏悖逆行 8x：pūi（平横清晰）+ngūe.——ui 后紧贴墨团，若藏上置 ⁿ（同 pos9 同构）则不可见；可判读字母与 v1 全合，无据改字。墨团疑点记入待核清单。"
+  },
+  {
+   "position": 11,
+   "field": "M",
+   "v1": "pūe bīū.",
+   "rr": "siang huan",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "rr=错行（pos12 M siàng huān→siang huan）。M 栏悖謬行墨迹=pūe Bīū（第二音节 B 呈两环大写形——大小写转写规约另案，见 flags；本项 rr 为错行，无实质分歧）。调号几何 2x 存疑。"
+  },
+  {
+   "position": 11,
+   "field": "R",
+   "v1": "pūi ngūe.",
+   "rr": "siang fan",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "rr=错行（pos12 R siāng fàn→siang fan）。R 栏悖謬行墨迹=pūi ngūe.（平横×2 清晰，8x），ui 后墨团疑藏 ⁿ 同 q22，可判字母与 v1 合。"
+  },
+  {
+   "position": 12,
+   "field": "M",
+   "v1": "siàng huān.",
+   "rr": "sio pue",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "rr=错行（pos13 M siō pūe→sio pue）。M 栏相反行墨迹=siàng huān.（ia 上升斜清晰+ua 上记号在），V1 忠实，调号 [T01,T05] 相容。"
+  },
+  {
+   "position": 12,
+   "field": "R",
+   "v1": "siāng fàn.",
+   "rr": "siang pui",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "rr=错行（pos13 R siāng pùi→siang pui）。R 栏相反行墨迹=siāng fàn.（f 横穿笔清晰，见 q2），V1 忠实。"
+  },
+  {
+   "position": 13,
+   "field": "M",
+   "v1": "siō pūe.",
+   "rr": "tu tung, ty ty",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "rr=错行（pos14 M tī tūng; L quy quy:→tu tung, ty ty）。M 栏相背行墨迹=siō pūe.，V1 忠实。调号：io 上记号 2x 呈升斜形、ue 上呈 v 形，vs v1 [T05,T05]，存疑。"
+  },
+  {
+   "position": 13,
+   "field": "R",
+   "v1": "siāng pùi.",
+   "rr": "ty choang",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "rr=错行（pos14 R tì chòang→ty choang）。R 栏相背行墨迹=siāng pùi.（ui 上平横清晰），V1 忠实；v1 数组次码 T02 降斜与平横形存疑。"
+  },
+  {
+   "position": 14,
+   "field": "M",
+   "v1": "tī tūng; L quy quy:",
+   "rr": "ty guim",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "缺失",
+   "note": "rr=错行（pos15 M ûy guîm→ty guim，其 guim 恰佐证 q31 之 guīm 发现）。M 栏抵撞行 4x 全复核：tī tūng; L quy quy: 字母与 v1 全合（独立 L 实有）；tūng 上方墨团+上置「4」形记号、第二 quy 上方 v 形+「4」形记号未录（标注层待核）；两 quy 之调号（升斜/v 形）v1 数组未录→tone_mark=缺失。"
+  },
+  {
+   "position": 14,
+   "field": "R",
+   "v1": "tì chòang.",
+   "rr": "ty guin",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "rr=错行（pos15 R ûy guīn→ty guin，其 guin 佐证 q32）。R 栏抵撞行墨迹=tì chòang.（tì 降斜清晰），V1 忠实；choāng 上记号 2x 呈平横形 vs v1 T02，存疑。"
+  },
+  {
+   "position": 15,
+   "field": "M",
+   "v1": "ûi gìm.",
+   "rr": "ty giej",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "一致",
+   "ink": "ûy guīm.",
+   "note": "rr=错行（pos16 M ûy giēg→ty giej）。M 栏違禁行 4x/8x：首音节=ûy（第二字母带下延尾，与同页 hūy/quy/tēy 同形互证——M 栏 ui 尾双元音惯写 y；甘字典桥接 違=Ûî 页808，证 uy=ui 之书写变体）；次音节=g-u-i-m 四字母清晰（v1 之 gìm 漏 u）。调号：û 上尖顶帽=T03 一致；guim 上记号 4x 呈尖顶/凹角形，与 v1 T04 相容，数组不动。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 15,
+   "field": "R",
+   "v1": "ûi gìn.",
+   "rr": "ty ngue",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "位置差",
+   "ink": "ûy guīn.",
+   "note": "rr=错行（pos16 R ûy ngūe→ty ngue）。R 栏違禁行 4x：首音节=ûy（y 下延尾清晰）；次音节=g-u-i-n 四字母清晰（v1 之 gìn 漏 u）；ui 上为清晰平横（v1 记 T02 降斜不符→改 T05）；û 上尖顶帽=T03 一致。",
+   "tone_marks_new": [
+    "T03 (尖頂帽)",
+    "T05 (平橫)"
+   ]
+  },
+  {
+   "position": 16,
+   "field": "M",
+   "v1": "ûi giēg.",
+   "rr": "tu chui",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "存疑",
+   "ink": "ûy giēg.",
+   "note": "rr=错行（pos17 M tì chūy→tu chui）。M 栏違逆行 4x：首音节=ûy（y 尾同形互证，v1 之 ûi 非忠实）；giēg 之 g 尾清晰。首音节调号区有墨团干扰，ie 上呈升斜+小记号，与 v1 [T03,T03,T06/T07] 无可证伪之处，数组不动（letters 修复不触及调号数组）。行尾另见行下小杂记号（非字母）。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 16,
+   "field": "R",
+   "v1": "ûi ngūe.",
+   "rr": "ty guen",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "一致",
+   "ink": "ûy ngūe.",
+   "note": "rr=错行（pos17 R tì gūen→ty guen）。R 栏違逆行 4x：首音节=ûy（y 尾清晰，v1 之 ûi 非忠实）；ngūe. 平横一致，调号 [T03,T05] 全合，数组不动。行尾右下另见小杂记号（疑插入/勾划记号，非本词字母）。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 17,
+   "field": "M",
+   "v1": "tī chūĩ.",
+   "rr": "ngou cui",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "一致",
+   "ink": "tì chūy.",
+   "note": "rr=错行（pos18 M ngouⁿ cuy→ngou cui）。M 栏抵口行 8x：次音节=c-h-u-y，末字母为带下延尾之 y（v1 之 chūĩ tilde 形无墨迹据；口 chúiⁿ，y 为 M 栏 i 尾惯写互证）；词右上方另有一小钩形上置记号（形似小 c，疑鼻化符或杂记号，8x 不可定，待核——ⁿ 形证见 pos18/rowF）；tì 降斜清晰=T02 一致，chūy 上平横=T05 一致，数组不动。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 17,
+   "field": "R",
+   "v1": "tì gūen.",
+   "rr": "ngin cui",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "rr=错行（pos18 R ngû cùi→ngin cui）。R 栏抵口行墨迹=tì gūen.（4x：g-u-e-n 清晰，tì 降斜清晰），V1 忠实；ue 上平横之落点（u 抑或跨 ue）2x 存疑。"
+  },
+  {
+   "position": 18,
+   "field": "M",
+   "v1": "ngòu cūĩ.",
+   "rr": "heng giej",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "存疑",
+   "ink": "ngouⁿ cuy",
+   "note": "rr=错行（pos19 M hēng giēg→heng giej）。M 栏忤鬼行 8x：ngou 后上置 ⁿ 清晰（两峰 n 形，v1 漏录；ⁿ 左侧另有置高短横一笔，归属——首音节调号抑或与 ⁿ 连写——不可定）；次音节末字母为 y（下延尾清晰，v1 之 cūĩ tilde 形无据；M 栏 i 尾惯写 y 互证）；cuy 上方有大墨团，恐遮记号。调号几何整体存疑，不设处置（延迟）。"
+  },
+  {
+   "position": 18,
+   "field": "R",
+   "v1": "ngû cùi.",
+   "rr": "heng ngue",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "rr=错行（pos19 R hēng ngūe→heng ngue）。R 栏忤鬼行 8x：ngû（尖顶帽 T03）+cùi（ui 上降斜 T02 清晰，i 带点）——v1 字母调号全合。注意 R 栏此词作 cui（i 尾）与 M 栏 cuy（y 尾）为两栏书写差异，各自忠实。"
+  },
+  {
+   "position": 19,
+   "field": "M",
+   "v1": "hēng giēg",
+   "rr": "tiau",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "rr=错行（pos20 M tiáu→tiau）。M 栏橫逆行墨迹=hēng giēg（匠人椭圆圈号，非字母），V1 忠实；e 上平横、ie 上记号与 v1 [T05,T03,T06/T07] 相容。"
+  },
+  {
+   "position": 19,
+   "field": "R",
+   "v1": "hēng ngūe.",
+   "rr": "tian",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "rr=错行（pos20 R tiāu→tian）。R 栏橫逆行 4x：元音为闭口 e（hēng，与 M 栏同形互证）——v1 字母合；首音节调号 4x 为清晰尖顶帽形（T03 形），v1 记 T05 平橫不符——本项字母无争议故判 V1对，调号数组建议另案校正为 [T03,T05]；次音节 ngūe 平横一致。"
+  },
+  {
+   "position": 20,
+   "field": "M",
+   "v1": "tiáu.",
+   "rr": "tey tung",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "rr=错行（pos21 M tēy tūng→tey tung）。M 栏鵬刁行墨迹=tiáu.（a 上升斜 T01 清晰），V1 忠实；H 栏该行首字被墨团遮（v1 记 [残] 鵬刁 相符）。"
+  },
+  {
+   "position": 20,
+   "field": "R",
+   "v1": "tiāu.",
+   "rr": "ty choang",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "rr=错行（pos21 R tì chòang→ty choang）。R 栏鵬刁行墨迹=tiāu.（a 上平横 T05 清晰），V1 忠实。"
+  },
+  {
+   "position": 21,
+   "field": "M",
+   "v1": "tēy tūng",
+   "rr": "queg",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "rr=错行（pos22 M quēg→queg）。M 栏抵撞行墨迹=tēy tūng（匠人椭圆圈号，非字母；y 尾、双平横清晰），V1 忠实；首音节调号几何 2x 存疑（v1 数组 T02 与串面 ē 亦不一致，串面/数组口径问题见 flags）。"
+  },
+  {
+   "position": 21,
+   "field": "R",
+   "v1": "tì chòang.",
+   "rr": "guig",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "rr=错行（pos22 R gūig→guig）。R 栏抵撞行墨迹=tì chòang.（tì 降斜清晰；choāng 上记号 2x 呈平横形 vs v1 T02，存疑），字母全合，V1 忠实。"
+  }
+ ]
+}

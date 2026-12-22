@@ -1,0 +1,243 @@
+{
+ "page": 294,
+ "arbiter": "lean-adjudicator",
+ "method": "拼条+按需放大+反拼互证",
+ "verdicts": [
+  {
+   "position": 1,
+   "field": "source_M",
+   "v1": "chéng fú",
+   "rr": "",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "存疑",
+   "ink": "chéng tú",
+   "note": "p1 M：墨迹为 chéng+高字母+u，高字母与本手 p2 tun / p3 tun 的 t 同构（竖笔+顶部环），无 f 交叉杠；H 栏 4x 放大为「征誅」（言+朱，非討），官话栏 chěng chǔ 互证词义，反拼 chéng-tú=征誅 吻合。封存 fú 之 f 系误读，音系非法声母 flag 解除。调符：e 上与 tu 上均为升斜符（后者带重墨团），v1 记 T01×2 与墨迹同，rr 记首字平横异。",
+   "tone_marks_new": [
+    "T01 (升斜)",
+    "T01 (升斜)"
+   ]
+  },
+  {
+   "position": 1,
+   "field": "M",
+   "v1": "fú",
+   "rr": "",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "存疑",
+   "ink": "tú",
+   "note": "q1 之 token 层：墨迹第二音节声母为 t（同页 tun 同构互证 + H=誅 反拼），非 f。rr 空缺。tone_marks_unchanged：该字调符封存记 T01 升斜，与墨迹同。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 5,
+   "field": "M",
+   "v1": "l",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "p5 M：墨迹为 luy chiog:（4x 放大 l/u/y 三笔分明，chiog 之 o、g 与冒号清晰）。所 flag 的「l」是 luy 的声母而非 -l 韵尾：扫查器 VOW 元音表（literature/tools/sweep_phonotactics.py:29）不含 ŭ（u-breve），把 lŭy 切成 l+y 造出伪 token「l」。封存值字母层正确，flag 解除。调符：v1 记 T04+T99，rr 记 ǎ+ǐ，两层不一致（墨迹首字斜符、次字斜符+曲符难定型）。"
+  },
+  {
+   "position": 6,
+   "field": "M",
+   "v1": "l",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "p6 M：墨迹确有独立「l.」（竖笔+点，缩写号；封存与重读均照录）——是缩写 token 而非带 -l 韵尾的音节，音系非法韵尾 flag 系误报，解除。右侧词尾经整页续查为 pîapoû:+波曲符（M 栏裁片右缘截断，已按纪律查整页续笔）。"
+  },
+  {
+   "position": 6,
+   "field": "M",
+   "v1": "pîapo",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "p6 M：稀有韵母 -iapo 为真实墨迹（pîapoû 波曲符+冒号，整页续查确认词尾），非误读造韵；照录不解。调符两层读法不一（v1 尖帽/凹角×2 vs rr 平横化），存疑。"
+  },
+  {
+   "position": 9,
+   "field": "M",
+   "v1": "l",
+   "rr": "",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "存疑",
+   "ink": "ly pou",
+   "note": "p9 M：同尺度极大放大对比：p5 首字=luy（l+u 双弧+y 降笔，三要素），p11=ley，而本行首字仅 l+y 两要素、u 弧缺位——墨迹为 ly（y=半元音 i 类拼写，反拼 lí=吏 部 吻合）。封存 lŭy 多一 u；rr lǐ 缺 y 且无据。所 flag 的「l」同 q3，系扫查器 ŭ 缺失致分词伪命中。两字上方均有波曲符（封存记 T04 凹角×2；rr 记 í/ō），调符层存疑，声调处置留待核。"
+  },
+  {
+   "position": 13,
+   "field": "M",
+   "v1": "siōgy",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "p13 M：墨迹为 ſiogy 一词连写（g=大环降笔，尾为 y 型降笔；o 与 g 之间无 n 的任何最小笔划）。本行 -l flag 的 v1=\"l\" 在墨迹与封存值中均不存在（现行 SWEEP_PHONOTACTICS_M.json 亦无此命中，系队列冻结时旧扫查遗留幻影），flag 解除。调符：io 上为斜符（升斜形），封存记 T05 平横、rr 记 ǒ 均不合，存疑。"
+  },
+  {
+   "position": 2,
+   "field": "R",
+   "v1": "t",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "p2 R：墨迹 chěng tǔn pēng，次字为 tun（-n 韵尾合法）。「t」伪 token 系扫查器 VOW 缺 ŭ 把 tŭn 切成 t+un 所致（同 sweep_phonotactics.py:29），flag 解除。调符两读同型（凹角×2+平横），且与墨迹（尖角、小曲、平横）相合。"
+  },
+  {
+   "position": 14,
+   "field": "R",
+   "v1": "châm",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "p14 R：墨迹确为 châm（a 上尖角清晰，m 三弧完整收尾）——17 世纪南京系官话保存 -m（参《西儒耳目資》châm 类），存疑类 flag 经墨迹确认属实，照录。次字墨迹 nguien（u 碗+i 点，尖角在其上），封存 ngüēn 缺 i（详 q17）。调符：a 上尖角两读均记；次字墨迹为尖角，v1 记 T05 平横、rr 未记，存疑。"
+  },
+  {
+   "position": 3,
+   "field": "M",
+   "v1": "chŭ̃ tŭ̃ pîã",
+   "rr": "chēng tūn piān",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "存疑",
+   "ink": "chuy tun pia.",
+   "note": "p3 M：整页裁查发现首字实为 chuy——y 降笔越过 M 栏裁片左界落在汉字栏裁片右缘（两裁片各截其半，盲读遂误 n、重读误 eng）。次字 tun（u 上重墨团盖住调符），两读字母层同。三字墨迹为 pia 带尖角+波曲并句点，rr 之尾 -n 无墨迹。反拼：吞併=thún-piàⁿ 合于次/三字；首字 chuy 语义待考（或为另读/旁注），字面层照录。调符层存疑，声调处置留待核。"
+  },
+  {
+   "position": 5,
+   "field": "M",
+   "v1": "lŭy chiog:",
+   "rr": "lǔi chǐng",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "p5 M：墨迹次字为 chiog:（c-h-i-o-g，o 碗与 g 降环清晰，冒号双点在），rr 之 chǐng（无 o 添 n）无墨迹依据；封存字母层全对。调符：次字封存诚实记 T99 污损，rr 判 ǐ；墨迹斜符+曲符难定型，存疑。"
+  },
+  {
+   "position": 7,
+   "field": "R",
+   "v1": "hīng pū",
+   "rr": "hèng pū",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "存疑",
+   "ink": "hêng pū",
+   "note": "p7 R：墨迹元音为 e（开口弧，无 i 点），rr 之 e 对、封存之 i 误。调符墨迹为尖角（e 上）+平横（u 上）：两层均未如实记尖角（v1 记 T05×2，rr 记抑符），故 ink 依墨迹给 hêng pū 并按尖角+平横落声调。",
+   "tone_marks_new": [
+    "T03 (尖頂帽)",
+    "T05 (平橫)"
+   ]
+  },
+  {
+   "position": 9,
+   "field": "M",
+   "v1": "lŭy poŭ",
+   "rr": "lǐ pōu",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "存疑",
+   "ink": "ly pou",
+   "note": "p9 M 两读字母差（同 q6 之字形裁决）：墨迹 ly pou——封存 lŭy 多 u、rr lǐ 缺 y，两皆误；反拼 lí=吏 吻合，同手互证 p5 luy / p11 ley。声调处置留待核（波曲符几何待定型）。"
+  },
+  {
+   "position": 11,
+   "field": "M",
+   "v1": "lèy poŭ",
+   "rr": "lěi pōu",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "p11 M：墨迹 ley pouû 形（l-e-y 三要素分明），封存 lèy 字母层全对；rr lěi 缺 y 无据。反拼 lé=礼 吻合。调符：e 上降斜符与封存 T02 同；ou 上波曲封存记 T04、rr 记 ō，存疑。"
+  },
+  {
+   "position": 13,
+   "field": "M",
+   "v1": "siōgy",
+   "rr": "siǒng gí",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "p13 M：墨迹为 ſiogy 连写一词（无 n 之最小笔划；尾 y 型降笔），封存字母层全对；rr 添 -ng- 并拆两词无墨迹依据。反拼 sio-gī=相議（相白读 sio + 議 gy，同手 y尾= i 类拼写互证）吻合。调符：io 上斜符（升斜形）与封存 T05 平横不合，rr 记 ǒ 亦不合，存疑。"
+  },
+  {
+   "position": 13,
+   "field": "R",
+   "v1": "siǎng gī",
+   "rr": "siāng gǔi",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "存疑",
+   "ink": "siâng gûi",
+   "note": "p13 R：墨迹次字为 g-u-i 三字母（g+u 碗+i，其上平横），rr 之 gui 字母层对、封存 gī 缺 u。调符墨迹=ia 上尖角+ui 上平横：v1 的 T04/T05 恰与墨迹同，rr 的 ā/ǔ 反误——故 ink 依墨迹给 siâng gûi 并按封存调符（T04+T05）落声调。",
+   "tone_marks_new": [
+    "T04 (凹角)",
+    "T05 (平橫)"
+   ]
+  },
+  {
+   "position": 14,
+   "field": "R",
+   "v1": "châm ngüēn",
+   "rr": "châm nguien",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "存疑",
+   "ink": "châm ngûien",
+   "note": "p14 R：墨迹次字 nguien（u 碗后 i 点明确，尖角压其上），rr 字母层对、封存 ngüēn 缺 i。墨迹两处调符均为尖角（a 上、ui 上），v1 次字记 T05 平横误、rr 次字未记——ink 依墨迹给 châm ngûien 并落双尖角。",
+   "tone_marks_new": [
+    "T03 (尖頂帽)",
+    "T03 (尖頂帽)"
+   ]
+  },
+  {
+   "position": 15,
+   "field": "M",
+   "v1": "chūn tāy",
+   "rr": "chūn [残]",
+   "verdict": "墨迹不明",
+   "letters": "待核",
+   "tone_mark": "存疑",
+   "note": "p15 M：首字 chūn 两读一致且墨迹平横符相符。次字为重墨涂团：x 高部被反复描粗成团，放大（2x/4x）与对比度增强后仍仅能辨首部浅弧、尾部 y 型降笔与句点——t-/a- 不可判。已尽放大+增强工具（读图纪律 6/7/8），真不可判读，落墨迹不明待核；封存 tāy 与涂团相容但无字面证据，rr 亦未给出替代值。"
+  },
+  {
+   "position": 18,
+   "field": "R",
+   "v1": "bī tiē chīn",
+   "rr": "bīt mīe chīn chūn",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "存疑",
+   "ink": "mie châ chūn",
+   "note": "p18 R（行锚：H=蜜 茶 料，M=Bit tē liaû 同行确认）：墨迹三词 mie / châ / chūn——首字 m 墨重成团（下行同字位 R19=mie 无前导 blob，故 blob 即重墨之 m，无独立 bīt）；次字 a 上尖角确凿（rr 之 chīn 误）；三字 u 碗+平横（chūn，非 chīn）。封存三词皆误（bī/tiē/chīn）；rr 得 mie、chūn 而多 bīt 且次词误 chīn——两皆误，ink 依墨迹。第三词 chūn 于 料(liàu) 无解，已在 flags 提请语义复核。调符墨迹=平横+尖角+平横。",
+   "tone_marks_new": [
+    "T05 (平橫)",
+    "T03 (尖頂帽)",
+    "T05 (平橫)"
+   ]
+  },
+  {
+   "position": 20,
+   "field": "R",
+   "v1": "pâu châ",
+   "rr": "pōu châ",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "存疑",
+   "ink": "pōu châ",
+   "note": "p20 R：墨迹首词元音为 o+u（p 后 o 碗+u 之字齿，其上平横），rr 之 pōu 字母层对、封存 pâu（a）无据；次字 châ 尖角两读均合。墨迹调符=平横+尖角，与 rr 同、v1 首字尖角误，故按 rr 值落声调。",
+   "tone_marks_new": [
+    "T05 (平橫)",
+    "T03 (尖頂帽)"
+   ]
+  }
+ ]
+}

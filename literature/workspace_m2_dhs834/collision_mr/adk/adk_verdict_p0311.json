@@ -1,0 +1,362 @@
+{
+ "page": 311,
+ "arbiter": "lean-adjudicator",
+ "method": "拼条+按需放大+反拼互证",
+ "verdicts": [
+  {
+   "position": 6,
+   "field": "M",
+   "v1": "xīn",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "M栏pos6放大(zoom_M_860)：墨迹确为 xīn（x+i点+macron+n）。x 写出即录（规约四·5 字母层），音系非法声母旗标不改墨迹。"
+  },
+  {
+   "position": 7,
+   "field": "M",
+   "v1": "s",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "M栏pos7放大(zoom_M_1020)：墨迹 sŷ sŷ. ，无 -s 韵尾；句点非 s。第二音节元音带下延尾（y形），见 #16。"
+  },
+  {
+   "position": 12,
+   "field": "M",
+   "v1": "s",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "M栏pos12放大(zoom_M_1560)：墨迹 cāu sȳ tè. ，末音节 tè 句点收笔，无 -s 韵尾。"
+  },
+  {
+   "position": 14,
+   "field": "M",
+   "v1": "Buṽ",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "M栏pos14墨迹 Buṽ; mỹ. 清晣（strip3/zoom_M_2150 一带），v 韵尾写出即录。"
+  },
+  {
+   "position": 16,
+   "field": "M",
+   "v1": "buṽ",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "M栏pos16圈注 buṽ.（zoom_M_2280），无上置符（T00 無標號相符）。"
+  },
+  {
+   "position": 2,
+   "field": "R",
+   "v1": "chām",
+   "rr": "",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "存疑",
+   "ink": "choǐn gōy",
+   "note": "R栏pos2放大(zoom_R_430)：墨迹为 choǐn gōy（首音节 ch+o碗+i窄笔+n，上置ˇ形符），与 v1 片段 chām 完全不符（v1 系误串 M 栏同位值）；rr 空。修复随 #10 同格联动。"
+  },
+  {
+   "position": 9,
+   "field": "R",
+   "v1": "m",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "R栏pos9墨迹 mŷ.（帽），旗标片段 m 为 mŷ 之截取，墨迹相符。"
+  },
+  {
+   "position": 10,
+   "field": "R",
+   "v1": "m",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "R栏pos10墨迹 chiāng mŷ. 清晣（strip2），片段 m 同上为截取。"
+  },
+  {
+   "position": 16,
+   "field": "R",
+   "v1": "mōṽ",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "R栏pos16放大(zoom_R_2280)：墨迹 mōṽ.（m+o+macron+末笔ṽ形）；-ov 稀有韵母全库2次，属既有正字法形态，M 栏同页 buṽ/Buṽ 互证 v 韵尾写法（同页互证）。末笔与 r 形近，按库内 -ov 形态取 v。"
+  },
+  {
+   "position": 2,
+   "field": "R",
+   "v1": "chām pāy.",
+   "rr": "chīn gōy",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "存疑",
+   "note": "R栏pos2墨迹 choǐn gōy（zoom_R_430）：v1 chām pāy 与 R 栏墨迹全然不符（误串 M 栏）；rr chīn gōy 字母层成立（o 碗或为连写收笔，rr 未及，附注）。声调：首音节上置ˇ形符=本手尖顶帽写法（同页互证：M15 sû、M19 mō、R19 mò 同形ˇ符皆记 T03），次音节 gōy 平横清晣，故若落 rr 须配 tone_marks_new=[T03,T05]。",
+   "tone_marks_new": [
+    "T03 (尖頂帽)",
+    "T05 (平橫)"
+   ]
+  },
+  {
+   "position": 3,
+   "field": "R",
+   "v1": "zú lí.",
+   "rr": "tsù lí",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "R栏pos3首字母墨迹为 z（3形草书，zoom_R_540），非 ts；rr 的 ts 无墨迹支持。"
+  },
+  {
+   "position": 4,
+   "field": "R",
+   "v1": "cōng lí.",
+   "rr": "cōng lý",
+   "verdict": "等价",
+   "letters": "等价",
+   "tone_mark": "一致",
+   "note": "R栏pos4 墨迹 l+同一 y/i 形符（zoom_R_540/720）；同页 pos3/4/5/6 礼字同形互证，rr 在 #11 处仍作 lí 而此处改 lý，自相不一致。í/y 两读均忠实于同一墨迹，等价。"
+  },
+  {
+   "position": 5,
+   "field": "M",
+   "v1": "guīa lèy",
+   "rr": "guāa ley",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "M栏pos5墨迹 guīa lèy（strip1：i 有点+macron，a 单碗；lèy 降斜清晣）。rr guāa（aa）无墨迹支持。"
+  },
+  {
+   "position": 5,
+   "field": "R",
+   "v1": "hêng lí",
+   "rr": "hēng lý",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "R栏pos5墨迹 hêng（e 上尖顶帽形符，zoom_R_720 局部）+l[i/y 形符]。ê 与 rr 之 ē 不符；末字母 i/y 等价（同 #12 互证）。"
+  },
+  {
+   "position": 6,
+   "field": "R",
+   "v1": "lí tō xīn yè chā.",
+   "rr": "lý tō xīn yè chā",
+   "verdict": "等价",
+   "letters": "等价",
+   "tone_mark": "存疑",
+   "note": "R栏pos6 首音节 l+同形 i/y 符（zoom_R_860），等价同 #12。附注：次音节 tō 上置符呈ˇ形（封存记平横 T05），声调类型存疑但字母层 v1 无误，不涉修复。"
+  },
+  {
+   "position": 7,
+   "field": "M",
+   "v1": "sŷ sŷ.",
+   "rr": "sŷ sû",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "M栏pos7放大(zoom_M_1020)：末音节元音带明显下延尾（y 形），与 pos15 事=sû 之 u 形（zoom_M_2150）不同形——rr sû 虽合反拼（世事 sī-sū），但反拼永不改写墨迹（规约四·6），墨迹 y 形成立，V1对。"
+  },
+  {
+   "position": 7,
+   "field": "R",
+   "v1": "sŷ zŷ.",
+   "rr": "sū sūn",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "R栏pos7放大(zoom_R_1020)：墨迹两音节第二音节首字母为 z（3形），与 pos15 R 栏事=zŷ 同形互证；rr sūn 的 s 起首及韵尾 n 均无墨迹支持。字母层 v1 (sŷ zŷ) 成立；唯两处上置符墨迹为平横（非尖顶帽），声调类型存疑，随行注记。"
+  },
+  {
+   "position": 8,
+   "field": "M",
+   "v1": "lēy gŷ.",
+   "rr": "lēy ēy",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "M栏pos8墨迹 lēy gŷ.，g 之下延环清晰（strip2）；rr lēy ēy 的删 g 不成立。反拼 儀=gî 相合。"
+  },
+  {
+   "position": 8,
+   "field": "R",
+   "v1": "gñi.",
+   "rr": "gûnī",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "R栏pos8墨迹 gñi.（ñ 浪线可见，strip2），短促两笔；rr gûnī 无墨迹支持。反拼 儀(官)=yi/ngi 相容。"
+  },
+  {
+   "position": 10,
+   "field": "M",
+   "v1": "tīō Bōy.",
+   "rr": "hiô Bŷ",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "M栏pos10放大(zoom_M_1370)：首音节草书 t（7形带横，上有原笔涂改叉痕，t 形可辨）→ tīō；次音节 Bōy 与 pos9 M 栏帽=Bōy 同形互证；rr hiô Bŷ 不成立。"
+  },
+  {
+   "position": 11,
+   "field": "R",
+   "v1": "glí.",
+   "rr": "giēn zù tòan",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "R栏pos11墨迹仅 glí.（strip2 清晣，升斜符）；rr giēn zù tòan 系 pos12 R 栏值错行，不属本行。"
+  },
+  {
+   "position": 12,
+   "field": "M",
+   "v1": "cāu sȳ tè.",
+   "rr": "chò'lōū / chō' hū̄n",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "M栏pos12放大(zoom_M_1560)：墨迹 cāu sȳ tè. 与 v1 全合；rr chò'lōū / chō' hū̄n 系页左旁注 cho lou 与 pos13 M 值的错行串，不属本行。"
+  },
+  {
+   "position": 12,
+   "field": "R",
+   "v1": "giēn zȳ toān.",
+   "rr": "chàn",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "R栏pos12墨迹 giēn zȳ toān.（strip2，三处平横清晣）；rr chàn 系 pos13 R 值错行。"
+  },
+  {
+   "position": 13,
+   "field": "M",
+   "v1": "chō hūn.",
+   "rr": "Bùr; mŷ",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "M栏pos13墨迹 chō hūn.（strip2 底部清晣）；rr Bùr; mŷ 系 pos14 M 值错行。"
+  },
+  {
+   "position": 13,
+   "field": "R",
+   "v1": "chǎn.",
+   "rr": "būē",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "R栏pos13放大(zoom_R_1660)：墨迹 chǎn.（ch+a+n，上置ˇ符）；rr būē 系 pos14 R 值错行。"
+  },
+  {
+   "position": 14,
+   "field": "M",
+   "v1": "Buṽ; mỹ.",
+   "rr": "sû; sāy",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "M栏pos14墨迹 Buṽ; mỹ.（strip3 清晣）；rr sû; sāy 系 pos15 M 值错行。"
+  },
+  {
+   "position": 14,
+   "field": "R",
+   "v1": "mī. 6an bûe.",
+   "rr": "sūn",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "R栏pos14放大(zoom_R_2040)：墨迹三段 mī. 6an bûe 全合（3形草书 m、数字6、末段 bûe）；rr sūn 无墨迹支持。bûe 上置符呈平横+点形（封存记尖顶帽 T03），声调类型存疑，随行注记。"
+  },
+  {
+   "position": 15,
+   "field": "M",
+   "v1": "sû; sāy.",
+   "rr": "bū",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "M栏pos15放大(zoom_M_2150)：墨迹 sû; sāy.（u 无下延尾，与 pos7 y 形对照成立）；rr bū 无墨迹支持。"
+  },
+  {
+   "position": 15,
+   "field": "R",
+   "v1": "zŷ.",
+   "rr": "mōrīn",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "R栏pos15放大(zoom_R_2150)：墨迹 z+元音符（3形 z 与 pos7/事互证）；rr mōrīn 无墨迹支持。上置符呈平横+点（封存记尖顶帽 T03），声调类型存疑，随行注记。"
+  },
+  {
+   "position": 16,
+   "field": "M",
+   "v1": "buṽ.",
+   "rr": "guīa",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "M栏pos16圈注 buṽ.（zoom_M_2280）；rr guīa 系 pos17 M 值错行。"
+  },
+  {
+   "position": 16,
+   "field": "R",
+   "v1": "mōṽ.",
+   "rr": "gūin",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "同 #9：R栏pos16墨迹 mōṽ.；rr gūin 系 pos17 R 值错行。"
+  },
+  {
+   "position": 17,
+   "field": "M",
+   "v1": "guîa.",
+   "rr": "t'iap",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "M栏pos17放大(zoom_M_2500)：墨迹 guîa（u/i 上尖顶帽清晣）；rr t'iap 系 pos18 M 值错行。"
+  },
+  {
+   "position": 17,
+   "field": "R",
+   "v1": "guiēn.",
+   "rr": "tiē",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "R栏pos17放大(zoom_R_2500)：墨迹 guiēn（e 为连写圈形，与 R栏pos12 giēn 同手同形互证，规约四·7）；rr tiē 系 pos18 R 值错行。"
+  },
+  {
+   "position": 18,
+   "field": "M",
+   "v1": "çiáp.",
+   "rr": "mō",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "M栏pos18圈注 çiáp.（strip3，ç 草书 f形+升斜）；rr mō 系 pos19 M 值错行。"
+  },
+  {
+   "position": 18,
+   "field": "R",
+   "v1": "tiē.",
+   "rr": "mò",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "R栏pos18墨迹 tiē.（strip3，平横清晣）；rr mò 系 pos19 R 值错行。"
+  }
+ ]
+}

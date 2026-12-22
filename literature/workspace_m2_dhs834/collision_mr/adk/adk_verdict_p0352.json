@@ -1,0 +1,286 @@
+{
+ "page": 352,
+ "arbiter": "lean-adjudicator",
+ "method": "拼条+按需放大+反拼互证",
+ "verdicts": [
+  {
+   "position": 2,
+   "field": "source_M",
+   "v1": "tō fâ",
+   "rr": "",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "一致",
+   "ink": "tò tâ",
+   "note": "M欄圈注行（到擋/Derramarse）放大 zoom_p0352_M_440.png：两詞首字母同形（7形，與同頁 tēy/tò 之本手 t 形同頁互證）；同一條內兩首字母全同，第一詞 v1 自錄為 t，第二詞即不可能為 f。v1 'fâ' 之 f 無墨跡支持；rr 'sò çā' 更全然無據。墨跡忠實轉寫 tò tâ；a 上另有疑符（~ 型上置符）不影響字母層。；原tone_marks_new含不可机械映射项（['ò', 'â']），按规约删声调处置→延迟待核；原数组：[\"ò\", \"â\"]",
+   "tone_basis": "第0層墨跡放大（zoom_p0352_M_440.png）：o 後 grave 筆勢（同頁 R 欄 tòn 同手 grave 互證）、a 上 circumflex"
+  },
+  {
+   "position": 10,
+   "field": "source_R",
+   "v1": "fân",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "R欄翻行放大 zoom_p0352_R_1700.png：墨跡明寫 f（ʃ形帶降筆）→ 'fân' 之 f 寫出即錄；a 上 caron（v1 作 â，位置同、符型小異）。fv聲母旗標不成立——f 為墨跡實寫。"
+  },
+  {
+   "position": 11,
+   "field": "source_R",
+   "v1": "fóng chuí tòn",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "R欄風吹倒行放大：'fóng chūi tòn' f 寫出即錄；ui 上符為 breve/caron 型（v1 作 í，位置同）；ton 上 macron+grave。"
+  },
+  {
+   "position": 13,
+   "field": "source_R",
+   "v1": "fān",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "R欄淡行放大 zoom_p0352_R_2300.png：墨跡 'fān'，f 寫出即錄，a 上 macron 與 v1 ā 全合。"
+  },
+  {
+   "position": 2,
+   "field": "M",
+   "v1": "fâ",
+   "rr": "",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "一致",
+   "ink": "tâ",
+   "note": "同 queueIndex 1：詞段任務只核詞段——墨跡第二詞為 tâ（兩首字母同形互證+同頁 tēy/tò 之 t 形），非 fâ。；原tone_marks_new含不可机械映射项（['â']），按规约删声调处置→延迟待核；原数组：[\"â\"]",
+   "tone_basis": "第0層墨跡放大（zoom_p0352_M_440.png）：a 上 circumflex"
+  },
+  {
+   "position": 15,
+   "field": "M",
+   "v1": "l",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "戰書行放大 zoom_p0352_M_2620.png：墨跡為 'chiên chū; l. chiê…; l. chiên sū'——'l.' 為 léase（又讀）縮寫，非韻尾 -l；掃查旗標誤報。"
+  },
+  {
+   "position": 16,
+   "field": "M",
+   "v1": "z",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "鬅鬆行放大：墨跡 'pōng zōng'——z 為第二音節聲母實寫（ʒ形，同頁 R 欄同形互證），非韻尾 -z；旗標誤報。"
+  },
+  {
+   "position": 3,
+   "field": "R",
+   "v1": "t",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "潑落地 R 行放大 zoom_p0352_R_540.png：'pōa lō tŷ'——t 為 tŷ 聲母，行內無獨立 -t 韻尾；旗標誤報。"
+  },
+  {
+   "position": 2,
+   "field": "M",
+   "v1": "tō fâ",
+   "rr": "sò çā",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "一致",
+   "ink": "tò tâ",
+   "note": "同 queueIndex 1。"
+  },
+  {
+   "position": 3,
+   "field": "M",
+   "v1": "puâ lō tēy",
+   "rr": "pūa lo fēy",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "放大 zoom_p0352_M_540.png：'pūa lō tēy'——第二詞首為本手 l（高圈無降筆），第三詞首為 t（帶頂橫），rr 之 'fēy' 無據；ua 上 caret 型符在 a 位，v1 â 位置合。"
+  },
+  {
+   "position": 3,
+   "field": "R",
+   "v1": "pōa lō tȳ",
+   "rr": "pōa lo tī",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "放大 zoom_p0352_R_540.png：末詞 tŷ 末字母帶降筆捲尾（y 形），非 i；rr 'tī' 無據。"
+  },
+  {
+   "position": 4,
+   "field": "M",
+   "v1": "iâng īc",
+   "rr": "iāng ī",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "存疑",
+   "ink": "iang it",
+   "note": "洋溢 M 行放大 zoom_p0352_M_660.png：第二詞末字母為帶頂橫之上升字母，本手 t 形（同頁 tò/tēy/těin 互證），非 c（v1 'īc'）；rr 'ī' 漏該字母。故兩讀字母層皆誤，墨跡 iang it。上置符為 κ 形雙筆 caret（同頁 pūa 上同形互證），母音調符型別放大後仍難定（grave/macron 難分），聲調延遲不提修。；原tone_basis为空串，按本意删除→声调处置缺失延迟待核"
+  },
+  {
+   "position": 4,
+   "field": "R",
+   "v1": "yâng īc",
+   "rr": "yāng xiē",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "一致",
+   "note": "洋溢 R 行放大 zoom_p0352_R_660.png：墨跡 'yâng xiē' 清晰（x 形起筆+ie），v1 'īc' 全非；rr 'yāng xiē' 字母層合。a 上墨跡為 circumflex（v1 符型反合 rr 之 ā），故修復帶 tone_marks_new 保留墨跡符型。；原tone_marks_new含不可机械映射项（['â', 'ē']），按规约删声调处置→延迟待核；原数组：[\"â\", \"ē\"]",
+   "tone_basis": "第0層墨跡放大（zoom_p0352_R_660.png）：a 上 circumflex、e 上 macron"
+  },
+  {
+   "position": 6,
+   "field": "M",
+   "v1": "yô",
+   "rr": "gō",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "鎔 M 行放大 zoom_p0352_M_1080.png：墨跡 'ŷō'（y 帶左捲降筆，同頁同手 y 形），rr 'gō' 無據；o 上符為 ~ 加橫筆，與 v1 ô 符型難全合（位置同），符型存疑但不影響字母裁決。"
+  },
+  {
+   "position": 7,
+   "field": "M",
+   "v1": "siaú iūng",
+   "rr": "siau iōng",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "消融 M 行放大：'siaú iūng'——第二詞兩處皆 u（無 o），rr 'iōng' 無據；ú/ū 位置全合。"
+  },
+  {
+   "position": 7,
+   "field": "R",
+   "v1": "siân yông",
+   "rr": "siun yâng",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "消融 R 行放大 zoom_p0352_R_1080.png：'siǎñ yōng'——字母 s,i,a,n,y,o,n,g 與 v1 全合；rr 'siun yâng' 之 u/â 位皆非。a 上 caron、o 上 macron 與 v1 â/ô 符型小異、位置同。"
+  },
+  {
+   "position": 9,
+   "field": "R",
+   "v1": "Séng zùi",
+   "rr": "séng gìi",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "鉎水 R 行放大 zoom_p0352_R_1080.png：第二詞首為 z（ʒ 帶降筆），rr 'gìi' 無據；e 上 caron、ui 上 grave，v1 é/ù 位置合。"
+  },
+  {
+   "position": 10,
+   "field": "M",
+   "v1": "Hûan",
+   "rr": "chín",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "翻 M 行放大：墨跡 'Huān'（H 大寫），rr 'chín' 係 pos12 凸行之讀竄行；a 上 macron 與 v1 û 符型小異、位置同。"
+  },
+  {
+   "position": 10,
+   "field": "R",
+   "v1": "fân",
+   "rr": "tên",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "放大 zoom_p0352_R_1700.png：墨跡 'fǎn'，f 寫出即錄；a 上 caron（v1 â 符型小異、位置同）；rr 'tên' 係 pos12 之讀。"
+  },
+  {
+   "position": 11,
+   "field": "M",
+   "v1": "hóng chué tò [疑:to/ro]",
+   "rr": "tām, chiāⁿ tā",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "風吹倒 M 行放大 zoom_p0352_M_1800.png：墨跡 'hóng chūe tò'——末詞 7形 t + grave（同手 t 形互證），v1 疑 to/ro 可決為 to；rr 'tām, chiāⁿ tā' 係 pos13 之讀竄行。chue 上 s 形上置符與 v1 é 符型小異、位置同。"
+  },
+  {
+   "position": 11,
+   "field": "R",
+   "v1": "fóng chuí tòn",
+   "rr": "tān",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "放大 zoom_p0352_R_1700.png：'fóng chūi tòn' 全合 v1 字母；rr 'tān' 竄行無據；符型 caron/breve 與 v1 í 小異、位置同。"
+  },
+  {
+   "position": 12,
+   "field": "M",
+   "v1": "chín",
+   "rr": "būn aū",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "凸 M 行放大 zoom_p0352_M_2020.png：墨跡 'chín'（i 上 acute），rr 'būn aū' 係 pos14 之讀竄行。"
+  },
+  {
+   "position": 12,
+   "field": "R",
+   "v1": "têin",
+   "rr": "mūn ōū",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "凸 R 行放大 zoom_p0352_R_1700.png：墨跡 'těin'（e 上 caron，符型與 v1 ê 小異、位置同），rr 'mūn ōū' 係 pos14 之讀竄行。"
+  },
+  {
+   "position": 13,
+   "field": "M",
+   "v1": "Tăm, chiã tã",
+   "rr": "chiên chû; l. chiên sû",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "淡 M 行放大 zoom_p0352_M_2020.png：墨跡 'Tăm, chiãⁿ tã.'（T 大寫草書、a 上 breve、ia 上鼻化符、末 a 上 macron），v1 'Tăm, chiã tã' 字母全合；rr 係 pos15 戰書行之讀竄行。"
+  },
+  {
+   "position": 13,
+   "field": "R",
+   "v1": "fān",
+   "rr": "chīn sū",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "淡 R 行放大 zoom_p0352_R_2300.png：墨跡 'fān'（a 上 macron 全合 v1），rr 'chīn sū' 係 pos15 之讀竄行。"
+  },
+  {
+   "position": 14,
+   "field": "M",
+   "v1": "bûn âu",
+   "rr": "pōng zong",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "悶拗 M 行放大 zoom_p0352_M_2020.png：墨跡 'bûn āu'——u 上 circumflex、au 首母上符，v1 'bûn âu' 字母全合；rr 'pōng zong' 係 pos16 之讀竄行。"
+  },
+  {
+   "position": 14,
+   "field": "R",
+   "v1": "mūn ōn",
+   "rr": "póng zòng",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "一致",
+   "ink": "mūn ōu",
+   "note": "悶拗 R 行放大 zoom_p0352_R_2300.png：第二詞末字母為 u（無 n 之筆跡），v1 'mūn ōn' 之韻尾 n 無墨跡支持；rr 'póng zòng' 係 pos16 之讀竄行。墨跡 mūn ōu（與 M 欄 bûn āu 同行互證）。；原tone_marks_new含不可机械映射项（['ū', 'ō']），按规约删声调处置→延迟待核；原数组：[\"ū\", \"ō\"]",
+   "tone_basis": "第0層墨跡放大（zoom_p0352_R_2300.png）：u 上 macron、o 上 macron，位置與 v1 同"
+  }
+ ]
+}

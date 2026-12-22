@@ -1,0 +1,50 @@
+{
+  "schema_version": "dhs_v2_r_column_cutoff_evidence_v1.0",
+  "immutable": true,
+  "created_utc": "2026-12-01T10:30:00Z",
+  "finding": "DHS 手稿官话拼音栏存在结构性弃写断层：抄手自第 421 叶上半页起停写官话，此后全书右栏再无官话，仅余栏线、行内西语释义与闽南语又读溢笔。",
+  "cutoff_rule": {
+    "folios_with_active_r_column": "12..420 完整填 R；421 叶上半页填 R、下半页起弃写",
+    "blank_from": "421 叶下半页起（含 421 叶下半页）官话栏结构为空",
+    "boundary_folio": 421,
+    "boundary_folio_split_note": "421 叶自身需按行定界：上半页 R 有效，下半页 R 为空；该叶 7 条空 R 单独入 BOUNDARY_VERIFY",
+    "post_boundary_v1_r_values_are_not_mandarin": [
+      "行内西语释义（如 p0554 乱滚行 loăn cun. mucho，mucho 呼应左栏 herbír mucho）",
+      "闽南语又读溢笔（如 p0844 榜首行 pōng siú : l. gūan siū，又读越过竖线被 v1 误读为官话 guan seng.）",
+      "污渍/透背痕（v1 记 [残]，如 p0458 唾却去行）"
+    ]
+  },
+  "authority_sources": [
+    {
+      "type": "THESIS_MAIN_TEXT",
+      "path": "_scratch_proof_wujie/md/p027.txt",
+      "quote": "全书仅三分之一字词配有官话拼音，从421 页的下半页往后没有汉语官话拼音，但栏目仍然保留。"
+    },
+    {
+      "type": "THESIS_APPENDIX_FANLI",
+      "path": "_scratch_proof_wujie/md/p182.txt",
+      "quote": "从第 12 页起至 1102 页结束每页分为四纵列，分别为西班牙释文、汉字、闽南话拼音，官话拼音（官话拼音只到第 421 页）。故此整理表从第 12 页开始，仅整理汉字和闽南话拼音部分。"
+    },
+    {
+      "type": "USER_ORAL_HISTORY",
+      "note": "用户 2026-12-01 口述确认：抄手原计划写满官话栏，中途弃写且书内有待补完之言，最终未补；要求以吴洁论文为参考资料核验，不得凭空猜测。"
+    }
+  ],
+  "manuscript_verifications": [
+    {"pdf_page": 455, "folio": 421, "verdict": "上半页 R 填写；中段起停笔，右栏仅余两处起笔未完成的‘字’残笔", "crop": "v2_corpus/pilot_m3/crops/p0455_overview_z1.6.png", "crop_sha256": "8d1b993944c73a65dae7ab2fb459335f7b9c16bc02de1318d86f393fa9658ce5"},
+    {"pdf_page": 456, "folio": 422, "verdict": "整页 R 栏空白（仅栏线）", "crop": "v2_corpus/pilot_m3/crops/p0456_overview_z1.6.png", "crop_sha256": "48d701b9bc81bc3a3d523a7538a379cdc999f7008d24975f3d7e1f5ab052f355"},
+    {"pdf_page": 543, "folio": 514, "verdict": "整页 R 栏空白（仅栏线）", "crop": "v2_corpus/pilot_m3/crops/p0543_overview_z2.png", "crop_sha256": "74801f5f6c42d781e5809812585eaa54a31498d8ac6e45e8cc7ac07cd8ed36eb"},
+    {"pdf_page": 768, "folio": 734, "verdict": "整页 R 栏空白（仅栏线）", "crop": "v2_corpus/pilot_m3/crops/p0768_overview_z2.png", "crop_sha256": "33d9d45a944b59aedc796ef81e72637155e3d42e5395b1c52a52abb6d5940efb"},
+    {"pdf_page": 554, "folio": 520, "verdict": "乱滚行 M 栏后行内西语释义 mucho 溢入 R 区，非官话", "crop": "v2_corpus/pilot_m3/crops/p0554_marginR_s1b_z5_y420-560.png", "crop_sha256": "1d0ddb21b31b2c295bf1a745c4078c449bd642953553858d9e861aad15500c7d"},
+    {"pdf_page": 844, "folio": 806, "verdict": "榜首行 M 栏又读 gūan siū（l. 引出）溢入 R 区，非官话", "crop": "v2_corpus/pilot_m3/crops/p0844_marginR_s2_z5_y300-430.png", "crop_sha256": "9146ede994605bd9c12759d250fa7696c6cb0ab9c34045e6e28560dd1d2cab94"},
+    {"pdf_page": 458, "folio": 424, "verdict": "唾却去行 R 区仅污渍/透背痕，v1 [残]，非官话", "crop": "v2_corpus/pilot_m3/crops/p0458_marginR_s3_z5_y100-200.png", "crop_sha256": "743777cfcf84e27b32ad888f29d62e5feff8c5bd0ba6992f5eacfc67fc2bfc96"},
+    {"pdf_page": 45, "folio": 16, "verdict": "断层前对照：R 栏整页填写正常", "crop": "v2_corpus/pilot_m3/crops/p0045_overview_z2.png", "crop_sha256": "c811800b1e3b40d9b0ac5e290e8b953171aec8b8ae0bf92272aef00b7046aa1e"}
+  ],
+  "leaf_vs_page_numbering_note": "手稿右上角另有手写叶码（如 PDF 458 右上 212、PDF 1014 右上 488），数值=印刷面页码的一半（印刷码计面、手写码计叶），可作为 folio_pdf_map_v2.json 的旁证，不作为权威。",
+  "disposition_policy": {
+    "post_boundary_empty_R": "AUTO_CLOSED_BLANK_BY_DESIGN（零核图费用结案，标注本证据文件）",
+    "post_boundary_filled_R": "R_RELABELED_OVERFLOW_CANDIDATE（v1 值保留于照录层，active R 置空并显式登记改挂原因，入 R_OVERFLOW_AUDIT_QUEUE 待文本级批量复核，不逐条开图）",
+    "boundary_folio_421_empty_R": "BOUNDARY_VERIFY（单页按行定界）",
+    "pre_boundary_empty_R": "LR1_R_UNCERTAIN_OR_EMPTY（保留高危核图队列）"
+  }
+}

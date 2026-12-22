@@ -1,0 +1,512 @@
+{
+ "page": 380,
+ "arbiter": "lean-adjudicator",
+ "method": "拼条+按需放大(2x/4x/5x)+反拼互证；同页互证均已标注",
+ "verdicts": [
+  {
+   "position": 1,
+   "field": "M",
+   "v1": "tēong",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos1 M 中旬：墨迹 tēong（t-e-o-n-g 逐字母放大核对），稀有韵母 -eong 真实存在于墨迹，非误报。"
+  },
+  {
+   "position": 2,
+   "field": "M",
+   "v1": "l",
+   "rr": "",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "缺失",
+   "ink": "l.",
+   "note": "pos2 M：墨迹为「l.」缩写符（=: l. Būē jūn 的『别名』标记），带点，非音节 l；同页 pos7 同形「l.」互证。-l 非法韵尾系切分误报。"
+  },
+  {
+   "position": 3,
+   "field": "M",
+   "v1": "xīt",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos3 M xīt：x 为写出字母（日 dzit），放大清晰；x 是该手合法声母写法，音系门禁误报，写出即录。"
+  },
+  {
+   "position": 5,
+   "field": "M",
+   "v1": "xīt",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos5 M xīt：同上，x 写出即录。"
+  },
+  {
+   "position": 6,
+   "field": "M",
+   "v1": "xīt",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos6 M xīt：同上。"
+  },
+  {
+   "position": 7,
+   "field": "M",
+   "v1": "guíep",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos7 M guíep：5x 放大见 guie 后有明确 p 降笔圈，-iep 真实存在于墨迹。rr 的 guièx（x 无降笔）不成立。"
+  },
+  {
+   "position": 7,
+   "field": "M",
+   "v1": "xīt",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos7 M xīt：x 写出即录，门禁误报。"
+  },
+  {
+   "position": 7,
+   "field": "M",
+   "v1": "l",
+   "rr": "",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "缺失",
+   "ink": "l.",
+   "note": "pos7 M：同 q2，墨迹为缩写符「l.」非音节，-l 误报。"
+  },
+  {
+   "position": 9,
+   "field": "M",
+   "v1": "x",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos9 M：x 为 xỹ 声母（十一，反拼 tsap→此处作 xỹ），放大清晰；写出即录。"
+  },
+  {
+   "position": 9,
+   "field": "M",
+   "v1": "x",
+   "rr": "",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "存疑",
+   "ink": "xỹ",
+   "note": "pos9 M：墨迹为 xỹ（x 声母 + ỹ），无 -x 韵尾；-x 非法韵尾系切分误报。"
+  },
+  {
+   "position": 17,
+   "field": "M",
+   "v1": "chiūe",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos17 M chiūe：c-h-i-u-e 逐字母可辨，-iue 真实存在于墨迹。"
+  },
+  {
+   "position": 3,
+   "field": "R",
+   "v1": "xīt",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos3 R xīt：-t 写出即录（存疑韵尾类，墨迹如此）。"
+  },
+  {
+   "position": 5,
+   "field": "R",
+   "v1": "xīt",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos5 R xīt：墨迹实为 hōn xīt（见 q26），但 xīt 之 -t 本身忠实。"
+  },
+  {
+   "position": 6,
+   "field": "R",
+   "v1": "xīt",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos6 R cōng xīt：-t 写出即录。"
+  },
+  {
+   "position": 7,
+   "field": "R",
+   "v1": "xīt",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos7 R guīe xīt：-t 写出即录（R 栏无 p，作 guīe）。"
+  },
+  {
+   "position": 8,
+   "field": "R",
+   "v1": "it",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos8 R it：-t 写出即录。"
+  },
+  {
+   "position": 9,
+   "field": "R",
+   "v1": "it",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "pos9 R it：-t 写出即录；首词形见 q31（墨迹 ill）。"
+  },
+  {
+   "position": 10,
+   "field": "R",
+   "v1": "it",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos10 R sân it：-t 写出即录。"
+  },
+  {
+   "position": 22,
+   "field": "R",
+   "v1": "gūm",
+   "rr": "",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "存疑",
+   "ink": "guǐn",
+   "note": "pos22 R 金：放大见 guǐn（含 i，尾为 n 非 m）；M 栏同词作 guīm（m），R 栏 -n 明晰。v1 gūm 漏 i 且 m/n 误。"
+  },
+  {
+   "position": 1,
+   "field": "M",
+   "v1": "tēong jūn",
+   "rr": "chōng zūn",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "一致",
+   "ink": "tēong zūn",
+   "note": "pos1 M：首节墨迹 tēong（t 有横笔，rr 的 ch 无据）；次节墨迹 zūn（z 形花笔，与同页 R 栏 旬=zūn 同形互证），v1 之 jūn 误。两读各错一节。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 2,
+   "field": "M",
+   "v1": "būān jūn : l. Būē jūn",
+   "rr": "buān zūn : l. bîe zūn",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "一致",
+   "ink": "buān zūn : l. Būē zūn",
+   "note": "pos2 M：次节墨迹 zūn（同页 R 栏 zūn 互证，v1 jūn 误）；别名节 Būē（u 有长横，rr 之 bîe 无据）；别名 zūn 同形。v1 之 būān 应为 buān（长横在 a）。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 3,
+   "field": "M",
+   "v1": "xīt āú hēo gī̃",
+   "rr": "xīt aù xiô guiñ",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "存疑",
+   "ink": "xīt aú hio hio guỹ",
+   "note": "pos3 M：放大见 5 个词段——xīt aú 后有【两个】同形 hio 词段（h 形与同页 pos5 hò 之 h 同形互证），末节 guỹ（u 上有鼻化符）；v1、rr 均为 4 节、各漏一节（着/相当中漏并）。调符多处，逐一对位困难，存疑。"
+  },
+  {
+   "position": 3,
+   "field": "R",
+   "v1": "xīt hēn chiō jiāng gùiēn",
+   "rr": "xīt hēu chiō siāng guiēn",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "位置差",
+   "ink": "xīt hēn chiō siāng guiēn",
+   "note": "pos3 R：次节墨迹 hēn（e 后为 n，v1 对、rr 之 hēu 误）；四节墨迹 siāng（ſ 形 s 与同页 pos10 sân 之 s 同形互证；rr 对、v1 之 jiāng 误；文读反拼 相=siāng 亦合）；末节两读字母同（guiēn），仅长横位置 i/e 之差。"
+  },
+  {
+   "position": 4,
+   "field": "M",
+   "v1": "sóg bōng",
+   "rr": "zòy bòng",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos4 M：墨迹 sóg（尾 og 有 g 降笔圈，rr 之 oy 无据）；首字母 s/z 花笔近似但 v1 已忠实可读；bōng 调符相合。"
+  },
+  {
+   "position": 4,
+   "field": "R",
+   "v1": "zō bāng",
+   "rr": "zo āng",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "缺失",
+   "note": "pos4 R：墨迹 zō bāng——o 上长横清晰，rr 漏记 o 的调号。"
+  },
+  {
+   "position": 5,
+   "field": "R",
+   "v1": "hò xīt",
+   "rr": "hōn xīt",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "一致",
+   "note": "pos5 R：放大见 hōn（o 后有 n，长横在 o）；v1 hò 漏 n 且调符误。好日 R 栏文读 hōn。",
+   "tone_marks_new": [
+    "T05 (平橫)",
+    "T05 (平橫)"
+   ]
+  },
+  {
+   "position": 6,
+   "field": "M",
+   "v1": "cōg xīt",
+   "rr": "còy xīt",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos6 M：墨迹 cōg（尾 g 降笔圈清晰，rr 之 coy 无据）。"
+  },
+  {
+   "position": 7,
+   "field": "M",
+   "v1": "guíep xīt : l. guī xīt",
+   "rr": "guièx xīt : l. guīx xīt",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos7 M：guíep 之 p 降笔圈明确（rr 之 x 无据）；别名节放大为 guī xīt，无多余 x（rr 之 guīx 误）。"
+  },
+  {
+   "position": 8,
+   "field": "M",
+   "v1": "ché it",
+   "rr": "chèy it",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "一致",
+   "note": "pos8 M：放大见 chéy（e 后 y 降笔清晰）；v1 ché 漏 y。初一。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 9,
+   "field": "M",
+   "v1": "xỹ it",
+   "rr": "zy it",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos9 M：墨迹 xỹ it（x 横笔声母，非 rr 之 z；ỹ 上符号如 v1 所记）。"
+  },
+  {
+   "position": 9,
+   "field": "R",
+   "v1": "sī it",
+   "rr": "ill it",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "存疑",
+   "note": "pos9 R：放大见首节为短竖双写 ill（无 s，v1 之 sī 无据）；如实转写，反拼暂无解（疑为特殊写法），调符在上方成对点/符，归位存疑。"
+  },
+  {
+   "position": 10,
+   "field": "M",
+   "v1": "sa it",
+   "rr": "sax it",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos10 M：墨迹 sa it，无 x（rr 之 sax 无据）。廿一。"
+  },
+  {
+   "position": 10,
+   "field": "R",
+   "v1": "sân it",
+   "rr": "jàn it",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos10 R：墨迹 sân（ſ 形 s，非 rr 之 j；â 清晰）。"
+  },
+  {
+   "position": 12,
+   "field": "M",
+   "v1": "liāng",
+   "rr": "mô",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos12 M：墨迹 liāng（魉）；rr 的 mô 系错行（pos13 之词）。"
+  },
+  {
+   "position": 12,
+   "field": "R",
+   "v1": "liâng",
+   "rr": "mô",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos12 R：墨迹 liâng（â 清晰）；rr mô 错行。"
+  },
+  {
+   "position": 13,
+   "field": "M",
+   "v1": "mō",
+   "rr": "bong",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos13 M：墨迹 mō（长横）；rr bong 错行。"
+  },
+  {
+   "position": 13,
+   "field": "R",
+   "v1": "mô",
+   "rr": "wàng",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos13 R：墨迹 mô（ˆ）；rr wàng 错行。"
+  },
+  {
+   "position": 14,
+   "field": "M",
+   "v1": "bòng.",
+   "rr": "cuy",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos14 M：墨迹 bòng.（含句点）；rr cuy 错行。"
+  },
+  {
+   "position": 14,
+   "field": "R",
+   "v1": "wâng",
+   "rr": "cui",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos14 R：墨迹 wâng；rr cui 错行。"
+  },
+  {
+   "position": 15,
+   "field": "M",
+   "v1": "cūy",
+   "rr": "mô cuy",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos15 M：墨迹 cūy（单节）；rr mô cuy 错行。同页 pos16 mō cūy 互证 cūy 形。"
+  },
+  {
+   "position": 15,
+   "field": "R",
+   "v1": "cûi",
+   "rr": "mô cui",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos15 R：墨迹 cûi（单节）；rr mô cui 错行。"
+  },
+  {
+   "position": 16,
+   "field": "M",
+   "v1": "mō cūy",
+   "rr": "ca chuè cuy",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos16 M：墨迹 mō cūy；rr ca chuè cuy 错行。"
+  },
+  {
+   "position": 16,
+   "field": "R",
+   "v1": "mô cûi",
+   "rr": "gnà chui cui",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos16 R：墨迹 mô cûi；rr gnà chui cui 错行。"
+  },
+  {
+   "position": 17,
+   "field": "M",
+   "v1": "cá chiūe cūy",
+   "rr": "cou tǒg",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos17 M：墨迹 cá chiūe cūy；rr cou tǒg 错行。"
+  },
+  {
+   "position": 17,
+   "field": "R",
+   "v1": "gnia chiā cûi",
+   "rr": "cù tō",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos17 R：墨迹 gnia chiā cûi（g 后鼻符/形与 v1 相合）；rr cù tō 错行。"
+  },
+  {
+   "position": 18,
+   "field": "M",
+   "v1": "cōy tòg",
+   "rr": "quey",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos18 M：墨迹 cōy tòg（蠱毒）；rr quey 错行。"
+  },
+  {
+   "position": 18,
+   "field": "R",
+   "v1": "cûi tō",
+   "rr": "cui",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos18 R：墨迹 cûi tō；rr 仅 cui，漏 tō。"
+  },
+  {
+   "position": 20,
+   "field": "M",
+   "v1": "guēy",
+   "rr": "guîm cōng chiǒ",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos20 M：墨迹 guēy（珪）；rr guîm cōng chiǒ 错行（pos22 之词）。"
+  },
+  {
+   "position": 20,
+   "field": "R",
+   "v1": "cǔi",
+   "rr": "guīn cāng ī",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos20 R：墨迹 cǔi；rr guīn cāng ī 错行（pos22 之词）。"
+  }
+ ]
+}

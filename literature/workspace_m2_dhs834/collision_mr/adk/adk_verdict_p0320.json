@@ -1,0 +1,347 @@
+{
+ "page": 320,
+ "arbiter": "lean-adjudicator",
+ "method": "拼条+按需放大+反拼互证",
+ "verdicts": [
+  {
+   "position": 3,
+   "field": "source_R",
+   "v1": "chii hao vay kon",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "缺失",
+   "note": "pos3 R『chii hao vay kon』：v 声母墨迹确凿（R_620 放大『vây』）；word2 被墨团污损，本条仅判 v 声母，词形见 queueIndex 12。"
+  },
+  {
+   "position": 6,
+   "field": "source_R",
+   "v1": "vin xin.",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "缺失",
+   "note": "pos6 R『vin xin.』：v 声母清晰（zoom R_1100 双划 v）；墨迹忠实，v 非误写。"
+  },
+  {
+   "position": 13,
+   "field": "M",
+   "v1": "xim",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "缺失",
+   "note": "pos13 M 残忍『chan xim』：x 声母写得很清楚（zoom M_2260），字母层忠实录 x；x-initial_confirmed 需背书旁路方可入音系门禁豁免。"
+  },
+  {
+   "position": 3,
+   "field": "R",
+   "v1": "vay",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "缺失",
+   "note": "pos3 R『vay』v 声母确凿，同 queueIndex 1。"
+  },
+  {
+   "position": 6,
+   "field": "R",
+   "v1": "vin",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "缺失",
+   "note": "pos6 R『vin』v 声母确凿，同 queueIndex 2。"
+  },
+  {
+   "position": 15,
+   "field": "R",
+   "v1": "sim",
+   "rr": "",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "存疑",
+   "ink": "sîn",
+   "note": "pos15 R 残心：韵尾墨迹为 n（hump+长下笔，与同页互证：pos13 R『xin.』、pos16 R『sîn can』同形 n；M 栏同字位写 m 属两栏书写差异，不改 R 栏墨迹）。v1『sim』m 错。rr 第二词标 î(circumflex/T03) 而锚记 T04 凹角，形近难分，存疑。",
+   "tone_marks_new": [
+    "T03 (尖頂帽)",
+    "T04 (凹角)"
+   ],
+   "tone_basis": "blind_read_p0320.json pos15 audited R 栏 T03/T04（封存锚视觉复核层）"
+  },
+  {
+   "position": 16,
+   "field": "R",
+   "v1": "sim",
+   "rr": "",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "存疑",
+   "ink": "sîn",
+   "note": "pos16 R 残心肝 word2：同上，墨迹 n；同页互证同形。î 标形 vs 锚 T04 存疑。",
+   "tone_marks_new": [
+    "T03 (尖頂帽)",
+    "T04 (凹角)",
+    "T05 (平橫)"
+   ],
+   "tone_basis": "blind_read_p0320.json pos16 audited R 栏 T03/T04/T05"
+  },
+  {
+   "position": 1,
+   "field": "M",
+   "v1": "quiong pi",
+   "rr": "guīng pŷ",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "缺失",
+   "note": "pos1 M『quiong pi』：zoom M_280 清晰 qu-（q 下笔+u），rr『guīng』g 声母误；词中 o 在（quiong 五音齐全）。墨迹有调号（quiong 上斜升、pi 后凹角形划），v1 未录，缺失；rr 符形与锚记 T01/T04 不全符。"
+  },
+  {
+   "position": 1,
+   "field": "R",
+   "v1": "cong goy",
+   "rr": "công pŷ",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "存疑",
+   "ink": "cong pȳ",
+   "note": "pos1 R 宫婢：第二词墨迹为 p+y（zoom R_280），非 v1『goy』（g+o+y）；rr『pŷ』字母对。y 上横划（放大似平横）vs 锚记 T04 凹角形近难分，存疑；cong 上凹角形划在。两读声调处置留延迟。"
+  },
+  {
+   "position": 2,
+   "field": "M",
+   "v1": "quiong lu",
+   "rr": "guīng lù",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "缺失",
+   "note": "pos2 M『quiong lu』：同 pos1 M，qu- 确凿；lu 上有调号（降斜形），v1 未录。"
+  },
+  {
+   "position": 2,
+   "field": "R",
+   "v1": "cong ny",
+   "rr": "công nǹg",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "缺失",
+   "note": "pos2 R『cong ny』：zoom R_280 第二词为 n+y 两个字母带降斜符，rr『nǹg』多出的 g 系把 y 下笔误读，错；v1 字母对。墨迹有调号（凹角+降斜，合锚 T04/T02），v1 缺失。"
+  },
+  {
+   "position": 3,
+   "field": "R",
+   "v1": "chii hao vay kon",
+   "rr": "chû hoo vây kîm",
+   "verdict": "墨迹不明",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "pos3 R 之之心『chii hao vay kon』：word1 chii（凹角）、word3 vây（circumflex）、word4 kôn（凹角，n 韵尾确凿，rr『kîm』m 错、î 形近）均可判且利 v1；唯 word2 被浓墨团污损（zoom R_620，hao/hoo 不可分辨，锚记 T99 污損難辨），真不可判读，落不明。处置建议：v1 现值保留，word4 维持 kon，勿采 rr 的 kîm。"
+  },
+  {
+   "position": 4,
+   "field": "R",
+   "v1": "co sio",
+   "rr": "cǒ fō",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "缺失",
+   "ink": "co fio",
+   "note": "pos4 R 碎削：首字母为 f（带横划+下环，zoom R_880/R_890 清晰；本手 s 为无横长形，可排除）——v1『sio』s 错；词尾 io 两小笔在（v1 的 io 结尾支持），rr『fō』漏 i。墨迹调号：co 上凹角（T04）、o 上横划（T05）。",
+   "tone_marks_new": [
+    "T04 (凹角)",
+    "T05 (平橫)"
+   ],
+   "tone_basis": "blind_read_p0320.json pos4 audited R 栏 T04/T05，与放大横划/凹角形相符"
+  },
+  {
+   "position": 5,
+   "field": "R",
+   "v1": "co chag",
+   "rr": "cǒ chày",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "存疑",
+   "note": "pos5 R 碎仔：词尾为 y（长下笔带尾，与同页 ny/chay 同形），v1『chag』g 错；rr『chày』对。首词凹角 T04 在；第二词调号短斜笔形近降斜（rr à/T02）而锚记 T04，存疑，声调处置延迟。"
+  },
+  {
+   "position": 7,
+   "field": "R",
+   "v1": "chan xin.",
+   "rr": "chaû xîn",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "一致",
+   "ink": "chaû. xîn",
+   "note": "pos7 R 鏨銀：zoom R_1180/R_1195 第一词 a 后有宽 u 形墨迹（chaû），v1『chan』漏 u；末尾不再见 n，词后有墨点（v1 的句点）。第二词 xîn，circumflex 帽符清晰，与锚 T03/T03 一致。",
+   "tone_marks_new": [
+    "T03 (尖頂帽)",
+    "T03 (尖頂帽)"
+   ],
+   "tone_basis": "blind_read_p0320.json pos7 audited R 栏 T03/T03，与放大帽符相符"
+  },
+  {
+   "position": 8,
+   "field": "M",
+   "v1": "chui chy",
+   "rr": "chûy chŷ",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "缺失",
+   "note": "pos8 M 水晶『chui chy』：zoom M_1440 字母全符；墨迹调号 ui 上降斜、y 上升斜（合锚 T02/T01），v1 未录；rr『chûy chŷ』circumflex 形与墨迹斜符不符。"
+  },
+  {
+   "position": 9,
+   "field": "M",
+   "v1": "chui chy chio.",
+   "rr": "chûy chŷ chîō",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "缺失",
+   "note": "pos9 M 水晶石『chui chy chio.』：zoom M_1540 三词字母全符（词尾 chio. 带点）；墨迹调号 降斜+升斜+尖頂帽（合锚），v1 未录；rr circumflex 形不符。"
+  },
+  {
+   "position": 9,
+   "field": "R",
+   "v1": "zui cheng dy [疑:dy/sy]",
+   "rr": "zũi chěng sy",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "缺失",
+   "note": "pos9 R 水晶石第三词：zoom R_1540 墨迹为 d（上环升部）+y，y 上横划（T05 合锚），v1『dy』对；rr『sy』s 错。v1 未录调号，缺失。"
+  },
+  {
+   "position": 10,
+   "field": "R",
+   "v1": "gchi. jeng",
+   "rr": "zchi çèng",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "存疑",
+   "ink": "zchi. çeng",
+   "note": "pos10 R 腥：首字形为 z/ʒ 形（与 pos8/9 R『zui』首字母同形，同页互证），v1 误作 g；第二词首为 ç（c 带尾勾），v1 误作 j；rr 字母对。首词上调号被污损（锚 T99）；第二词调号凹角形（锚 T04）vs rr è(降斜) 不符，存疑。"
+  },
+  {
+   "position": 11,
+   "field": "M",
+   "v1": "chan lim qua",
+   "rr": "chān. vīm vua",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "缺失",
+   "note": "pos11 M 残『chan lim qua』：zoom M_2020 第二词为 lim（l 无环高笔+i+m），rr『vīm』v 误；第三词 qua（q 下笔）v1 对。墨迹 chan 上横划（T05）、lim 上斜升（T01，合锚），v1 缺失。"
+  },
+  {
+   "position": 12,
+   "field": "M",
+   "v1": "cog cog bag",
+   "rr": "cóg cóg lóg",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "缺失",
+   "ink": "cog cog bog",
+   "note": "pos12 M 酷：zoom M_2130/M_2140 三词俱在，中元音皆 o（圆腹，非 a）；第三词首字母带闭合底环——本手 l（lim）与 t 无环可排除，暂判 b；v1『bag』a 错、rr『lóg』l 错，两皆误。第一二词上交叉入声号（T06/T07）清晰，第三词调号残损（锚 T99）；rr 的 ó acute 形与墨迹交叉号不符。",
+   "tone_marks_new": [
+    "T06/T07 (交叉入聲號)",
+    "T06/T07 (交叉入聲號)",
+    "T99 (污損難辨)"
+   ],
+   "tone_basis": "blind_read_p0320.json pos12 audited M 栏 T06/T07×2+T99，与放大交叉号相符"
+  },
+  {
+   "position": 14,
+   "field": "M",
+   "v1": "cog bag [疑:bag/tog]",
+   "rr": "cóg lóg",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "缺失",
+   "ink": "cog bog",
+   "note": "pos14 M 酷毒（词外有圈）：zoom M_2370 第二词中元音 o 确凿（v1『bag』a 错）；首字母带闭合底环同 pos12 第三词，暂判 b（rr『lóg』l 存疑项同上）。首词交叉入声号清晰，第二词调号残损（锚 T99）。",
+   "tone_marks_new": [
+    "T06/T07 (交叉入聲號)",
+    "T99 (污損難辨)"
+   ],
+   "tone_basis": "blind_read_p0320.json pos14 audited M 栏 T06/T07+T99"
+  },
+  {
+   "position": 14,
+   "field": "R",
+   "v1": "co to.",
+   "rr": "cǒ fō",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "存疑",
+   "ink": "cō fō",
+   "note": "pos14 R 酷毒：zoom R_2370 两词俱带横划（T05 合锚），第二词首字母 f（横划+下环，排除 t），v1『co to.』to 错；rr 字母对但首词作 ˇ（凹角）与墨迹横划不符，存疑。",
+   "tone_marks_new": [
+    "T05 (平橫)",
+    "T05 (平橫)"
+   ],
+   "tone_basis": "blind_read_p0320.json pos14 audited R 栏 T05/T05，与放大双横划相符"
+  },
+  {
+   "position": 15,
+   "field": "R",
+   "v1": "chan sim.",
+   "rr": "chân sîn",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "存疑",
+   "ink": "chan sin.",
+   "note": "pos15 R 残心全条：v1『chan sim.』韵尾 m 错（墨迹 n，同 queueIndex 6 互证）；rr『chân sîn』字母对、句点省。î 标形 vs 锚 T04 存疑。",
+   "tone_marks_new": [
+    "T03 (尖頂帽)",
+    "T04 (凹角)"
+   ],
+   "tone_basis": "同 queueIndex 6"
+  },
+  {
+   "position": 16,
+   "field": "M",
+   "v1": "chan sim coa",
+   "rr": "chān sīm cua",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "缺失",
+   "note": "pos16 M 残心肝（词外有圈）：zoom M_2600 第三词为 cua（u 确凿），v1『coa』o 错；中间 sīm 带横划 m 清晰。墨迹三调号俱在（横划×3，合锚 T05×3），rr『chān sīm cua』第三词漏标，缺失。",
+   "tone_marks_new": [
+    "T05 (平橫)",
+    "T05 (平橫)",
+    "T05 (平橫)"
+   ],
+   "tone_basis": "blind_read_p0320.json pos16 audited M 栏 T05×3，与放大相符"
+  },
+  {
+   "position": 16,
+   "field": "R",
+   "v1": "chan sim can",
+   "rr": "chân sîn cān",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "存疑",
+   "ink": "chan sin can",
+   "note": "pos16 R 残心肝：v1『chan sim can』m 错（墨迹 n）；rr『chân sîn cān』字母对，第三词 cān 横划（T05）相符；î 标形 vs 锚 T04 存疑。",
+   "tone_marks_new": [
+    "T03 (尖頂帽)",
+    "T04 (凹角)",
+    "T05 (平橫)"
+   ],
+   "tone_basis": "同 queueIndex 7"
+  },
+  {
+   "position": 17,
+   "field": "M",
+   "v1": "li hay",
+   "rr": "lŷ hāy",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "一致",
+   "note": "pos17 M 利害：zoom M_2720 第一词为 ly（y 下笔确凿），v1『li』i 错；rr『lŷ hāy』对。两词横划清晰（T05 合锚）。",
+   "tone_marks_new": [
+    "T05 (平橫)",
+    "T05 (平橫)"
+   ],
+   "tone_basis": "blind_read_p0320.json pos17 audited M 栏 T05/T05"
+  }
+ ]
+}

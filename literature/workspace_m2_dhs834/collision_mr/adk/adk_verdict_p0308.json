@@ -1,0 +1,463 @@
+{
+ "page": 308,
+ "arbiter": "lean-adjudicator",
+ "method": "拼条+按需放大+反拼互证",
+ "verdicts": [
+  {
+   "position": 20,
+   "field": "source_R",
+   "v1": "fat",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "R列20行墨迹 fāt：声母 f（带横降笔）成立，-t 末横清晰；v1调层记T99而墨迹横符可辨"
+  },
+  {
+   "position": 21,
+   "field": "source_R",
+   "v1": "fun",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "R列21行墨迹 fūn：声母 f 墨迹成立（与20行 fāt 同形）；u 上叠符不稳"
+  },
+  {
+   "position": 18,
+   "field": "M",
+   "v1": "câr",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "R端18行割条：末字母 r 墨迹成立，第二词中部墨渍；首词墨迹作 cùa:（v1漏首字母c，另见 queueIndex 33）"
+  },
+  {
+   "position": 10,
+   "field": "R",
+   "v1": "tâm",
+   "rr": "",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "缺失",
+   "ink": "tûn zùi guīn",
+   "note": "v1 tâm 与 rr tām 均误：墨迹元音为u、韵尾为n（与同词guīn尾同形）、第三音节声母g；v1/rr 的 -m 与 a 元音皆无墨迹依据",
+   "tone_marks_new": [
+    "T03 (尖頂帽)",
+    "T02 (降斜)",
+    "T05 (平橫)"
+   ],
+   "tone_basis": "本页R列第10行放大（R列首音节u元音+尖顶符、zùi顿符、guīn横符）"
+  },
+  {
+   "position": 17,
+   "field": "R",
+   "v1": "carr",
+   "rr": "",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "位置差",
+   "ink": "cart chièn",
+   "note": "页边注墨迹作 cart（末字母带横为t，非rr）；cell 墨迹 chièn 顿符与盲读T02一致；rr=cōi 为下行窜值。v1末字母r误",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 18,
+   "field": "R",
+   "v1": "cap",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "R列18行页边 cap.：p 降笔清晰，-p 墨迹成立；cell cōi 横符与盲读T05合"
+  },
+  {
+   "position": 20,
+   "field": "R",
+   "v1": "fat",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "同 queueIndex 1：fāt 末 -t 墨迹成立"
+  },
+  {
+   "position": 1,
+   "field": "M",
+   "v1": "tûy tāng",
+   "rr": "tīn tàng",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "M列1行放大：tûy tāng（本手t为带横环笔，与R列tūn同形）；rr tīn tàng 之 i/n 无墨迹"
+  },
+  {
+   "position": 1,
+   "field": "R",
+   "v1": "tūn tāng",
+   "rr": "tîn tàng",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "R列1行：首音节元音u（碗形），v1 tūn 对，rr tîn 误；次音节符似尖顶，盲读记平横，符形存疑"
+  },
+  {
+   "position": 2,
+   "field": "R",
+   "v1": "tān",
+   "rr": "tùn",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "R列2行：元音a，rr tùn 误；a 上符形（尖顶/平横）放大后仍不稳"
+  },
+  {
+   "position": 6,
+   "field": "M",
+   "v1": "lâu tāu",
+   "rr": "lâu thâu.",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "M列6行：lâu tāu，次音节为清音t，rr 之 th 无墨迹"
+  },
+  {
+   "position": 6,
+   "field": "R",
+   "v1": "lâu tâu",
+   "rr": "lêu theû",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "位置差",
+   "ink": "lêu têu",
+   "note": "R列6行：两音节均 eu 元音（v1 âu 误）；rr 首音节 lêu 对但次音节 h 无墨迹，故两皆误；调符尖顶与盲读T03,T03合",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 7,
+   "field": "M",
+   "v1": "chùy lâu iòng",
+   "rr": "chúi lâu iòng",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "M列7行：chùy（uy复元音清晰），rr chúi 误"
+  },
+  {
+   "position": 7,
+   "field": "R",
+   "v1": "zūi lâu yòng",
+   "rr": "zùi lêu yòng",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "缺失",
+   "note": "R列7行墨迹 zùi lêu yòng：v1 zūi/lâu 之元音及调符位皆误",
+   "tone_marks_new": [
+    "T02 (降斜)",
+    "T03 (尖頂帽)",
+    "T02 (降斜)"
+   ],
+   "tone_basis": "本页R列第7行放大（zùi顿符、lêu尖顶符、yòng顿符）"
+  },
+  {
+   "position": 8,
+   "field": "M",
+   "v1": "lâu chúy",
+   "rr": "lâu chúi.",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "M列8行：lâu chúy（尾点在），rr chúi 误 uy"
+  },
+  {
+   "position": 8,
+   "field": "R",
+   "v1": "lâu zūi",
+   "rr": "lêu zùi",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "缺失",
+   "note": "R列8行墨迹 lêu zùi：v1 lâu zūi 误",
+   "tone_marks_new": [
+    "T03 (尖頂帽)",
+    "T02 (降斜)"
+   ],
+   "tone_basis": "本页R列第8行放大"
+  },
+  {
+   "position": 9,
+   "field": "M",
+   "v1": "lâu chùy tāu",
+   "rr": "lâu chúi thàu",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "M列9行：lâu chùy tāu 对，rr chúi/thàu 误；末音节符形不稳"
+  },
+  {
+   "position": 9,
+   "field": "R",
+   "v1": "lâu zūi tāu",
+   "rr": "lêu zùi tèu",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "存疑",
+   "note": "R列9行墨迹 lêu zùi têu：v1 lâu zūi tāu 误；rr 末音节记 tèu，墨迹符形近尖顶",
+   "tone_basis": "本页R列第9行放大：末音节eu上叠符不清，调层暂缓"
+  },
+  {
+   "position": 10,
+   "field": "M",
+   "v1": "tòa chùy quīn",
+   "rr": "tōa chúi quīn",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "位置差",
+   "note": "M列10行：tòa chùy quīn（o上顿符清晰）；盲读首音节记T05平横，墨迹为顿符，调层待校"
+  },
+  {
+   "position": 10,
+   "field": "R",
+   "v1": "tâm zūi guīn",
+   "rr": "tām zùi quīn",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "缺失",
+   "ink": "tûn zùi guīn",
+   "note": "同 queueIndex 4：v1 tâm zūi guīn 与 rr tām zùi quīn 各有一处以上不符墨迹（u元音、n尾、g声母）",
+   "tone_marks_new": [
+    "T03 (尖頂帽)",
+    "T02 (降斜)",
+    "T05 (平橫)"
+   ],
+   "tone_basis": "本页R列第10行放大"
+  },
+  {
+   "position": 12,
+   "field": "M",
+   "v1": "lâu chùy cùa",
+   "rr": "lām",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "M列12行：lâu chùy cùa.（尾点在）；rr lām 为下行窜值"
+  },
+  {
+   "position": 12,
+   "field": "R",
+   "v1": "lâu zūi cùan",
+   "rr": "lām",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "缺失",
+   "ink": "lêu zùi cùan",
+   "note": "R列12行墨迹 lêu zùi cùan：v1 lâu zūi 之元音与调符位误；rr lām 窜行",
+   "tone_marks_new": [
+    "T03 (尖頂帽)",
+    "T02 (降斜)",
+    "T02 (降斜)"
+   ],
+   "tone_basis": "本页R列第12行放大"
+  },
+  {
+   "position": 13,
+   "field": "M",
+   "v1": "lam",
+   "rr": "noā",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "M列13行欖：lâm，m尾成立，a上短符与盲读T04凹角合；rr noā 为下行窜值"
+  },
+  {
+   "position": 13,
+   "field": "R",
+   "v1": "lān",
+   "rr": "lōa",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "R列13行：lān 对，rr lōa 窜行；a上符形似顿符而盲读记平横，存疑"
+  },
+  {
+   "position": 14,
+   "field": "M",
+   "v1": "nōa",
+   "rr": "té: twān,",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "M列14行爛：noā（o上叠符）；rr 为下行窜值"
+  },
+  {
+   "position": 14,
+   "field": "R",
+   "v1": "lān",
+   "rr": "tōan",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "缺失",
+   "ink": "tān",
+   "note": "R列14行首字母为带横环笔t（与本手t形同、异于13行l之无横环笔），v1 lān 误；rr tōan 为下行窜值。l/t 若终判为l则回退V1对，附此存疑",
+   "tone_marks_new": [
+    "T05 (平橫)"
+   ],
+   "tone_basis": "本页R列第14行放大（a上横符清晰）"
+  },
+  {
+   "position": 15,
+   "field": "M",
+   "v1": "tè:twān,",
+   "rr": "cà",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "M列15行短：tè:twān,；rr cà 窜行；次音节调符形不稳"
+  },
+  {
+   "position": 15,
+   "field": "R",
+   "v1": "gu. tòan",
+   "rr": "gīia",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "缺失",
+   "ink": "gly. tòan",
+   "note": "页边注墨迹 gly.（l、y 降笔清楚），cell tòan 顿符；rr gīia 为下行窜值",
+   "tone_marks_new": [
+    "T02 (降斜)"
+   ],
+   "tone_basis": "本页R列第15行放大（页边注 g-l-y. 三字母明确，v1 误读为 gu.）"
+  },
+  {
+   "position": 16,
+   "field": "M",
+   "v1": "câ",
+   "rr": "chièn",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "M列16行：cá，墨迹为锐符，与盲读T01升斜合；v1字母层作 â 应校为 á，以调层数组为准"
+  },
+  {
+   "position": 16,
+   "field": "R",
+   "v1": "gūia",
+   "rr": "chièn",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "R列16行：gūia，g降笔成立；u上符似尖顶而盲读记平横，存疑"
+  },
+  {
+   "position": 17,
+   "field": "M",
+   "v1": "chièn",
+   "rr": "cùa; [残]",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "M列17行剪：chièn.（尾点在）；rr 窜行"
+  },
+  {
+   "position": 17,
+   "field": "R",
+   "v1": "carr chièn",
+   "rr": "cōi",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "位置差",
+   "ink": "cart chièn",
+   "note": "同 queueIndex 5：页边注墨迹 cart，v1 carr 末字母误；rr cōi 窜行",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 18,
+   "field": "M",
+   "v1": "ùa: câr [残]",
+   "rr": "chè",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "缺失",
+   "ink": "cùa: câr",
+   "note": "M列18行割：首词墨迹作 cùa:（v1漏首字母c作 ùa:）；第二词中部墨渍、c…r可辨，v1补写 câr 属最小重建；rr chè 窜行。调层维持盲读T02+T99",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 18,
+   "field": "R",
+   "v1": "cap. cōi",
+   "rr": "chūē",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "R列18行：页边 cap.（p降笔）+ cell cōi（o上横符）；rr chūē 窜行"
+  },
+  {
+   "position": 19,
+   "field": "M",
+   "v1": "che.",
+   "rr": "huā",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "M列19行绝：che.（尾点在），无调符，T99合；rr huā 窜行"
+  },
+  {
+   "position": 19,
+   "field": "R",
+   "v1": "chie",
+   "rr": "fāt",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "缺失",
+   "ink": "chūe",
+   "note": "R列19行：v1 chie 元音误（墨迹为 u）；rr fāt 为下行窜值",
+   "tone_marks_new": [
+    "T05 (平橫)"
+   ],
+   "tone_basis": "本页R列第19行放大（u碗形元音+横符清晰，非 i）"
+  },
+  {
+   "position": 20,
+   "field": "M",
+   "v1": "huā",
+   "rr": "hūn",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "M列20行伐：huā.（尾点在），墨笔圈为后加笔注非原墨；rr hūn 窜行"
+  },
+  {
+   "position": 20,
+   "field": "R",
+   "v1": "fat",
+   "rr": "hūn",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "同 queueIndex 1"
+  },
+  {
+   "position": 21,
+   "field": "M",
+   "v1": "hun",
+   "rr": "chiò:",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "缺失",
+   "note": "M列21行分：hun.（尾点在），u上锐符清晰而盲读调层记T99，调符待补（T01）；rr chiò: 窜行"
+  },
+  {
+   "position": 21,
+   "field": "R",
+   "v1": "fun",
+   "rr": "càng",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "R列21行：墨迹单词 fūn（与本手fāt同声母形）；v1 fun 字母层对；rr càng 为22行窜值（砍=R列22行）；u上叠符不稳"
+  }
+ ]
+}

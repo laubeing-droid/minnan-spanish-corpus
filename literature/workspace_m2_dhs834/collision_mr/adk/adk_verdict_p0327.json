@@ -1,0 +1,325 @@
+{
+ "page": 327,
+ "arbiter": "lean-adjudicator",
+ "method": "拼条+按需放大(2x/4x/5x/6x)+反拼互证",
+ "verdicts": [
+  {
+   "position": 2,
+   "field": "M",
+   "v1": "b",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "flag 误报：墨迹无 -b 韵尾。zoom_p0327_M_380(2x)：băg/băg 韵尾为 g（降部环清晰）；v1 字母忠实。"
+  },
+  {
+   "position": 5,
+   "field": "M",
+   "v1": "l",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "flag 误报：墨迹 lŷ sū.（zoom_p0327_M_690），l 为 lŷ 声母非韵尾，无 -l 韵尾。"
+  },
+  {
+   "position": 7,
+   "field": "M",
+   "v1": "xīm",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "x 写出即录（规约四.5）。zoom_p0327_M_920：xīm ý.，x 声母忠实；m 韵尾与 R 栏同词同形互证（见 #16）。"
+  },
+  {
+   "position": 11,
+   "field": "M",
+   "v1": "s",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "flag 误报：无 -s 韵尾；s 为 sȳ 声母（世）。zoom_p0327_M_word11(5x)：chiâng sȳ guêy，s 为独立声母。"
+  },
+  {
+   "position": 9,
+   "field": "R",
+   "v1": "sīm",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "官话栏 -m 写出即录。zoom_p0327_R_1150/R_word9(4x)：cuān sīm，m 韵尾清晰；调符放大呈斜挑，与锚 T05 之辨不影响字母层。"
+  },
+  {
+   "position": 13,
+   "field": "R",
+   "v1": "t",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "R 栏 chĭt chŷ，-t 韵尾清晰（strip2 底行）。"
+  },
+  {
+   "position": 14,
+   "field": "R",
+   "v1": "t",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "R 栏 chĭt siû，-t 韵尾清晰（strip2/strip3）。"
+  },
+  {
+   "position": 15,
+   "field": "R",
+   "v1": "t",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "R 栏 chĭt guī，-t 韵尾清晰（strip3 顶行）。"
+  },
+  {
+   "position": 17,
+   "field": "R",
+   "v1": "pàm",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "zoom_p0327_R_2040：pàm 双拱 m 清晰，忠实转写，无改据。"
+  },
+  {
+   "position": 1,
+   "field": "M",
+   "v1": "chū y. cû.",
+   "rr": "chũ ŷ. củ ẏ",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "缺失",
+   "ink": "chū ŷ. cû ŷ:",
+   "note": "盲读锚漏第四音节 y：墨迹 4 词 chū+ŷ+cû+ŷ（5x 无升降部歧义，末词为带帽 y 降部形）；v1 漏尾词，rr 四词字母合墨迹（符形tilde系转写差，不取）。",
+   "tone_marks_new": [
+    "T05 (平橫)",
+    "T03 (尖頂帽)",
+    "T03 (尖頂帽)",
+    "T03 (尖頂帽)"
+   ],
+   "tone_basis": "zoom_p0327_M_word1w/word1(5x)：四音节清晰，ŷ、cû、尾 ŷ 三处尖顶帽分明；首音节符被墨团覆盖（锚记 T05，存疑保留）。锚 tM=[T05,T99,T03] 未含第四音节。"
+  },
+  {
+   "position": 2,
+   "field": "M",
+   "v1": "băg tāu băg bûe.",
+   "rr": "bãn cău bãn buē",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "zoom_p0327_M_380：băg tāu băg bûe 全合墨迹；rr cău 声母错（墨迹 b），韵尾均 g 非 n。"
+  },
+  {
+   "position": 2,
+   "field": "R",
+   "v1": "mō tâū mō bûey.",
+   "rr": "mō tēn mō buēy",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "一致",
+   "ink": "mō tēū mō bûey.",
+   "note": "v1 tâū 元音错：墨迹第二音节为带圈 e 形（6x，与 M 栏同词 tāu 之开口 a 异形互证）；rr tēn 韵尾错：墨迹为双拱波状 u（与 M 栏同词 u 波形同形互证），非 n。两读皆不合，ink 忠实转写 tēū。",
+   "tone_marks_new": [
+    "T05 (平橫)",
+    "T03 (尖頂帽)",
+    "T05 (平橫)",
+    "T03 (尖頂帽)"
+   ],
+   "tone_basis": "盲读锚 tR=[T05,T03,T05,T03]；cmp_R_txu(6x)：mō 平横、第二音节上尖顶帽清晰，符合锚值。"
+  },
+  {
+   "position": 3,
+   "field": "R",
+   "v1": "xiêng lī.",
+   "rr": "xiēng lẏ",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "位置差",
+   "ink": "xiêng lȳ.",
+   "note": "zoom_p0327_R_word3R(5x)：xiêng（e 上尖顶帽清晰）+ lȳ（y 上平横）；第二音节元音字母为 y（降部清晰）非 i——v1 漏 y 记 i，rr 字母合墨迹；调码 [T03,T05] 维持锚值（v1 横杠记位在 i，墨迹在 y）。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 4,
+   "field": "M",
+   "v1": "cuān sīn.",
+   "rr": "cuān mīn",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "rr 之 mīn 声母错：墨迹第二音节为 ſ(s) 起笔（zoom_p0327_M_word4 4x）；v1 cuān sīn. 忠实（韵尾 m/n 形态接近，采盲读锚 n）。"
+  },
+  {
+   "position": 5,
+   "field": "R",
+   "v1": "lŷ sīn.",
+   "rr": "lẏ ẓū",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "存疑",
+   "ink": "lŷ zin.",
+   "note": "第二音节声母墨迹为 z 形（带降部钩，5x 清晰，与本页 s 之 ſ 形迥异）——v1 s 错；rr żū 韵母错（墨迹为 in）；两读皆不合，ink 忠实转写 lŷ zin.。",
+   "tone_basis": "盲读锚 tR=[T03,T03] 暂维持；zoom_p0327_R_word5(5x)：ly 上平横样杠、zin 上凹形符，与锚尖顶帽之辨提请把门复核（声调处置自动延迟）。"
+  },
+  {
+   "position": 7,
+   "field": "R",
+   "v1": "xīn ý.",
+   "rr": "xīm ẏ",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "一致",
+   "note": "cmp_coda_stack(6x)：R 栏任字韵尾呈双拱波状 m，与同页 pàm 之 m 同形、与 M 栏同词 xīm 同形互证；盲读锚记 n，据放大+互证改从 rr 之 m。调码 [T05,T01] 维持锚值（ý 上符形似凹形，存辨）。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 8,
+   "field": "R",
+   "v1": "cûa miên.",
+   "rr": "cuā xièn",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "一致",
+   "note": "zoom_p0327_R_1040：第二音节声母为交叉 x 清晰，v1 miên 错；rr 字母 cuā xièn 合墨迹（韵母 ien、尾 n）。调码 [T03,T03] 维持锚值（û、ê 两帽）。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 9,
+   "field": "M",
+   "v1": "quān sīm.",
+   "rr": "cuān sīm",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "一致",
+   "note": "zoom_p0327_M_word9(4x)：首字母为无升降部之 c，与同页 pos10 M cuān 同形互证；rr 合墨迹，v1 q 无墨迹据。调符放大呈斜挑，与锚 T05 之辨不影响字母层。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 11,
+   "field": "M",
+   "v1": "chiâg sȳ guey.",
+   "rr": "chiàng ẏ guēy",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "一致",
+   "ink": "chiâng sȳ guêy.",
+   "note": "v1 chiâg 漏 n（墨迹 chiang：n 肩+g 降部，5x 清晰）；rr 之 ẏ 错（墨迹 ſy=sy，与同栏 sȳ 之 ſ 形互证）；且墨迹 guêy 带尖顶帽，v1 漏录。ink 忠实转写。",
+   "tone_marks_new": [
+    "T03 (尖頂帽)",
+    "T05 (平橫)",
+    "T03 (尖頂帽)"
+   ],
+   "tone_basis": "盲读锚 tM=[T03,T05,T03]；zoom_p0327_M_word11(5x)/M_1400：chiâng 上帽、sȳ 平横、guêy 上帽均见，符合锚值。"
+  },
+  {
+   "position": 11,
+   "field": "R",
+   "v1": "chiâng sȳ guang.",
+   "rr": "chiàng ẏ guēy",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "zoom_p0327_R_1400：chiâng（e 上帽）+sȳ（y 上横）+guang（-ng）与 v1/锚合；rr 之 ẏ、guēy 与墨迹不合。第三音节调符污损（锚 T99），存疑。"
+  },
+  {
+   "position": 14,
+   "field": "M",
+   "v1": "chĭp siû.",
+   "rr": "chīp sū",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "strip2：chip siû（p 韵尾、û 帽）忠实；rr 之 chīp sū 与墨迹不合。"
+  },
+  {
+   "position": 16,
+   "field": "M",
+   "v1": "Pè [残] ya.",
+   "rr": "Pē [残] tīn",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "zoom_p0327_M_word16(4x)：Pe+墨团残损+ya，与 v1「Pè [残] ya.」合；rr 之 tīn 无墨迹据。"
+  },
+  {
+   "position": 17,
+   "field": "R",
+   "v1": "pàm sīn.",
+   "rr": "pau sīn",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "zoom_p0327_R_2040：韵尾双拱 m 清晰，pàm 非 pau；v1 忠实。"
+  },
+  {
+   "position": 19,
+   "field": "M",
+   "v1": "tiaū ý.",
+   "rr": "tiaū lẏ",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "一致",
+   "note": "zoom_p0327_M_2290(2x)：墨迹 tiaū lŷ，第二音节带 L 形升部之 l 清晰，v1 ý 漏 l；rr 字母合墨迹。ly 后有墨团（锚记 T01，符形存辨），调码维持锚值。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 19,
+   "field": "R",
+   "v1": "tian ý.",
+   "rr": "tiām lẏ",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "存疑",
+   "note": "cmp_coda_stack/R_word19b(6x)：韵尾双拱波状，与同页 pàm 之 m 同形，采 rr 之 m（盲读锚记 n，据放大改）；第二音节 l 之升部清晰（R_word19 4x），v1 ý 漏 l。调符：首音节帽形+斜挑污损、次音节帽形，与锚 [T99,T01] 有辨，存疑维持锚值。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 20,
+   "field": "R",
+   "v1": "pàn chōng.",
+   "rr": "pau chòng",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "zoom_p0327_R_word20(4x)：pàn（n 单拱+出口，与 pàm 之 m 双拱异形）+chōng（o 上平横）与 v1 合；rr 之 pau/chòng 不合。"
+  },
+  {
+   "position": 21,
+   "field": "R",
+   "v1": "chiū tiên.",
+   "rr": "chin xièn",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "存疑",
+   "ink": "chiŭ xiên.",
+   "note": "v1 tiên 声母错（墨迹交叉 x 清晰，5x）；rr chin 韵腹错（墨迹 iu 双字母清晰）；两读皆不合，ink 忠实转写 chiŭ xiên.。",
+   "tone_marks_new": [
+    "T04 (凹角)",
+    "T03 (尖頂帽)"
+   ],
+   "tone_basis": "zoom_p0327_R_word21(5x)：u 上凹形符（与同页 băg 之凹角符同形互证）、e 上尖顶帽清晰；盲读锚记 [T05,T03]，u 符据放大改记 T04，提请把门复核。"
+  },
+  {
+   "position": 22,
+   "field": "M",
+   "v1": "chòg gueŷ.",
+   "rr": "chog guē",
+   "verdict": "等价",
+   "letters": "等价",
+   "tone_mark": "一致",
+   "note": "zoom_p0327_M_2650(5x)：chòg（g 降部环）gueŷ（e 上尖顶帽）与 v1 全合；rr chog guē 字母同、音符错置（墨迹无平横、确有帽），字母层等价，无需修复。"
+  }
+ ]
+}

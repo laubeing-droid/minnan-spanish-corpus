@@ -1,0 +1,160 @@
+{
+ "page": 291,
+ "arbiter": "lean-adjudicator",
+ "method": "拼条+按需放大+反拼互证",
+ "verdicts": [
+  {
+   "position": 3,
+   "field": "M",
+   "v1": "x",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "4x(z4_M_645)下墨迹「X iang」首字母 X 两笔交叉确凿，忠实于墨迹；音系非法≠墨迹非法，写出即录（规约四·5）。同页互证：第13行 R 栏 xēng 同手同款 x 声母。韵尾为 -ng 连笔（g 带降笔环，与第5行 M xiang 同款）。tone 存疑：调号区被大团墨渍覆盖，封存 [T05] 无法亲验，随封存保留。"
+  },
+  {
+   "position": 3,
+   "field": "M",
+   "v1": "x",
+   "rr": "",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "存疑",
+   "note": "4x 下韵尾为「ng」（连笔 g 降笔环确凿），墨面无 x 韵尾；rr 空读（无 -x 韵尾）与墨迹一致。被标记的孤立「x」实为词首声母（项1 已核忠实），非韵尾。无声调处置：调号区墨渍覆盖不可亲验，按规全缺自动延迟，仅涉本旗标闭合、不涉字串改动。"
+  },
+  {
+   "position": 5,
+   "field": "M",
+   "v1": "xiāng",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "4x/6x 下「chap xiang.」的 x 声母确凿（两笔交叉），同页互证第13行 R xēng。词2 调号区被两大墨渍团覆盖（6x 确认无符可辨），封存 [T05,T99] 无法亲验，保留。韵尾 -ng（g 降笔环）。"
+  },
+  {
+   "position": 7,
+   "field": "R",
+   "v1": "âm",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "2x/4x 下「âm mūy」首词 â 尾字母 m 确凿；同页互证第8行 M 栏 am 同款 -m 收笔。官话栏写 -m 是墨迹事实，字面忠实，不因音系存疑改字（规约四·5）。â 上短尖符与封存 T03 相符。"
+  },
+  {
+   "position": 8,
+   "field": "R",
+   "v1": "ngam",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "4x 下「ngām săn」首词 n-g-a-m 四字母俱全、尾 -m 确凿（v1 字母忠实）。a 上平横清楚，封存记 T99 偏保守——由项8（同格字母差、两皆误）的 tone_marks_new 统一补 T05，本项不另修复。"
+  },
+  {
+   "position": 3,
+   "field": "R",
+   "v1": "chīn",
+   "rr": "chîm",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "存疑",
+   "note": "4x 下墨迹为「chîm」：尾字母 m（双拱）非 n，i 上尖顶 circumflex 非平横；与第5行 R 词2 同款「chîm+右上小钩」互证。rr 对、v1（chīn）误。T 码存疑：尖顶+小钩组合封存码页内不一（本格 T99 / 第5行词2 T05），数组维持 [T99] 不动，仅字母层修复。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 5,
+   "field": "R",
+   "v1": "cha chīn.",
+   "rr": "chā chîm",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "存疑",
+   "note": "4x 下墨迹「chā chîm.」：词1 a 上平横确凿（v1 缺符）、词2 i 上尖顶+尾 m 确凿（v1 记 n 误）。rr 两词全对。右上小钩与第3行 R、第12行词3、第17行 M/R 同款，判为音调符系组成（最强互证：第17行 M/R 双栏同款且封存码一致 T04；第13行 R 尖顶+小点同系；且出现于无鼻音音位的官话栏），不入串层。T 码页内不一（词1 T99/词2 T05），数组维持不动，仅字母层修复。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 8,
+   "field": "R",
+   "v1": "ngam sân.",
+   "rr": "gām săn",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "缺失",
+   "ink": "ngām sân",
+   "note": "4x 墨迹「ngām săn」：词1 n-g-a-m 俱在（rr 掉 n，字母误）且 a 上平横清楚（v1 串层缺符+封存 T99 失记）；词2 a 上细小 ∨ 与第6行 R huang 同款（封存记 T03 系），v1 â 可、rr ǔ 亦可，以 â 录。两词主符均无小钩伴生、清楚可判 → 词1 补 T05、词2 依封存同格自记 T03。句点行尾渐入红线未可确证，ink 不录。",
+   "tone_marks_new": [
+    "T05 (平橫)",
+    "T03 (尖頂帽)"
+   ]
+  },
+  {
+   "position": 12,
+   "field": "R",
+   "v1": "guian guia gui.",
+   "rr": "guān guà gūi",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "4x 下三词字母 guian/guia/gui 全对（i 点俱在）；rr 词1/词2 掉 i（guān/guà），字母层误。词1/词2 上细小 ∨、词3 平横+右上小钩均为音调符系（第17行双栏同款互证），不入串层。tone 存疑：封存 [T05,T05,T99] 中词1/2 的细小 ∨ 与页内同形符（第6/8行 R 同款封存 T03）分类不一致、词3 平横清楚却记 T99——本项 V1对无字面修复，数组建议把门复核。"
+  },
+  {
+   "position": 15,
+   "field": "M",
+   "v1": "tòng lǔy.",
+   "rr": "tòng lūī",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "4x 下「tòng lǔy.」全对：词1 o 上降斜粗笔=封存 T02 对；词2 u 上粗体小 ∨=封存 T04 凹角对（与第6行 R 细小 ∨/尖顶系粗细有别，封存分记 T04/T03 与墨面粗细一致）；尾字母 y 降笔在。rr 掉 y 且把词2 符记平横——墨面无平横，rr 误。"
+  },
+  {
+   "position": 16,
+   "field": "M",
+   "v1": "sū tòa.",
+   "rr": "jû tôa",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "存疑",
+   "ink": "sû toa.",
+   "note": "6x 下词1 首字母为无横杠长 s（上环+自交叉+下延扫尾）；同页互证第8行 M 词2 同手 f 带明确横杠——有杠为 f、无杠为 s/ſ，故 v1 的 s 对、rr 的 j 误（亦无 j 点符）。词1 u 上细小 ∨（6x 确凿，非平横）同第6/8行 R（封存 T03 系）→ 串层 û，封存 T05 失记改 T03；词2「t(o)a」字母俱在（t 横杠于墨团左下可见）但调号区被大团重墨淹没（6x），符形不可辨（v1 à、rr ô 均不可亲验）→ 串层不臆添符、数组记 T99。",
+   "tone_marks_new": [
+    "T03 (尖頂帽)",
+    "T99 (污損難辨)"
+   ]
+  },
+  {
+   "position": 17,
+   "field": "R",
+   "v1": "chǔnⁿ.",
+   "rr": "chǔn",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "一致",
+   "note": "4x 下「chun」上方为「小斜笔+右上小钩」复合符；第17行 M 栏同字具完全同款符且封存 M 串无 ⁿ、双栏数组一致 T04——钩为音调符系组成而非鼻音字母：官话栏（无鼻音音位）钩符照写、双栏同款、封存码一致。反拼：忖 chún 无鼻音读法。v1 的 ⁿ 为串层过编码，rr「chǔn」对；数组 [T04] 不动。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 18,
+   "field": "M",
+   "v1": "cheg.",
+   "rr": "chek",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "4x 下「chēg」尾字母 g（x 高度碗形+降笔环、无升部）确凿，非 k；rr 的 k 无墨据。上方两小符并存与封存 T06/T07 交叉入声号相符，入声尾 -g 呼应。"
+  },
+  {
+   "position": 18,
+   "field": "R",
+   "v1": "chē.",
+   "rr": "chēc",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "4x 下「chē」词尾无辅音字母；e 上平横清楚=封存 T05 对。行右约三字宽处有一孤立细小迹点（细、轻、离词远、不连笔，4x 定性）判为 stray 墨点/划痕，非词尾 c；rr 的 c 无墨据。"
+  }
+ ]
+}

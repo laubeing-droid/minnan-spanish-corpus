@@ -1,0 +1,379 @@
+{
+ "page": 366,
+ "arbiter": "lean-adjudicator",
+ "method": "拼条+按需放大+反拼互证",
+ "verdicts": [
+  {
+   "position": 6,
+   "field": "source_M",
+   "v1": "+ chù¹ fū̃ [疑:f/h]",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "fv声母核验：pos6 M 第二音节起笔为带横笔的 f 形字母（zoom_p0366_M_1045.png），非 k（rr 'chû khan' 的 k 无墨迹依据）；同页 h（hiong/hòng hān，M_2200）无此中横，互证为 f。f 写出即录。"
+  },
+  {
+   "position": 17,
+   "field": "source_R",
+   "v1": "fāng hūan",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos17 R 'fāng hūan'：起笔 f 形（带横笔，zoom_p0366_R_2200.png），第二词 hūan 之 h、n 尾与墨迹合。f 忠于墨迹。"
+  },
+  {
+   "position": 6,
+   "field": "M",
+   "v1": "fū",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "音系非法声母:f 核验：墨迹确为 f 形起笔（zoom_p0366_M_1045.png），写出即录，v1 'fū' 字母无误。"
+  },
+  {
+   "position": 15,
+   "field": "M",
+   "v1": "xiǎg",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "音系非法声母:x 核验：pos15 M 'nūy xiǎg.' 中 x 双斜笔清晰（zoom_p0366_M_1800.png），写出即录，v1 无误；rr 'siōng iōh' 与墨迹无关。"
+  },
+  {
+   "position": 1,
+   "field": "R",
+   "v1": "p",
+   "rr": "",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "一致",
+   "ink": "huān",
+   "note": "pos3 R 墨迹尾字母为降部环笔的 n（zoom_p0366_R_560.png），非 i；同页同手 pos4 R 首词同形 'huān'（互证），v1 'huāi' 误，-uai 稀有韵母旗不成立；平横在 a 上，两读调号同，数组不动。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 1,
+   "field": "R",
+   "v1": "guiāp",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "官话存疑韵尾:-p 核验：pos1 R 'guiāp' 尾字母为 p（竖笔+降部碗，zoom_p0366_R_180.png），-p 墨迹确凿，v1 无误。"
+  },
+  {
+   "position": 3,
+   "field": "R",
+   "v1": "huāi",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "同上：'guiāp' 全词放大可读（zoom_p0366_R_180.png），gui-ā-p 逐字母与 v1 合。"
+  },
+  {
+   "position": 1,
+   "field": "M",
+   "v1": "chiǔ pʸguiāp [疑:pʸ/py]",
+   "rr": "chûy pî guîāp",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "存疑",
+   "ink": "chǔy p̂y guiāp",
+   "note": "反拼解码：首音节墨迹为 chǔy（u+y 双字母，zoom_p0366_M_180.png；同页 cǔy/nūy 之 uy 互证），v1 'chiǔ' 误 i；第二音节 p 后实为全尺寸 y（同 chǔy 之 y 形），v1 上标 pʸ 近是、rr 'pî' 误 i。ui/uy 系反拼：chǔy=喙(tsúi)、pʸ=鼻(phīⁿ)。调号叠号污损难辨（v1 T99 位），按原数组保留。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 1,
+   "field": "R",
+   "v1": "guiēn pʸguiāp",
+   "rr": "guîen pî guîāp",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos1 R 墨迹 'guien p̄y guiāp'（zoom_p0366_R_180.png）：v1 'guiēn pʸguiāp' 字母合；rr 第二音节 'pî' 误（实为 p+y）。"
+  },
+  {
+   "position": 2,
+   "field": "M",
+   "v1": "+ liū",
+   "rr": "lūn",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "一致",
+   "ink": "+ liūn",
+   "note": "pos2 M 5x 放大：l-i(带点)-u(上平横)-n(降部环尾) 四字母（zoom_p0366_M_pos2_x5.png）；v1 'liū' 脱 n 尾，rr 'lūn' 脱 i。反拼：溜/曳 liū 义合 Deslicanse。平横在 u，两读同，数组不动。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 2,
+   "field": "R",
+   "v1": "lūi",
+   "rr": "lūn",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "一致",
+   "ink": "lūn",
+   "note": "pos2 R 5x 放大：l+u(平横)+n 尾，无 i（zoom_p0366_R_pos2_x5.png；与 M 栏异手，本栏自证无 i）。rr 'lūn' 字母、调位俱合。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 3,
+   "field": "M",
+   "v1": "✗ +cui",
+   "rr": "cūn",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos3 M 墨迹 '✗ + cui.'（zoom_p0366_M_600.png 上行）：无 n 尾，v1 '✗ +cui' 合，rr 'cūn' 之 n 无据。反拼 cui=kui（滑，口语 kui̍h/kui）。"
+  },
+  {
+   "position": 3,
+   "field": "R",
+   "v1": "huāi",
+   "rr": "huān",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos4 M 墨迹 '✗ cuiā hǐo pōā,'（zoom_p0366_M_600.png 下行）：中音节起笔带横笔 h/f 形，v1 录 h 忠于墨迹；rr 'cūn chîo' 全句无据。pōā 上尖顶号与 v1 T04 合。"
+  },
+  {
+   "position": 4,
+   "field": "M",
+   "v1": "✗ cuiā hǐo pōa,",
+   "rr": "cūn chîo pōa",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "一致",
+   "note": "pos4 R 中音节墨迹为 chio（i+o，zoom_p0366_R_560.png 下行），v1 'chiē' 误 ie，rr 'huān chīo pōa' 合；首词 huān 与 pos3 R 互证。"
+  },
+  {
+   "position": 4,
+   "field": "R",
+   "v1": "huān chiē pōa",
+   "rr": "huān chīo pōa",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "一致",
+   "ink": "+ cuān",
+   "note": "pos5 M 墨迹 '+ cuān'（a 上尖顶号+降部环笔 n 尾，zoom_p0366_M_930.png）；v1 'cuẫ' 脱 n 尾，rr 'cuān' 合。同页互证：pos10 M '决' 同形 cuān。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 5,
+   "field": "M",
+   "v1": "+ cuẫ",
+   "rr": "cuān",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "pos6 M 墨迹 'chù' + f 起笔第二音节，其上另有上置小字 'un'（zoom_p0366_M_1045.png），v1 以鼻化符转写 fū̃ 可从；rr 'chû khan' 之 k、a 皆无墨迹依据。f/h 之疑经同页 h 形互证判为 f。上置小字按纪律逐项放大核对完毕。"
+  },
+  {
+   "position": 6,
+   "field": "M",
+   "v1": "+ chù¹ fū̃ [疑:f/h]",
+   "rr": "chû khan",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "pos6 M（同 16）：v1 '+ chù¹ fū̃ [疑:f/h]' 保留；调号第二位 T99 污损难辨属实（叠号+上置 un），存疑不擅改。"
+  },
+  {
+   "position": 6,
+   "field": "R",
+   "v1": "chūⁿ.",
+   "rr": "chī",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "一致",
+   "ink": "chȳ.",
+   "note": "pos6 R 墨迹 'chȳ.'：尾字母为带降部环笔之 y（同页 cāy/chȳ 互证，zoom_p0366_R_1010.png），v1 'chūⁿ.' 之 u、ⁿ 均无据，rr 'chī' 之 i 亦无据；平横在 y 上方，T05 数组不动。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 7,
+   "field": "M",
+   "v1": "+piěn bēng pěg",
+   "rr": "piēn bēng pèh",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos7 M 墨迹 '+piēn bēng pég.'（zoom_p0366_M_1000.png 中行）：第三音节尾为长降部 g，v1 'pěg' 合；rr 'pèh' 之 h 误。同页互证：pég/pōg/pāg 同手同形 g 尾。"
+  },
+  {
+   "position": 7,
+   "field": "R",
+   "v1": "piēn mǐng pě",
+   "rr": "piēn mēng pē",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "位置差",
+   "ink": "piēn mǐng pég.",
+   "note": "pos7 R 墨迹（zoom_p0366_R_1130.png）：首词 piēn（平横）；中词 m-ng，元音带上置钩点，官话 '明 mǐng' 反拼可从 v1；第三词 p-é-g 尾为长降部 g——v1 'pě' 与 rr 'pē' 均脱 g，两皆误；该音节 a 位号形为平横+上点，v1 原数组记 T04，按墨迹平横改记 T05 并保留首二位。修正 tone_marks_new：[T05,T04,T05]。",
+   "tone_marks_new": [
+    "T05 (平橫)",
+    "T04 (凹角)",
+    "T05 (平橫)"
+   ]
+  },
+  {
+   "position": 8,
+   "field": "M",
+   "v1": "+ piěn pǒg.",
+   "rr": "piēn pōh",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos8 M 墨迹 '+pien pǒg.'（zoom_p0366_M_1000.png 下行）：g 尾长降部清晰，v1 'pǒg.' 合；rr 'piēn pōh' 之 h 误，o 上尖顶号与 v1 T04 合。"
+  },
+  {
+   "position": 9,
+   "field": "M",
+   "v1": "+piěn pác.",
+   "rr": "piēn pah",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "位置差",
+   "ink": "+piěn pāg.",
+   "note": "pos9 M 墨迹（zoom_p0366_M_1400.png 上行）：第二音节 p-a-g 尾为长降部 g（非 c 非 h），v1 'pác' 误 c、rr 'pah' 误 h；a 上号为平横（v1 记 T01 升斜，按墨迹改 T05）；首音节 e 上凹角 T04 与墨迹合。",
+   "tone_marks_new": [
+    "T04 (凹角)",
+    "T05 (平橫)"
+   ]
+  },
+  {
+   "position": 10,
+   "field": "M",
+   "v1": "cuā̃ tīa",
+   "rr": "cuān tīa",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "存疑",
+   "note": "pos10 M 墨迹 'cuān tia'（椭圆圈内，zoom_p0366_M_1400.png 中行）：首词 n 尾确凿，v1 'cuā̃' 脱 n，rr 'cuān tīa' 合；第二音节起笔为带横笔竖笔（无降部，判 t），元音 i。a 上号形介于尖顶/平横之间（污损），调号存疑按原数组保留。同页互证：pos5 M 同形 cuān。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 10,
+   "field": "R",
+   "v1": "guiā tīng",
+   "rr": "guīa tēng",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "一致",
+   "note": "pos10 R 墨迹 'guīa tēng'（zoom_p0366_R_1400.png 中行）：第二音节元音为 e（非 v1 之 ī），rr 合；平横在 guīa 之 i 与 tēng 之 e，与 rr 调位一致。"
+  },
+  {
+   "position": 11,
+   "field": "M",
+   "v1": "cuǐ càc.",
+   "rr": "cuī cày",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "一致",
+   "ink": "cǔy cày.",
+   "note": "pos11 M 墨迹（zoom_p0366_M_1400.png 下行）：首词尾为降部环笔 y（同页 chǔy/nūy 互证），v1 'cuǐ' 脱 y（i 代 uy）、第二词 'càc.' 之 c 误（实为 y 尾）；rr 'cuī cày' 之 cày 合而首词脱 y。反拼 cǔy=開 khui 合。调号两读同，数组不动。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 11,
+   "field": "R",
+   "v1": "cāy guīy",
+   "rr": "cày guīay",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "一致",
+   "ink": "cāy guīay",
+   "note": "pos11 R 墨迹（zoom_p0366_R_1400.png 下行）：第二词为 g-u-i-a-y 五字母（平横在 i），v1 'guīy' 脱 a；rr 'cày guīay' 第二词合，首词调号位号与墨迹平横微差。字母层两皆误，调号 T05,T05 与墨迹合，数组不动。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 12,
+   "field": "R",
+   "v1": "cāy chū",
+   "rr": "cày chī",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "一致",
+   "ink": "cāy chȳ",
+   "note": "pos12 R 墨迹（zoom_p0366_R_1800.png 上行）：第二词尾为降部环笔 y（平横在其上），v1 'chū' 与 rr 'chī' 之元音均误；首词 cāy 两读字母合。T05,T05 与墨迹合，数组不动。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 13,
+   "field": "R",
+   "v1": "chū chūn",
+   "rr": "chī chūn",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "一致",
+   "ink": "chȳ chūn",
+   "note": "pos13 R 墨迹（zoom_p0366_R_1800.png 中行）：首词 'chȳ'（y 尾降部环笔，平横在 y 上），v1 'chū'、rr 'chī' 元音均误；第二词 chūn（平横在 u，n 尾同 M 栏 chūn 互证）两读合。T05,T05 数组不动。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 15,
+   "field": "M",
+   "v1": "nūy xiǎg.",
+   "rr": "siōng iōh",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos15 M 墨迹 'nūy xiǎg.'（zoom_p0366_M_1800.png 下行）：x 双斜笔清晰（见 item 4），nūy 之 y、xiǎg 之 g 尾俱合 v1；rr 'siōng iōh' 与墨迹无关。"
+  },
+  {
+   "position": 15,
+   "field": "R",
+   "v1": "xněa ňio",
+   "rr": "chōng xīo",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "pos15 R 墨迹 'xněa ňio'（zoom_p0366_R_2100.png）：首词 x-n-e-a 与 v1 合；次词起笔 n/ň 形（同手 nūy 起笔互证），v1 'ň' 可从；rr 'chōng xīo' 无据。次词上平横清楚而 v1 数组记 T99，调号存疑留复核，字母层 V1 对。"
+  },
+  {
+   "position": 16,
+   "field": "M",
+   "v1": "hiong iǒg.",
+   "rr": "hōng hān, lcan",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos16 M 墨迹 'hiong iǒg.'（zoom_p0366_M_2200.png 上行）：h 起笔、ng 尾、g 尾降部俱清晰，v1 合；rr 'hōng hān, lcan' 与墨迹无关。"
+  },
+  {
+   "position": 16,
+   "field": "R",
+   "v1": "chǒng xiō",
+   "rr": "fāng hān",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos16 R 墨迹 'chǒng xiō'（zoom_p0366_R_2200.png 上行）：ch 起笔、g 尾、第二词 x 起笔 i-o 俱合 v1；rr 'fāng hān' 无据。"
+  },
+  {
+   "position": 17,
+   "field": "M",
+   "v1": "hòng hān, | càn,",
+   "rr": "guèy",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos17 M 墨迹 'hòng hān, | càn,'（zoom_p0366_M_2200.png 下行）：竖隔线+第三词 càn（n 尾）俱在，v1 全句合；rr 'guèy' 无据。"
+  },
+  {
+   "position": 17,
+   "field": "R",
+   "v1": "fāng hūan",
+   "rr": "guìay",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "pos17 R 墨迹 'fāng hūan'（zoom_p0366_R_2200.png 下行）：f 形起笔（横笔）、h 起笔第二词、n 尾俱合 v1；rr 'guìay' 无据。f 写出即录。"
+  }
+ ]
+}

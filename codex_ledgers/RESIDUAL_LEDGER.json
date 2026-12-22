@@ -1,92 +1,92 @@
 {
  "status": "IN_PROGRESS",
- "snapshot_utc": "2026-11-20T15:08:06.379076+00:00",
- "git_head_at_snapshot": "3025edddb36348fc91f19f50544765fd03e22c60",
+ "snapshot_utc": "2026-12-22T12:46:37.914233+00:00",
+ "git_head_at_snapshot": "3439db9cd03b415b3648b48e15f00e547af51aae",
  "protocol": "CODEX_RESIDUAL_LEDGER_IN_PROGRESS_V1",
  "scope": "交接时点尚待处理的裁决、校准、复核、互证与释义事项；跨模块计数可重叠，不得简单相加。",
  "sources": {
   "adjudication": {
    "path": "literature/workspace_m2_dhs834/collision_mr/ADK_ADJUDICATION_LEDGER.json",
-   "sha256": "e7f65b1584a6c261ee9b417bf7e0636e05c80ed7770ebe148ac2acf3cbbe92d2"
+   "sha256": "be4e897dbb3495ef64b68d919e0b031d8b1aa0546699f2f4e392f193329a4e07"
   },
   "queue_freeze": {
    "path": "codex_M1_adk_queue_freeze.json",
    "sha256": "dc0eff05481da20dbc1dbc150eab9840cc023978af599d442375cb7b4f5a1829"
   },
   "m0": {
-   "path": "codex_M0_fresh_report.md",
+   "path": "archive/codex_era/codex_M0_fresh_report.md",
    "sha256": "f4b799efd883fa0df941cb03257b405bca3ec2c54fd70880308168759ec72c83"
   },
   "m1": {
-   "path": "codex_progress_M1.md",
+   "path": "archive/codex_era/codex_progress_M1.md",
    "sha256": "9eacdf9357f04630367a47b00438f67d5c4fd1398d92f687ce22dc51d0a79ada"
   },
   "m2": {
-   "path": "codex_M2_modifier_audit.md",
+   "path": "archive/codex_era/codex_M2_modifier_audit.md",
    "sha256": "6c60bdcabc869fd478f2e75c945e15c4acf96e139a530ea001ab724e69647fdd"
   },
   "m3": {
-   "path": "codex_progress_M3.md",
+   "path": "archive/codex_era/codex_progress_M3.md",
    "sha256": "c55c1c48df0a0032986179fc7150448991ad2b4de3c6e9202a5d45089a920410"
   },
   "m4": {
-   "path": "codex_progress_M4.md",
+   "path": "archive/codex_era/codex_progress_M4.md",
    "sha256": "26b89cd5daed19caf2ebeba3446d6a6efee6af933ca205965cb1de7268fe4715"
   },
   "m5": {
-   "path": "codex_M5_preview/summary.json",
+   "path": "archive/codex_pilots/codex_M5_preview/summary.json",
    "sha256": "089fab85d14333eacc79d692f09073b7dc7edbbe5b9f4e99253ff6d87a82c820"
   },
   "m6": {
-   "path": "codex_M6_gloss_inventory.md",
+   "path": "archive/codex_era/codex_M6_gloss_inventory.md",
    "sha256": "42707afa9b43d610d8381d7b8885774a0a11a9f75ed839a0a69ed82287d6ace6"
   },
   "manifest": {
    "path": "literature/workspace_m2_dhs834/BLIND_READ_MANIFEST.json",
-   "sha256": "ca52e50eb07742b74fbe56379bb0f3e42ad89e3e0de7c9fa9eec4d7998de3e14"
+   "sha256": "493a65c58f849f4531873c27869381bcd15b76392ad95290abb907a6680ffd05"
   },
   "pipeline_audit": {
-   "path": "codex_pipeline_literal_audit.md",
+   "path": "archive/codex_era/codex_pipeline_literal_audit.md",
    "sha256": "c6e4759261face1b7e7eb6976d4a6e91493b0c546c354cb6ff3ecdafdbd7db14"
   },
   "rollback_audit": {
-   "path": "codex_rollback_replay_audit.md",
+   "path": "archive/codex_era/codex_rollback_replay_audit.md",
    "sha256": "d76b827895346b8ed2ecad71caa03731221fa68a6b3f9e48d81e149fc45d48d8"
   },
   "fault_injection": {
-   "path": "codex_seal_fault_injection.json",
+   "path": "archive/codex_era/codex_seal_fault_injection.json",
    "sha256": "06f029413f16d2e17a4386515cb67677b08a341b0ac8267af6816989e7b559cb"
   },
   "ink_comparison": {
-   "path": "codex_pipeline_ink_comparison.json",
+   "path": "archive/codex_era/codex_pipeline_ink_comparison.json",
    "sha256": "0af8569de5c681a5ca59dad8745bf5f0d2496f2eb6290e9d62ef6f0d9806d58f"
   },
   "independent_visual_comparison": {
-   "path": "codex_M5_blind_comparison.json",
+   "path": "archive/codex_era/codex_M5_blind_comparison.json",
    "sha256": "a4a8f6ddd9e6fac691a439b6884ede558955b070f55a0a45abc535e3be8d61a6"
   },
   "late_r_background": {
-   "path": "codex_R_late_background.md",
+   "path": "archive/codex_era/codex_R_late_background.md",
    "sha256": "a95135eb650b42b603fe62614dce3ab0706453d8fe42414de31652ef38dba330"
   },
   "late_r_sample_plan": {
-   "path": "codex_R_late_sample_plan.json",
+   "path": "archive/codex_era/codex_R_late_sample_plan.json",
    "sha256": "1ea8ebfbd3ad5313e6cc6b94228b89fbf9563eeabfdea7eafe907fa3d4f801d2"
   },
   "late_r_sample_comparison": {
-   "path": "codex_R_late_sample_comparison.json",
+   "path": "archive/codex_era/codex_R_late_sample_comparison.json",
    "sha256": "686c464392fdb155ef3b88b15cef0b5abc63704cf395fcfba491b2b62e0aacbe"
   },
   "m0_ensemble": {
-   "path": "codex_M0_ensemble_report.json",
+   "path": "archive/codex_era/codex_M0_ensemble_report.json",
    "sha256": "2d42b350147cfaba98751be74923d3c7893978df065b3aec2dd275aa48ef6827"
   },
   "m0_crop": {
-   "path": "codex_M0_crop_audit.md",
+   "path": "archive/codex_era/codex_M0_crop_audit.md",
    "sha256": "60b93e47b195470353cf0f4463949951edc89aa1ac3db44bc2f8120a7fce0fd5"
   },
   "m4_literature": {
-   "path": "codex_M4_literature_candidates.md",
+   "path": "archive/codex_era/codex_M4_literature_candidates.md",
    "sha256": "2eb432aa39a3c30b12b4ba28b66642faff8e041073f233acbce5b5b73e77e18e"
   },
   "m6_nonblind_fix": {
@@ -98,15 +98,15 @@
    "sha256": "45aed5b88f4407fd98241f98f27155daee01efb75563889fd97bc74088e78fcf"
   },
   "m0_zoom": {
-   "path": "codex_M0_zoom_report.json",
+   "path": "archive/codex_era/codex_M0_zoom_report.json",
    "sha256": "d335f47c6e1151c5635b6b6b65f1b782bc605beff48f3ac44e9f27151d31783d"
   },
   "m0_cross": {
-   "path": "codex_M0_cross_crop_audit.md",
+   "path": "archive/codex_era/codex_M0_cross_crop_audit.md",
    "sha256": "5d4b203aab1b7e3e5e9f9bf9f4574b7ccb220839a73ee0a49bd2f2445fd684a1"
   },
   "m0_v2_draft": {
-   "path": "codex_M0_recovery_candidate/REFERENCE_ONLY_CALIBRATION_STANDARD_V2_DRAFT.json",
+   "path": "archive/codex_pilots/codex_M0_recovery_candidate/REFERENCE_ONLY_CALIBRATION_STANDARD_V2_DRAFT.json",
    "sha256": "2ea1051e06758d3d8144c4ecb718ad79dfe2d2d17d047e0fe5b0c35bd179fcc1"
   },
   "m6_nonblind_fix_3": {
@@ -142,27 +142,27 @@
    "sha256": "757f69c13a0271be56dc4ee2564f21223769b938d837007b921be780561f8228"
   },
   "m0_original_reference": {
-   "path": "codex_M0_recovery_candidate/REFERENCE_ONLY_ORIGINAL_CROPS_NINE.json",
+   "path": "archive/codex_pilots/codex_M0_recovery_candidate/REFERENCE_ONLY_ORIGINAL_CROPS_NINE.json",
    "sha256": "c333e395c6e31b7e7c33d9737c58a2e5a71ddfdefe7bc925989e76515e3bfcd8"
   },
   "m0_original_candidate_review": {
-   "path": "codex_M0_recovery_candidate/REFERENCE_ONLY_ORIGINAL_CROPS_REVIEW_20261118.md",
+   "path": "archive/codex_pilots/codex_M0_recovery_candidate/REFERENCE_ONLY_ORIGINAL_CROPS_REVIEW_20261118.md",
    "sha256": "9b2756637fac773a4da355111e36e6539e3633ad96926f2899371e252664d1a7"
   },
   "m0_original_candidate_grader": {
-   "path": "codex_M0_recovery_candidate/grade_original_crops_candidate.py",
+   "path": "archive/codex_pilots/codex_M0_recovery_candidate/grade_original_crops_candidate.py",
    "sha256": "76e8214ab99b050338e66553da5f07cad13b7675900b2853ad25acb91b07057b"
   },
   "m0_original_candidate_tests": {
-   "path": "codex_M0_recovery_candidate/test_original_crops_candidate.py",
+   "path": "archive/codex_pilots/codex_M0_recovery_candidate/test_original_crops_candidate.py",
    "sha256": "bbae2351af9bc0468bd9f27eb94d836270bade933c8d2cbf6e8ae20dccb3e955"
   },
   "m0_isolated": {
-   "path": "codex_M0_isolated_20261118.json",
+   "path": "archive/codex_era/codex_M0_isolated_20261118.json",
    "sha256": "79f5065038c3bd01414afd41171af735d87e186275dee2a768f69e23446a4426"
   },
   "m0_ink_reference": {
-   "path": "codex_M0_ink_reference_audit.md",
+   "path": "archive/codex_era/codex_M0_ink_reference_audit.md",
    "sha256": "046b9550fbea33c46478d5c1bf40b725534ac4e36fe0645e1d773c82d571dfe1"
   },
   "m6_nonblind_fix_11": {
@@ -174,7 +174,7 @@
    "sha256": "483d035b23c777e89a3791a4efa068979ddd38d5155637feed2ae1771b6dfe43"
   },
   "m6_v3_pilot_report": {
-   "path": "codex_M6_v3_pilot_report.md",
+   "path": "archive/codex_era/codex_M6_v3_pilot_report.md",
    "sha256": "d49867d93381373749a8ef4be0fc750a0c169ee680b5ce325817add3ccae7a0b"
   },
   "m6_v3_pilot_initial_receipt": {
@@ -190,7 +190,7 @@
    "sha256": "c5f90d39b7da81b647d3f043370c15d14db79a43dde428c11187c61b7a7a5afb"
   },
   "batch01_seal": {
-   "path": "codex_M1_batch01_seal_receipt.json",
+   "path": "archive/codex_era/codex_M1_batch01_seal_receipt.json",
    "sha256": "be3621d5a3bf4c325064717ec7ffb9383deda2cf2ad10e23ad24d7f1ec3527fc"
   },
   "batch01_gloss_refresh": {
@@ -198,15 +198,15 @@
    "sha256": "d117fa2c825432402cc2cc93f7b0adc1b77c9d3a47458ecc1be2612c68dd23b3"
   },
   "batch01_sample_a": {
-   "path": "codex_M1_batch01_sample_a.json",
+   "path": "archive/codex_era/codex_M1_batch01_sample_a.json",
    "sha256": "809491a1f56160f4da838aa3ec03a2152e7624c7a05a5d90a37c82b2c8239623"
   },
   "batch01_audit_a": {
-   "path": "codex_M1_batch01_audit_a_remaining.json",
+   "path": "archive/codex_era/codex_M1_batch01_audit_a_remaining.json",
    "sha256": "13bf3b9ce5c7c14c6d48d410fe6a53ea01353ee4702c217bfa91b079e6c6a80f"
   },
   "batch01_audit_bc": {
-   "path": "codex_M1_batch01_audit_bc.json",
+   "path": "archive/codex_era/codex_M1_batch01_audit_bc.json",
    "sha256": "c8d770b5ea1c29e13fa944726ef2f199186cdfb5092200c323d873fd6ab5c3ed"
   },
   "batch_0203_0222": {
@@ -214,7 +214,7 @@
    "sha256": "7cf98a1ea7fc85648f823d5b6933fdf4afe027194f8e71397f8583629f032a67"
   },
   "batch_0203_0222_seal": {
-   "path": "codex_M1_batch02_seal_receipt.json",
+   "path": "archive/codex_era/codex_M1_batch02_seal_receipt.json",
    "sha256": "ca67f7f3c89992fc7e5c0bc1fdd413bff14ee5a3efb36517da671d73f9050e31"
   },
   "batch_0203_0222_gloss": {
@@ -222,11 +222,11 @@
    "sha256": "379360719978facf5d6f1a39e7b877382de81eea57df4731116d9a34fa253ef5"
   },
   "batch_0203_0222_audit_a": {
-   "path": "codex_M1_batch02_audit_a.json",
+   "path": "archive/codex_era/codex_M1_batch02_audit_a.json",
    "sha256": "f3dbd3a77e2c3dd38d7468e6b17e1a80a0c6e677dbe5069321f76d30dd74ad36"
   },
   "batch_0203_0222_audit_b": {
-   "path": "codex_M1_batch02_audit_b.json",
+   "path": "archive/codex_era/codex_M1_batch02_audit_b.json",
    "sha256": "b081485ad43423bc4110b03f50cccc0111495f7fcbd71be46ae3e8dd236ff8b2"
   },
   "batch_0223_0242": {
@@ -234,35 +234,35 @@
    "sha256": "e86477daf35e037220ec67e254ce0ef57eb02da4aeb8754ff6c239b5a1d0f34a"
   },
   "batch_0223_0242_seal": {
-   "path": "codex_M1_batch03_seal_receipt.json",
+   "path": "archive/codex_era/codex_M1_batch03_seal_receipt.json",
    "sha256": "29eba7d9b3da38009958bf8f206146c9d7e4a8e2335c1009727d93b74e8887b7"
   },
   "batch_0223_0242_prior_correction": {
-   "path": "codex_M1_batch03_prior_correction.json",
+   "path": "archive/codex_era/codex_M1_batch03_prior_correction.json",
    "sha256": "62e4c10bf4b0b906266ac912c9f3878f58de9533ccf50dd3d27f53ff9afa6dc5"
   },
   "batch_0223_0242_candidate_corrections": {
-   "path": "codex_M1_batch03_audit_corrections.json",
+   "path": "archive/codex_era/codex_M1_batch03_audit_corrections.json",
    "sha256": "0ea5f87644d9178d879f860a1db8b559dca258be826dac5a9ca01f260497cec7"
   },
   "batch_0223_0242_audit_ca": {
-   "path": "codex_M1_batch03_audit_ca.json",
+   "path": "archive/codex_era/codex_M1_batch03_audit_ca.json",
    "sha256": "131bf7d1625f835e3e925e4eeaa3506e9df43aecc0fc1a59cc9226a65e73f6f5"
   },
   "batch_0223_0242_audit_ac": {
-   "path": "codex_M1_batch03_audit_ac.json",
+   "path": "archive/codex_era/codex_M1_batch03_audit_ac.json",
    "sha256": "3c3d372895fd1e2e5e5792bbfa879b37e468f96ee3a14d0c7224cba1e5b6961f"
   },
   "batch_0223_0242_audit_v1": {
-   "path": "codex_M1_batch03_audit_v1.json",
+   "path": "archive/codex_era/codex_M1_batch03_audit_v1.json",
    "sha256": "185eab122cfab5f28a2220139300ab2315a49d1d188e6d769a2f057054b97ca1"
   },
   "batch_0223_0242_audit_242": {
-   "path": "codex_M1_batch03_audit_242.json",
+   "path": "archive/codex_era/codex_M1_batch03_audit_242.json",
    "sha256": "1ed0e24a34571d81a015f5c23b3e2fd7b1e1ff4d4037c1b1c30a0208defe4e83"
   },
   "batch_0223_0242_audit_final": {
-   "path": "codex_M1_batch03_audit_final.json",
+   "path": "archive/codex_era/codex_M1_batch03_audit_final.json",
    "sha256": "530d0401ea8d8209abb163351bc299f805e9099db31c2caa0e5a99fa349d733c"
   },
   "batch_0243_0262": {
@@ -274,15 +274,15 @@
    "sha256": "256e9dbad9b99f0fd74853d05b6d8f2f2390e4c78dc6277c1b5aaf9402a29167"
   },
   "batch_0243_0262_seal": {
-   "path": "codex_M1_batch04_seal_receipt.json",
+   "path": "archive/codex_era/codex_M1_batch04_seal_receipt.json",
    "sha256": "c9187f941e79b2496e79dd38e1da0952dac62fa20b3f71405ddea0eb70d8a05b"
   },
   "batch_0243_0262_initial_seal": {
-   "path": "codex_M1_batch04_seal_receipt_initial.json",
+   "path": "archive/codex_era/codex_M1_batch04_seal_receipt_initial.json",
    "sha256": "4e0c1ddbd4852c996c5d28ab107b393cd3d6883a076fc4ac26c51bf5219b4e66"
   },
   "batch_0243_0262_alignment": {
-   "path": "codex_M1_batch04_raw_alignment.json",
+   "path": "archive/codex_era/codex_M1_batch04_raw_alignment.json",
    "sha256": "40e2b2dca3436219f44d2c0b59dfc45fa206ad6acd32efd94db5f7728be7e71f"
   },
   "batch_0243_0262_gloss": {
@@ -290,23 +290,23 @@
    "sha256": "68ab0887560cb6e6d0b0e19f5aaec36b39bd8c0b1f3fa5d45dc32cae3c6def17"
   },
   "batch_0243_0262_audit_ca": {
-   "path": "codex_M1_batch04_audit_ca.json",
+   "path": "archive/codex_era/codex_M1_batch04_audit_ca.json",
    "sha256": "e2ec229dacca96c44a0b3ca72b8b8b5b690500f04203d36c9814aa7f7a2c7154"
   },
   "batch_0243_0262_audit_ab": {
-   "path": "codex_M1_batch04_audit_ab.json",
+   "path": "archive/codex_era/codex_M1_batch04_audit_ab.json",
    "sha256": "ec492520602280c334c1b80777bd97d2cacd13b085f79e591145376886036256"
   },
   "batch_0243_0262_audit_b": {
-   "path": "codex_M1_batch04_audit_b.json",
+   "path": "archive/codex_era/codex_M1_batch04_audit_b.json",
    "sha256": "21ba3bc3420121adc5e5bbc68e717697a651c0d0b40478f214dc6525de031d19"
   },
   "batch_0243_0262_audit_final": {
-   "path": "codex_M1_batch04_audit_final.json",
+   "path": "archive/codex_era/codex_M1_batch04_audit_final.json",
    "sha256": "8e9aa0e328c9bf43aa3763be7582dbe32bdac6f4aa47e6c4441f4f0f0e4d22b0"
   },
   "batch_0243_0262_corrections": {
-   "path": "codex_M1_batch04_audit_corrections.json",
+   "path": "archive/codex_era/codex_M1_batch04_audit_corrections.json",
    "sha256": "57a860042739af9e262f5b297c42541036df62467992fa2f8d698be5ba9365df"
   },
   "batch_0263_0282": {
@@ -314,15 +314,15 @@
    "sha256": "217fba7f1d82142fa7192d1421a49420093b0415f5bcac994b1bbd2b8654574d"
   },
   "batch_0263_0282_seal": {
-   "path": "codex_M1_batch05_seal_receipt.json",
+   "path": "archive/codex_era/codex_M1_batch05_seal_receipt.json",
    "sha256": "84228385b85a5abe1f912c3512e85e9ad0931e1d905babd686dceb09209b65c6"
   },
   "batch_0263_0282_rollback": {
-   "path": "codex_M1_batch05_p0265_rollback_source.json",
+   "path": "archive/codex_era/codex_M1_batch05_p0265_rollback_source.json",
    "sha256": "084ded2942c9ad6ba301d838748525dad1f72fe6f2d4d18bc88f3b345f5a7112"
   },
   "batch_0263_0282_tone_alignment": {
-   "path": "codex_M1_batch05_tone_alignment.json",
+   "path": "archive/codex_era/codex_M1_batch05_tone_alignment.json",
    "sha256": "e9adde2e86019bd18b233a6afe2ed6ec8cdefea9339148a4ec17768a8d8eb807"
   },
   "batch_0263_0282_gloss": {
@@ -330,27 +330,27 @@
    "sha256": "1780b665805068be8da0201f226d9c4a620b42524745ab54bfe92ae297ed9ae7"
   },
   "batch_0263_0282_audit_ca": {
-   "path": "codex_M1_batch05_audit_ca.json",
+   "path": "archive/codex_era/codex_M1_batch05_audit_ca.json",
    "sha256": "750520373392537880e391fd949bf3b6b0bdd12603f1cfccf9c7035451391baa"
   },
   "batch_0263_0282_audit_ac": {
-   "path": "codex_M1_batch05_audit_ac.json",
+   "path": "archive/codex_era/codex_M1_batch05_audit_ac.json",
    "sha256": "5cc6fe6434827ce01a787937bd4679db6b7e68d8e2efc77f694a5f0908fa2472"
   },
   "batch_0263_0282_audit_b1": {
-   "path": "codex_M1_batch05_audit_b1.json",
+   "path": "archive/codex_era/codex_M1_batch05_audit_b1.json",
    "sha256": "55841022695fd23e519cb2fc757b0f6e99fc33bd9b90a9708765c7136b554fe8"
   },
   "batch_0263_0282_audit_b2": {
-   "path": "codex_M1_batch05_audit_b2.json",
+   "path": "archive/codex_era/codex_M1_batch05_audit_b2.json",
    "sha256": "728b5aaf5b8d9fc1597c9bd07c17f851934c93a139a99b977b711a7cb1484a51"
   },
   "batch_0263_0282_audit_v1": {
-   "path": "codex_M1_batch05_audit_v1.json",
+   "path": "archive/codex_era/codex_M1_batch05_audit_v1.json",
    "sha256": "e2550daa8b25d0f9c78bfbafcb5c7a7a14b38bbfccbc2b15a9ecd0bda5c00f55"
   },
   "batch_0263_0282_corrections": {
-   "path": "codex_M1_batch05_audit_corrections.json",
+   "path": "archive/codex_era/codex_M1_batch05_audit_corrections.json",
    "sha256": "8d63bd3e207884d146190290ff5c3802d63e194d52c1828a284074565434f5f2"
   }
  },
@@ -403,122 +403,10 @@
  "m1": {
   "queue_pages": 1101,
   "queue_items": 26814,
-  "uniquely_matched_judged": 5501,
-  "unjudged_total": 21313,
-  "missing_verdict_pages_count": 849,
+  "uniquely_matched_judged": 9065,
+  "unjudged_total": 17749,
+  "missing_verdict_pages_count": 737,
   "missing_verdict_pages": [
-   "0284",
-   "0285",
-   "0286",
-   "0287",
-   "0288",
-   "0289",
-   "0290",
-   "0291",
-   "0292",
-   "0293",
-   "0294",
-   "0295",
-   "0296",
-   "0297",
-   "0298",
-   "0299",
-   "0300",
-   "0301",
-   "0302",
-   "0303",
-   "0304",
-   "0305",
-   "0306",
-   "0307",
-   "0308",
-   "0309",
-   "0310",
-   "0311",
-   "0312",
-   "0313",
-   "0314",
-   "0315",
-   "0316",
-   "0317",
-   "0318",
-   "0319",
-   "0320",
-   "0321",
-   "0322",
-   "0323",
-   "0324",
-   "0325",
-   "0326",
-   "0327",
-   "0328",
-   "0329",
-   "0330",
-   "0331",
-   "0332",
-   "0333",
-   "0334",
-   "0335",
-   "0336",
-   "0337",
-   "0338",
-   "0339",
-   "0340",
-   "0341",
-   "0342",
-   "0343",
-   "0344",
-   "0345",
-   "0346",
-   "0347",
-   "0348",
-   "0349",
-   "0350",
-   "0351",
-   "0352",
-   "0353",
-   "0354",
-   "0355",
-   "0356",
-   "0357",
-   "0358",
-   "0359",
-   "0360",
-   "0361",
-   "0362",
-   "0363",
-   "0364",
-   "0365",
-   "0366",
-   "0367",
-   "0368",
-   "0369",
-   "0370",
-   "0371",
-   "0372",
-   "0373",
-   "0374",
-   "0375",
-   "0376",
-   "0377",
-   "0378",
-   "0379",
-   "0380",
-   "0381",
-   "0382",
-   "0383",
-   "0384",
-   "0385",
-   "0386",
-   "0387",
-   "0388",
-   "0389",
-   "0390",
-   "0391",
-   "0392",
-   "0393",
-   "0394",
-   "0395",
    "0400",
    "0401",
    "0402",
@@ -1257,7 +1145,7 @@
    "1139",
    "1140"
   ],
-  "ambiguous_pending_count": 2529,
+  "ambiguous_pending_count": 2675,
   "ambiguous_pending_items": [
    {
     "page": 32,
@@ -38018,138 +37906,2499 @@
     "candidateIndexes": [
      13
     ]
+   },
+   {
+    "page": 284,
+    "queueIndex": 5,
+    "position": 20,
+    "field": "M",
+    "kind": "音系非法韵尾:-s",
+    "v1": "quiēs",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0284.json",
+    "candidateIndexes": [
+     5,
+     6,
+     30
+    ]
+   },
+   {
+    "page": 284,
+    "queueIndex": 6,
+    "position": 20,
+    "field": "M",
+    "kind": "稀有韵母:-ies(全库2次)",
+    "v1": "quiēs",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0284.json",
+    "candidateIndexes": [
+     5,
+     6,
+     30
+    ]
+   },
+   {
+    "page": 284,
+    "queueIndex": 12,
+    "position": 14,
+    "field": "R",
+    "kind": "官话存疑韵尾:-t",
+    "v1": "sīt",
+    "rr": "",
+    "reason": "双判级缺失或无效",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0284.json",
+    "candidateIndexes": [
+     12
+    ]
+   },
+   {
+    "page": 286,
+    "queueIndex": 16,
+    "position": 9,
+    "field": "M",
+    "kind": "两读字母差",
+    "v1": "tēy bó. sû boù",
+    "rr": "çēy boǔ çu boǔ",
+    "reason": "双判级缺失或无效",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0286.json",
+    "candidateIndexes": [
+     16
+    ]
+   },
+   {
+    "page": 287,
+    "queueIndex": 12,
+    "position": 14,
+    "field": "source_M",
+    "kind": "fv声母",
+    "v1": "sīm fē: [残]",
+    "rr": "",
+    "reason": "双判级缺失或无效",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0287.json",
+    "candidateIndexes": [
+     12
+    ]
+   },
+   {
+    "page": 287,
+    "queueIndex": 21,
+    "position": 9,
+    "field": "M",
+    "kind": "音系非法声母:v",
+    "v1": "vār",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0287.json",
+    "candidateIndexes": [
+     21,
+     22
+    ]
+   },
+   {
+    "page": 287,
+    "queueIndex": 22,
+    "position": 9,
+    "field": "M",
+    "kind": "音系非法韵尾:-r",
+    "v1": "vār",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0287.json",
+    "candidateIndexes": [
+     21,
+     22
+    ]
+   },
+   {
+    "page": 287,
+    "queueIndex": 47,
+    "position": 14,
+    "field": "M",
+    "kind": "两读字母差",
+    "v1": "sīm fē: [残]",
+    "rr": "sim śe",
+    "reason": "双判级缺失或无效",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0287.json",
+    "candidateIndexes": [
+     24,
+     47
+    ]
+   },
+   {
+    "page": 290,
+    "queueIndex": 6,
+    "position": 18,
+    "field": "M",
+    "kind": "音系非法声母:x",
+    "v1": "x",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0290.json",
+    "candidateIndexes": [
+     6,
+     7,
+     36
+    ]
+   },
+   {
+    "page": 290,
+    "queueIndex": 7,
+    "position": 18,
+    "field": "M",
+    "kind": "音系非法韵尾:-x",
+    "v1": "x",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0290.json",
+    "candidateIndexes": [
+     6,
+     7,
+     36
+    ]
+   },
+   {
+    "page": 291,
+    "queueIndex": 1,
+    "position": 3,
+    "field": "M",
+    "kind": "音系非法声母:x",
+    "v1": "x",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0291.json",
+    "candidateIndexes": [
+     1,
+     2
+    ]
+   },
+   {
+    "page": 291,
+    "queueIndex": 2,
+    "position": 3,
+    "field": "M",
+    "kind": "音系非法韵尾:-x",
+    "v1": "x",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0291.json",
+    "candidateIndexes": [
+     1,
+     2
+    ]
+   },
+   {
+    "page": 294,
+    "queueIndex": 18,
+    "position": 15,
+    "field": "M",
+    "kind": "两读字母差",
+    "v1": "chūn tāy",
+    "rr": "chūn [残]",
+    "reason": "双判级缺失或无效",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0294.json",
+    "candidateIndexes": [
+     18
+    ]
+   },
+   {
+    "page": 298,
+    "queueIndex": 6,
+    "position": 17,
+    "field": "R",
+    "kind": "官话存疑韵尾:-t",
+    "v1": "chǔot",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0298.json",
+    "candidateIndexes": [
+     6,
+     7,
+     38
+    ]
+   },
+   {
+    "page": 298,
+    "queueIndex": 7,
+    "position": 17,
+    "field": "R",
+    "kind": "稀有韵母:-uot(全库1次)",
+    "v1": "chǔot",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0298.json",
+    "candidateIndexes": [
+     6,
+     7,
+     38
+    ]
+   },
+   {
+    "page": 309,
+    "queueIndex": 5,
+    "position": 1,
+    "field": "M",
+    "kind": "音系非法韵尾:-x",
+    "v1": "chûax",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0309.json",
+    "candidateIndexes": [
+     5,
+     6,
+     16
+    ]
+   },
+   {
+    "page": 309,
+    "queueIndex": 6,
+    "position": 1,
+    "field": "M",
+    "kind": "稀有韵母:-uax(全库2次)",
+    "v1": "chûax",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0309.json",
+    "candidateIndexes": [
+     5,
+     6,
+     16
+    ]
+   },
+   {
+    "page": 312,
+    "queueIndex": 3,
+    "position": 5,
+    "field": "M",
+    "kind": "音系非法声母:v",
+    "v1": "v",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0312.json",
+    "candidateIndexes": [
+     3,
+     4,
+     17
+    ]
+   },
+   {
+    "page": 312,
+    "queueIndex": 4,
+    "position": 5,
+    "field": "M",
+    "kind": "音系非法韵尾:-v",
+    "v1": "v",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0312.json",
+    "candidateIndexes": [
+     3,
+     4,
+     17
+    ]
+   },
+   {
+    "page": 315,
+    "queueIndex": 11,
+    "position": 9,
+    "field": "M",
+    "kind": "两读字母差",
+    "v1": "choân. chùi choân. chūi:",
+    "rr": "chūaⁿ chuī choãi",
+    "reason": "双判级缺失或无效",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0315.json",
+    "candidateIndexes": [
+     11
+    ]
+   },
+   {
+    "page": 317,
+    "queueIndex": 5,
+    "position": 12,
+    "field": "M",
+    "kind": "音系非法韵尾:-r",
+    "v1": "crexer",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0317.json",
+    "candidateIndexes": [
+     4,
+     5,
+     6,
+     24
+    ]
+   },
+   {
+    "page": 317,
+    "queueIndex": 6,
+    "position": 12,
+    "field": "M",
+    "kind": "稀有韵母:-exer(全库1次)",
+    "v1": "crexer",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0317.json",
+    "candidateIndexes": [
+     4,
+     5,
+     6,
+     24
+    ]
+   },
+   {
+    "page": 325,
+    "queueIndex": 4,
+    "position": 13,
+    "field": "M",
+    "kind": "音系非法韵尾:-x",
+    "v1": "goǎx",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0325.json",
+    "candidateIndexes": [
+     4,
+     5
+    ]
+   },
+   {
+    "page": 325,
+    "queueIndex": 5,
+    "position": 13,
+    "field": "M",
+    "kind": "稀有韵母:-oax(全库1次)",
+    "v1": "goǎx",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0325.json",
+    "candidateIndexes": [
+     4,
+     5
+    ]
+   },
+   {
+    "page": 326,
+    "queueIndex": 3,
+    "position": 19,
+    "field": "M",
+    "kind": "音系非法韵尾:-f",
+    "v1": "laf",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0326.json",
+    "candidateIndexes": [
+     3,
+     4,
+     25
+    ]
+   },
+   {
+    "page": 326,
+    "queueIndex": 4,
+    "position": 19,
+    "field": "M",
+    "kind": "稀有韵母:-af(全库2次)",
+    "v1": "laf",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0326.json",
+    "candidateIndexes": [
+     3,
+     4,
+     25
+    ]
+   },
+   {
+    "page": 326,
+    "queueIndex": 5,
+    "position": 20,
+    "field": "M",
+    "kind": "音系非法韵尾:-r",
+    "v1": "razonar",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0326.json",
+    "candidateIndexes": [
+     5,
+     6,
+     26
+    ]
+   },
+   {
+    "page": 326,
+    "queueIndex": 6,
+    "position": 20,
+    "field": "M",
+    "kind": "稀有韵母:-azonar(全库1次)",
+    "v1": "razonar",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0326.json",
+    "candidateIndexes": [
+     5,
+     6,
+     26
+    ]
+   },
+   {
+    "page": 328,
+    "queueIndex": 7,
+    "position": 12,
+    "field": "M",
+    "kind": "音系非法声母:x",
+    "v1": "x",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0328.json",
+    "candidateIndexes": [
+     7,
+     8,
+     27
+    ]
+   },
+   {
+    "page": 328,
+    "queueIndex": 8,
+    "position": 12,
+    "field": "M",
+    "kind": "音系非法韵尾:-x",
+    "v1": "x",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0328.json",
+    "candidateIndexes": [
+     7,
+     8,
+     27
+    ]
+   },
+   {
+    "page": 331,
+    "queueIndex": 2,
+    "position": 18,
+    "field": "M",
+    "kind": "音系非法声母:x",
+    "v1": "x",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0331.json",
+    "candidateIndexes": [
+     2,
+     3
+    ]
+   },
+   {
+    "page": 331,
+    "queueIndex": 3,
+    "position": 18,
+    "field": "M",
+    "kind": "音系非法韵尾:-x",
+    "v1": "x",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0331.json",
+    "candidateIndexes": [
+     2,
+     3
+    ]
+   },
+   {
+    "page": 335,
+    "queueIndex": 30,
+    "position": 17,
+    "field": "M",
+    "kind": "两读字母差",
+    "v1": "Lep. [残]",
+    "rr": "pēg",
+    "reason": "双判级缺失或无效",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0335.json",
+    "candidateIndexes": [
+     30
+    ]
+   },
+   {
+    "page": 336,
+    "queueIndex": 5,
+    "position": 7,
+    "field": "M",
+    "kind": "音系非法声母:v",
+    "v1": "v",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0336.json",
+    "candidateIndexes": [
+     5,
+     6,
+     18
+    ]
+   },
+   {
+    "page": 336,
+    "queueIndex": 6,
+    "position": 7,
+    "field": "M",
+    "kind": "音系非法韵尾:-v",
+    "v1": "v",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0336.json",
+    "candidateIndexes": [
+     5,
+     6,
+     18
+    ]
+   },
+   {
+    "page": 342,
+    "queueIndex": 2,
+    "position": 8,
+    "field": "M",
+    "kind": "音系非法韵尾:-d",
+    "v1": "picd",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0342.json",
+    "candidateIndexes": [
+     2,
+     3,
+     19
+    ]
+   },
+   {
+    "page": 342,
+    "queueIndex": 3,
+    "position": 8,
+    "field": "M",
+    "kind": "稀有韵母:-icd(全库1次)",
+    "v1": "picd",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0342.json",
+    "candidateIndexes": [
+     2,
+     3,
+     19
+    ]
+   },
+   {
+    "page": 342,
+    "queueIndex": 4,
+    "position": 9,
+    "field": "M",
+    "kind": "音系非法声母:x",
+    "v1": "xiaj",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0342.json",
+    "candidateIndexes": [
+     4,
+     5,
+     21
+    ]
+   },
+   {
+    "page": 342,
+    "queueIndex": 5,
+    "position": 9,
+    "field": "M",
+    "kind": "音系非法韵尾:-j",
+    "v1": "xiaj",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0342.json",
+    "candidateIndexes": [
+     4,
+     5,
+     21
+    ]
+   },
+   {
+    "page": 348,
+    "queueIndex": 4,
+    "position": 7,
+    "field": "M",
+    "kind": "音系非法韵尾:-r",
+    "v1": "bair",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0348.json",
+    "candidateIndexes": [
+     4,
+     5,
+     14
+    ]
+   },
+   {
+    "page": 348,
+    "queueIndex": 5,
+    "position": 7,
+    "field": "M",
+    "kind": "稀有韵母:-air(全库1次)",
+    "v1": "bair",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0348.json",
+    "candidateIndexes": [
+     4,
+     5,
+     14
+    ]
+   },
+   {
+    "page": 353,
+    "queueIndex": 3,
+    "position": 3,
+    "field": "M",
+    "kind": "音系非法声母:x",
+    "v1": "X",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0353.json",
+    "candidateIndexes": [
+     3,
+     4,
+     16
+    ]
+   },
+   {
+    "page": 353,
+    "queueIndex": 4,
+    "position": 3,
+    "field": "M",
+    "kind": "音系非法韵尾:-x",
+    "v1": "X",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0353.json",
+    "candidateIndexes": [
+     3,
+     4,
+     16
+    ]
+   },
+   {
+    "page": 360,
+    "queueIndex": 8,
+    "position": 18,
+    "field": "M",
+    "kind": "音系非法声母:v",
+    "v1": "vor",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0360.json",
+    "candidateIndexes": [
+     8,
+     9,
+     47
+    ]
+   },
+   {
+    "page": 360,
+    "queueIndex": 9,
+    "position": 18,
+    "field": "M",
+    "kind": "音系非法韵尾:-r",
+    "v1": "vor",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0360.json",
+    "candidateIndexes": [
+     8,
+     9,
+     47
+    ]
+   },
+   {
+    "page": 361,
+    "queueIndex": 7,
+    "position": 21,
+    "field": "R",
+    "kind": "官话存疑韵尾:-t",
+    "v1": "pōot",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0361.json",
+    "candidateIndexes": [
+     7,
+     8,
+     9,
+     30
+    ]
+   },
+   {
+    "page": 361,
+    "queueIndex": 8,
+    "position": 21,
+    "field": "R",
+    "kind": "稀有韵母:-oot(全库1次)",
+    "v1": "pōot",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0361.json",
+    "candidateIndexes": [
+     7,
+     8,
+     9,
+     30
+    ]
+   },
+   {
+    "page": 365,
+    "queueIndex": 2,
+    "position": 1,
+    "field": "M",
+    "kind": "稀有韵母:-ison(全库1次)",
+    "v1": "dison",
+    "rr": "",
+    "reason": "双判级缺失或无效",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0365.json",
+    "candidateIndexes": [
+     2,
+     10
+    ]
+   },
+   {
+    "page": 372,
+    "queueIndex": 3,
+    "position": 6,
+    "field": "M",
+    "kind": "音系非法声母:x",
+    "v1": "x",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0372.json",
+    "candidateIndexes": [
+     3,
+     4
+    ]
+   },
+   {
+    "page": 372,
+    "queueIndex": 4,
+    "position": 6,
+    "field": "M",
+    "kind": "音系非法韵尾:-x",
+    "v1": "x",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0372.json",
+    "candidateIndexes": [
+     3,
+     4
+    ]
+   },
+   {
+    "page": 372,
+    "queueIndex": 5,
+    "position": 7,
+    "field": "M",
+    "kind": "音系非法声母:x",
+    "v1": "x",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0372.json",
+    "candidateIndexes": [
+     5,
+     6,
+     18
+    ]
+   },
+   {
+    "page": 372,
+    "queueIndex": 6,
+    "position": 7,
+    "field": "M",
+    "kind": "音系非法韵尾:-x",
+    "v1": "x",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0372.json",
+    "candidateIndexes": [
+     5,
+     6,
+     18
+    ]
+   },
+   {
+    "page": 373,
+    "queueIndex": 4,
+    "position": 6,
+    "field": "M",
+    "kind": "音系非法韵尾:-r",
+    "v1": "svaccer",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0373.json",
+    "candidateIndexes": [
+     4,
+     5,
+     16
+    ]
+   },
+   {
+    "page": 373,
+    "queueIndex": 5,
+    "position": 6,
+    "field": "M",
+    "kind": "稀有韵母:-accer(全库1次)",
+    "v1": "svaccer",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0373.json",
+    "candidateIndexes": [
+     4,
+     5,
+     16
+    ]
+   },
+   {
+    "page": 374,
+    "queueIndex": 4,
+    "position": 15,
+    "field": "M",
+    "kind": "音系非法声母:x",
+    "v1": "xioj",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0374.json",
+    "candidateIndexes": [
+     4,
+     5,
+     27
+    ]
+   },
+   {
+    "page": 374,
+    "queueIndex": 5,
+    "position": 15,
+    "field": "M",
+    "kind": "音系非法韵尾:-j",
+    "v1": "xioj",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0374.json",
+    "candidateIndexes": [
+     4,
+     5,
+     27
+    ]
+   },
+   {
+    "page": 375,
+    "queueIndex": 3,
+    "position": 5,
+    "field": "M",
+    "kind": "音系非法韵尾:-r",
+    "v1": "Juntar",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0375.json",
+    "candidateIndexes": [
+     3,
+     4,
+     5,
+     12
+    ]
+   },
+   {
+    "page": 375,
+    "queueIndex": 4,
+    "position": 5,
+    "field": "M",
+    "kind": "稀有韵母:-untar(全库2次)",
+    "v1": "Juntar",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0375.json",
+    "candidateIndexes": [
+     3,
+     4,
+     5,
+     12
+    ]
+   },
+   {
+    "page": 376,
+    "queueIndex": 7,
+    "position": 18,
+    "field": "R",
+    "kind": "官话存疑韵尾:-t",
+    "v1": "chūat",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0376.json",
+    "candidateIndexes": [
+     7,
+     8,
+     27
+    ]
+   },
+   {
+    "page": 376,
+    "queueIndex": 8,
+    "position": 18,
+    "field": "R",
+    "kind": "稀有韵母:-uat(全库2次)",
+    "v1": "chūat",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0376.json",
+    "candidateIndexes": [
+     7,
+     8,
+     27
+    ]
+   },
+   {
+    "page": 379,
+    "queueIndex": 7,
+    "position": 16,
+    "field": "M",
+    "kind": "音系非法声母:v",
+    "v1": "v",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0379.json",
+    "candidateIndexes": [
+     7,
+     8,
+     9,
+     23
+    ]
+   },
+   {
+    "page": 379,
+    "queueIndex": 8,
+    "position": 16,
+    "field": "M",
+    "kind": "音系非法韵尾:-v",
+    "v1": "v",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0379.json",
+    "candidateIndexes": [
+     7,
+     8,
+     9,
+     23
+    ]
+   },
+   {
+    "page": 380,
+    "queueIndex": 9,
+    "position": 9,
+    "field": "M",
+    "kind": "音系非法声母:x",
+    "v1": "x",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0380.json",
+    "candidateIndexes": [
+     9,
+     10,
+     30
+    ]
+   },
+   {
+    "page": 380,
+    "queueIndex": 10,
+    "position": 9,
+    "field": "M",
+    "kind": "音系非法韵尾:-x",
+    "v1": "x",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0380.json",
+    "candidateIndexes": [
+     9,
+     10,
+     30
+    ]
+   },
+   {
+    "page": 383,
+    "queueIndex": 7,
+    "position": 5,
+    "field": "M",
+    "kind": "音系非法韵尾:-r",
+    "v1": "errar",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0383.json",
+    "candidateIndexes": [
+     6,
+     7,
+     8,
+     16
+    ]
+   },
+   {
+    "page": 383,
+    "queueIndex": 8,
+    "position": 5,
+    "field": "M",
+    "kind": "稀有韵母:-errar(全库2次)",
+    "v1": "errar",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0383.json",
+    "candidateIndexes": [
+     6,
+     7,
+     8,
+     16
+    ]
+   },
+   {
+    "page": 385,
+    "queueIndex": 7,
+    "position": 7,
+    "field": "M",
+    "kind": "音系非法声母:v",
+    "v1": "vt",
+    "rr": "",
+    "reason": "双判级缺失或无效",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0385.json",
+    "candidateIndexes": [
+     7,
+     8,
+     29
+    ]
+   },
+   {
+    "page": 385,
+    "queueIndex": 9,
+    "position": 8,
+    "field": "M",
+    "kind": "音系非法韵尾:-r",
+    "v1": "contar",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0385.json",
+    "candidateIndexes": [
+     9,
+     10,
+     11,
+     31
+    ]
+   },
+   {
+    "page": 385,
+    "queueIndex": 10,
+    "position": 8,
+    "field": "M",
+    "kind": "稀有韵母:-ontar(全库1次)",
+    "v1": "contar",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0385.json",
+    "candidateIndexes": [
+     9,
+     10,
+     11,
+     31
+    ]
+   },
+   {
+    "page": 385,
+    "queueIndex": 14,
+    "position": 12,
+    "field": "M",
+    "kind": "音系非法韵尾:-s",
+    "v1": "porinteres",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0385.json",
+    "candidateIndexes": [
+     13,
+     14,
+     15,
+     16,
+     17,
+     35
+    ]
+   },
+   {
+    "page": 385,
+    "queueIndex": 15,
+    "position": 12,
+    "field": "M",
+    "kind": "稀有韵母:-orinteres(全库1次)",
+    "v1": "porinteres",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0385.json",
+    "candidateIndexes": [
+     13,
+     14,
+     15,
+     16,
+     17,
+     35
+    ]
+   },
+   {
+    "page": 385,
+    "queueIndex": 33,
+    "position": 10,
+    "field": "M",
+    "kind": "两读字母差",
+    "v1": "chiěn hoān xīt chỳ idg",
+    "rr": "chien han xit chy idg",
+    "reason": "双判级缺失或无效",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0385.json",
+    "candidateIndexes": [
+     12,
+     33
+    ]
+   },
+   {
+    "page": 385,
+    "queueIndex": 36,
+    "position": 12,
+    "field": "R",
+    "kind": "两读字母差",
+    "v1": "tiàun nān",
+    "rr": "tiàn nān",
+    "reason": "双判级缺失或无效",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0385.json",
+    "candidateIndexes": [
+     36
+    ]
+   },
+   {
+    "page": 387,
+    "queueIndex": 4,
+    "position": 5,
+    "field": "M",
+    "kind": "音系非法韵尾:-l",
+    "v1": "principal",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0387.json",
+    "candidateIndexes": [
+     3,
+     4,
+     5,
+     16
+    ]
+   },
+   {
+    "page": 387,
+    "queueIndex": 5,
+    "position": 5,
+    "field": "M",
+    "kind": "稀有韵母:-incipal(全库1次)",
+    "v1": "principal",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0387.json",
+    "candidateIndexes": [
+     3,
+     4,
+     5,
+     16
+    ]
+   },
+   {
+    "page": 388,
+    "queueIndex": 12,
+    "position": 14,
+    "field": "M",
+    "kind": "音系非法韵尾:-r",
+    "v1": "disputar",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0388.json",
+    "candidateIndexes": [
+     12,
+     13,
+     38
+    ]
+   },
+   {
+    "page": 388,
+    "queueIndex": 13,
+    "position": 14,
+    "field": "M",
+    "kind": "稀有韵母:-isputar(全库1次)",
+    "v1": "disputar",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0388.json",
+    "candidateIndexes": [
+     12,
+     13,
+     38
+    ]
+   },
+   {
+    "page": 388,
+    "queueIndex": 42,
+    "position": 16,
+    "field": "R",
+    "kind": "两读字母差",
+    "v1": "hú",
+    "rr": "hì",
+    "reason": "双判级缺失或无效",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0388.json",
+    "candidateIndexes": [
+     42
+    ]
+   },
+   {
+    "page": 389,
+    "queueIndex": 2,
+    "position": 2,
+    "field": "source_M",
+    "kind": "fv声母",
+    "v1": "Tī cāg vī tŏng.",
+    "rr": "",
+    "reason": "双判级缺失或无效",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0389.json",
+    "candidateIndexes": [
+     2
+    ]
+   },
+   {
+    "page": 389,
+    "queueIndex": 3,
+    "position": 9,
+    "field": "source_M",
+    "kind": "fv声母",
+    "v1": "vē mûy hōg",
+    "rr": "",
+    "reason": "双判级缺失或无效",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0389.json",
+    "candidateIndexes": [
+     3
+    ]
+   },
+   {
+    "page": 389,
+    "queueIndex": 11,
+    "position": 11,
+    "field": "M",
+    "kind": "稀有韵母:-isfamade(全库1次)",
+    "v1": "disfamade",
+    "rr": "",
+    "reason": "双判级缺失或无效",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0389.json",
+    "candidateIndexes": [
+     11,
+     32
+    ]
+   },
+   {
+    "page": 389,
+    "queueIndex": 21,
+    "position": 1,
+    "field": "M",
+    "kind": "两读字母差",
+    "v1": "tiâng guiēn śì",
+    "rr": "tiāng guīen sû",
+    "reason": "双判级缺失或无效",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0389.json",
+    "candidateIndexes": [
+     21
+    ]
+   },
+   {
+    "page": 389,
+    "queueIndex": 23,
+    "position": 2,
+    "field": "M",
+    "kind": "两读字母差",
+    "v1": "Tī cāg vī tŏng.",
+    "rr": "tī cag qūn xong",
+    "reason": "双判级缺失或无效",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0389.json",
+    "candidateIndexes": [
+     7,
+     23
+    ]
+   },
+   {
+    "page": 389,
+    "queueIndex": 26,
+    "position": 6,
+    "field": "R",
+    "kind": "两读字母差",
+    "v1": "chiām rū",
+    "rr": "chiām zī",
+    "reason": "双判级缺失或无效",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0389.json",
+    "candidateIndexes": [
+     17,
+     26
+    ]
+   },
+   {
+    "page": 389,
+    "queueIndex": 28,
+    "position": 9,
+    "field": "M",
+    "kind": "两读字母差",
+    "v1": "vē mûy hōg",
+    "rr": "tō mūy hōng",
+    "reason": "双判级缺失或无效",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0389.json",
+    "candidateIndexes": [
+     8,
+     28
+    ]
+   },
+   {
+    "page": 389,
+    "queueIndex": 32,
+    "position": 11,
+    "field": "M",
+    "kind": "两读字母差",
+    "v1": "chôm hūy disfamade",
+    "rr": "chōm hūy disfamado",
+    "reason": "双判级缺失或无效",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0389.json",
+    "candidateIndexes": [
+     11,
+     32
+    ]
+   },
+   {
+    "page": 389,
+    "queueIndex": 37,
+    "position": 15,
+    "field": "M",
+    "kind": "两读字母差",
+    "v1": "lāu",
+    "rr": "s̄ū",
+    "reason": "双判级缺失或无效",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0389.json",
+    "candidateIndexes": [
+     37
+    ]
+   },
+   {
+    "page": 389,
+    "queueIndex": 38,
+    "position": 15,
+    "field": "R",
+    "kind": "两读字母差",
+    "v1": "liū",
+    "rr": "sièn",
+    "reason": "双判级缺失或无效",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0389.json",
+    "candidateIndexes": [
+     38
+    ]
+   },
+   {
+    "page": 389,
+    "queueIndex": 39,
+    "position": 16,
+    "field": "M",
+    "kind": "两读字母差",
+    "v1": "quiàm, giām ng",
+    "rr": "guiām giam īng",
+    "reason": "双判级缺失或无效",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0389.json",
+    "candidateIndexes": [
+     39
+    ]
+   },
+   {
+    "page": 389,
+    "queueIndex": 41,
+    "position": 17,
+    "field": "M",
+    "kind": "两读字母差",
+    "v1": "siāu jdit sīu",
+    "rr": "siau jì disfurìa",
+    "reason": "双判级缺失或无效",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0389.json",
+    "candidateIndexes": [
+     41
+    ]
+   },
+   {
+    "page": 389,
+    "queueIndex": 42,
+    "position": 17,
+    "field": "R",
+    "kind": "两读字母差",
+    "v1": "siān",
+    "rr": "guièn sèng",
+    "reason": "双判级缺失或无效",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0389.json",
+    "candidateIndexes": [
+     42
+    ]
+   },
+   {
+    "page": 389,
+    "queueIndex": 44,
+    "position": 19,
+    "field": "M",
+    "kind": "两读字母差",
+    "v1": "quiàm sẽg",
+    "rr": "guiām sèng",
+    "reason": "双判级缺失或无效",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0389.json",
+    "candidateIndexes": [
+     14,
+     44
+    ]
+   },
+   {
+    "page": 390,
+    "queueIndex": 7,
+    "position": 6,
+    "field": "M",
+    "kind": "音系非法声母:v",
+    "v1": "varrancarle",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0390.json",
+    "candidateIndexes": [
+     7,
+     8,
+     34
+    ]
+   },
+   {
+    "page": 390,
+    "queueIndex": 8,
+    "position": 6,
+    "field": "M",
+    "kind": "稀有韵母:-arrancarle(全库1次)",
+    "v1": "varrancarle",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0390.json",
+    "candidateIndexes": [
+     7,
+     8,
+     34
+    ]
+   },
+   {
+    "page": 390,
+    "queueIndex": 9,
+    "position": 7,
+    "field": "M",
+    "kind": "音系非法韵尾:-z",
+    "v1": "Arcabuz",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0390.json",
+    "candidateIndexes": [
+     9,
+     10,
+     36
+    ]
+   },
+   {
+    "page": 390,
+    "queueIndex": 10,
+    "position": 7,
+    "field": "M",
+    "kind": "稀有韵母:-arcabuz(全库1次)",
+    "v1": "Arcabuz",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0390.json",
+    "candidateIndexes": [
+     9,
+     10,
+     36
+    ]
+   },
+   {
+    "page": 390,
+    "queueIndex": 11,
+    "position": 9,
+    "field": "M",
+    "kind": "音系非法声母:w",
+    "v1": "whitey",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0390.json",
+    "candidateIndexes": [
+     11,
+     12,
+     40
+    ]
+   },
+   {
+    "page": 390,
+    "queueIndex": 12,
+    "position": 9,
+    "field": "M",
+    "kind": "稀有韵母:-itey(全库1次)",
+    "v1": "whitey",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0390.json",
+    "candidateIndexes": [
+     11,
+     12,
+     40
+    ]
+   },
+   {
+    "page": 390,
+    "queueIndex": 21,
+    "position": 19,
+    "field": "M",
+    "kind": "音系非法韵尾:-r",
+    "v1": "loquear",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0390.json",
+    "candidateIndexes": [
+     21,
+     22,
+     51
+    ]
+   },
+   {
+    "page": 390,
+    "queueIndex": 22,
+    "position": 19,
+    "field": "M",
+    "kind": "稀有韵母:-oquear(全库1次)",
+    "v1": "loquear",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0390.json",
+    "candidateIndexes": [
+     21,
+     22,
+     51
+    ]
+   },
+   {
+    "page": 390,
+    "queueIndex": 45,
+    "position": 13,
+    "field": "R",
+    "kind": "两读字母差",
+    "v1": "mâng.",
+    "rr": "mōng",
+    "reason": "双判级缺失或无效",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0390.json",
+    "candidateIndexes": [
+     45
+    ]
+   },
+   {
+    "page": 391,
+    "queueIndex": 6,
+    "position": 5,
+    "field": "M",
+    "kind": "音系非法韵尾:-r",
+    "v1": "ntiticar",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0391.json",
+    "candidateIndexes": [
+     6,
+     7,
+     8,
+     9,
+     10,
+     33
+    ]
+   },
+   {
+    "page": 391,
+    "queueIndex": 7,
+    "position": 5,
+    "field": "M",
+    "kind": "稀有韵母:-iticar(全库1次)",
+    "v1": "ntiticar",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0391.json",
+    "candidateIndexes": [
+     6,
+     7,
+     8,
+     9,
+     10,
+     33
+    ]
+   },
+   {
+    "page": 391,
+    "queueIndex": 8,
+    "position": 5,
+    "field": "M",
+    "kind": "音系非法韵尾:-r",
+    "v1": "comverzar",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0391.json",
+    "candidateIndexes": [
+     6,
+     7,
+     8,
+     9,
+     10,
+     33
+    ]
+   },
+   {
+    "page": 391,
+    "queueIndex": 9,
+    "position": 5,
+    "field": "M",
+    "kind": "稀有韵母:-omverzar(全库1次)",
+    "v1": "comverzar",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0391.json",
+    "candidateIndexes": [
+     6,
+     7,
+     8,
+     9,
+     10,
+     33
+    ]
+   },
+   {
+    "page": 391,
+    "queueIndex": 11,
+    "position": 6,
+    "field": "M",
+    "kind": "音系非法韵尾:-r",
+    "v1": "dibuxar",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0391.json",
+    "candidateIndexes": [
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     35
+    ]
+   },
+   {
+    "page": 391,
+    "queueIndex": 12,
+    "position": 6,
+    "field": "M",
+    "kind": "稀有韵母:-ibuxar(全库1次)",
+    "v1": "dibuxar",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0391.json",
+    "candidateIndexes": [
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     35
+    ]
+   },
+   {
+    "page": 391,
+    "queueIndex": 14,
+    "position": 6,
+    "field": "M",
+    "kind": "音系非法韵尾:-r",
+    "v1": "borrador",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0391.json",
+    "candidateIndexes": [
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     35
+    ]
+   },
+   {
+    "page": 391,
+    "queueIndex": 15,
+    "position": 6,
+    "field": "M",
+    "kind": "稀有韵母:-orrador(全库1次)",
+    "v1": "borrador",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0391.json",
+    "candidateIndexes": [
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     35
+    ]
+   },
+   {
+    "page": 391,
+    "queueIndex": 19,
+    "position": 17,
+    "field": "M",
+    "kind": "音系非法韵尾:-x",
+    "v1": "guyax",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0391.json",
+    "candidateIndexes": [
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     47
+    ]
+   },
+   {
+    "page": 391,
+    "queueIndex": 20,
+    "position": 17,
+    "field": "M",
+    "kind": "稀有韵母:-uyax(全库1次)",
+    "v1": "guyax",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0391.json",
+    "candidateIndexes": [
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     47
+    ]
+   },
+   {
+    "page": 391,
+    "queueIndex": 24,
+    "position": 17,
+    "field": "M",
+    "kind": "音系非法韵尾:-s",
+    "v1": "distapos",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0391.json",
+    "candidateIndexes": [
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     47
+    ]
+   },
+   {
+    "page": 391,
+    "queueIndex": 25,
+    "position": 17,
+    "field": "M",
+    "kind": "稀有韵母:-istapos(全库1次)",
+    "v1": "distapos",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0391.json",
+    "candidateIndexes": [
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     47
+    ]
+   },
+   {
+    "page": 392,
+    "queueIndex": 4,
+    "position": 1,
+    "field": "M",
+    "kind": "音系非法韵尾:-l",
+    "v1": "l",
+    "rr": "",
+    "reason": "双判级缺失或无效",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0392.json",
+    "candidateIndexes": [
+     4
+    ]
+   },
+   {
+    "page": 392,
+    "queueIndex": 11,
+    "position": 13,
+    "field": "M",
+    "kind": "音系非法韵尾:-r",
+    "v1": "ygar",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0392.json",
+    "candidateIndexes": [
+     11,
+     12,
+     36
+    ]
+   },
+   {
+    "page": 392,
+    "queueIndex": 12,
+    "position": 13,
+    "field": "M",
+    "kind": "稀有韵母:-ygar(全库1次)",
+    "v1": "ygar",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0392.json",
+    "candidateIndexes": [
+     11,
+     12,
+     36
+    ]
+   },
+   {
+    "page": 392,
+    "queueIndex": 13,
+    "position": 14,
+    "field": "M",
+    "kind": "音系非法韵尾:-r",
+    "v1": "diuidir",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0392.json",
+    "candidateIndexes": [
+     13,
+     14,
+     38
+    ]
+   },
+   {
+    "page": 392,
+    "queueIndex": 14,
+    "position": 14,
+    "field": "M",
+    "kind": "稀有韵母:-iuidir(全库1次)",
+    "v1": "diuidir",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0392.json",
+    "candidateIndexes": [
+     13,
+     14,
+     38
+    ]
+   },
+   {
+    "page": 392,
+    "queueIndex": 36,
+    "position": 13,
+    "field": "M",
+    "kind": "两读字母差",
+    "v1": "Pūn, ygar hī.",
+    "rr": "pō. diuidi",
+    "reason": "双判级缺失或无效",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0392.json",
+    "candidateIndexes": [
+     11,
+     12,
+     36
+    ]
+   },
+   {
+    "page": 392,
+    "queueIndex": 41,
+    "position": 15,
+    "field": "R",
+    "kind": "两读字母差",
+    "v1": "(fēn pǔ",
+    "rr": "pīn",
+    "reason": "双判级缺失或无效",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0392.json",
+    "candidateIndexes": [
+     41
+    ]
+   },
+   {
+    "page": 393,
+    "queueIndex": 6,
+    "position": 18,
+    "field": "R",
+    "kind": "官话存疑韵尾:-m",
+    "v1": "sīm",
+    "rr": "",
+    "reason": "双判级缺失或无效",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0393.json",
+    "candidateIndexes": [
+     6,
+     22
+    ]
+   },
+   {
+    "page": 393,
+    "queueIndex": 20,
+    "position": 13,
+    "field": "R",
+    "kind": "两读字母差",
+    "v1": "[疑:què/guè].",
+    "rr": "guē",
+    "reason": "双判级缺失或无效",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0393.json",
+    "candidateIndexes": [
+     20
+    ]
+   },
+   {
+    "page": 394,
+    "queueIndex": 5,
+    "position": 13,
+    "field": "source_M",
+    "kind": "fv声母",
+    "v1": "ur vān",
+    "rr": "",
+    "reason": "双判级缺失或无效",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0394.json",
+    "candidateIndexes": [
+     5
+    ]
+   },
+   {
+    "page": 394,
+    "queueIndex": 6,
+    "position": 13,
+    "field": "source_R",
+    "kind": "fv声母",
+    "v1": "mū vān",
+    "rr": "",
+    "reason": "双判级缺失或无效",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0394.json",
+    "candidateIndexes": [
+     6
+    ]
+   },
+   {
+    "page": 394,
+    "queueIndex": 9,
+    "position": 4,
+    "field": "M",
+    "kind": "稀有韵母:-inpu(全库1次)",
+    "v1": "chīnpū",
+    "rr": "",
+    "reason": "双判级缺失或无效",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0394.json",
+    "candidateIndexes": [
+     9
+    ]
+   },
+   {
+    "page": 394,
+    "queueIndex": 13,
+    "position": 7,
+    "field": "M",
+    "kind": "稀有韵母:-aiabentro(全库1次)",
+    "v1": "aiabentro",
+    "rr": "",
+    "reason": "双判级缺失或无效",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0394.json",
+    "candidateIndexes": [
+     13,
+     14,
+     39
+    ]
+   },
+   {
+    "page": 394,
+    "queueIndex": 14,
+    "position": 7,
+    "field": "M",
+    "kind": "音系非法声母:x",
+    "v1": "xip",
+    "rr": "",
+    "reason": "双判级缺失或无效",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0394.json",
+    "candidateIndexes": [
+     13,
+     14,
+     39
+    ]
+   },
+   {
+    "page": 394,
+    "queueIndex": 15,
+    "position": 8,
+    "field": "M",
+    "kind": "音系非法韵尾:-b",
+    "v1": "dōb",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0394.json",
+    "candidateIndexes": [
+     15,
+     16,
+     41
+    ]
+   },
+   {
+    "page": 394,
+    "queueIndex": 16,
+    "position": 8,
+    "field": "M",
+    "kind": "稀有韵母:-ob(全库2次)",
+    "v1": "dōb",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0394.json",
+    "candidateIndexes": [
+     15,
+     16,
+     41
+    ]
+   },
+   {
+    "page": 394,
+    "queueIndex": 17,
+    "position": 9,
+    "field": "M",
+    "kind": "音系非法声母:f",
+    "v1": "fuerte",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0394.json",
+    "candidateIndexes": [
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     42
+    ]
+   },
+   {
+    "page": 394,
+    "queueIndex": 18,
+    "position": 9,
+    "field": "M",
+    "kind": "稀有韵母:-uerte(全库2次)",
+    "v1": "fuerte",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0394.json",
+    "candidateIndexes": [
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     42
+    ]
+   },
+   {
+    "page": 394,
+    "queueIndex": 19,
+    "position": 9,
+    "field": "M",
+    "kind": "音系非法韵尾:-r",
+    "v1": "entor",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0394.json",
+    "candidateIndexes": [
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     42
+    ]
+   },
+   {
+    "page": 394,
+    "queueIndex": 20,
+    "position": 9,
+    "field": "M",
+    "kind": "稀有韵母:-entor(全库1次)",
+    "v1": "entor",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0394.json",
+    "candidateIndexes": [
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     42
+    ]
+   },
+   {
+    "page": 394,
+    "queueIndex": 21,
+    "position": 9,
+    "field": "M",
+    "kind": "音系非法韵尾:-r",
+    "v1": "ur",
+    "rr": "",
+    "reason": "双判级缺失或无效",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0394.json",
+    "candidateIndexes": [
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     42
+    ]
+   },
+   {
+    "page": 394,
+    "queueIndex": 22,
+    "position": 9,
+    "field": "M",
+    "kind": "音系非法声母:v",
+    "v1": "vān",
+    "rr": "",
+    "reason": "双判级缺失或无效",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0394.json",
+    "candidateIndexes": [
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     42
+    ]
+   },
+   {
+    "page": 394,
+    "queueIndex": 23,
+    "position": 9,
+    "field": "M",
+    "kind": "稀有韵母:-abura(全库1次)",
+    "v1": "labura",
+    "rr": "",
+    "reason": "双判级缺失或无效",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0394.json",
+    "candidateIndexes": [
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     42
+    ]
+   },
+   {
+    "page": 394,
+    "queueIndex": 25,
+    "position": 13,
+    "field": "M",
+    "kind": "音系非法韵尾:-r",
+    "v1": "ur",
+    "rr": "",
+    "reason": "双判级缺失或无效",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0394.json",
+    "candidateIndexes": [
+     25,
+     26
+    ]
+   },
+   {
+    "page": 394,
+    "queueIndex": 26,
+    "position": 13,
+    "field": "M",
+    "kind": "音系非法声母:v",
+    "v1": "vān",
+    "rr": "",
+    "reason": "双判级缺失或无效",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0394.json",
+    "candidateIndexes": [
+     25,
+     26
+    ]
+   },
+   {
+    "page": 394,
+    "queueIndex": 30,
+    "position": 13,
+    "field": "R",
+    "kind": "官话非法声母:v",
+    "v1": "vān",
+    "rr": "",
+    "reason": "双判级缺失或无效",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0394.json",
+    "candidateIndexes": [
+     30,
+     47
+    ]
+   },
+   {
+    "page": 394,
+    "queueIndex": 38,
+    "position": 6,
+    "field": "R",
+    "kind": "两读字母差",
+    "v1": "[残]bīn",
+    "rr": "chī",
+    "reason": "双判级缺失或无效",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0394.json",
+    "candidateIndexes": [
+     38
+    ]
+   },
+   {
+    "page": 394,
+    "queueIndex": 39,
+    "position": 7,
+    "field": "M",
+    "kind": "两读字母差",
+    "v1": "baù aiabentro, baù xip cuì.",
+    "rr": "bàu açiâ dentro, bàu xīp cài",
+    "reason": "双判级缺失或无效",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0394.json",
+    "candidateIndexes": [
+     13,
+     14,
+     39
+    ]
+   },
+   {
+    "page": 394,
+    "queueIndex": 43,
+    "position": 10,
+    "field": "R",
+    "kind": "两读字母差",
+    "v1": "chiē : chag",
+    "rr": "chīē : chōg",
+    "reason": "双判级缺失或无效",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0394.json",
+    "candidateIndexes": [
+     43
+    ]
+   },
+   {
+    "page": 394,
+    "queueIndex": 47,
+    "position": 13,
+    "field": "R",
+    "kind": "两读字母差",
+    "v1": "mū vān",
+    "rr": "n̄ī vân",
+    "reason": "双判级缺失或无效",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0394.json",
+    "candidateIndexes": [
+     30,
+     47
+    ]
+   },
+   {
+    "page": 395,
+    "queueIndex": 15,
+    "position": 11,
+    "field": "M",
+    "kind": "音系非法声母:v",
+    "v1": "vār",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0395.json",
+    "candidateIndexes": [
+     15,
+     16
+    ]
+   },
+   {
+    "page": 395,
+    "queueIndex": 16,
+    "position": 11,
+    "field": "M",
+    "kind": "音系非法韵尾:-r",
+    "v1": "vār",
+    "rr": "",
+    "reason": "完整键重复",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0395.json",
+    "candidateIndexes": [
+     15,
+     16
+    ]
+   },
+   {
+    "page": 395,
+    "queueIndex": 37,
+    "position": 15,
+    "field": "M",
+    "kind": "两读字母差",
+    "v1": "càu cō̃",
+    "rr": "càu ko",
+    "reason": "双判级缺失或无效",
+    "receipt": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0395.json",
+    "candidateIndexes": [
+     37
+    ]
    }
   ],
   "overlap_warning": "missing pages 和 pending 都属于未判范围；pending 包含重复身份及字母判级待核；matched unclear 属于唯一收集结果。跨模块及本批修复延迟可重叠，不可简单相加。",
   "pilot_candidate_pages": [
    {
-    "file": "codex_M1_pilot/candidate_p0185.json",
+    "file": "archive/codex_pilots/codex_M1_pilot/candidate_p0185.json",
     "page": 185,
     "items": 42,
     "unclear": 30,
     "status": "pilot_candidate_not_formal_verdict"
    },
    {
-    "file": "codex_M1_pilot/candidate_p0186.json",
+    "file": "archive/codex_pilots/codex_M1_pilot/candidate_p0186.json",
     "page": 186,
     "items": 44,
     "unclear": 21,
     "status": "pilot_candidate_not_formal_verdict"
    },
    {
-    "file": "codex_M1_pilot/candidate_p0187.json",
+    "file": "archive/codex_pilots/codex_M1_pilot/candidate_p0187.json",
     "page": 187,
     "items": 25,
     "unclear": 17,
     "status": "pilot_candidate_not_formal_verdict"
    },
    {
-    "file": "codex_M1_pilot/candidate_p0188.json",
+    "file": "archive/codex_pilots/codex_M1_pilot/candidate_p0188.json",
     "page": 188,
     "items": 53,
     "unclear": 43,
     "status": "pilot_candidate_not_formal_verdict"
    },
    {
-    "file": "codex_M1_pilot/candidate_p0189.json",
+    "file": "archive/codex_pilots/codex_M1_pilot/candidate_p0189.json",
     "page": 189,
     "items": 32,
     "unclear": 22,
     "status": "pilot_candidate_not_formal_verdict"
    },
    {
-    "file": "codex_M1_pilot/candidate_p0190.json",
+    "file": "archive/codex_pilots/codex_M1_pilot/candidate_p0190.json",
     "page": 190,
     "items": 34,
     "unclear": 26,
     "status": "pilot_candidate_not_formal_verdict"
    },
    {
-    "file": "codex_M1_pilot/candidate_p0191.json",
+    "file": "archive/codex_pilots/codex_M1_pilot/candidate_p0191.json",
     "page": 191,
     "items": 48,
     "unclear": 39,
     "status": "pilot_candidate_not_formal_verdict"
    },
    {
-    "file": "codex_M1_pilot/candidate_p0192.json",
+    "file": "archive/codex_pilots/codex_M1_pilot/candidate_p0192.json",
     "page": 192,
     "items": 29,
     "unclear": 17,
     "status": "pilot_candidate_not_formal_verdict"
    },
    {
-    "file": "codex_M1_pilot/candidate_p0193.json",
+    "file": "archive/codex_pilots/codex_M1_pilot/candidate_p0193.json",
     "page": 193,
     "items": 38,
     "unclear": 29,
     "status": "pilot_candidate_not_formal_verdict"
    },
    {
-    "file": "codex_M1_pilot/candidate_p0194.json",
+    "file": "archive/codex_pilots/codex_M1_pilot/candidate_p0194.json",
     "page": 194,
     "items": 33,
     "unclear": 19,
     "status": "pilot_candidate_not_formal_verdict"
    },
    {
-    "file": "codex_M1_pilot/candidate_p0195.json",
+    "file": "archive/codex_pilots/codex_M1_pilot/candidate_p0195.json",
     "page": 195,
     "items": 30,
     "unclear": 19,
     "status": "pilot_candidate_not_formal_verdict"
    },
    {
-    "file": "codex_M1_pilot/candidate_p0196.json",
+    "file": "archive/codex_pilots/codex_M1_pilot/candidate_p0196.json",
     "page": 196,
     "items": 54,
     "unclear": 38,
     "status": "pilot_candidate_not_formal_verdict"
    },
    {
-    "file": "codex_M1_pilot/candidate_p0197.json",
+    "file": "archive/codex_pilots/codex_M1_pilot/candidate_p0197.json",
     "page": 197,
     "items": 33,
     "unclear": 16,
     "status": "pilot_candidate_not_formal_verdict"
    },
    {
-    "file": "codex_M1_pilot/candidate_p0198.json",
+    "file": "archive/codex_pilots/codex_M1_pilot/candidate_p0198.json",
     "page": 198,
     "items": 44,
     "unclear": 25,
     "status": "pilot_candidate_not_formal_verdict"
    },
    {
-    "file": "codex_M1_pilot/candidate_p0200.json",
+    "file": "archive/codex_pilots/codex_M1_pilot/candidate_p0200.json",
     "page": 200,
     "items": 35,
     "unclear": 24,
     "status": "CANDIDATE_ONLY_NOT_FORMAL"
    },
    {
-    "file": "codex_M1_pilot/candidate_p0205.json",
+    "file": "archive/codex_pilots/codex_M1_pilot/candidate_p0205.json",
     "page": 205,
     "items": 37,
     "unclear": 36,
     "status": "CANDIDATE"
    },
    {
-    "file": "codex_M1_pilot/candidate_p0206.json",
+    "file": "archive/codex_pilots/codex_M1_pilot/candidate_p0206.json",
     "page": 206,
     "items": 44,
     "unclear": 22,
     "status": "CANDIDATE"
    },
    {
-    "file": "codex_M1_pilot/adk_verdict_p0183.json",
+    "file": "archive/codex_pilots/codex_M1_pilot/adk_verdict_p0183.json",
     "page": 183,
     "items": 31,
     "unclear": 20,
     "status": "CANDIDATE_NOT_APPLIED_REVIEW_REQUIRED"
    },
    {
-    "file": "codex_M1_pilot/adk_verdict_p0184.json",
+    "file": "archive/codex_pilots/codex_M1_pilot/adk_verdict_p0184.json",
     "page": 184,
     "items": 45,
     "unclear": 32,
@@ -38159,7 +40408,7 @@
   "pilot_items": 731,
   "pilot_unclear_items": 495,
   "pilot_limit": "此前 p0206 试点因分歧暂停；2026-11-19 用户调整顺序，M0 不阻挡逐页施工；具体不明项仍入账。",
-  "matched_unclear_count": 599,
+  "matched_unclear_count": 600,
   "matched_unclear_items": [
    {
     "page": 37,
@@ -51561,6 +53810,30 @@
     },
     "letters": "两皆误",
     "tone_mark": "缺失"
+   },
+   {
+    "page": 320,
+    "position": 3,
+    "field": "R",
+    "kind": "两读字母差",
+    "v1": "chii hao vay kon",
+    "rr": "chû hoo vây kîm",
+    "verdict": "墨迹不明",
+    "ink": null,
+    "note": "pos3 R 之之心『chii hao vay kon』：word1 chii（凹角）、word3 vây（circumflex）、word4 kôn（凹角，n 韵尾确凿，rr『kîm』m 错、î 形近）均可判且利 v1；唯 word2 被浓墨团污损（zoom R_620，hao/hoo 不可分辨，锚记 T99 污損難辨），真不可判读，落不明。处置建议：v1 现值保留，word4 维持 kon，勿采 rr 的 kîm。",
+    "receipt": {
+     "file": "literature/workspace_m2_dhs834/collision_mr/adk/adk_verdict_p0320.json",
+     "index": 12,
+     "position": 3,
+     "match": "position_and_values",
+     "legacyExempt": false,
+     "metadata": {
+      "letters": "V1",
+      "tone_mark": "存疑"
+     }
+    },
+    "letters": "V1",
+    "tone_mark": "存疑"
    }
   ],
   "late_R_audit": {
@@ -51746,67 +54019,67 @@
   "two_column_pages": [
    {
     "page": 30,
-    "file": "codex_M3_pilot/candidate_p0030.json",
+    "file": "archive/codex_pilots/codex_M3_pilot/candidate_p0030.json",
     "candidate_rows": 48,
     "rows_containing_partial": 39
    },
    {
     "page": 31,
-    "file": "codex_M3_pilot/p0031_candidate.json",
+    "file": "archive/codex_pilots/codex_M3_pilot/p0031_candidate.json",
     "candidate_rows": 22,
     "rows_containing_partial": 18
    },
    {
     "page": 32,
-    "file": "codex_M3_pilot/p0032_candidate.json",
+    "file": "archive/codex_pilots/codex_M3_pilot/p0032_candidate.json",
     "candidate_rows": 20,
     "rows_containing_partial": 20
    },
    {
     "page": 33,
-    "file": "codex_M3_pilot/p0033_candidate.json",
+    "file": "archive/codex_pilots/codex_M3_pilot/p0033_candidate.json",
     "candidate_rows": 24,
     "rows_containing_partial": 12
    },
    {
     "page": 34,
-    "file": "codex_M3_pilot/p0034_candidate.json",
+    "file": "archive/codex_pilots/codex_M3_pilot/p0034_candidate.json",
     "candidate_rows": 24,
     "rows_containing_partial": 17
    },
    {
     "page": 35,
-    "file": "codex_M3_pilot/p0035_candidate.json",
+    "file": "archive/codex_pilots/codex_M3_pilot/p0035_candidate.json",
     "candidate_rows": 24,
     "rows_containing_partial": 9
    },
    {
     "page": 36,
-    "file": "codex_M3_pilot/p0036_candidate.json",
+    "file": "archive/codex_pilots/codex_M3_pilot/p0036_candidate.json",
     "candidate_rows": 25,
     "rows_containing_partial": 5
    },
    {
     "page": 37,
-    "file": "codex_M3_pilot/p0037_candidate.json",
+    "file": "archive/codex_pilots/codex_M3_pilot/p0037_candidate.json",
     "candidate_rows": 48,
     "rows_containing_partial": 19
    },
    {
     "page": 38,
-    "file": "codex_M3_pilot/p0038_candidate.json",
+    "file": "archive/codex_pilots/codex_M3_pilot/p0038_candidate.json",
     "candidate_rows": 48,
     "rows_containing_partial": 20
    },
    {
     "page": 39,
-    "file": "codex_M3_pilot/candidate_p0039.json",
+    "file": "archive/codex_pilots/codex_M3_pilot/candidate_p0039.json",
     "candidate_rows": 46,
     "rows_containing_partial": 41
    },
    {
     "page": 40,
-    "file": "codex_M3_pilot/candidate_p0040.json",
+    "file": "archive/codex_pilots/codex_M3_pilot/candidate_p0040.json",
     "candidate_rows": 47,
     "rows_containing_partial": 42
    }

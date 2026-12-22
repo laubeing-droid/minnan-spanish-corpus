@@ -1,0 +1,231 @@
+{
+ "page": 323,
+ "arbiter": "lean-adjudicator",
+ "method": "拼条+按需放大+反拼互证",
+ "verdicts": [
+  {
+   "position": 7,
+   "field": "R",
+   "v1": "hiaûng",
+   "rr": "",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "位置差",
+   "ink": "hiăng",
+   "note": "rr 空。R 列 pos7 首词放大（z_R7_big.png）：字母序 h-i-a-n-g，a 上为凹角小 v 记号；墨迹无 u，v1 'hiaûng' 的 u 为多出、û 尖顶帽为误记。反拼：香 hiang 为漳州常见读法，-iaung 稀有韵孤例疑虑解除。",
+   "tone_marks_new": [
+    "T04 (凹角)"
+   ]
+  },
+  {
+   "position": 17,
+   "field": "R",
+   "v1": "cām",
+   "rr": "",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "R 列 pos17 'cam' 末尾为二拱波笔=m（同页互证 M 列 liām 之 m 同形），-m 韵尾墨迹坐实，官话存疑解除。但 a 上记号放大（z_R17_18.png）为斜笔（似 ´ 与 ˇ 并置），非 v1 所记平横；几何码归属存疑，留待把门，故不给声调处置。"
+  },
+  {
+   "position": 1,
+   "field": "M",
+   "v1": "chūn pã.",
+   "rr": "chûn pán",
+   "verdict": "两皆误",
+   "letters": "等价",
+   "tone_mark": "位置差",
+   "ink": "chūn pàn.",
+   "note": "放大 z_M_pos1.png/z_M1_mark.png：chūn 上为扁平粗横（平横，船之鼻化，v1 对）；pan 上为单斜笔、左高右低（降斜类），既非 v1 之颚化ã，亦非 rr 之尖顶帽 chûn/升斜 pán。rr 的 chûn 尖顶帽无墨迹依据。；原tone_marks_new含不可机械映射项（['chūn: T05 (平橫，鼻化)', 'pàn: 降斜斜笔（左高右低，T 码待归类）']），按规约删声调处置→延迟待核；原数组：[\"chūn: T05 (平橫，鼻化)\", \"pàn: 降斜斜笔（左高右低，T 码待归类）\"]"
+  },
+  {
+   "position": 2,
+   "field": "M",
+   "v1": "tȳ",
+   "rr": "chy",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "M 列 pos2 放大（z_M2_tok.png）：首字母为顶左钩+底环之 t 形，与同页 M 列 pos9/10 'to' 之 t 同形互证；非 ch（无 c+h 结构）。'tȳ' 平横在 y 上，与墨迹符。rr 'chy' 误。"
+  },
+  {
+   "position": 2,
+   "field": "R",
+   "v1": "ſŷ",
+   "rr": "chŷ",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "R 列 pos2 放大：首 glyph 为碗+高笔之 ſ 形（与 R 列 pos11 'ſoñg' 首字母同形互证），无 c。'ſŷ' 尖顶帽符。rr 'chŷ' 误。"
+  },
+  {
+   "position": 3,
+   "field": "M",
+   "v1": "ty choã mī",
+   "rr": "ly choaⁿ nī",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "一致",
+   "note": "放大 z_M23_big.png：首词为 l（顶部闭环，非 t 之顶钩底环）；choa 后有右上标 ⁿ；末词为 n 拱+平横 i（nī，非 v1 之 mī）。rr 'ly choaⁿ nī' 与墨迹符；平横两处与 anchor 所记 T05×2 一致。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 4,
+   "field": "M",
+   "v1": "pn̄g lē",
+   "rr": "pūy cê",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "缺失",
+   "note": "放大 z_M3_tok.png：'pn̄g lē.' 清晰（pn̄g 上平横鼻化），rr 'pūy cê' 与墨迹全然不合。v1 字母全对；但 lē 上尚有一凹角小 v 记号，anchor 仅录 pn̄g 一记号，lē 记号缺失——建议补录（非修复候选，仅注记）。"
+  },
+  {
+   "position": 4,
+   "field": "R",
+   "v1": "ſtān lŷ",
+   "rr": "chām lŷ",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "一致",
+   "ink": "ſām lŷ",
+   "note": "放大 z_R4_tok1.png：首 glyph 为单形碗+高笔之 ſ（同 R 列 'ſŷ'、'ſoñg' 同形互证），v1 之 'ſt' 多出 t，rr 'chām' 之 ch 无 c+h 结构；末尾二拱波=m（同页 liām 互证），故末字母为 m 非 v1 之 n。平横（a 上）与尖顶帽（ŷ）两记号均在，与 anchor 所记一致。",
+   "tone_marks_unchanged": true
+  },
+  {
+   "position": 5,
+   "field": "M",
+   "v1": "choā mȳ",
+   "rr": "choaⁿ nī",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "位置差",
+   "note": "放大 z_M5b.png（圈注内）：'choă mȳ'——首词 a 上实为凹角小 v（v1 记平横ā，记号类型不符）；次词为 m 拱+ȳ 平横，rr 'choaⁿ nī' 之 ⁿ 无墨迹依据、nī 误（m 非 n）。字母层 v1 对。"
+  },
+  {
+   "position": 5,
+   "field": "R",
+   "v1": "ſàn lŷ",
+   "rr": "châm lŷ",
+   "verdict": "两皆误",
+   "letters": "rr",
+   "tone_mark": "位置差",
+   "ink": "chàm lŷ",
+   "note": "放大 z_R5_tok1.png/z_R5_mark.png：起笔为 c+h（与 R 列 pos4 之单形 ſ 不同形对比互证），rr 字母层对、v1 'ſàn' 之 ſ 误；末尾二拱波=m；a 上为单斜笔、左高右低（降斜类，放大 z_R5_mark.png 确认方向），rr 尖顶帽 â 与墨迹不符。；原tone_marks_new含不可机械映射项（['chàm: 降斜斜笔（左高右低，T 码待归类）', 'lŷ: T03 (尖頂帽)']），按规约删声调处置→延迟待核；原数组：[\"chàm: 降斜斜笔（左高右低，T 码待归类）\", \"lŷ: T03 (尖頂帽)\"]"
+  },
+  {
+   "position": 6,
+   "field": "R",
+   "v1": "hĕn hiě",
+   "rr": "keûn kiê",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "位置差",
+   "ink": "heŭn hiě",
+   "note": "放大 z_R6.png：首词字母序 h-e-u-n，凹角记号在 u 上——v1 'hĕn' 缺 u，rr 'keûn' 首字母 k 误（该 glyph 与第二词 hiě 之 h 同形互证）且尖顶帽误（实为凹角）。次词 hiě 之 e 上凹角。",
+   "tone_marks_new": [
+    "T04 (凹角)",
+    "T04 (凹角)"
+   ]
+  },
+  {
+   "position": 7,
+   "field": "M",
+   "v1": "hio tȳ.",
+   "rr": "hīo chŷ",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "一致",
+   "note": "放大 z_M7_big.png：'hio tȳ.'——次词 t 形（顶钩+底环，同页 pos9/10 'to' 互证），平横在 y 上。rr 'hīo chŷ' 之 ch 误。"
+  },
+  {
+   "position": 7,
+   "field": "R",
+   "v1": "hiaûng lŷ",
+   "rr": "hiāng chŷ",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "位置差",
+   "ink": "hiăng tŷ",
+   "note": "放大 z_R7_big.png：首词 h-i-a-n-g、a 上凹角（同条目1）；次词首字母为 t 形（顶钩+底环；与同页 M 列同行 'tȳ' 及 R 列 'tôn' 之 t 三方互证）——v1 之 l（顶部闭环形）与 rr 之 ch（无 c 碗）皆误。",
+   "tone_marks_new": [
+    "T04 (凹角)",
+    "T03 (尖頂帽)"
+   ]
+  },
+  {
+   "position": 9,
+   "field": "R",
+   "v1": "lîen toⁿ",
+   "rr": "liân tôn",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "缺失",
+   "note": "放大 z_R8_9.png：'lîen'（î 尖顶帽符）与 v1 符，rr 'liân' 之 â 误且缺 e；次词 o 上有凹角小 v 记号，v1 'toⁿ' 未录——缺失注记；末尾波笔 n/m 归属存疑（'tŏn'），不落定。"
+  },
+  {
+   "position": 11,
+   "field": "M",
+   "v1": "hōng çüē",
+   "rr": "hōng xuē",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "存疑",
+   "note": "放大 z_M11_strip.png：次词为 x+u+e（xue），v1 'çüē' 之 ç 误，rr 'xuē' 字母符；首词 hōng 两读一致、与墨迹不悖（左缘裁片切首字母，'ong' 可见）。记号：o/u 区见凹角小 v，次词记号形状归属未定——声调处置全缺自动延迟。"
+  },
+  {
+   "position": 11,
+   "field": "R",
+   "v1": "ſōng xñī",
+   "rr": "hōng xuī",
+   "verdict": "两皆误",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "ink": "ſŏng xn̄ī.",
+   "note": "放大 z_R11_big.png/z_R11_tok2.png：首词为碗+高笔 ſ 形（同 'ſŷ' 互证；f/ſ 归属留把门），o 上凹角——v1 'ſōng' 平横记错型，rr 'hōng' 之 h 无墨迹依据；次词 x+n 波笔+ī，粗横在 n 波笔上方（非 i 上），v1 'xñī' 字母序符、rr 'xuī' 之 u 形不符（墨迹为横波非 u 碗）。macron 归属 n/i 之间存疑，声调处置延迟。"
+  },
+  {
+   "position": 15,
+   "field": "M",
+   "v1": "ãm [抹] cō.",
+   "rr": "ām īng cô",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "放大 z_M15_big.png：'am … cō.' 可读，中段为重笔涂抹覆盖，涂抹下隐约可见 o/u 起笔+g 下环尾（'oñg' 类），rr 'īng' 之 i 起笔依据不足；v1 以 [抹] 保留不可判段、可读段与墨迹符，属诚实转写。涂抹段维持待核（真不可全判，非偷懒）。"
+  },
+  {
+   "position": 15,
+   "field": "R",
+   "v1": "hōng",
+   "rr": "kāng",
+   "verdict": "两皆误",
+   "letters": "两皆误",
+   "tone_mark": "位置差",
+   "ink": "hāng",
+   "note": "放大 z_R15.png：'hāng'——首字母为 h（与同页 hiě 之 h 同形；无 k 之环），元音为 a 非 o，平横记号在 a 上（v1 'hōng' 记在 o 上故位置差；rr 'kāng' 之 k 误）。項=hāng，反拼相符。",
+   "tone_marks_new": [
+    "T05 (平橫)"
+   ]
+  },
+  {
+   "position": 17,
+   "field": "R",
+   "v1": "cām",
+   "rr": "cāmⁿ",
+   "verdict": "V1对",
+   "letters": "V1",
+   "tone_mark": "存疑",
+   "note": "同条目2：'cam' 之 m 为二拱波笔（liām 同形互证）；rr 'cāmⁿ' 之鼻音 ⁿ 无墨迹依据（未见上划线或上标鼻音记号）；a 上记号斜笔形状存疑（见条目2），声调处置延迟。"
+  },
+  {
+   "position": 18,
+   "field": "M",
+   "v1": "baÿ cañg",
+   "rr": "bag caⁿg",
+   "verdict": "重读对",
+   "letters": "rr",
+   "tone_mark": "存疑",
+   "note": "放大 z_pg_M18.png：'bag cañg.'——首词末字母为下环 g（同页 'coñg' 之 g 同形互证），非 v1 'baÿ' 之 y（y 无下环）；rr 字母全符，ⁿ 与墨迹右上小钩相符。记号：ba 上小凹角形、cañg 上斜笔+右上小钩（疑斜笔调+上标 ⁿ），几何码归属存疑，声调处置延迟。"
+  }
+ ]
+}
