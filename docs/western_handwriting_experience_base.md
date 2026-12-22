@@ -1,5 +1,6 @@
 # 西文手稿识读经验库（Manuscript Literacy Experience Base）
-> **版本**：v0.3（2026-12-22，M4 / `ink_qa` 430 页全量盲读自进化增补；保留 v0.2 全部实证）
+> **版本**：v0.4（2026-12-23，M4 阶段二 17 世纪西语草书 / 拉丁学术缩略语 / 殖民词汇 / 官话 R 栏与第 421 叶断层全量实证合成；完整保留 v0.1–v0.3 全部章节与实证）
+> **版本日志**：v0.1–v0.2（2026-12-01，阶段一闽南语声韵调基础与 M3 训练轮）→ v0.3（2026-12-22，M4 / `ink_qa` 430 页全量盲读自进化沉淀与跨书迁移边界）→ **v0.4（2026-12-23，M4 Wave 1–3 全量 300dpi 核图合成：扩充阶段二西语草书与拉丁缩略语总表、版面/字形陷阱、马尼拉殖民词汇表，并增补附二道明会官话 R 栏正字法、第 421 叶断层精修与 4 页零星官话例外）**。
 > **学习路线（用户 2026-12-01 指定）**：**阶段一·闽南语拉丁字识读（现成参考最多、最快见效）→ 阶段二·西文（西语）草书识读**。先把闽南语拉丁字学扎实，再攻西文草书；经验随 M4 每批次读图滚动增补，最终跨书复用。
 > **现成参考金矿（阶段一三座）**：① 教师样本 20,371 行"罗马字↔IPA"已裁定对照（金标准）；② 吴洁论文音系章节（声母 p038–p039 / 韵母 p040–p041 / 声调 p042–p043 / 附录凡例 p182）；③ 旧 ADK 台账 9,065 条墨迹判定。
 > **权威次序**：手稿原件（zoom 裁图）> 教师样本（已裁定）> 论文印刷字形 >> 论文文字层（禁用）。
@@ -99,13 +100,13 @@
 | 2.4 | 句首大写花饰回环 | 行首回环不识字 | p0030/p0045 全页 |
 | 2.5 | 行内西语释义 | 闽南语后随手补西语词（如 mucho），勿误作官话/闽南 | p0554 乱滚行裁图 |
 | 2.6 | 交叉引用习语 | `idem.` / `ut supra` / `al tiempo` 归 FORMAT 层 | v1 各页 |
-| 2.7 | 缩略语表 | 悬挂缩略、尾横线缩略——M4 逐条采证 | 待建 |
+| 2.7 | 缩略语表 | 悬挂缩略、尾横线缩略、拉丁学术速记——已在 M4 阶段二逐条采证并建总表 | 见文末 **v0.4 阶段二实证沉淀 §一** |
 
 ---
 
 # 结构性事实（读图前置，先读再动图）
 
-1. **官话栏断层**：官话只写到第 421 叶上半页（论文 p027/p182 双证+手稿验证）；此后右栏字迹必为西语行内释义/闽南又读溢笔/污渍（`v2_corpus/R_COLUMN_CUTOFF_EVIDENCE.json`）。
+1. **官话栏断层**：官话主体写至第 421 叶上半页（`p0455 pos 11` `典省寫`；论文 p027/p182 + `R_COLUMN_CUTOFF_EVIDENCE.json` + `m4_r_boundary_p0455.jsonl` 三证）；此后右栏绝大多数为西语行内释义/闽南又读溢笔/污渍，但 M4 全量审计另实证 **4 页零星官话回现**及 **第 451 叶空白 R 栏复用迷你词典**（详见文末 **v0.4 附二**）。
 2. **`l.`/`:` 引出又读**；又读常溢入右栏区（p0456 榜首行 `pōng siú : l. gūan siū`）。
 3. **补编 11 页**（叶 1–11）无汉字无官话，仅西语|闽南两栏；右中部马尼拉印章压盖，按 T99 处理不得猜读。
 4. **手写叶码 = 印刷面码 ÷ 2**（右上角），可作映射旁证不作权威。
@@ -188,4 +189,119 @@
 | **同系 17 世纪道明会闽南语罗马字文献** | `UB_Ms1027`、`AUST Tomo 211` 等 | **高度适用**：18 声母 / 82 韵母；长 `ſ` / 下行弯 `s` vs `h`、`p` vs `s`、`-m`/`-n` 拱数、大写 `S`/`T`、`v↔u`、`q` 省 `u`；`ᶜ`/`ⁿ`/`²`（禁双标）/`⁴`/`⁶`/`ë`；入声塞尾 `-t/-r`、`-p/-b`、`-k/-g/-c` 自由变体；红线左缘首读、`l.`/`id.` 习语与行内西语释义分离；切边零猜读 `unclear` 纪律 | 不可假设各手稿调号符形完全同 DHS，仍须按书先取 5–10 例高倍裁图校准声调符号映射与缩略语表 |
 | **非道明会 / 早期双语或异系拉丁拼音文献** | `Chirino DSH` 等 | **部分适用**：仅迁移 17 世纪西班牙草书辨识（长 `ſ`/`f`、`ll`、花饰大写、西语缩略语/行内释义分离）、版面行带对齐与切边零猜读方法论 | **禁止**直接套用道明会专标（`ᶜ`/`ⁿ`/`²`/`⁴`/`⁶`、`x=[dz]`、`ung=[ŋ]`、`ë=[ɛ]`、DHS 调号表）；须从零建立该书独立正字法与音系映射 |
 | **纯汉字刻本 / 抄本（无拉丁拼音）** | `Cobo`（高母羡《真传实录》）、`HAB`、`ONB` 藏中文古籍 | **仅迁移方法论底座**：原件高倍裁图权威 > 现成转录稿；污损/裁切诚实标 `unclear` 零脑补；异文/疑难立 ADJ 证据卡（图+SHA+双证）待终裁 | **完全不适用**阶段一/M4 全部拉丁字母字形陷阱、声韵调上标规则、西语释义剥离及 UST 罗马字评分逻辑 |
+
+---
+
+# M4 阶段二 · 17 世纪西班牙草书与拉丁学术缩略语实证沉淀（v0.4, 2026-12-23）
+
+> **来源与覆盖**：基于 DHS v2 M4 Wave 1–3 已验证通过的 300dpi 逐行核图成果综合提炼，主要证据源文件位于 `literature/workspace_m2_dhs834/v2_corpus/m4_resolutions/`：
+> - 补编与结构/声调修补：`m4_supplement_p0030_0035.jsonl`（159 行）、`m4_supplement_p0036_0040.jsonl`（214 行）、`m4_r_boundary_p0455.jsonl`（7 行）、`m4_structural_todo_8p.jsonl`（157 行）、`m4_dirty_tone_14p.jsonl`（221 行）、`m4_r_overflow_audit_1263.jsonl` + `m4_r_overflow_summary.json`（1,263 行）；
+> - 跨栏/漏录/高风险核图：`m4_lr3_teacher_only.jsonl`（103/103 全闭环）、`m4_lr1_r_pre421_p0041_0200/p0201_0295/p0296_0365/p0366_0455.jsonl`（480/480 全闭环）、`m4_uncovered_entries_p0041_0300/p0301_0600/p0601_0880/p0881_1140.jsonl`（599/599 全闭环）、`m4_lr1_l_high_risk_p0041_0250/p0251_0430/p0431_0610/p0611_0790/p0791_0960.jsonl`（1,157 行，已验证至 `p0960`）。
+> - 所有示例均严格源自手稿 300dpi 裁图（`literature/tiles/01_DHS/page_NNNN/`）与上述 L12 纯净回执文件，**零 `UST.md` 原文整段转抄**。
+
+## 一、17 世纪西语与拉丁学术缩略语总表（M4 逐条采证）
+
+| 类别 | 手稿缩略形 | 展开 / 释义 | v1 常见误读陷阱 | 核图实证（PDF 页 / M4 覆盖文件） |
+| --- | --- | --- | --- | --- |
+| 西语高频虚词 | `q̃` / `qᵉ` | *que*（亦作词素缩略：`qᵉdar`=*quedar*、`qᵉrerse`=*quererse*） | 误读为 `g`/`f`/`y`/`fon`/`s.`，或与后词黏连 | `p0436/0442/0466/0474/0518/0528/0544/0561/0567/0569/0594`（`m4_lr1_l_high_risk_p0431_0610.jsonl`）；`p0242`（`p0041_0250`） |
+| 西语释义引语 | `qᵉ.` / `q.` / `q̃.` | *quiere decir* / *quasi* / *que es*（词典内同义释义或互见引语） | 高频误读为 `y.`/`g.`/`b.o`/`p̃.` 或直接漏录 | `p0447` `escarmentar. qᵉ temer`、`p0475` `Estropear . qᵉ tormᵗᵒ.`、`p0510` `Galeria . qᵉ. corredor.`、`p0561` `Hidiota . qᵉ. neçio ~ .`、`p0594` `qᵉ. le pegan .`（`p0431_0610`）；`p0041–0430` / `p0611–0790` 复现 |
+| 西语高频虚词 | `pª` | *para* | 误读为 `p`/`pā`/`f` 或并入后词（`pª bino` → `pbino`） | `p0163/0242/0271/0324/0387/0442/0465/0546/0551/0557/0560/0561/0573/0587`（Shards 1–4 复现） |
+| 西语时间/副词 | `qᵈᵒ` / `q̃.ᵈᵒ` | *quando*（*cuando*） | 误作 `q.d.` 或遗漏上标 | `p0163` `q̃do lluebe`（`p0041_0250`）；`p0670` `Mientras, o entonçes qᵈᵒ posponese.`、`p0730/0739`（`p0611_0790`） |
+| 西语副词尾 | `mᵗᵉ` / `m̄te` | *-mente* | 词干误切或截断 | `p0438` `entera mᵗᵉ`、`p0490` `final mᵗᵉ.`、`p0536` `hablar rectamᵗᵉ. con justiçia`（v1 误作 `verdam.te`） |
+| 敬称与亲属称谓 | `v.m.ᵈ` / `Vm.` | *vuestra merced* | 漏读上标 `ᵈ` | `p0173/0221` `perdone v.m.ᵈ`（`p0041_0250`）；`p0271`（`p0251_0430`） |
+| 亲属与人物 | `Pᵉ` / `Pᵉˢ` / `p.ᵉ` | *Padre* / *Padres* | 误读为 `[残]` 或首字母 `P` 截断 | `p0273`（`p0251_0430`）；`p0556` `hermana de parte de Pᵉ .` / `herⁿᵒ mayor de difrentes Pᵉˢ`（`p0431_0610`） |
+| 亲属与人物 | `herⁿᵒ` / `peqⁿᵒ` / `mugʳ.` / `homb.ᵉˢ` | *hermano* / *pequeño* / *muger* / *hombres* | 误拼为 `herm pegno`、`mug.` | `p0556/0557` `herⁿᵒ peqⁿᵒ rempuja a el mayor pª naçer ~`（`p0431_0610`）；`p0387` `q̃ la mugʳ. gana por sy.`（`p0251_0430`） |
+| 职官与事务名词 | `offᵒ` / `benefº.` / `tormᵗᵒ` / `conseq.ª` / `sup.ᵒʳ` / `cap.ⁿ` / `s.ᵗᵒ` / `neg.ᵒ` / `just.ª` / `q.ᵗᵃ` / `Abriç.` / `M.ªˢ` | *oficio* / *beneficio* / *tormento* / *consecuencia* / *superior* / *capitán* / *santo* / *negocio* / *justicia* / *quenta* / *albricias* / *Marías* | 误作 `esso.`、`norat.`、`[残]` | `p0281` `offᵒ.`、`p0339` `benefº.` / `Abriç.`（`p0251_0430`）；`p0475` `tormᵗᵒ.`、`p0487` `offº .`（`p0431_0610`）；`p0912` `en conseq.ª`、`sup.ᵒʳ`（`p0791_0960`）；`p0041–0250` `a las aue M.ªˢ` |
+| 形容词上标缩略 | `neçessʳⁱᵒ conuenᵗᵉ` | *necessario conveniente* | 上标字母漏读 | `p0698 pos 10` `Neçessario ~ es neçessʳⁱᵒ conuenᵗᵉ.`（`p0611_0790`） |
+| 省略号 | `&ª` / `&.` / `ettzª` | *etcétera* | 误作 `[残]`、`k-`、`善`（`p0260`），或混入闽南 `ink_M`（`p0033/0034`） | `p0033/0034`（`m4_supplement_p0030_0035.jsonl`）；`p0260/0438/0474/0554/0561/0573/0609/0707` |
+| 拉丁学术速记 | `-3` 勾尾（`ad inuice3` / `in moralib3` / `ut cũ q3.`） | `-3` 缩略拉丁词尾 `-m`（*ad invicem*）与 `-bus`（*in moralibus*、*ut cum quibusdam*） | 误作数字/残迹 | `p0275/0281` `ad inuice3`、`p0284` `Concertarse ut cũ q3.`、`p0291` `in moralib3`（`p0251_0430`） |
+| 拉丁常用词 | `ut` / `id.` / `vide.` / `hoc est` / `et moraliter` / `per metaforam` / `vtinam` / `siue` | 举例（*as*）/ 同上（*idem*）/ 参见 / 即是 / 道德义 / 比喻义 / 但愿 / 或（*sive*） | `ut` 误作 `uel` 或吞并入后词（`ut enojado`→`tenojado`、`ut en lodo`→`utonlabe`）；`per metaforam`→`por metamram` | `p0260/0291/0354`（`p0251_0430`）；`p0438/0490/0536/0552/0577/0608`（`p0431_0610`）；`p0724/0725/0739/0760/0784`（`p0611_0790`）；`p0956` `siue bona, siue mala`（`p0791_0960`） |
+| 拉丁异读连词 | `L` / `l.` | *vel*（“或”，引出闽南/官话又读） | 行内无点 `L` 与首字母黏连或被误识为大写字母 `I`/`L` | `p0539 pos 2` `Haçer ~ chô. Lchôg.`（`p0431_0610`）；`p0456` `l. gūan siū` |
+
+## 二、17 世纪西语草书字形、正字法与版面陷阱（M4 全量归因）
+
+| # | 陷阱类别 | 具体规律与判读铁律 | 核图实证（PDF 页 / 误读→正解） |
+| - | --- | --- | --- |
+| 1 | **双 `r` 似 `xx`、单 `r` 似 `x`/`z`** | 17 世纪草书连写 `rr` 具交叉双环，极易误作 `xx`；单 `r` 顶部折钩似 `x`/`z` | `Burra`/`arrebatado`（`p0041–0250`）；`corriendo`→v1 `cuxiendo`（`p0611–0790`）；`Galera .`→v1 `Galeza`（`p0510`） |
+| 2 | **高双 `ll` 似 `U`、花体大写 `M↔N` / `P↔S`、词首 `r↔v` / `Sa↔la`** | 词首/词中双 `ll` 竖笔并立误作大写 `U`；词首草书 `r` 与 `v`、`Sa` 与 `la` 易混；行首花体大写须结合全页字母表序（`L/M/N/P/R/S/T`）核对 | `luna llena`→v1 `Uena`、`Misteriosa`→`Numeriosa`、`Paladar`→`Salada`（`p0611–0790`）；`reñir`→`venir`（`p0905`）、`sacar`→`la car`（`p0938/0940`）、`Tia/Tibor/Tiçon`→`Fia/Fibor/Ficon`（`p1026`，`p0791_0960` / `m4_structural_todo_8p.jsonl`） |
+| 3 | **长 `ſ`、`st↔th`、长降尾 `s+o` 似 `ps`** | 词中长 `ſ` 易误作 `f`/`l`；`st` 连笔误作 `th`；长降尾 `s` 接 `o` 易误作 `ps` | `bestia`→v1 `Belfia`（`p0474`）；`Bisiesto`（`p0041–0250`）；`haçer caso .`→v1 `hazer caps`（`p0540`） |
+| 4 | **圆弧安色尔 `d`、上收 `-o`、末长尾 `z`** | 安色尔体左弯 `d` 易误作 `b` 或漏读；`-ado` 词尾 `o` 常上收悬于 `d` 上方；词尾 `z`/`ç` 带长下伸尾 | `Gualdrapa .`→v1 `Gualbrapa`（`p0528`）；`doblado .`→`oblao`（`p0563`）；`gouierno disparatado .`→`disperatad.`（`p0518`）；`Aprendiz`/`uejez`/`arroç`（`p0551` v1 误作 `azar`/`azaust`） |
+| 5 | **17 世纪正字法与 `-rl- > -ll-` 同化** | 忠实照墨迹保留，不擅自现代化改写：① 动词不定式+代词 `-rl- > -ll-`（`afligille`/`matallo`/`açotalle`/`haçello`/`ymaginallo`/`alcançallo`）；② `ç` 通用（`haçer`/`ençerrar`/`presteça`/`traça`/`raçon`/`Lienço`/`palaçio`）；③ `b↔v` 与词首 `v` 代 `u`（`gouernar`/`enuiar`/`uillete`/`estriuo`/`heruir`/`barueros`/`baçios`/`bino`/`vn`/`vbas`/`vtinam`）；④ `x=[ʃ/x]`（`dixo`/`paxaros`/`caxcara`）、双 `ss`（`espesso`/`cossa`）、省词首 `h`（`asta`/`ermosa`/`oja`）、古形 `ado`（*adonde*）、`apriesa`（*aprisa*）、`dotrina`、`difrentes` | `p0041–0790` Shards 1–4 遍见；典型纠错：`cossa`→v1 `costa`（`p0496`）、`ado açotan`→`adon[残]`（`p0523`）、`apriesa`→`apriera`（`p0594`）、`difrentes`→`difuntos`（`p0556`）、`de raçon, gasto . &ª`→`devocion`（`p0609`）、`o brocal del poço`→`obscuro`（`p0592`） |
+| 6 | **倾斜红格引发整段下移 1 行** | 部分页面手绘红栏线自左向右微斜上扬，仅看单列窄条极易把左栏 L 错配至下一行汉字 | `p0235 pos 1–7`（`室家`..`益夫` 5 行错位，已借 `band_y0_top.png` 恢复 1:1，`p0041_0250`）；`p0695`/`p0733`/`p0744` 多行 v1 下移空白已纠偏（`p0611_0790`） |
+| 7 | **L 栏长释义换行与钻入汉字栏底** | `subcol1_spanish_margin.png` 右缘固定在红竖线附近，凡 L 栏长词组换行或向右探入 H 栏字脚下方，必被窄图裁断——**铁律：凡见右缘临近红线的未尽词尾，一律加看 `band_y0_top/y1_mid/y2_bot.png` 核验全宽** | `p0465 pos 3`、`p0536 pos 8/19`（`disparatadamente .`、`per metaforam .`）、`p0544 pos 13`、`p0549 pos 10`（`pidiendole aiuda`）、`p0551 pos 3`（灵位全释）、`p0561 pos 7/9`（唤头全释）、`p0570 pos 8`、`p0601/0603`（`p0431_0610`） |
+| 8 | **L 栏涂删起笔、空白节标题与物理墨污** | ① 横线涂删词不入 `ink_L`（但须在 `note` 留痕，如 `p0448/0457/0464/0488/0496/0546/0572/0586`）；② 居中装饰性字母头（如 `A./C./E./G./H./J./L./N./O. ante. X.`）无词条，定 `BLANK_CONFIRMED`；③ 真实重墨团/虫蛀/纸边裁切零猜读，诚实定 `UNCLEAR` | 节标题：`p0258/0321/0598/0702/0717/0719/0742`；真实 `UNCLEAR` 范例：`p0255 pos 12`（重墨涂改）、`p0708 pos 21`、`p0750 pos 10–11`（黑墨团遮盖）、`p0762 pos 19`（底边物理裁切） |
+
+## 三、马尼拉殖民西语与亚洲区域词汇表（17 世纪菲律宾语境）
+
+以下词汇频繁出现于 DHS 西语词头或释义中，易因不熟殖民词汇而被 OCR/盲读强行改写为现代伊比利亚西语常见词：
+
+| 手稿拼写 | 词源 / 释义 | 核图实证（PDF 页 / 语境与 v1 误读） |
+| --- | --- | --- |
+| `bilango` | 菲律宾西语（< 马来/他加禄 *bilanggo*），衙役/捕快（*alguacil*） | `p0442 pos 11` `enuiar a el bilango a prender -`（`行狀`；v1 误作 `al Virrey largamon`） |
+| `arige` / `arigue` | 菲律宾西语（*harigue* < 他加禄 *haligi*），屋柱 | `p0126`（`p0041_0250`）；`p0475 pos 12` `Estriuo de edifiçio . arige`（`柱`；v1 误作 `avigo`） |
+| `carahay` | 菲律宾西语（< 马来/他加禄 *kawali*/*karahay*），铁炒锅 | `p0202`（`鍋`；`p0041_0250`） |
+| `buyo` | 菲律宾西语，槟榔嚼块（槟榔+荖叶+石灰） | `p0209`（`p0041_0250`） |
+| `petaca` | 墨西哥-菲律宾殖民西语（< 纳瓦特尔 *petlacalli*），皮箱/厢笼 | `p0125`（`廂籠`；`p0041_0250`） |
+| `morisqueta` | 菲律宾西语，白水煮米饭 | `p0353 pos 13` `desaprouechado, comedor de la morisqueta -`（`食飯`；`p0251_0430`） |
+| `matalotaje` | 航海西语，远航船粮与补给 | `p0387 pos 8` `dinero pª matalotaje`（`p0251_0430`） |
+| `aguas malas` | 17 世纪航海西语，水母/海蜇 | `p0354 pos 2` `como aguas malas de'l mar.`（`p0251_0430`） |
+| `gantas` | 菲律宾殖民量器（1 ganta ≈ 3 升） | `p0656` `medida de .10. gantas.`（`p0611_0790`） |
+| `Naguatato` | 美洲-菲律宾殖民西语（< 纳瓦特尔 *nahuatlato*），通事/译员 | `p0694`（`p0611_0790`） |
+| `conchin china` | 交趾支那（越南中南部） | `p0752`（`p0611_0790`） |
+| `chiueyes` | 菲律宾殖民西语对华南柿果的借称（另有 `Higos de china .` `p0561`） | `p0787`（`p0611_0790`） |
+| `bonços` | 16–17 世纪葡西文献对东亚佛教僧侣的通称（*bonzo*） | `p0215/0232`（`p0041_0250`）；`p0301`（`p0251_0430`） |
+| `prac` | 马来/菲律宾语 *perak* / *pilak*（白银），位于 *Plata* 词条右缘随笔（**非官话**） | `p0810 pos 12`（`m4_r_overflow_audit_1263.jsonl`，`pdf_0810_subcol4_mandarin_right.png`） |
+| `atole` / `cujin` | 新西班牙（墨西哥）借词 *atole*（玉米糊）；明清科举 *cujin*（舉人） | `p0888 pos 11` `o como atole ~`、`p0844 pos 10` `primero en liçençias de cujin.`（`解元`；`p0791_0960`） |
+| `Contar`（末叶高棉数词附录） | 末叶 `p1140`（Folio 1102）实为 17 世纪柬埔寨/高棉语两栏数词表（`1. Muey.` 至 `10000. Mo mūn.`），**非汉字/闽南词条** | `p1140 pos 1–41`（`m4_uncovered_entries_p0881_1140.jsonl`，`pdf_1140_300dpi.png`） |
+
+---
+
+# 附二 · 17 世纪道明会官话 R 栏识读规范与第 421 叶断层精修（v0.4）
+
+## 一、421 叶前道明会官话 R 栏正字法与四声符形（`m4_lr1_r_pre421` 480/480 全闭环实证）
+
+1. **官话四声符形系统（不同于闽南语 7 调）**：
+   - `∨`（`T04 凹角`）= **阴平**；
+   - `∧`（`T03 尖頂帽`）= **阳平**；
+   - `＼`（`T02 降斜`）= **上声**；
+   - `―`（`T05 平橫`）= **去声与入声**（在 480 行高风险全量核图中，`T05` 占比最高，其次为 `T04`/`T03`/`T02`；**未见 `T01`/`T06`/`T07`**）。
+2. **标志性拼写惯例**：
+   - **`îll` / `īll` / `ìll` 拼写日母儿化字**：`p0246 pos 8` `邇` `ìll`、`p0328 pos 12` `細二` `sȳ īll`、`p0331 pos 18` `二妗` `īll quīn`、`p0448 pos 18` `人厝簡兒` `xîn chūᶜ quièn îll`；
+   - **上标送气符 `ᶜ`**：与闽南语同源但高频遗漏于 v1，须在 300dpi 逐音节核回（如 `chǔnᶜ quīᶜ`、`quiênᶜ siè`、`tᶜiên ièu sǐu`、`pᶜiēn`、`poān piēnᶜ`、`quîᶜ. lòu`）；
+   - **保留江淮/南京官话入声塞尾 `-g`/`-t`/`-p` 与长 `ſ`**：如 `līg`、`sīg`、`cuōt`、`vūt`、`līp sǐm`、`pīt tēng`、`hěng cūt`、`sīe`/`sǐm`/`sūt`。
+3. **中缝夹注剥离与右缘全页校验**：
+   - M 栏与 R 栏之间常有后人或抄手夹写的非官话/闽南语/异语随笔（如 `p0117` `zemlap`、`p0235` `m beng cabal.`、`p0268` `chiangco.`、`p0281` `Ouchne.`、`p0349` `cònong)`），判读 R 栏时必须剥离，勿混作官话；
+   - `subcol4_mandarin_right.png` 偶有右缘裁切长词组，须开全页 `300dpi.png` 或 `band_y*.png` 核回全词（如 `p0275 pos 5` `xìe quìu nā hō yā pū`、`p0406 pos 12` `siàng quīᶜ siàng tōu`、`p0438 pos 15` `sǐm nūi quī mêng`、`p0448 pos 18` `xîn chūᶜ quièn îll`）。
+
+## 二、第 421 叶精确断层、4 页零星官话例外与第 451 叶复用栏
+
+1. **精确断层点（`m4_r_boundary_p0455.jsonl`, 7/7 PASS）**：
+   - **第 421 叶（`p0455`）`pos 11`（`典省寫` `tièn sòng siề`）为成片官话栏的最后一行**；`pos 12–20` 经 300dpi 核实全为断层空白（`pos 13/15` 仅背面 `F422` 透墨，`pos 17–18` 仅孤立汉字 `字` 涂写）。
+2. **421 叶后 1,263 行 R 栏残余文本全量审计结论（`m4_r_overflow_audit_1263.jsonl` + `m4_r_overflow_summary.json`）**：
+   - **绝大部分非官话**：闽南又读/串栏溢笔 **621** 行（含 **16 页整页 v1 M→R 串栏**：`p0567, 0892, 0903, 0905, 0922, 0931, 0933, 0940, 0974, 0981, 0984, 0990, 1026, 1047, 1100, 1108`）、西语释义溢笔 **295** 行、空/残标记 **284** 行、汉字/标点噪声 **36** 行，以及 7 处菲律宾/马来等非汉语边注（如 `p0810 pos 12 prac`）。
+3. **4 页已 300dpi 视觉证实的 421 叶后零星官话例外**（精修 v0.3“421 叶后绝无官话”的表述）：
+
+| PDF 页 | 原叶码 | 行位与已核实官话墨迹 | 核图裁图与覆盖文件 |
+| --- | --- | --- | --- |
+| `p0459` | Folio 425（+4） | `pos 9` `quᶜì lây`（起來）、`pos 12` `tà`（打，v1 误 `fa`）、`pos 19` `tò`/`fò`（刀/火） | `pdf_0459_band_y1_mid.png` / `y2_bot.png`；`m4_r_overflow_audit_1263.jsonl` |
+| `p0572` | Folio 538（+117） | 成组零星官话块：`pos 1` `正経 Chíng`、`pos 3–4` `約正 yǒ chíng` / `約副 yǒ fǒ`、`pos 5–6` `朝 Chāo` / `辰時 xĩn xĩ`、`pos 7` `hora tiempo. → xĩ`、`pos 12` `蟻 ý` | `pdf_0572_band_y0_top/y1_mid/y2_bot.png`；`m4_uncovered_entries_p0301_0600.jsonl` |
+| `p0591` | Folio 557 | `pos 17` `çím xèu`（淨手/洗手，对应 *labar las manos*） | `pdf_0591_band_y2_bot.png`；`m4_r_overflow_audit_1263.jsonl` |
+| `p0621` | Folio 587 | `pos 1` `iuě Vuáng`（月望）、`pos 2` `yǔe mǒn yǔen`（月滿圓，对应 *luna llena*） | `pdf_0621_subcol4_mandarin_right.png`；`m4_r_overflow_audit_1263.jsonl` |
+
+4. **第 451 叶（`p0485`）空白 R 栏复用迷你词典（零官话）**：
+   - 抄手利用断层后空置的右半页，在 `p0485` 右栏硬挤入一整列补遗 `F-` 词头三栏小词典（西语 `fama buena/noble/honrra`、`Familia`、`Famoso`、`Fantastico`、`Fardos`、`Farol`、`Faxa` + 汉字 + 闽南语），共涉 22 行队列记录（`pdf_0485_300dpi.png` / `band_y0_top.png`；`m4_r_overflow_audit_1263.jsonl`、`m4_lr3_teacher_only.jsonl`、`m4_lr1_l_high_risk_p0431_0610.jsonl` 三轨互证，零官话）。
+
+## 三、已证实 10 处叶界物理跨页偏移清单（`m4_lr3_teacher_only.jsonl` 103/103 实证）
+
+供后续对齐器与跨书叶码校验直接复查（教师样本叶码与其物理落页差 1 页，含 1 处已证实幻影行 `p0757` `UST_F0723_L006`）：
+- `F128/129`（`p0158 L002–003` → 实居 `p0157` 底部）
+- `F211/212`（`p0241 L001` → 实居 `p0240` 底部）
+- `F247/248`（`p0277 L001–003` → 实居 `p0276` 底部）
+- `F460/461`（`p0495 L001–003` → 实居 `p0494` 底部）
+- `F652/653`（`p0686 L024` → 实居 `p0687` 顶部）
+- `F785/786`（`p0823 L020–027` → 实居 `p0824` 顶部/中部，8 行全合）
+- `F907/908`（`p0946 L001` → 实居 `p0945` 底部）
+- `F969/970`（`p1008 L001–003` → 实居 `p1007` 底部，3 行全合）
+- `F1040/1041`（`p1078 L022` → 实居 `p1079` 顶部）
+- `F1053/1054`（`p1091 L019–020` → 实居 `p1092` 顶部）
 
