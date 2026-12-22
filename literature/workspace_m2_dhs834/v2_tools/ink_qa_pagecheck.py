@@ -1,8 +1,12 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-全量墨迹对账 · 逐页质检 v1.2 (ink_qa_pagecheck.py)
+全量墨迹对账 · 逐页质检 v1.4 (ink_qa_pagecheck.py)
 ===================================================
+v1.4 (2026-12-22 RSI 修复)：
+  - 与 ink_qa_diff.py v1.4 同步：空教师目标罗马字计入 no_teacher_rom（不计入 judged 分母）；
+  - 支持 17 世纪首字母 v↔u 变体（family:vu），与 gqu 统一计入 variant_known（同时保留 strict_rate 与 rate）；
+  - 新增 --align-dp 单调 DP 对齐开关，并在输出中报告 aligned_by_dp 与未配对行号。
 v1.2 (2026-12-22 RSI-20261222-01 修复)：
   - 与 ink_qa_diff.py v1.2 复用同一 norm_row / split_syl / gqu_equiv，彻底消除两工具分歧；
   - 修复 --ignore-gqu 仍扣分 bug：启用时 rate = (good + gqu_only) / judged，同时输出 strict_rate；
@@ -25,13 +29,22 @@ TOOLS_DIR = Path(__file__).resolve().parent
 if str(TOOLS_DIR) not in sys.path:
     sys.path.insert(0, str(TOOLS_DIR))
 
-from ink_qa_diff import gqu_equiv, norm_row, split_syl  # noqa: E402
+from ink_qa_diff import (  # noqa: E402
+    align_rows_dp,
+    gqu_equiv,
+    is_empty_target,
+    norm_row,
+    split_syl,
+    vu_equiv,
+)
 
 QA_DIR = TOOLS_DIR.parent / "v2_corpus" / "ink_qa"
 
 
 def row_cmp(ink: str, teacher: str) -> tuple[str, list[dict]]:
-    """→ (判定, 逐行分歧明细)。判定：match / letters / marks / gqu（仅 g≡qu 族差异）。"""
+    """→ (判定, 逐行分歧明细)。判定：no_teacher_rom / match / letters / marks / gqu / vu / variant_known。"""
+    if is_empty_target(teacher):
+        return "no_teacher_rom", []
     li, mi = norm_row(ink)
     lt, mt = norm_row(teacher)
     if li == lt and mi == mt:
@@ -42,17 +55,27 @@ def row_cmp(ink: str, teacher: str) -> tuple[str, list[dict]]:
     st = split_syl(teacher)
     if mi == mt and len(si) == len(st) and len(si) > 0:
         ok_pairs = True
+        fams: set[str] = set()
         detail = []
         for (a_l, _, _), (b_l, _, _) in zip(si, st):
             if a_l == b_l:
                 continue
             if gqu_equiv(a_l, b_l):
+                fams.add("gqu")
                 detail.append({"family": "gqu", "ink_syl": a_l, "teacher_syl": b_l})
+                continue
+            if vu_equiv(a_l, b_l):
+                fams.add("vu")
+                detail.append({"family": "vu", "ink_syl": a_l, "teacher_syl": b_l})
                 continue
             ok_pairs = False
             detail.append({"ink_syl": a_l, "teacher_syl": b_l})
-        if ok_pairs:
-            return "gqu", detail
+        if ok_pairs and fams:
+            if fams == {"gqu"}:
+                return "gqu", detail
+            if fams == {"vu"}:
+                return "vu", detail
+            return "variant_known", detail
         return "letters", detail
     return "letters", []
 
@@ -64,6 +87,7 @@ def main() -> int:
     ap.add_argument("--threshold", type=float, default=90.0)
     ap.add_argument("--max-detail", type=int, default=8)
     ap.add_argument("--no-ignore-gqu", dest="ignore_gqu", action="store_false", default=True)
+    ap.add_argument("--align-dp", action="store_true", help="行数不等时启用单调 DP 对齐")
     ap.add_argument("--strict-exit", action="store_true", help="有坏页或缺失读档时返回退出码 1")
     args = ap.parse_args()
 
@@ -100,13 +124,27 @@ def main() -> int:
         judged = 0
         good = 0
         unclear = 0
+        no_teacher_rom = 0
         missing = 0
         gqu_only = 0
+        vu_only = 0
+        variant_known = 0
         bad_lines = []
-        total_trows = len(key.get("rows") or [])
-        for trow in key.get("rows") or []:
+        key_rows = key.get("rows") or []
+        total_trows = len(key_rows)
+
+        pos_read_count = sum(1 for k in rows if k > 0)
+        aligned_by_dp = False
+        unmatched_teacher: list[int] = []
+        unmatched_reader: list[int] = []
+        active_rows = rows
+        if args.align_dp and pos_read_count > 0 and pos_read_count != total_trows:
+            active_rows, unmatched_teacher, unmatched_reader = align_rows_dp(key_rows, rows)
+            aligned_by_dp = True
+
+        for trow in key_rows:
             line = int(trow["line"])
-            rr = rows.get(line)
+            rr = active_rows.get(line)
             if rr is None:
                 missing += 1
                 continue
@@ -115,35 +153,50 @@ def main() -> int:
                 unclear += 1
                 continue
             target = trow.get("readings_all") or trow.get("romanization") or ""
-            judged += 1
             verdict, detail = row_cmp(ink, target)
+            if verdict == "no_teacher_rom":
+                no_teacher_rom += 1
+                continue
+            judged += 1
             if verdict == "match":
                 good += 1
             elif verdict == "gqu" and args.ignore_gqu:
                 gqu_only += 1
+                variant_known += 1
+            elif verdict == "vu":
+                vu_only += 1
+                variant_known += 1
+            elif verdict == "variant_known" and args.ignore_gqu:
+                variant_known += 1
             elif len(bad_lines) < args.max_detail:
                 bad_lines.append({"line": line, "hanzi": trow.get("hanzi", ""), "ink": ink,
                                   "teacher": target, "verdict": verdict, "detail": detail[:6]})
 
         strict_rate = round((good / judged) * 100, 1) if judged > 0 else -1.0
-        eff_good = good + (gqu_only if args.ignore_gqu else 0)
+        eff_good = good + variant_known
         rate = round((eff_good / judged) * 100, 1) if judged > 0 else -1.0
         is_bad = (
             len(page_parse_errors) > 0
-            or (total_trows > 0 and judged == 0)
+            or (total_trows > no_teacher_rom and judged == 0)
             or (judged > 0 and rate < args.threshold)
         )
         entry = {"pdf_page": pdf_page, "folio": key.get("folio"),
                  "rows": total_trows, "judged": judged, "good": good,
-                 "unclear": unclear, "missing": missing, "gqu_only": gqu_only,
+                 "unclear": unclear, "no_teacher_rom": no_teacher_rom,
+                 "missing": missing, "gqu_only": gqu_only, "vu_only": vu_only,
+                 "variant_known": variant_known,
                  "parse_errors": len(page_parse_errors),
+                 "aligned_by_dp": aligned_by_dp,
                  "strict_rate": strict_rate, "rate": rate, "bad": is_bad}
+        if aligned_by_dp:
+            entry["unmatched_teacher_lines"] = unmatched_teacher
+            entry["unmatched_reader_lines"] = unmatched_reader
         if entry["bad"]:
             entry["bad_lines"] = bad_lines
         pages_out.append(entry)
 
     bad_pages = [p["pdf_page"] for p in pages_out if p.get("bad")]
-    print(json.dumps({"schema_version": "ink_qa_pagecheck_v1.2",
+    print(json.dumps({"schema_version": "ink_qa_pagecheck_v1.4",
                       "range": [args.pdf_from, args.pdf_to], "threshold": args.threshold,
                       "parse_errors_count": len(parse_errors_total),
                       "parse_errors": parse_errors_total[:20],

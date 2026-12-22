@@ -394,7 +394,7 @@ class TestInkQaToolsRSI(unittest.TestCase):
             self.assertEqual(full["unread_pages"], 2)
             self.assertEqual(full["unread_ranges"], ["0103-0104"])
             self.assertEqual(full["totals"], {
-                "rows": 5, "judged": 3, "MATCH": 1, "VARIANT_KNOWN": 1, "NEW": 1, "UNCLEAR": 1, "MISSING": 1
+                "rows": 5, "judged": 3, "MATCH": 1, "VARIANT_KNOWN": 1, "NEW": 1, "UNCLEAR": 1, "NO_TEACHER_ROM": 0, "MISSING": 1
             })
             self.assertEqual(full["strict_rate"], 33.33)
             self.assertEqual(full["rate_with_variant"], 66.67)
@@ -440,6 +440,139 @@ class TestInkQaToolsRSI(unittest.TestCase):
 
             self.assertEqual(rc, 2)
             self.assertEqual(rep["parse_errors_count"], 1)
+
+    # 15. ink_qa_diff/pagecheck v1.4: 空教师目标豁免 (no_teacher_rom) + 17c 首字母 v↔u 变体族 (family:vu)
+    def test_v14_empty_teacher_target_and_vu_variant(self):
+        import io
+        from contextlib import redirect_stdout
+
+        # 空目标（含仅标点 "; ; "）必判 NO_TEACHER_ROM
+        self.assertEqual(diff_mod.row_verdict("cáng. cáng cᶜuê", "; ; "), ("NO_TEACHER_ROM", []))
+        self.assertEqual(diff_mod.row_verdict("pa", ""), ("NO_TEACHER_ROM", []))
+        self.assertEqual(pagecheck_mod.row_cmp("cáng", "; ; "), ("no_teacher_rom", []))
+
+        # v↔u 首字母变体：上标一致时判 VARIANT_KNOWN (family:vu)
+        for ink, teacher in (("vân", "uân"), ("vy̌", "ǔy"), ("vān", "uān"), ("vân pᶜa", "uân pᶜa")):
+            v, d = diff_mod.row_verdict(ink, teacher)
+            self.assertEqual(v, "VARIANT_KNOWN", f"failed for {ink} vs {teacher}")
+            self.assertEqual(d, ["family:vu"])
+            pv, _ = pagecheck_mod.row_cmp(ink, teacher)
+            self.assertEqual(pv, "vu")
+        # 混合 gqu + vu
+        vm, dm = diff_mod.row_verdict("guêng vân", "quéng uân")
+        self.assertEqual(vm, "VARIANT_KNOWN")
+        self.assertEqual(dm, ["family:gqu", "family:vu"])
+        # 上标不一致时 v↔u 不得掩盖上标错配
+        v_bad, _ = diff_mod.row_verdict("vâⁿ", "uâ")
+        self.assertEqual(v_bad, "MISMATCH_NEW")
+
+        # pagecheck 集成校验：空目标不计入 judged 分母，vu 计入 variant_known
+        with tempfile.TemporaryDirectory() as tmp:
+            qa = Path(tmp) / "ink_qa"
+            (qa / "keys").mkdir(parents=True)
+            (qa / "reads").mkdir(parents=True)
+            (qa / "keys" / "teacher_key_p9981.json").write_text(json.dumps({
+                "pdf_page": 9981, "folio": 981,
+                "rows": [
+                    {"line": 1, "readings_all": "uân"},
+                    {"line": 2, "readings_all": "; ; "},
+                    {"line": 3, "readings_all": "pᶜa"},
+                ],
+            }), encoding="utf-8")
+            (qa / "reads" / "read_p9981.jsonl").write_text(
+                "\n".join([
+                    json.dumps({"pdf_page": 9981, "line": 1, "ink": "vân", "verdict": "ok"}),
+                    json.dumps({"pdf_page": 9981, "line": 2, "ink": "cáng", "verdict": "ok"}),
+                    json.dumps({"pdf_page": 9981, "line": 3, "ink": "pᶜa", "verdict": "ok"}),
+                ]) + "\n",
+                encoding="utf-8",
+            )
+            orig_qa, orig_argv = pagecheck_mod.QA_DIR, sys.argv
+            try:
+                pagecheck_mod.QA_DIR = qa
+                sys.argv = ["ink_qa_pagecheck.py", "--from", "9981", "--to", "9981", "--strict-exit"]
+                buf = io.StringIO()
+                with redirect_stdout(buf):
+                    rc = pagecheck_mod.main()
+            finally:
+                pagecheck_mod.QA_DIR = orig_qa
+                sys.argv = orig_argv
+            out = json.loads(buf.getvalue())
+            p = out["pages"][0]
+            self.assertEqual(rc, 0)
+            self.assertEqual(p["judged"], 2)
+            self.assertEqual(p["no_teacher_rom"], 1)
+            self.assertEqual(p["vu_only"], 1)
+            self.assertEqual(p["variant_known"], 1)
+            self.assertEqual(p["strict_rate"], 50.0)
+            self.assertEqual(p["rate"], 100.0)
+            self.assertFalse(p["bad"])
+
+    # 16. ink_qa_diff/pagecheck v1.4: --align-dp 单调 DP 对齐消除 UST 漏行级联错位
+    def test_v14_dp_alignment_for_ust_omitted_row(self):
+        import io
+        from contextlib import redirect_stdout
+
+        with tempfile.TemporaryDirectory() as tmp:
+            qa = Path(tmp) / "ink_qa"
+            (qa / "keys").mkdir(parents=True)
+            (qa / "reads").mkdir(parents=True)
+            # 教师键 4 行，读者因 UST 漏录第 2 行原稿而读出 5 行（多余行在 line 2）
+            (qa / "keys" / "teacher_key_p9982.json").write_text(json.dumps({
+                "pdf_page": 9982, "folio": 982,
+                "rows": [
+                    {"line": 1, "readings_all": "sín niōⁿ"},
+                    {"line": 2, "readings_all": "cha̍p gue̍"},
+                    {"line": 3, "readings_all": "iāng gue̍"},
+                    {"line": 4, "readings_all": "běng tóng"},
+                ],
+            }), encoding="utf-8")
+            (qa / "reads" / "read_p9982.jsonl").write_text(
+                "\n".join([
+                    json.dumps({"pdf_page": 9982, "line": 1, "ink": "sín niōⁿ", "verdict": "ok"}),
+                    json.dumps({"pdf_page": 9982, "line": 2, "ink": "tāu chᶜâ", "verdict": "ok"}),
+                    json.dumps({"pdf_page": 9982, "line": 3, "ink": "cha̍p gue̍", "verdict": "ok"}),
+                    json.dumps({"pdf_page": 9982, "line": 4, "ink": "iāng gue̍", "verdict": "ok"}),
+                    json.dumps({"pdf_page": 9982, "line": 5, "ink": "běng tóng", "verdict": "ok"}),
+                ]) + "\n",
+                encoding="utf-8",
+            )
+            manifest = qa / "manifest_9982.json"
+            manifest.write_text(json.dumps({"batch": "9982-9982", "pages": [{"pdf_page": 9982}]}), encoding="utf-8")
+
+            # 测试 pagecheck --align-dp
+            orig_pqa, orig_dqa, orig_argv = pagecheck_mod.QA_DIR, diff_mod.QA_DIR, sys.argv
+            try:
+                pagecheck_mod.QA_DIR = qa
+                diff_mod.QA_DIR = qa
+                sys.argv = ["ink_qa_pagecheck.py", "--from", "9982", "--to", "9982", "--align-dp", "--strict-exit"]
+                buf_p = io.StringIO()
+                with redirect_stdout(buf_p):
+                    rc_p = pagecheck_mod.main()
+
+                sys.argv = ["ink_qa_diff.py", "--batch-manifest", str(manifest), "--tag", "dpunit", "--align-dp"]
+                buf_d = io.StringIO()
+                with redirect_stdout(buf_d):
+                    rc_d = diff_mod.main()
+            finally:
+                pagecheck_mod.QA_DIR = orig_pqa
+                diff_mod.QA_DIR = orig_dqa
+                sys.argv = orig_argv
+
+            pout = json.loads(buf_p.getvalue())["pages"][0]
+            self.assertEqual(rc_p, 0)
+            self.assertTrue(pout["aligned_by_dp"])
+            self.assertEqual(pout["unmatched_reader_lines"], [2])
+            self.assertEqual(pout["unmatched_teacher_lines"], [])
+            self.assertEqual(pout["good"], 4)
+            self.assertEqual(pout["rate"], 100.0)
+            self.assertFalse(pout["bad"])
+
+            self.assertEqual(rc_d, 0)
+            dash = json.loads((qa / "dashboard_tagged" / "dpunit" / "batch_9982-9982.dpunit.json").read_text("utf-8"))
+            self.assertEqual(dash["match_rate"], 100.0)
+            self.assertTrue(dash["pages"][0]["aligned_by_dp"])
+            self.assertEqual(dash["pages"][0]["unmatched_reader_lines"], [2])
 
 
 if __name__ == "__main__":

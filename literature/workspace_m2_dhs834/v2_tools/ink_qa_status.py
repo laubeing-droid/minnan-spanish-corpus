@@ -106,6 +106,7 @@ def compute_status(
     total_variant = 0
     total_new = 0
     total_unclear = 0
+    total_no_teacher_rom = 0
     total_missing = 0
     pages_ge_threshold = 0
     pages_lt_threshold = 0
@@ -164,6 +165,7 @@ def compute_status(
         p_variant = 0
         p_new = 0
         p_unclear = 0
+        p_no_teacher_rom = 0
         p_missing = 0
         key_rows = key.get("rows") or []
         for trow in key_rows:
@@ -179,7 +181,9 @@ def compute_status(
                 continue
             target = trow.get("readings_all") or trow.get("romanization") or ""
             verdict, _ = row_verdict(ink, target)
-            if verdict == "MATCH":
+            if verdict == "NO_TEACHER_ROM":
+                p_no_teacher_rom += 1
+            elif verdict == "MATCH":
                 p_match += 1
             elif verdict == "VARIANT_KNOWN":
                 p_variant += 1
@@ -190,14 +194,15 @@ def compute_status(
         total_variant += p_variant
         total_new += p_new
         total_unclear += p_unclear
+        total_no_teacher_rom += p_no_teacher_rom
         total_missing += p_missing
 
         p_judged = p_match + p_variant + p_new
         if key_rows:
             p_rate = round((p_match + p_variant) / p_judged * 100.0, 2) if p_judged > 0 else -1.0
-            if page_parse_errs == 0 and p_judged > 0 and p_rate >= threshold:
+            if page_parse_errs == 0 and (p_judged > 0 and p_rate >= threshold):
                 pages_ge_threshold += 1
-            else:
+            elif len(key_rows) > p_no_teacher_rom:
                 pages_lt_threshold += 1
                 below_threshold_pages.append(pdf_page)
 
@@ -223,6 +228,7 @@ def compute_status(
             "VARIANT_KNOWN": total_variant,
             "NEW": total_new,
             "UNCLEAR": total_unclear,
+            "NO_TEACHER_ROM": total_no_teacher_rom,
             "MISSING": total_missing,
         },
         "strict_rate": strict_rate,
@@ -249,7 +255,7 @@ def format_report(report: dict) -> str:
         (
             f"  rows     : total={t['rows']} judged={t['judged']} "
             f"MATCH={t['MATCH']} VARIANT_KNOWN={t['VARIANT_KNOWN']} "
-            f"NEW={t['NEW']} UNCLEAR={t['UNCLEAR']} MISSING={t['MISSING']}"
+            f"NEW={t['NEW']} UNCLEAR={t['UNCLEAR']} NO_TROM={t['NO_TEACHER_ROM']} MISSING={t['MISSING']}"
         ),
         f"  rates    : strict_rate={report['strict_rate']}%  rate_with_variant={report['rate_with_variant']}%",
         f"  pages    : >={thr}%: {report['pages_ge_threshold']}  <{thr}%: {report['pages_lt_threshold']}",

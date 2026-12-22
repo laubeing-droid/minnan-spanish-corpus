@@ -52,6 +52,7 @@ PDF_PATH = M2_DIR.parent / "history_and_sources" / "01_丛刊一_西班牙-华�
 X0, X1 = 240.0, 430.0     # M 栏窗口（含少量 H/R 边缘便于锚定）
 ZOOM = 7.0
 SEG_PT = 165.0            # 每条带高度（PDF pt）
+MAX_TOP_PT = 100.0        # 顶部起始 y 上限（防止 page_top_pt 误越过第 1 行正文）
 MAIN_PAGE_CLASS = "MAIN_4COL_BODY"
 
 # 经 v2_corpus/pages/v2_page_pNNNN.json 双证核定的并页切分边界（1-based 闭区间，按 record_id _L 序号）：
@@ -230,7 +231,7 @@ def refresh_manifests_for_keys(updated_keys: dict[int, dict], qa_dir: Path | Non
 
 
 def page_top_pt(doc, pdf_page: int) -> float:
-    """跳过页首题字区：返回正文起始 y（pt），按顶部 1/6 处暗像素行粗定位。"""
+    """跳过页首题字区：返回正文起始 y（pt），按顶部 1/4 处暗像素行定位并封顶于 MAX_TOP_PT，防止裁切 L01。"""
     page = doc[pdf_page - 1]
     zoom = 2.0
     pix = page.get_pixmap(matrix=fitz.Matrix(zoom, zoom), clip=fitz.Rect(X0, 0, X1, page.rect.height / 4), alpha=False)
@@ -238,10 +239,71 @@ def page_top_pt(doc, pdf_page: int) -> float:
     img = np.frombuffer(pix.samples, dtype=np.uint8).reshape(h, w, pix.n)[:, :, :3].astype(int)
     dark = (img[:, :, 0] < 110) & (img[:, :, 1] < 110) & (img[:, :, 2] < 110)
     rowd = dark.sum(axis=1)
-    body = np.where(rowd > max(6, int(rowd.max() * 0.15)))[0]
+    body = np.where(rowd > 4)[0]
     if len(body) == 0:
-        return page.rect.height * 0.12
-    return max(0.0, body[0] / zoom - 4)
+        return min(page.rect.height * 0.12, MAX_TOP_PT)
+    return min(max(0.0, body[0] / zoom - 4), MAX_TOP_PT)
+
+
+def reslice_pages(pages: list[int]) -> list[Path]:
+    """仅对指定 MAIN_4COL_BODY 页重切条带并刷新其所属 manifest 的 strips 与 total_strips，绝不触碰其他页。"""
+    folio_map = load_folio_map()
+    strips_dir = QA_DIR / "strips"
+    strips_dir.mkdir(parents=True, exist_ok=True)
+    updated_strips: dict[int, list[dict]] = {}
+    doc = fitz.open(str(PDF_PATH))
+    try:
+        for pdf_page in pages:
+            meta = resolve_main_page(pdf_page, folio_map)
+            if meta is None:
+                continue
+            page = doc[pdf_page - 1]
+            top = page_top_pt(doc, pdf_page)
+            y = top
+            seg_idx = 0
+            page_strips = []
+            while y < page.rect.height - 20:
+                y1 = min(y + SEG_PT, page.rect.height - 8)
+                clip = fitz.Rect(X0, y, X1, y1)
+                pix = page.get_pixmap(matrix=fitz.Matrix(ZOOM, ZOOM), clip=clip, alpha=False)
+                name = f"p{pdf_page:04d}_s{seg_idx + 1}.png"
+                out = strips_dir / name
+                pix.save(str(out))
+                page_strips.append({
+                    "file": name,
+                    "clip_pt": [X0, round(y, 1), X1, round(y1, 1)],
+                    "pixels": [pix.width, pix.height],
+                    "sha256": sha256_file(out),
+                })
+                seg_idx += 1
+                y = y1
+            # 清理该页可能残留的多余旧编号条带
+            for old in strips_dir.glob(f"p{pdf_page:04d}_s*.png"):
+                idx_str = old.stem.rsplit("_s", 1)[1]
+                if idx_str.isdigit() and int(idx_str) > seg_idx:
+                    old.unlink()
+            updated_strips[pdf_page] = page_strips
+    finally:
+        doc.close()
+
+    touched: list[Path] = []
+    for mpath in sorted(QA_DIR.glob("manifest_batch_*.json")):
+        manifest = json.loads(mpath.read_text("utf-8"))
+        changed = False
+        for page_entry in manifest.get("pages") or []:
+            pp = int(page_entry["pdf_page"])
+            if pp in updated_strips:
+                page_entry["strips"] = updated_strips[pp]
+                changed = True
+        if changed:
+            manifest["total_strips"] = sum(len(p.get("strips") or []) for p in manifest.get("pages") or [])
+            mpath.write_text(
+                json.dumps(manifest, ensure_ascii=False, indent=1) + "\n",
+                encoding="utf-8",
+            )
+            touched.append(mpath)
+    print(f"[RESLICE] pages={sorted(updated_strips)} refreshed_manifests={[p.name for p in touched]}")
+    return touched
 
 
 def prep_range(pdf_from: int, pdf_to: int, keys_only: bool = False) -> int:
@@ -344,14 +406,26 @@ def prep_range(pdf_from: int, pdf_to: int, keys_only: bool = False) -> int:
 
 def main() -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--from", dest="pdf_from", type=int, required=True)
-    ap.add_argument("--to", dest="pdf_to", type=int, required=True)
+    ap.add_argument("--from", dest="pdf_from", type=int, default=None)
+    ap.add_argument("--to", dest="pdf_to", type=int, default=None)
     ap.add_argument(
         "--keys-only",
         action="store_true",
         help="仅重建教师答案键并就地刷新已有 manifest_batch_*.json，不触碰 strips/",
     )
+    ap.add_argument(
+        "--reslice-pages",
+        type=str,
+        default="",
+        help="逗号分隔的指定 PDF 页列表（如 717,987,999），仅重切这些页的条带并刷新其所属清单",
+    )
     args = ap.parse_args()
+    if args.reslice_pages:
+        pages = [int(x.strip()) for x in args.reslice_pages.split(",") if x.strip()]
+        reslice_pages(pages)
+        return 0
+    if args.pdf_from is None or args.pdf_to is None:
+        ap.error("--from and --to are required unless --reslice-pages is specified")
     prep_range(args.pdf_from, args.pdf_to, keys_only=args.keys_only)
     return 0
 

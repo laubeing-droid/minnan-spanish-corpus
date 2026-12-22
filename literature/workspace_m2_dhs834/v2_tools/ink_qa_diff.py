@@ -1,8 +1,15 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-DHS v2 — 全量墨迹对账生产线 · 判卷引擎 v1.3 (ink_qa_diff.py)
+DHS v2 — 全量墨迹对账生产线 · 判卷引擎 v1.4 (ink_qa_diff.py)
 ==============================================================
+v1.4 (2026-12-22 RSI 修复)：
+  - 空教师目标豁免：教师目标罗马字剥离标点/空白后为空（如 p0726 L05 "; ; "）时计入
+    no_teacher_rom（与 unclear 同理，不计入 judged 分母，不再误判为 NEW）；
+  - 新增 17 世纪西式拼写首字母 v↔u 变体族（family:vu，如 vân↔uân、vy↔uy、vān↔uān），
+    与 family:gqu 并列计入 VARIANT_KNOWN（前提：(total_c, total_n) 必须一致）；
+  - 新增可选 --align-dp 单调 Needleman-Wunsch 动态规划对齐：当读者行数与教师键行数不等
+    （如 UST 漏录原稿空汉字行）时自动消除假性级联错位，报告 aligned_by_dp 及未配对行号。
 v1.3 (2026-12-22 RSI 修复)：
   - 展开 UST 双符上标 ² (\u00b2 = ᶜ+ⁿ)：计入 ca += 1, cn += 1 并从纯字母串剥离；
   - 剥离成音节鼻音上标 ⁴ (\u2074) 与 ⁶ (\u2076，UST IPA 标送气成音节 -ng，盲读与键表常省略或原样保留)，
@@ -20,6 +27,7 @@ v1.2 (2026-12-22 RSI-20261222-01 修复)：
 from __future__ import annotations
 
 import argparse
+from difflib import SequenceMatcher
 import json
 import re
 import sys
@@ -92,6 +100,12 @@ def norm_row(s: str) -> tuple[str, tuple[int, int]]:
     return letters_all, (total_c, total_n)
 
 
+def is_empty_target(teacher: str) -> bool:
+    """教师目标罗马字在剥离标点/空白/上标后是否为空（如 '; ; '）。"""
+    lt, (tc, tn) = norm_row(teacher)
+    return lt == "" and tc == 0 and tn == 0
+
+
 def gqu_equiv(a: str, b: str) -> bool:
     def variants(x: str) -> set[str]:
         out = {x}
@@ -103,7 +117,16 @@ def gqu_equiv(a: str, b: str) -> bool:
     return bool(variants(a) & variants(b))
 
 
+def vu_equiv(a: str, b: str) -> bool:
+    """17 世纪西式拼写首字母 v↔u 变体（[u] 声母常作 v，如 vân↔uân、vy↔uy、vān↔uān）。"""
+    def canon(x: str) -> str:
+        return ("u" + x[1:]) if x.startswith("v") else x
+    return a != b and canon(a) == canon(b)
+
+
 def row_verdict(ink: str, teacher: str) -> tuple[str, list[str]]:
+    if is_empty_target(teacher):
+        return "NO_TEACHER_ROM", []
     li, mi = norm_row(ink)
     lt, mt = norm_row(teacher)
     if li == lt and mi == mt:
@@ -112,8 +135,20 @@ def row_verdict(ink: str, teacher: str) -> tuple[str, list[str]]:
         si = split_syl(ink)
         st = split_syl(teacher)
         if len(si) == len(st) and len(si) > 0:
-            if all(gqu_equiv(a[0], b[0]) for a, b in zip(si, st)):
-                return "VARIANT_KNOWN", ["family:gqu"]
+            fams: set[str] = set()
+            ok = True
+            for (a_l, _, _), (b_l, _, _) in zip(si, st):
+                if a_l == b_l:
+                    continue
+                if gqu_equiv(a_l, b_l):
+                    fams.add("gqu")
+                elif vu_equiv(a_l, b_l):
+                    fams.add("vu")
+                else:
+                    ok = False
+                    break
+            if ok and fams:
+                return "VARIANT_KNOWN", [f"family:{f}" for f in sorted(fams)]
     diffs = []
     if li != lt:
         diffs.append(f"letters:{li[:28]}≠{lt[:28]}")
@@ -122,12 +157,93 @@ def row_verdict(ink: str, teacher: str) -> tuple[str, list[str]]:
     return "MISMATCH_NEW", diffs
 
 
+def align_rows_dp(
+    key_rows: list[dict],
+    rows_read: dict[int, dict],
+) -> tuple[dict[int, dict], list[int], list[int]]:
+    """
+    单调 Needleman-Wunsch 动态规划对齐：将正行号盲读序列对齐至教师键行序列。
+    返回 (aligned_map[teacher_line -> read_row], unmatched_teacher_lines, unmatched_reader_lines)。
+    """
+    t_list = list(key_rows)
+    r_lines = sorted(k for k in rows_read if k > 0)
+    n, m = len(t_list), len(r_lines)
+    if n == 0 or m == 0:
+        return {}, [int(t["line"]) for t in t_list], list(r_lines)
+
+    gap = -0.5
+
+    def pair_score(trow: dict, rrow: dict) -> float:
+        target = trow.get("readings_all") or trow.get("romanization") or ""
+        if is_empty_target(target):
+            return 0.5
+        if (rrow.get("verdict") or "").strip() == "unclear":
+            return 0.2
+        ink = (rrow.get("ink") or "").strip()
+        v, _ = row_verdict(ink, target)
+        if v == "MATCH":
+            return 10.0
+        if v == "VARIANT_KNOWN":
+            return 9.0
+        li, _ = norm_row(ink)
+        lt, _ = norm_row(target)
+        sim = SequenceMatcher(None, li, lt).ratio() if (li or lt) else 0.0
+        return sim * 4.0 - 1.5
+
+    dp = [[0.0] * (m + 1) for _ in range(n + 1)]
+    bt = [[0] * (m + 1) for _ in range(n + 1)]  # 0=diag, 1=up(skip teacher), 2=left(skip reader)
+    for i in range(1, n + 1):
+        dp[i][0] = i * gap
+        bt[i][0] = 1
+    for j in range(1, m + 1):
+        dp[0][j] = j * gap
+        bt[0][j] = 2
+
+    for i in range(1, n + 1):
+        trow = t_list[i - 1]
+        for j in range(1, m + 1):
+            rrow = rows_read[r_lines[j - 1]]
+            s_diag = dp[i - 1][j - 1] + pair_score(trow, rrow)
+            s_up = dp[i - 1][j] + gap
+            s_left = dp[i][j - 1] + gap
+            if s_diag >= s_up and s_diag >= s_left:
+                dp[i][j] = s_diag
+                bt[i][j] = 0
+            elif s_up >= s_left:
+                dp[i][j] = s_up
+                bt[i][j] = 1
+            else:
+                dp[i][j] = s_left
+                bt[i][j] = 2
+
+    aligned: dict[int, dict] = {}
+    unmatched_t: list[int] = []
+    unmatched_r: list[int] = []
+    i, j = n, m
+    while i > 0 or j > 0:
+        move = bt[i][j]
+        if i > 0 and j > 0 and move == 0:
+            aligned[int(t_list[i - 1]["line"])] = rows_read[r_lines[j - 1]]
+            i -= 1
+            j -= 1
+        elif i > 0 and (j == 0 or move == 1):
+            unmatched_t.append(int(t_list[i - 1]["line"]))
+            i -= 1
+        else:
+            unmatched_r.append(r_lines[j - 1])
+            j -= 1
+    unmatched_t.reverse()
+    unmatched_r.reverse()
+    return aligned, unmatched_t, unmatched_r
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--batch-manifest", type=Path, required=True)
     ap.add_argument("--tag", type=str, default="", help="非空时写入分批文件目录 tagged/<tag>/")
     ap.add_argument("--threshold", type=float, default=90.0, help="批次合格率红线（默认 90%）")
     ap.add_argument("--report-only", action="store_true", help="仅统计诊断，低于红线或缺行仍退出 0（解析错仍退出 2）")
+    ap.add_argument("--align-dp", action="store_true", help="行数不等时启用单调 DP 对齐，消除 UST 漏行导致的假性级联错位")
     args = ap.parse_args()
     manifest = json.loads(args.batch_manifest.read_text("utf-8"))
     batch_key = str(manifest.get("batch", "unknown"))
@@ -149,7 +265,7 @@ def main() -> int:
     now = datetime.now(timezone.utc).isoformat()
     page_results = []
     parse_errors_total: list[dict] = []
-    tot = {"rows": 0, "match": 0, "variant": 0, "new": 0, "unclear": 0, "pending": 0}
+    tot = {"rows": 0, "match": 0, "variant": 0, "new": 0, "unclear": 0, "no_teacher_rom": 0, "pending": 0}
 
     for page in manifest["pages"]:
         pdf_page = page["pdf_page"]
@@ -182,13 +298,27 @@ def main() -> int:
                     parse_errors_total.append(err)
                     continue
 
+        key_rows = key.get("rows") or []
+        pos_read_count = sum(1 for k in rows_read if k > 0)
+        aligned_by_dp = False
+        unmatched_teacher: list[int] = []
+        unmatched_reader: list[int] = []
+        active_read_map = rows_read
+        if args.align_dp and pos_read_count > 0 and pos_read_count != len(key_rows):
+            active_read_map, unmatched_teacher, unmatched_reader = align_rows_dp(key_rows, rows_read)
+            aligned_by_dp = True
+
         per = {"pdf_page": pdf_page, "folio": key.get("folio"),
-               "rows": len(key.get("rows") or []), "match": 0, "variant": 0,
-               "new": 0, "unclear": 0, "missing": 0,
-               "parse_errors": len(page_parse_errors), "mismatches": []}
-        for trow in key.get("rows") or []:
+               "rows": len(key_rows), "match": 0, "variant": 0,
+               "new": 0, "unclear": 0, "no_teacher_rom": 0, "missing": 0,
+               "parse_errors": len(page_parse_errors), "aligned_by_dp": aligned_by_dp,
+               "mismatches": []}
+        if aligned_by_dp:
+            per["unmatched_teacher_lines"] = unmatched_teacher
+            per["unmatched_reader_lines"] = unmatched_reader
+        for trow in key_rows:
             line = int(trow["line"])
-            rr = rows_read.get(line)
+            rr = active_read_map.get(line)
             if rr is None:
                 per["missing"] += 1
                 tot["pending"] += 1
@@ -200,6 +330,10 @@ def main() -> int:
                 continue
             target = trow.get("readings_all") or trow.get("romanization") or ""
             v, diffs = row_verdict(ink, target)
+            if v == "NO_TEACHER_ROM":
+                per["no_teacher_rom"] += 1
+                tot["no_teacher_rom"] += 1
+                continue
             if v == "MATCH":
                 per["match"] += 1
                 tot["match"] += 1
@@ -217,9 +351,9 @@ def main() -> int:
     judged = tot["match"] + tot["variant"] + tot["new"]
     rate = round((tot["match"] + tot["variant"]) / judged * 100, 1) if judged > 0 else -1.0
     batch_summary = {
-        "schema_version": "ink_qa_diff_v1.3",
+        "schema_version": "ink_qa_diff_v1.4",
         "ts": now, "batch": batch_key, "tag": args.tag,
-        "totals": {k: tot[k] for k in ("rows", "match", "variant", "new", "unclear", "pending")},
+        "totals": {k: tot[k] for k in ("rows", "match", "variant", "new", "unclear", "no_teacher_rom", "pending")},
         "parse_errors_count": len(parse_errors_total),
         "parse_errors": parse_errors_total[:20],
         "match_rate": rate,
@@ -239,16 +373,16 @@ def main() -> int:
 
     if not args.tag:
         with (QA_DIR / "dashboard.jsonl").open("a", encoding="utf-8") as f:
-            f.write(json.dumps({"schema_version": "ink_qa_diff_v1.3", "ts": now, "batch": batch_key,
+            f.write(json.dumps({"schema_version": "ink_qa_diff_v1.4", "ts": now, "batch": batch_key,
                                 "totals": batch_summary["totals"], "parse_errors_count": len(parse_errors_total),
                                 "match_rate": rate, "pages": page_results}, ensure_ascii=False) + "\n")
         with (QA_DIR / "new_cases_queue.jsonl").open("a", encoding="utf-8") as f:
             for r in all_new:
                 f.write(json.dumps(r, ensure_ascii=False) + "\n")
 
-    print(f"[DIFF v1.3] batch {batch_key} tag={args.tag or '-'}: "
+    print(f"[DIFF v1.4] batch {batch_key} tag={args.tag or '-'}: "
           f"rows={tot['rows']} MATCH={tot['match']} VARIANT_KNOWN={tot['variant']} "
-          f"NEW={tot['new']} UNCLEAR={tot['unclear']} PENDING={tot['pending']} "
+          f"NEW={tot['new']} UNCLEAR={tot['unclear']} NO_TROM={tot['no_teacher_rom']} PENDING={tot['pending']} "
           f"PARSE_ERR={len(parse_errors_total)} RATE={rate}%")
     if parse_errors_total:
         for err in parse_errors_total[:10]:
