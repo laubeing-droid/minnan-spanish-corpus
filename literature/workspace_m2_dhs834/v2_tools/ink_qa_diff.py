@@ -1,8 +1,12 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-DHS v2 — 全量墨迹对账生产线 · 判卷引擎 v1.2 (ink_qa_diff.py)
+DHS v2 — 全量墨迹对账生产线 · 判卷引擎 v1.3 (ink_qa_diff.py)
 ==============================================================
+v1.3 (2026-12-22 RSI 修复)：
+  - 展开 UST 双符上标 ² (\u00b2 = ᶜ+ⁿ)：计入 ca += 1, cn += 1 并从纯字母串剥离；
+  - 剥离成音节鼻音上标 ⁴ (\u2074) 与 ⁶ (\u2076，UST IPA 标送气成音节 -ng，盲读与键表常省略或原样保留)，
+    避免两侧书写差异触发字母误报。
 v1.2 (2026-12-22 RSI-20261222-01 修复)：
   - 修复 RC2 严重缺陷：ᶜ 与 ⁿ 不再混入同一扁平列表，改为行级独立计数 (total_c, total_n)，
     绝不混淆送气与鼻化，且对音节粘连/拆分真正不变；
@@ -35,7 +39,7 @@ WS_RE = re.compile(r"\s+")
 
 
 def split_syl(s: str) -> list[tuple[str, int, int]]:
-    """返回 [(纯字母串, ᶜ数, ⁿ数)]；N1 剥音符；N3 剥上标后音节尾 r→t；N4 忽略标点与独立 l.；纯上标并入前音节。"""
+    """返回 [(纯字母串, ᶜ数, ⁿ数)]；N1 剥音符；展开 ²=ᶜ+ⁿ；剥 ⁴/⁶ 成音节鼻音标记；N3 剥上标后音节尾 r→t；N4 忽略标点与独立 l.；纯上标并入前音节。"""
     s = s.lower()
     s = s.replace("\u1d9c", "{A}").replace("\u207f", "{N}")
     s = unicodedata.normalize("NFD", s)
@@ -47,9 +51,14 @@ def split_syl(s: str) -> list[tuple[str, int, int]]:
     for tok in WS_RE.split(s):
         if not tok:
             continue
-        ca = tok.count("\u1d9c")
-        cn = tok.count("\u207f")
-        letters = "".join(ch for ch in tok if ch not in ("\u1d9c", "\u207f"))
+        # ² (\u00b2) 为 UST 送气+鼻化双标 (= ᶜ+ⁿ)；⁴ (\u2074) / ⁶ (\u2076) 为成音节 -ng 标记（⁶ 兼表送气成音节 -ng）
+        c2 = tok.count("\u00b2")
+        ca = tok.count("\u1d9c") + c2
+        cn = tok.count("\u207f") + c2
+        letters = "".join(
+            ch for ch in tok
+            if ch not in ("\u1d9c", "\u207f", "\u00b2", "\u2074", "\u2076")
+        )
         if letters.endswith("r") and len(letters) > 1:
             letters = letters[:-1] + "t"
         raw.append([letters, ca, cn])
@@ -208,7 +217,7 @@ def main() -> int:
     judged = tot["match"] + tot["variant"] + tot["new"]
     rate = round((tot["match"] + tot["variant"]) / judged * 100, 1) if judged > 0 else -1.0
     batch_summary = {
-        "schema_version": "ink_qa_diff_v1.2",
+        "schema_version": "ink_qa_diff_v1.3",
         "ts": now, "batch": batch_key, "tag": args.tag,
         "totals": {k: tot[k] for k in ("rows", "match", "variant", "new", "unclear", "pending")},
         "parse_errors_count": len(parse_errors_total),
@@ -230,14 +239,14 @@ def main() -> int:
 
     if not args.tag:
         with (QA_DIR / "dashboard.jsonl").open("a", encoding="utf-8") as f:
-            f.write(json.dumps({"schema_version": "ink_qa_diff_v1.2", "ts": now, "batch": batch_key,
+            f.write(json.dumps({"schema_version": "ink_qa_diff_v1.3", "ts": now, "batch": batch_key,
                                 "totals": batch_summary["totals"], "parse_errors_count": len(parse_errors_total),
                                 "match_rate": rate, "pages": page_results}, ensure_ascii=False) + "\n")
         with (QA_DIR / "new_cases_queue.jsonl").open("a", encoding="utf-8") as f:
             for r in all_new:
                 f.write(json.dumps(r, ensure_ascii=False) + "\n")
 
-    print(f"[DIFF v1.2] batch {batch_key} tag={args.tag or '-'}: "
+    print(f"[DIFF v1.3] batch {batch_key} tag={args.tag or '-'}: "
           f"rows={tot['rows']} MATCH={tot['match']} VARIANT_KNOWN={tot['variant']} "
           f"NEW={tot['new']} UNCLEAR={tot['unclear']} PENDING={tot['pending']} "
           f"PARSE_ERR={len(parse_errors_total)} RATE={rate}%")
