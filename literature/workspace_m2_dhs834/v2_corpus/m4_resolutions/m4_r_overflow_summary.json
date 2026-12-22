@@ -1,0 +1,372 @@
+{
+  "schema_version": "dhs_v2_m4_r_overflow_audit_v1.0",
+  "tool_version": "1.0",
+  "l12_copyright_firewall": "PASS_ZERO_UST_TEXT",
+  "total_rows": 1263,
+  "unique_pages": 333,
+  "pdf_page_range": [
+    458,
+    1139
+  ],
+  "classification_counts": {
+    "DAMAGE_OR_EMPTY_MARKER": 284,
+    "HANZI_OR_PUNCT_NOISE": 36,
+    "HOKKIEN_ALT_READING_OVERFLOW": 621,
+    "NEEDS_VISUAL_SPOTCHECK": 27,
+    "SPANISH_GLOSS_OVERFLOW": 295
+  },
+  "rule_reason_counts": {
+    "ambiguous_unclassified": 7,
+    "bracket_only_marker": 279,
+    "bracketed_spanish_gloss": 2,
+    "cjk_only_in_R": 2,
+    "damaged_symbol_residue": 1,
+    "folio_425_near_cutoff_mandarin_suspect": 3,
+    "hokkien_compound_fragment": 10,
+    "hokkien_diacritics_present": 108,
+    "hokkien_empty_M_shift": 11,
+    "hokkien_plus_spanish_gloss": 10,
+    "hokkien_single_syllable": 91,
+    "hokkien_superscript_marker": 17,
+    "hokkien_syllable_shape": 74,
+    "hokkien_vel_alt_reading": 2,
+    "hokkien_with_inline_spanish": 5,
+    "mandarin_suspect_pattern": 3,
+    "p0485_reused_margin_spanish": 4,
+    "p0485_reused_margin_supplemental_subcol": 18,
+    "punct_or_section_letter": 16,
+    "short_or_foreign_R_token": 14,
+    "spanish_bracket_hint": 3,
+    "spanish_lexical_match": 282,
+    "spanish_punctuation_marker": 2,
+    "struck_out_marker": 3,
+    "struck_out_word": 1,
+    "v1_editorial_note_spanish": 2,
+    "v1_page_col_shift_M_to_R": 293
+  },
+  "detected_v1_col_shift_pages": [
+    567,
+    892,
+    903,
+    905,
+    922,
+    931,
+    933,
+    940,
+    974,
+    981,
+    984,
+    990,
+    1026,
+    1047,
+    1100,
+    1108
+  ],
+  "needs_visual_spotcheck_count": 27,
+  "visual_spotcheck_resolved_count": 27,
+  "visual_verdict_counts": {
+    "CONFIRMED_NO_MANDARIN_BLANK_R": 8,
+    "CONFIRMED_NO_MANDARIN_HOKKIEN_OVERFLOW": 3,
+    "CONFIRMED_NO_MANDARIN_MARGIN_SUBCOL": 22,
+    "CONFIRMED_NO_MANDARIN_NON_CHINESE_GLOSS": 7,
+    "CONFIRMED_NO_MANDARIN_SPANISH_OVERFLOW": 6,
+    "CONFIRMED_SPORADIC_POST421_MANDARIN": 6
+  },
+  "confirmed_sporadic_post421_mandarin_count": 6,
+  "confirmed_sporadic_post421_mandarin_exceptions": [
+    {
+      "pdf_page": 459,
+      "folio": 425,
+      "position": 9,
+      "source_R_v1": "giin bi",
+      "visual_tile": "literature/tiles/01_DHS/page_0459/pdf_0459_band_y1_mid.png",
+      "visual_note": "Folio 425 (+4 after cutoff): genuine sporadic Mandarin 'quᶜì lây' (起來) inked squarely in R-column."
+    },
+    {
+      "pdf_page": 459,
+      "folio": 425,
+      "position": 12,
+      "source_R_v1": "fa",
+      "visual_tile": "literature/tiles/01_DHS/page_0459/pdf_0459_band_y1_mid.png",
+      "visual_note": "Folio 425 (+4 after cutoff): genuine sporadic Mandarin single-syllable 'tà' (打, misread 'fa' by v1) inked squarely in R-column."
+    },
+    {
+      "pdf_page": 459,
+      "folio": 425,
+      "position": 19,
+      "source_R_v1": "fo",
+      "visual_tile": "literature/tiles/01_DHS/page_0459/pdf_0459_band_y2_bot.png",
+      "visual_note": "Folio 425 (+4 after cutoff): genuine sporadic Mandarin single-syllable 'tò'/'fò' (刀/火) inked squarely in R-column."
+    },
+    {
+      "pdf_page": 591,
+      "folio": 557,
+      "position": 17,
+      "source_R_v1": "çim xeu [疑:çim/cim/gim]",
+      "visual_tile": "literature/tiles/01_DHS/page_0591/pdf_0591_band_y2_bot.png",
+      "visual_note": "Folio 557: genuine sporadic Mandarin 'çím xèu' (淨手/洗手) inked in R-column across divider from Hokkien 'sèy chᶜìu l. sìen :'."
+    },
+    {
+      "pdf_page": 621,
+      "folio": 587,
+      "position": 1,
+      "source_R_v1": "yũe juáng [疑:juang/vuang]",
+      "visual_tile": "literature/tiles/01_DHS/page_0621/pdf_0621_subcol4_mandarin_right.png",
+      "visual_note": "Folio 587: genuine sporadic Mandarin 'iuě Vuáng' (月望) inked squarely in R-column."
+    },
+    {
+      "pdf_page": 621,
+      "folio": 587,
+      "position": 2,
+      "source_R_v1": "yũe vũon yũen [疑:vuon/tuan,yuen/guen]",
+      "visual_tile": "literature/tiles/01_DHS/page_0621/pdf_0621_subcol4_mandarin_right.png",
+      "visual_note": "Folio 587: genuine sporadic Mandarin 'yǔe mǒn yǔen' (月滿圓) inked squarely in R-column."
+    }
+  ],
+  "folio_451_p0485_finding": "On Folio 451 (PDF 0485, 22 queued rows), the 17c scribe reused the empty post-421 R-column to pack a supplemental F-entry mini-dictionary sub-column (Spanish + Hanzi + Hokkien), visually verified on pdf_0485_300dpi.png; zero Mandarin.",
+  "spotcheck_audit_log": [
+    {
+      "pdf_page": 459,
+      "folio": 425,
+      "position": 9,
+      "source_R": "giin bi",
+      "rule_reason": "folio_425_near_cutoff_mandarin_suspect",
+      "visual_verdict": "CONFIRMED_SPORADIC_POST421_MANDARIN",
+      "visual_tile": "literature/tiles/01_DHS/page_0459/pdf_0459_band_y1_mid.png"
+    },
+    {
+      "pdf_page": 459,
+      "folio": 425,
+      "position": 12,
+      "source_R": "fa",
+      "rule_reason": "folio_425_near_cutoff_mandarin_suspect",
+      "visual_verdict": "CONFIRMED_SPORADIC_POST421_MANDARIN",
+      "visual_tile": "literature/tiles/01_DHS/page_0459/pdf_0459_band_y1_mid.png"
+    },
+    {
+      "pdf_page": 459,
+      "folio": 425,
+      "position": 19,
+      "source_R": "fo",
+      "rule_reason": "folio_425_near_cutoff_mandarin_suspect",
+      "visual_verdict": "CONFIRMED_SPORADIC_POST421_MANDARIN",
+      "visual_tile": "literature/tiles/01_DHS/page_0459/pdf_0459_band_y2_bot.png"
+    },
+    {
+      "pdf_page": 472,
+      "folio": 438,
+      "position": 4,
+      "source_R": "ach .",
+      "rule_reason": "short_or_foreign_R_token",
+      "visual_verdict": "CONFIRMED_NO_MANDARIN_BLANK_R",
+      "visual_tile": "literature/tiles/01_DHS/page_0472/pdf_0472_subcol4_mandarin_right.png"
+    },
+    {
+      "pdf_page": 486,
+      "folio": 452,
+      "position": 12,
+      "source_R": "ort.",
+      "rule_reason": "short_or_foreign_R_token",
+      "visual_verdict": "CONFIRMED_NO_MANDARIN_BLANK_R",
+      "visual_tile": "literature/tiles/01_DHS/page_0486/pdf_0486_subcol4_mandarin_right.png"
+    },
+    {
+      "pdf_page": 561,
+      "folio": 527,
+      "position": 10,
+      "source_R": "Relem. [疑:Relem/Helem]",
+      "rule_reason": "short_or_foreign_R_token",
+      "visual_verdict": "CONFIRMED_NO_MANDARIN_BLANK_R",
+      "visual_tile": "literature/tiles/01_DHS/page_0561/pdf_0561_subcol4_mandarin_right.png"
+    },
+    {
+      "pdf_page": 565,
+      "folio": 531,
+      "position": 1,
+      "source_R": "ball [疑:ball/bull]",
+      "rule_reason": "short_or_foreign_R_token",
+      "visual_verdict": "CONFIRMED_NO_MANDARIN_HOKKIEN_OVERFLOW",
+      "visual_tile": "literature/tiles/01_DHS/page_0565/pdf_0565_subcol4_mandarin_right.png"
+    },
+    {
+      "pdf_page": 591,
+      "folio": 557,
+      "position": 17,
+      "source_R": "çim xeu [疑:çim/cim/gim]",
+      "rule_reason": "mandarin_suspect_pattern",
+      "visual_verdict": "CONFIRMED_SPORADIC_POST421_MANDARIN",
+      "visual_tile": "literature/tiles/01_DHS/page_0591/pdf_0591_band_y2_bot.png"
+    },
+    {
+      "pdf_page": 619,
+      "folio": 585,
+      "position": 1,
+      "source_R": "geroc",
+      "rule_reason": "short_or_foreign_R_token",
+      "visual_verdict": "CONFIRMED_NO_MANDARIN_NON_CHINESE_GLOSS",
+      "visual_tile": "literature/tiles/01_DHS/page_0619/pdf_0619_subcol4_mandarin_right.png"
+    },
+    {
+      "pdf_page": 621,
+      "folio": 587,
+      "position": 1,
+      "source_R": "yũe juáng [疑:juang/vuang]",
+      "rule_reason": "mandarin_suspect_pattern",
+      "visual_verdict": "CONFIRMED_SPORADIC_POST421_MANDARIN",
+      "visual_tile": "literature/tiles/01_DHS/page_0621/pdf_0621_subcol4_mandarin_right.png"
+    },
+    {
+      "pdf_page": 621,
+      "folio": 587,
+      "position": 2,
+      "source_R": "yũe vũon yũen [疑:vuon/tuan,yuen/guen]",
+      "rule_reason": "mandarin_suspect_pattern",
+      "visual_verdict": "CONFIRMED_SPORADIC_POST421_MANDARIN",
+      "visual_tile": "literature/tiles/01_DHS/page_0621/pdf_0621_subcol4_mandarin_right.png"
+    },
+    {
+      "pdf_page": 625,
+      "folio": 591,
+      "position": 1,
+      "source_R": "bol.",
+      "rule_reason": "short_or_foreign_R_token",
+      "visual_verdict": "CONFIRMED_NO_MANDARIN_BLANK_R",
+      "visual_tile": "literature/tiles/01_DHS/page_0625/pdf_0625_subcol4_mandarin_right.png"
+    },
+    {
+      "pdf_page": 648,
+      "folio": 614,
+      "position": 1,
+      "source_R": "Pijac.",
+      "rule_reason": "short_or_foreign_R_token",
+      "visual_verdict": "CONFIRMED_NO_MANDARIN_NON_CHINESE_GLOSS",
+      "visual_tile": "literature/tiles/01_DHS/page_0648/pdf_0648_subcol4_mandarin_right.png"
+    },
+    {
+      "pdf_page": 651,
+      "folio": 617,
+      "position": 4,
+      "source_R": "capslap",
+      "rule_reason": "short_or_foreign_R_token",
+      "visual_verdict": "CONFIRMED_NO_MANDARIN_NON_CHINESE_GLOSS",
+      "visual_tile": "literature/tiles/01_DHS/page_0651/pdf_0651_subcol4_mandarin_right.png"
+    },
+    {
+      "pdf_page": 674,
+      "folio": 640,
+      "position": 1,
+      "source_R": "achhoromeh. [残]",
+      "rule_reason": "ambiguous_unclassified",
+      "visual_verdict": "CONFIRMED_NO_MANDARIN_HOKKIEN_OVERFLOW",
+      "visual_tile": "literature/tiles/01_DHS/page_0674/pdf_0674_subcol4_mandarin_right.png"
+    },
+    {
+      "pdf_page": 678,
+      "folio": 644,
+      "position": 7,
+      "source_R": "Siun hso",
+      "rule_reason": "ambiguous_unclassified",
+      "visual_verdict": "CONFIRMED_NO_MANDARIN_BLANK_R",
+      "visual_tile": "literature/tiles/01_DHS/page_0678/pdf_0678_subcol4_mandarin_right.png"
+    },
+    {
+      "pdf_page": 680,
+      "folio": 646,
+      "position": 9,
+      "source_R": "Slep.",
+      "rule_reason": "short_or_foreign_R_token",
+      "visual_verdict": "CONFIRMED_NO_MANDARIN_BLANK_R",
+      "visual_tile": "literature/tiles/01_DHS/page_0680/pdf_0680_subcol4_mandarin_right.png"
+    },
+    {
+      "pdf_page": 691,
+      "folio": 657,
+      "position": 14,
+      "source_R": "isy",
+      "rule_reason": "short_or_foreign_R_token",
+      "visual_verdict": "CONFIRMED_NO_MANDARIN_SPANISH_OVERFLOW",
+      "visual_tile": "literature/tiles/01_DHS/page_0691/pdf_0691_subcol4_mandarin_right.png"
+    },
+    {
+      "pdf_page": 695,
+      "folio": 661,
+      "position": 8,
+      "source_R": "choromot.[疑:choromot/chorosnot]",
+      "rule_reason": "ambiguous_unclassified",
+      "visual_verdict": "CONFIRMED_NO_MANDARIN_BLANK_R",
+      "visual_tile": "literature/tiles/01_DHS/page_0695/pdf_0695_subcol4_mandarin_right.png"
+    },
+    {
+      "pdf_page": 720,
+      "folio": 686,
+      "position": 2,
+      "source_R": "rte.",
+      "rule_reason": "short_or_foreign_R_token",
+      "visual_verdict": "CONFIRMED_NO_MANDARIN_BLANK_R",
+      "visual_tile": "literature/tiles/01_DHS/page_0720/pdf_0720_subcol4_mandarin_right.png"
+    },
+    {
+      "pdf_page": 795,
+      "folio": 757,
+      "position": 10,
+      "source_R": "kaer teal m tor teo.",
+      "rule_reason": "ambiguous_unclassified",
+      "visual_verdict": "CONFIRMED_NO_MANDARIN_SPANISH_OVERFLOW",
+      "visual_tile": "literature/tiles/01_DHS/page_0795/pdf_0795_subcol4_mandarin_right.png"
+    },
+    {
+      "pdf_page": 810,
+      "folio": 772,
+      "position": 12,
+      "source_R": "prac",
+      "rule_reason": "short_or_foreign_R_token",
+      "visual_verdict": "CONFIRMED_NO_MANDARIN_NON_CHINESE_GLOSS",
+      "visual_tile": "literature/tiles/01_DHS/page_0810/pdf_0810_subcol4_mandarin_right.png"
+    },
+    {
+      "pdf_page": 862,
+      "folio": 824,
+      "position": 11,
+      "source_R": "val.",
+      "rule_reason": "short_or_foreign_R_token",
+      "visual_verdict": "CONFIRMED_NO_MANDARIN_SPANISH_OVERFLOW",
+      "visual_tile": "literature/tiles/01_DHS/page_0862/pdf_0862_subcol4_mandarin_right.png"
+    },
+    {
+      "pdf_page": 865,
+      "folio": 827,
+      "position": 12,
+      "source_R": "ngcal?",
+      "rule_reason": "ambiguous_unclassified",
+      "visual_verdict": "CONFIRMED_NO_MANDARIN_NON_CHINESE_GLOSS",
+      "visual_tile": "literature/tiles/01_DHS/page_0865/pdf_0865_subcol4_mandarin_right.png"
+    },
+    {
+      "pdf_page": 865,
+      "folio": 827,
+      "position": 15,
+      "source_R": "mbal? [残]",
+      "rule_reason": "ambiguous_unclassified",
+      "visual_verdict": "CONFIRMED_NO_MANDARIN_NON_CHINESE_GLOSS",
+      "visual_tile": "literature/tiles/01_DHS/page_0865/pdf_0865_subcol4_mandarin_right.png"
+    },
+    {
+      "pdf_page": 873,
+      "folio": 835,
+      "position": 3,
+      "source_R": "dorn.",
+      "rule_reason": "short_or_foreign_R_token",
+      "visual_verdict": "CONFIRMED_NO_MANDARIN_SPANISH_OVERFLOW",
+      "visual_tile": "literature/tiles/01_DHS/page_0873/pdf_0873_subcol4_mandarin_right.png"
+    },
+    {
+      "pdf_page": 917,
+      "folio": 879,
+      "position": 7,
+      "source_R": "maṅdach.",
+      "rule_reason": "ambiguous_unclassified",
+      "visual_verdict": "CONFIRMED_NO_MANDARIN_NON_CHINESE_GLOSS",
+      "visual_tile": "literature/tiles/01_DHS/page_0917/pdf_0917_subcol4_mandarin_right.png"
+    }
+  ]
+}
