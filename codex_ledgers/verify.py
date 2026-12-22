@@ -38,7 +38,7 @@ def main():
     assert len(mutual["conflicts_not_filled"]) == counts["conflicting_candidate_groups_unverified"]
     assert sum(counts[k] for k in ("one_candidate_group_unverified", "conflicting_candidate_groups_unverified",
                                     "no_candidate_source", "hanzi_missing_or_ambiguous")) == counts["all_current_empty_or_damaged_targets"]
-    sources = {row["id"]: row for row in read(ROOT / "codex_M5_preview/candidate_sources.json")["sources"]}
+    sources = {row["id"]: row for row in read(ROOT / "archive/codex_pilots/codex_M5_preview/candidate_sources.json")["sources"]}
     for target in mutual["one_group_candidates_not_filled"] + mutual["conflicts_not_filled"]:
         assert target["auto_fill"] is False
         for group in target["candidate_groups"]:

@@ -30,3 +30,12 @@ _external_refs/
 # ==== 读者核图残片（会话级临时裁片；历史件已归档 archive/reader_residue/）====
 _tmp_*.png
 _tmp_*/
+_zoom_*/
+
+# ==== v2 本地衍生版权件（手稿裁带/裁图 PNG + 源自 UST.md 的教师快照与答案键，仅存本地不上远端）====
+literature/workspace_m2_dhs834/v2_corpus/ink_qa/strips/
+literature/workspace_m2_dhs834/v2_corpus/ink_qa/keys/
+literature/workspace_m2_dhs834/v2_corpus/pilot_m3/crops/
+literature/workspace_m2_dhs834/v2_corpus/snapshots/
+literature/workspace_m2_dhs834/v2_prototype/snapshots/
+literature/workspace_m2_dhs834/v2_prototype/pilot_output/
