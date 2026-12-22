@@ -1,0 +1,12 @@
+{"type":"coverage","pdf_page":1068,"strips":["p1068_s1.png","p1068_s2.png","p1068_s3.png","p1068_s4.png"]}
+{"pdf_page":1068,"line":1,"ink":"cau","verdict":"unclear","note":"s1 top edge; UPSTREAM TOP-Y CLIP cuts diacritic above cau"}
+{"pdf_page":1068,"line":2,"ink":"bǐt ; bǎr..","verdict":"ok","note":"s1; ms has vel-separator l rendered as ;"}
+{"pdf_page":1068,"line":3,"ink":"hóng chᶜiáng..","verdict":"ok","note":"s1; left char clipped 昌; chiang has ᶜ+／"}
+{"pdf_page":1068,"line":4,"ink":"chǒg","verdict":"ok","note":"seam s1 bottom + g tail on s2 top; left char clipped 濁; circled"}
+{"pdf_page":1068,"line":5,"ink":"tǎg :","verdict":"ok","note":"s2; 阳入 ˇ/x"}
+{"pdf_page":1068,"line":6,"ink":"lō","verdict":"ok","note":"s2"}
+{"pdf_page":1068,"line":7,"ink":"chᶜùe.","verdict":"ok","note":"s2; chue has ＼+ᶜ"}
+{"pdf_page":1068,"line":8,"ink":"cûr chᶜùe.","verdict":"ok","note":"s2; chue has ＼+ᶜ"}
+{"pdf_page":1068,"line":9,"ink":"pâng quë̂","verdict":"ok","note":"s3; below decorative 'ante. A.'; left char 駕; que has ^+¨"}
+{"pdf_page":1068,"line":10,"ink":"hóng în.","verdict":"ok","note":"seam s3 bottom + g tail on s4 top; left char 印"}
+{"pdf_page":1068,"line":11,"ink":"cᶜáng ; cᶜóng. ; cᶜông : cᶜáng câg.","verdict":"unclear","note":"s4; left char 空; vel-separators l rendered as ;; UPSTREAM RIGHT-X CLIP cuts trailing letter after câg."}
