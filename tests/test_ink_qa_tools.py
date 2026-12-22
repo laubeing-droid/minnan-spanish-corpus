@@ -635,6 +635,14 @@ class TestInkQaToolsRSI(unittest.TestCase):
             self.assertEqual(p["rate"], 100.0)
             self.assertFalse(p["bad"])
 
+    # 19. ink_qa_diff v1.6: SEP_RE 剥离斜杠 `/` 分隔符（不误罚又读分隔符）
+    def test_v16_slash_separator_stripped(self):
+        v, diffs = diff_mod.row_verdict("bǐn lèng / bǐn chᶜîn..", "bǐn lèng; bǐn chᶜîn")
+        self.assertEqual(v, "MATCH")
+        self.assertEqual(diffs, [])
+        pv, _ = pagecheck_mod.row_cmp("bǐn lèng / bǐn chᶜîn..", "bǐn lèng; bǐn chᶜîn")
+        self.assertEqual(pv, "match")
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-DHS v2 — 全量墨迹对账生产线 · 判卷引擎 v1.5 (ink_qa_diff.py)
+DHS v2 — 全量墨迹对账生产线 · 判卷引擎 v1.6 (ink_qa_diff.py)
 ==============================================================
+v1.6 (2026-12-22 RSI 修复)：
+  - SEP_RE 纳入 `/`（`[.,:;/]+`），避免读者用 `/` 分隔又读时（如 `bǐn lèng / bǐn chᶜîn..`）被误判为字母错配。
 v1.5 (2026-12-22 RSI 修复)：
   - 扩展 family:vu：除 v-↔u- 外同时放行 vu-↔u-（如 vù↔ù、cán vǔ↔cán ǔ），前提 (total_c, total_n) 一致；
   - 增强 --align-dp：除正行号数不等外，等长页若刚性按行号合格率 < 70% 亦自动启用单调 DP 对齐
@@ -45,8 +47,8 @@ if hasattr(sys.stdout, "reconfigure"):
 TOOLS_DIR = Path(__file__).resolve().parent
 QA_DIR = TOOLS_DIR.parent / "v2_corpus" / "ink_qa"
 
-VEL_RE = re.compile(r"(?:^|[\s.,:;])l\.(?=$|[\s.,:;])")
-SEP_RE = re.compile(r"[.,:;]+")
+VEL_RE = re.compile(r"(?:^|[\s.,:;/])l\.(?=$|[\s.,:;/])")
+SEP_RE = re.compile(r"[.,:;/]+")
 WS_RE = re.compile(r"\s+")
 
 
@@ -389,7 +391,7 @@ def main() -> int:
     judged = tot["match"] + tot["variant"] + tot["new"]
     rate = round((tot["match"] + tot["variant"]) / judged * 100, 1) if judged > 0 else -1.0
     batch_summary = {
-        "schema_version": "ink_qa_diff_v1.5",
+        "schema_version": "ink_qa_diff_v1.6",
         "ts": now, "batch": batch_key, "tag": args.tag,
         "totals": {k: tot[k] for k in ("rows", "match", "variant", "new", "unclear", "no_teacher_rom", "pending")},
         "parse_errors_count": len(parse_errors_total),
@@ -411,14 +413,14 @@ def main() -> int:
 
     if not args.tag:
         with (QA_DIR / "dashboard.jsonl").open("a", encoding="utf-8") as f:
-            f.write(json.dumps({"schema_version": "ink_qa_diff_v1.5", "ts": now, "batch": batch_key,
+            f.write(json.dumps({"schema_version": "ink_qa_diff_v1.6", "ts": now, "batch": batch_key,
                                 "totals": batch_summary["totals"], "parse_errors_count": len(parse_errors_total),
                                 "match_rate": rate, "pages": page_results}, ensure_ascii=False) + "\n")
         with (QA_DIR / "new_cases_queue.jsonl").open("a", encoding="utf-8") as f:
             for r in all_new:
                 f.write(json.dumps(r, ensure_ascii=False) + "\n")
 
-    print(f"[DIFF v1.5] batch {batch_key} tag={args.tag or '-'}: "
+    print(f"[DIFF v1.6] batch {batch_key} tag={args.tag or '-'}: "
           f"rows={tot['rows']} MATCH={tot['match']} VARIANT_KNOWN={tot['variant']} "
           f"NEW={tot['new']} UNCLEAR={tot['unclear']} NO_TROM={tot['no_teacher_rom']} PENDING={tot['pending']} "
           f"PARSE_ERR={len(parse_errors_total)} RATE={rate}%")
