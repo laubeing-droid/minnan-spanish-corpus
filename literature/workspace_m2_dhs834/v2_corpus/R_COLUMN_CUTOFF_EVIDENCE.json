@@ -1,8 +1,9 @@
 {
-  "schema_version": "dhs_v2_r_column_cutoff_evidence_v1.0",
+  "schema_version": "dhs_v2_r_column_cutoff_evidence_v1.1",
   "immutable": true,
   "created_utc": "2026-12-01T10:30:00Z",
-  "finding": "DHS 手稿官话拼音栏存在结构性弃写断层：抄手自第 421 叶上半页起停写官话，此后全书右栏再无官话，仅余栏线、行内西语释义与闽南语又读溢笔。",
+  "amended_utc": "2026-12-23T03:20:00Z",
+  "finding": "DHS 手稿官话拼音栏存在结构性弃写断层：抄手自第 421 叶上半页（p0455 pos 11）起停写官话，此后全书右栏总体为空或仅余行内西语释义、闽南语又读溢笔与复用栏内容；M4 全量 1,263 行视觉核查另证实 4 页零星后 421 叶官话例外（p0459/0572/0591/0621）、第 451 叶（p0485）复用右缘 F- 小词表，以及第 1102 叶（p1140）高棉语双栏数词附录 Contar。",
   "cutoff_rule": {
     "folios_with_active_r_column": "12..420 完整填 R；421 叶上半页填 R、下半页起弃写",
     "blank_from": "421 叶下半页起（含 421 叶下半页）官话栏结构为空",
@@ -43,8 +44,76 @@
   "leaf_vs_page_numbering_note": "手稿右上角另有手写叶码（如 PDF 458 右上 212、PDF 1014 右上 488），数值=印刷面页码的一半（印刷码计面、手写码计叶），可作为 folio_pdf_map_v2.json 的旁证，不作为权威。",
   "disposition_policy": {
     "post_boundary_empty_R": "AUTO_CLOSED_BLANK_BY_DESIGN（零核图费用结案，标注本证据文件）",
-    "post_boundary_filled_R": "R_RELABELED_OVERFLOW_CANDIDATE（v1 值保留于照录层，active R 置空并显式登记改挂原因，入 R_OVERFLOW_AUDIT_QUEUE 待文本级批量复核，不逐条开图）",
-    "boundary_folio_421_empty_R": "BOUNDARY_VERIFY（单页按行定界）",
-    "pre_boundary_empty_R": "LR1_R_UNCERTAIN_OR_EMPTY（保留高危核图队列）"
+    "post_boundary_filled_R": "R_RELABELED_OVERFLOW_CANDIDATE（v1 值保留于照录层，active R 置空并显式登记改挂原因，入 R_OVERFLOW_AUDIT_QUEUE 待文本级批量复核；经视觉确证为 CONFIRMED_SPORADIC_POST421_MANDARIN 者在 M4 合龙层保留有效 R）",
+    "boundary_folio_421_empty_R": "BOUNDARY_VERIFY（单页按行定界；m4_r_boundary_p0455.jsonl 7/7 确认止于 pos 11）",
+    "pre_boundary_empty_R": "LR1_R_UNCERTAIN_OR_EMPTY（保留高危核图队列；m4_lr1_r_pre421 480/480 已闭环）"
+  },
+  "m4_post_cutoff_amendment_20261223": {
+    "exact_cutoff_row": {
+      "pdf_page": 455,
+      "folio": 421,
+      "last_mandarin_position": 11,
+      "queued_blank_positions": [12, 13, 14, 15, 16, 19, 20],
+      "evidence_file": "v2_corpus/m4_resolutions/m4_r_boundary_p0455.jsonl"
+    },
+    "sporadic_post421_mandarin_pages": [
+      {
+        "pdf_page": 459,
+        "folio": 425,
+        "positions": [9, 12, 19],
+        "verdict": "CONFIRMED_SPORADIC_POST421_MANDARIN",
+        "manuscript_ink_summary": "pos 9 quᶜì lây (起來), pos 12 tà (打), pos 19 tò/fò (刀/火) — 300dpi 确认书写于 R 栏",
+        "evidence_file": "v2_corpus/m4_resolutions/m4_r_overflow_audit_1263.jsonl"
+      },
+      {
+        "pdf_page": 572,
+        "folio": 538,
+        "positions": [1, 3, 4, 5, 6, 7, 12],
+        "verdict": "CONFIRMED_SPORADIC_POST421_MANDARIN",
+        "manuscript_ink_summary": "成组零星官话块：pos 1 正経 Chíng, pos 3–4 約正 yǒ chíng / 約副 yǒ fǒ, pos 5–6 朝 Chāo / 辰時 xĩn xĩ, pos 7 xĩ, pos 12 蟻 ý",
+        "evidence_file": "v2_corpus/m4_resolutions/m4_uncovered_entries_p0301_0600.jsonl"
+      },
+      {
+        "pdf_page": 591,
+        "folio": 557,
+        "positions": [17],
+        "verdict": "CONFIRMED_SPORADIC_POST421_MANDARIN",
+        "manuscript_ink_summary": "pos 17 çím xèu (淨手/洗手) — 300dpi 确认书写于 R 栏",
+        "evidence_file": "v2_corpus/m4_resolutions/m4_r_overflow_audit_1263.jsonl"
+      },
+      {
+        "pdf_page": 621,
+        "folio": 587,
+        "positions": [1, 2],
+        "verdict": "CONFIRMED_SPORADIC_POST421_MANDARIN",
+        "manuscript_ink_summary": "pos 1 iuě Vuáng (月望), pos 2 yǔe mǒn yǔen (月滿圓) — 300dpi 确认书写于 R 栏",
+        "evidence_file": "v2_corpus/m4_resolutions/m4_r_overflow_audit_1263.jsonl"
+      }
+    ],
+    "non_mandarin_special_layout_pages": [
+      {
+        "pdf_page": 485,
+        "folio": 451,
+        "feature_code": "REUSED_MARGIN_F_MINI_DICTIONARY",
+        "mandarin_present": false,
+        "summary": "抄手利用第 451 叶断层后空白右缘补写一整列 F- 词头西—汉—闽南语小词典（22 条队列行，CONFIRMED_NO_MANDARIN_MARGIN_SUBCOL，零官话）",
+        "evidence_files": [
+          "v2_corpus/m4_resolutions/m4_r_overflow_audit_1263.jsonl",
+          "v2_corpus/m4_resolutions/m4_lr3_teacher_only.jsonl",
+          "v2_corpus/m4_resolutions/m4_lr1_l_high_risk_p0431_0610.jsonl"
+        ]
+      },
+      {
+        "pdf_page": 1140,
+        "folio": 1102,
+        "feature_code": "KHMER_COUNTING_APPENDIX_CONTAR",
+        "mandarin_present": false,
+        "summary": "末叶 Folio 1102 实为双栏 17 世纪高棉语（柬埔寨语）计数附录 Contar（1. Muey. 至 10000. Mo mun.），非汉字/闽南语或官话栏",
+        "evidence_files": [
+          "v2_corpus/m4_resolutions/m4_uncovered_entries_p0881_1140.jsonl",
+          "v2_corpus/m4_resolutions/m4_lr1_l_high_risk_p1051_1140.jsonl"
+        ]
+      }
+    ]
   }
 }

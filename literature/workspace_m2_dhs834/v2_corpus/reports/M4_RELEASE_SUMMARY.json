@@ -1,6 +1,6 @@
 {
- "schema_version": "m4_release_summary_v1.0",
- "version": "1.0",
+ "schema_version": "m4_release_summary_v1.1",
+ "version": "1.1",
  "l12_copyright_firewall": "ZERO_UST_TEXT_IN_SUMMARY; ASSEMBLED_PAGES_LOCAL_ONLY_GITIGNORED",
  "m2_baseline": {
   "v2_manifest_sha256": "af9930af8849a3fcd49504d60bcb1604f9613792e001b53ced9bb62cba4abe95",
@@ -37,6 +37,135 @@
   "T99 (污損難辨)": 13
  },
  "non_canonical_tone_violations": 0,
+ "folio_boundary_shifts_annotated": 10,
+ "folio_boundary_shifts": [
+  {
+   "shift_id": "SHIFT_F0128_F0129",
+   "folios": "F128/F129",
+   "teacher_pdf_page": 158,
+   "physical_pdf_page": 157,
+   "teacher_lines": "L002-L003",
+   "physical_location": "bottom",
+   "row_count": 2,
+   "evidence": "m4_lr3_teacher_only.jsonl"
+  },
+  {
+   "shift_id": "SHIFT_F0211_F0212",
+   "folios": "F211/F212",
+   "teacher_pdf_page": 241,
+   "physical_pdf_page": 240,
+   "teacher_lines": "L001",
+   "physical_location": "bottom",
+   "row_count": 1,
+   "evidence": "m4_lr3_teacher_only.jsonl"
+  },
+  {
+   "shift_id": "SHIFT_F0247_F0248",
+   "folios": "F247/F248",
+   "teacher_pdf_page": 277,
+   "physical_pdf_page": 276,
+   "teacher_lines": "L001-L003",
+   "physical_location": "bottom",
+   "row_count": 3,
+   "evidence": "m4_lr3_teacher_only.jsonl"
+  },
+  {
+   "shift_id": "SHIFT_F0460_F0461",
+   "folios": "F460/F461",
+   "teacher_pdf_page": 495,
+   "physical_pdf_page": 494,
+   "teacher_lines": "L001-L003",
+   "physical_location": "bottom",
+   "row_count": 3,
+   "evidence": "m4_lr3_teacher_only.jsonl"
+  },
+  {
+   "shift_id": "SHIFT_F0652_F0653",
+   "folios": "F652/F653",
+   "teacher_pdf_page": 686,
+   "physical_pdf_page": 687,
+   "teacher_lines": "L024",
+   "physical_location": "top",
+   "row_count": 1,
+   "evidence": "m4_lr3_teacher_only.jsonl"
+  },
+  {
+   "shift_id": "SHIFT_F0785_F0786",
+   "folios": "F785/F786",
+   "teacher_pdf_page": 823,
+   "physical_pdf_page": 824,
+   "teacher_lines": "L020-L027",
+   "physical_location": "top_mid",
+   "row_count": 8,
+   "evidence": "m4_lr3_teacher_only.jsonl"
+  },
+  {
+   "shift_id": "SHIFT_F0907_F0908",
+   "folios": "F907/F908",
+   "teacher_pdf_page": 946,
+   "physical_pdf_page": 945,
+   "teacher_lines": "L001",
+   "physical_location": "bottom",
+   "row_count": 1,
+   "evidence": "m4_uncovered_entries_p0881_1140.jsonl"
+  },
+  {
+   "shift_id": "SHIFT_F0969_F0970",
+   "folios": "F969/F970",
+   "teacher_pdf_page": 1008,
+   "physical_pdf_page": 1007,
+   "teacher_lines": "L001-L003",
+   "physical_location": "bottom",
+   "row_count": 3,
+   "evidence": "m4_uncovered_entries_p0881_1140.jsonl"
+  },
+  {
+   "shift_id": "SHIFT_F1040_F1041",
+   "folios": "F1040/F1041",
+   "teacher_pdf_page": 1078,
+   "physical_pdf_page": 1079,
+   "teacher_lines": "L022",
+   "physical_location": "top",
+   "row_count": 1,
+   "evidence": "m4_uncovered_entries_p0881_1140.jsonl"
+  },
+  {
+   "shift_id": "SHIFT_F1053_F1054",
+   "folios": "F1053/F1054",
+   "teacher_pdf_page": 1091,
+   "physical_pdf_page": 1092,
+   "teacher_lines": "L019-L020",
+   "physical_location": "top",
+   "row_count": 2,
+   "evidence": "m4_uncovered_entries_p0881_1140.jsonl"
+  }
+ ],
+ "special_manuscript_features_annotated": {
+  "p0455": [
+   "R_COLUMN_CUTOFF_LAST_MANDARIN_POS_11"
+  ],
+  "p0459": [
+   "SPORADIC_POST421_MANDARIN_CONFIRMED"
+  ],
+  "p0485": [
+   "REUSED_MARGIN_F_MINI_DICTIONARY_NO_MANDARIN"
+  ],
+  "p0572": [
+   "SPORADIC_POST421_MANDARIN_CONFIRMED"
+  ],
+  "p0591": [
+   "SPORADIC_POST421_MANDARIN_CONFIRMED"
+  ],
+  "p0621": [
+   "SPORADIC_POST421_MANDARIN_CONFIRMED"
+  ],
+  "p0757": [
+   "TEACHER_PHANTOM_ROW_UST_F0723_L006"
+  ],
+  "p1140": [
+   "KHMER_COUNTING_APPENDIX_CONTAR_NO_MANDARIN"
+  ]
+ },
  "overlay_file_sha256s": {
   "m4_dirty_tone_14p.jsonl": "4faf069f10cfca0e8c98a008172a795945efb99d5c9e0cf9ba57fbb163b80262",
   "m4_lr1_l_high_risk_p0041_0250.jsonl": "fdfca12ed5488672bea1d1a9694c7178a894ce472e1f633fcb2fece2ad623bbe",
@@ -356,7 +485,7 @@
  },
  "output_manifest": {
   "manifest_file": "M4_ASSEMBLED_MANIFEST.json",
-  "manifest_sha256": "5aae59d3c32aa53a0a3721a9a0f246615fe85b9e693e3c0473e31a608bcfd91d",
+  "manifest_sha256": "c5e8fd0e39a0078adae3b4432b7bc699bf5a262164294ba7a5448fee4d4e27ad",
   "gitignored_per_l12": true
  }
 }
