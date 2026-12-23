@@ -353,6 +353,11 @@ class TestM4Assembler(unittest.TestCase):
             self.assertEqual(p30["m4_assembly"]["source_overlay_sha256s"]["m4_supplement_p0030_0035.jsonl"], sup_sha)
 
             # 3. L12-clean pure summary receipt (LF-only, 0 forbidden keys, only ASCII or canonical tone codes)
+            self.assertEqual(s1["folio_boundary_shifts_annotated"], 10)
+            self.assertEqual(len(s1["folio_boundary_shifts"]), 10)
+            self.assertEqual(len(asm._shifts_for_page(823)), 1)
+            self.assertEqual(asm._shifts_for_page(823)[0]["page_role"], "TEACHER_PAGE")
+            self.assertEqual(asm._shifts_for_page(824)[0]["page_role"], "PHYSICAL_PAGE")
             raw_sum = p["summary"].read_bytes()
             self.assertEqual(raw_sum.count(b"\r\n"), 0)
             self.assertFalse(_collect_keys(s1) & gk.FORBIDDEN_TEACHER_KEYS)

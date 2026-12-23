@@ -48,10 +48,10 @@ if str(TOOLS_DIR) not in sys.path:
 
 import m4_gatekeeper as gk  # noqa: E402
 
-VERSION = "1.0"
-PAGE_SCHEMA_VERSION = "v2_m4_page_v1.0"
-MANIFEST_SCHEMA_VERSION = "m4_assembled_manifest_v1.0"
-SUMMARY_SCHEMA_VERSION = "m4_release_summary_v1.0"
+VERSION = "1.1"
+PAGE_SCHEMA_VERSION = "v2_m4_page_v1.1"
+MANIFEST_SCHEMA_VERSION = "m4_assembled_manifest_v1.1"
+SUMMARY_SCHEMA_VERSION = "m4_release_summary_v1.1"
 
 M2_DIR = TOOLS_DIR.parent
 CORPUS_DIR = M2_DIR / "v2_corpus"
@@ -76,6 +76,131 @@ TRACK_MERGE_ORDER: tuple[str, ...] = (
     "r_overflow_audit_1263",
     "dirty_tone_14p",
 )
+
+# 10 处经 M4 全量视觉与叶码复核实证的物理叶码分界偏移（仅作只读元数据注解，绝不修改 UST.md）
+VERIFIED_FOLIO_BOUNDARY_SHIFTS: tuple[dict[str, Any], ...] = (
+    {
+        "shift_id": "SHIFT_F0128_F0129",
+        "folios": "F128/F129",
+        "teacher_pdf_page": 158,
+        "physical_pdf_page": 157,
+        "teacher_lines": "L002-L003",
+        "physical_location": "bottom",
+        "row_count": 2,
+        "evidence": "m4_lr3_teacher_only.jsonl",
+    },
+    {
+        "shift_id": "SHIFT_F0211_F0212",
+        "folios": "F211/F212",
+        "teacher_pdf_page": 241,
+        "physical_pdf_page": 240,
+        "teacher_lines": "L001",
+        "physical_location": "bottom",
+        "row_count": 1,
+        "evidence": "m4_lr3_teacher_only.jsonl",
+    },
+    {
+        "shift_id": "SHIFT_F0247_F0248",
+        "folios": "F247/F248",
+        "teacher_pdf_page": 277,
+        "physical_pdf_page": 276,
+        "teacher_lines": "L001-L003",
+        "physical_location": "bottom",
+        "row_count": 3,
+        "evidence": "m4_lr3_teacher_only.jsonl",
+    },
+    {
+        "shift_id": "SHIFT_F0460_F0461",
+        "folios": "F460/F461",
+        "teacher_pdf_page": 495,
+        "physical_pdf_page": 494,
+        "teacher_lines": "L001-L003",
+        "physical_location": "bottom",
+        "row_count": 3,
+        "evidence": "m4_lr3_teacher_only.jsonl",
+    },
+    {
+        "shift_id": "SHIFT_F0652_F0653",
+        "folios": "F652/F653",
+        "teacher_pdf_page": 686,
+        "physical_pdf_page": 687,
+        "teacher_lines": "L024",
+        "physical_location": "top",
+        "row_count": 1,
+        "evidence": "m4_lr3_teacher_only.jsonl",
+    },
+    {
+        "shift_id": "SHIFT_F0785_F0786",
+        "folios": "F785/F786",
+        "teacher_pdf_page": 823,
+        "physical_pdf_page": 824,
+        "teacher_lines": "L020-L027",
+        "physical_location": "top_mid",
+        "row_count": 8,
+        "evidence": "m4_lr3_teacher_only.jsonl",
+    },
+    {
+        "shift_id": "SHIFT_F0907_F0908",
+        "folios": "F907/F908",
+        "teacher_pdf_page": 946,
+        "physical_pdf_page": 945,
+        "teacher_lines": "L001",
+        "physical_location": "bottom",
+        "row_count": 1,
+        "evidence": "m4_uncovered_entries_p0881_1140.jsonl",
+    },
+    {
+        "shift_id": "SHIFT_F0969_F0970",
+        "folios": "F969/F970",
+        "teacher_pdf_page": 1008,
+        "physical_pdf_page": 1007,
+        "teacher_lines": "L001-L003",
+        "physical_location": "bottom",
+        "row_count": 3,
+        "evidence": "m4_uncovered_entries_p0881_1140.jsonl",
+    },
+    {
+        "shift_id": "SHIFT_F1040_F1041",
+        "folios": "F1040/F1041",
+        "teacher_pdf_page": 1078,
+        "physical_pdf_page": 1079,
+        "teacher_lines": "L022",
+        "physical_location": "top",
+        "row_count": 1,
+        "evidence": "m4_uncovered_entries_p0881_1140.jsonl",
+    },
+    {
+        "shift_id": "SHIFT_F1053_F1054",
+        "folios": "F1053/F1054",
+        "teacher_pdf_page": 1091,
+        "physical_pdf_page": 1092,
+        "teacher_lines": "L019-L020",
+        "physical_location": "top",
+        "row_count": 2,
+        "evidence": "m4_uncovered_entries_p0881_1140.jsonl",
+    },
+)
+
+SPECIAL_MANUSCRIPT_FEATURES: dict[int, list[str]] = {
+    455: ["R_COLUMN_CUTOFF_LAST_MANDARIN_POS_11"],
+    459: ["SPORADIC_POST421_MANDARIN_CONFIRMED"],
+    485: ["REUSED_MARGIN_F_MINI_DICTIONARY_NO_MANDARIN"],
+    572: ["SPORADIC_POST421_MANDARIN_CONFIRMED"],
+    591: ["SPORADIC_POST421_MANDARIN_CONFIRMED"],
+    621: ["SPORADIC_POST421_MANDARIN_CONFIRMED"],
+    757: ["TEACHER_PHANTOM_ROW_UST_F0723_L006"],
+    1140: ["KHMER_COUNTING_APPENDIX_CONTAR_NO_MANDARIN"],
+}
+
+
+def _shifts_for_page(pdf_page: int) -> list[dict[str, Any]]:
+    hits: list[dict[str, Any]] = []
+    for sh in VERIFIED_FOLIO_BOUNDARY_SHIFTS:
+        if sh["teacher_pdf_page"] == pdf_page:
+            hits.append({**sh, "page_role": "TEACHER_PAGE"})
+        elif sh["physical_pdf_page"] == pdf_page:
+            hits.append({**sh, "page_role": "PHYSICAL_PAGE"})
+    return hits
 
 
 def sha256_bytes(raw: bytes) -> str:
@@ -542,6 +667,8 @@ def assemble_release(
 
         out_page_doc = copy.deepcopy(page_doc)
         out_page_doc["schema_version"] = PAGE_SCHEMA_VERSION
+        page_shifts = _shifts_for_page(pdf_page)
+        page_features = list(SPECIAL_MANUSCRIPT_FEATURES.get(pdf_page, []))
         out_page_doc["m4_assembly"] = {
             "version": VERSION,
             "local_only_gitignored_l12": True,
@@ -551,6 +678,8 @@ def assemble_release(
             "source_overlay_sha256s": dict(sorted(page_overlay_files.items())),
             "ink_qa_read_file": ink_file,
             "ink_qa_read_sha256": ink_sha,
+            "folio_boundary_shifts": page_shifts,
+            "special_manuscript_features": page_features,
             "original_v2_entries": len(orig_entries),
             "m4_added_or_split_entries": len(page_added_entries),
             "assembled_entries": len(assembled_entries),
@@ -566,6 +695,8 @@ def assemble_release(
             "sha256": out_page_sha,
             "source_v2_page_sha256": vp_sha,
             "applied_tracks": sorted(page_applied_tracks),
+            "folio_boundary_shift_ids": [s["shift_id"] for s in page_shifts],
+            "special_manuscript_features": page_features,
             "assembled_entries": len(assembled_entries),
             "entries_with_m4_overlay": page_m4_touched,
         })
@@ -644,6 +775,11 @@ def assemble_release(
         },
         "canonical_tone_counts": dict(sorted(canonical_tone_counts.items())),
         "non_canonical_tone_violations": non_canonical_tone_violations,
+        "folio_boundary_shifts_annotated": len(VERIFIED_FOLIO_BOUNDARY_SHIFTS),
+        "folio_boundary_shifts": [dict(sh) for sh in VERIFIED_FOLIO_BOUNDARY_SHIFTS],
+        "special_manuscript_features_annotated": {
+            f"p{k:04d}": v for k, v in sorted(SPECIAL_MANUSCRIPT_FEATURES.items())
+        },
         "overlay_file_sha256s": dict(sorted(overlay_file_sha256s.items())),
         "per_track": track_meta,
         "output_manifest": {
