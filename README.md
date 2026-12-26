@@ -2,10 +2,11 @@
 
 [简体中文](README.md) | [English](README.en.md) | [Español](README.es.md)
 
-本库整理 **1592–1838 年**早期闽南语与西班牙语、拉丁语、明清官话及早期英语接触历史文献，现已完成 **18 部典籍封存（5,691 物理页、106,756 条可检索记录、411,525 汉字字符）**，覆盖原有 **22 份核心来源 PDF（3,139 页位）** 与 **Wave 5/6 扩展典籍（10 部、2,610 页）**。全库实行外交原稿封存与非破坏性 **Wave 8 Overlay 精修层（130 条高清复核补丁）** 分离架构，并提供只读三路检索引擎与三部跨版本学术对勘版，供研究者检索、比较与持续校勘。
+本库整理 **1592–1838 年**早期闽南语与西班牙语、拉丁语、明清官话及早期英语接触历史文献，现已完成 **18 部典籍全量封存（5,691 物理页、106,756 条可检索记录、411,525 汉字字符）** 与 **Items 1–16 宏大发布（Grand Release）**。全库坚持外交原稿零改动封存与非破坏性 **Wave 8A+8B Overlay 精修层（339 条高清视觉复核补丁）** 分离架构，并建成八大规范结构栏目分类法、物理隔离的 **17 世纪西/拉→现代白话中文派生译注层（52,304 条）**、**4 项计量语言学实证审计**、**4 大专题历史数据库**、**全库检索引擎 v2**、**零外部 CDN 本地离线研究工作台**、**CLDF 1.2 + TEI P5 XML 国际开放科学数据包**与 **5 篇可投稿学术论文**。
 
-**文档导航**：[总交付清单（18书 SHA-256）](docs/DELIVERABLES_MASTER_CATALOG_20261226.md) · [全库索引](corpus_index/CORPUS_INDEX_README.md) · [六环交叉审计与 Wave 8 精修](docs/qa_cross_audit/WAVE8_REFINEMENT_REPORT.md) · [学术对勘版目录](docs/comparative_editions/) · [方法论](docs/METHODOLOGY.md) · [数据字典](docs/DATA_SCHEMA.md) · [22源总目](docs/SOURCES.md) · [校对手册](docs/COLLATION_GUIDE.md) · [实际意义](docs/SIGNIFICANCE.md) · [历史背景](docs/HISTORICAL_BACKGROUND.md) · [项目历史](docs/PROJECT_HISTORY.md) · [使用方法](docs/USAGE.md) · [更新日志](CHANGELOG.md)
-**参考**：[范围与局限声明](docs/SCOPE_AND_LIMITS.md) · [四账制度](docs/LEDGERS.md) · [声调几何图鉴](docs/TONE_MARKS.md) · [工程经验教训](docs/LESSONS.md) · [RSI 工程记录（2026-12-26）](docs/rsi_records/RSI-20261226-01_MEGA_SWARM_AND_CROSS_AUDIT.md) · [门禁修订协议](docs/GATE_AMENDMENT_PROTOCOL.md) · [入门书目](docs/BIBLIOGRAPHY.md) · [术语表](docs/GLOSSARY.md) · [贡献指南](CONTRIBUTING.md)
+**文档导航**：[总交付清单 2026-12-27（Items 1–16 SHA-256）](docs/DELIVERABLES_MASTER_CATALOG_20261227.md) · [底本总清单 2026-12-26（18书 SHA-256）](docs/DELIVERABLES_MASTER_CATALOG_20261226.md) · [全库索引](corpus_index/CORPUS_INDEX_README.md) · [Wave 8A+8B 精修报告（339 补丁）](docs/qa_cross_audit/WAVE8_REFINEMENT_REPORT.md) · [八大规范栏目分类法](docs/qa_cross_audit/SECTION_TYPE_TAXONOMY.md) · [白话派生译注层](derived_layers/spanish_latin_zh_glosses/README.md) · [学术对勘版](docs/comparative_editions/) · [实证审计（AUDIT_01–04）](docs/empirical_audits/) · [专题数据库（DB_01–04）](docs/thematic_databases/) · [学术论文（PAPER_01–05）](docs/papers/) · [CLDF 1.2](exports/cldf/README.md) · [TEI P5 XML](exports/tei/README.md)
+**核心参考**：[方法论](docs/METHODOLOGY.md) · [数据字典](docs/DATA_SCHEMA.md) · [22源总目](docs/SOURCES.md) · [校对手册](docs/COLLATION_GUIDE.md) · [扩展书目 REF-INDEX_08](docs/bibliography_indices/REF-INDEX_08_EXT_B02_B08_B09_B10_B12.md) · [实际意义](docs/SIGNIFICANCE.md) · [历史背景](docs/HISTORICAL_BACKGROUND.md) · [项目历史](docs/PROJECT_HISTORY.md) · [使用方法](docs/USAGE.md) · [更新日志](CHANGELOG.md)
+**治理与方法**：[范围与局限声明](docs/SCOPE_AND_LIMITS.md) · [四账制度](docs/LEDGERS.md) · [声调几何图鉴](docs/TONE_MARKS.md) · [工程经验教训](docs/LESSONS.md) · [RSI 记录（2026-12-27 · Items 1–16 闭环）](docs/rsi_records/RSI-20261227-01_ITEMS1_16_MEGA_ZERG_CLOSURE.md) · [RSI 记录（2026-12-26）](docs/rsi_records/RSI-20261226-01_MEGA_SWARM_AND_CROSS_AUDIT.md) · [门禁修订协议](docs/GATE_AMENDMENT_PROTOCOL.md) · [入门书目](docs/BIBLIOGRAPHY.md) · [术语表](docs/GLOSSARY.md) · [贡献指南](CONTRIBUTING.md)
 **Agent 检索与引用**：[使用入口 / Agent guide](docs/AGENT_GUIDE.md) · [方法论姊妹库：《一种闽南文史的未来》](https://github.com/laubeing-droid/minnan-historiography-book)
 **接手史档**：完整移交边界与历史导出说明见 [`literature/00–04_*.md`](literature/00_从这里开始.md)（迁移原始件，未改写）
 
@@ -51,7 +52,22 @@
 
 DHS 四栏分别记录西班牙语词头（L）、汉字（H）、闽南语原稿音写（M）和官话对音（R）。原稿栏与历史拟音、现代教育部台罗等派生内容分层保存。确定性引擎使转换过程可以重复检查，却不能单独证明读法或历史音值正确；这些判断仍需原图和文献依据。DHS 的栏式也不能直接套用于其他体裁。
 
-每页盲读记录用 SHA-256 登记封存，`architect_gatekeeper.py` 检查其所覆盖的正字法、声调代码与完整性条件。该文件按项目规定不可修改。Phase 2 与 Wave 5/6 扩展典籍采用**零视觉预筛 + 短命分片（≤25p）+ 独立视觉盲抽 QA + 六环零视觉内部交叉审计 + 非破坏性 Wave 8 Overlay 精修层**（详见 [RSI-20261226-01](docs/rsi_records/RSI-20261226-01_MEGA_SWARM_AND_CROSS_AUDIT.md)）：原始外交 JSONL 与冻结 DHS 文件保持零改动，所有高清复核修订均通过只读补丁文件 `docs/qa_cross_audit/wave8_overlay_patches.jsonl` 挂载。具体流程见[方法论](docs/METHODOLOGY.md)，字段含义见[数据字典](docs/DATA_SCHEMA.md)。
+每页盲读记录用 SHA-256 登记封存，`architect_gatekeeper.py` 检查其所覆盖的正字法、声调代码与完整性条件。该文件按项目规定不可修改。Phase 2、Wave 5/6 扩展典籍与 Wave 10–14 学术工程采用**零视觉预筛 + 短命分片（≤25p）+ 独立视觉盲抽 QA + 六环零视觉内部交叉审计 + 非破坏性 Wave 8A+8B Overlay 精修层（339 条）+ 独立发布前防漂移 QA**（详见 [RSI-20261226-01](docs/rsi_records/RSI-20261226-01_MEGA_SWARM_AND_CROSS_AUDIT.md) 与 [RSI-20261227-01](docs/rsi_records/RSI-20261227-01_ITEMS1_16_MEGA_ZERG_CLOSURE.md)）：原始外交 JSONL 与冻结 DHS 文件保持零改动，所有高清复核修订、栏目归一、白话派生译注与 DHS v2 M4 / `APPROVED_LOCKED` 声调解码均以独立只读派生层挂载。具体流程见[方法论](docs/METHODOLOGY.md)，字段含义见[数据字典](docs/DATA_SCHEMA.md)。
+
+## 2.5 Items 1–16 宏大发布（Grand Release）核心成果总览
+
+在 18 部封存典籍（`5,691` 物理页、`106,756` 条记录）底座之上，Waves 10–14 完成了涵盖高质量校勘、可读性译注、计量实证、专题数据库、研究软件、开放科学导出与学术论著的 **Items 1–16 全量交付**（完整文件字节数与 SHA-256 见 [总交付清单 2026-12-27](docs/DELIVERABLES_MASTER_CATALOG_20261227.md)）：
+
+- **Wave 8A+8B 高清视觉精修覆层（339 补丁）**：[`docs/qa_cross_audit/wave8_overlay_patches.jsonl`](docs/qa_cross_audit/wave8_overlay_patches.jsonl) 封存 **`339`** 条高清复核补丁（`158 CORRECTED` / `126 VERIFIED_VARIANT` / `55 VERIFIED_ILLEGIBLE`，覆盖 `18` 源、`342` 条挂载记录），两轮独立盲视觉 QA 均达 `12/12`（`100%`）一致，原稿与冻结 DHS 改动 `0` 字节。
+- **八大规范 `section_type` 分类法与 DHS v2 M4 / 声调解码挂载**：[`docs/qa_cross_audit/SECTION_TYPE_TAXONOMY.md`](docs/qa_cross_audit/SECTION_TYPE_TAXONOMY.md) 将全库 **`268`** 个原始栏目标签零遗漏归一为 **8 大规范栏目**；`corpus_search.py` 同步只读挂载 DHS v2 M4（**`3,957`** 条匹配、`44` 条人工裁定）与 `APPROVED_LOCKED` 七声声调解码（**`20,373`** 条记录、`7,854` 条官话 R 栏解码，零 `UST.md` 泄露）。
+- **物理隔离的 17 世纪西/拉→现代白话中文派生译注层**：[`derived_layers/spanish_latin_zh_glosses/`](derived_layers/spanish_latin_zh_glosses/README.md) 覆盖 12 册西/拉文献 **`52,304`** 条记录（`3,334` 个策展词根 + `150` 条领域短语，四级置信标尺，`78.72%` 语义/汉字锚定覆盖，`100%` 白话导读，`raw_western` 原墨逐字不动）。
+- **扩展典籍学术书目总索引 `REF-INDEX_08`**：[`docs/bibliography_indices/REF-INDEX_08_EXT_B02_B08_B09_B10_B12.md`](docs/bibliography_indices/REF-INDEX_08_EXT_B02_B08_B09_B10_B12.md) 收录针对 `B02`/`B08`/`B09`/`B10`/`B12` 的 **`29`** 份本地已验真 OA PDF（本地 gitignored 保管）与 **`30`** 条结构化书目著录。
+- **4 项计量语言学实证审计（`docs/empirical_audits/AUDIT_01..04`）**：[`AUDIT_01`](docs/empirical_audits/AUDIT_01_VAN_DER_LOON_MANILA_TRILOGY.md)（龙彼得马尼拉三部曲实证）、[`AUDIT_02`](docs/empirical_audits/AUDIT_02_GRAMMARS_LINEAGE_AND_KLOTER.md)（语法系谱与韩可龙假说）、[`AUDIT_03`](docs/empirical_audits/AUDIT_03_HISTORICAL_PHONOLOGY_QUANTITATIVE.md)（1604–1838 音韵与 1620 活连读变调计量实证）与 [`AUDIT_04`](docs/empirical_audits/AUDIT_04_EARLY_HOKKIEN_SYNTAX_FUNCTION_WORDS.md)（早期闽南语虚词与句法演变），经 `QA_W11` 独立 5 门禁直验 `923/923` 条磁盘原典引文（`50→0` 漂移清零）。
+- **4 大专题历史数据库（`docs/thematic_databases/DB_01..04`）**：[`DB_01`](docs/thematic_databases/DB_01_HOKKIEN_DIACHRONIC_DICTIONARY_1592_1838.md)（跨 8 书 **`17,896`** 词头历时闽南语大辞典，含多表 `.xlsx`/`.csv`/`.jsonl`）、[`DB_02`](docs/thematic_databases/DB_02_MANILA_TRILOGY_SOUND_MATRIX.md)（马尼拉三部曲 `290` 簇/`6,009` 见西闽对音矩阵）、[`DB_03`](docs/thematic_databases/DB_03_MANDARIN_VS_HOKKIEN_1593_1730.md)（`3,436` 字官话×闽南语平行库）与 [`DB_04`](docs/thematic_databases/DB_04_MANILA_CHINESE_MARITIME_FOLKLIFE_MEDICINE.md)（`2,051` 条明末马尼拉海商物价、妈祖巫俗、多族群社会与《经验方》史料选集），经 `QA_W12` 直验 `62/62` 引文（`1→0` 清零）。
+- **全库检索引擎 v2**：`literature/tools/corpus_search.py` 升级支持 `--hanzi-fuzzy`（`hanzi_variants.py` **`910`** 组/`1,943` 字繁简异体折叠）、`--tailo`（现代台罗/POJ 模糊检索 17 世纪西式拼写）、`--with-gloss`（挂载白话派生译注）、`--section`（8 规范栏目筛选）及 `--export-xlsx` / `--export-bibtex` / `--export-chicago` 出版级导出（`24/24` 单测全绿）。
+- **零外部 CDN 本地离线研究工作台**：`python literature/tools/corpus_workbench_server.py` 一键启动纯 Python 标准库回环 Web 应用（`127.0.0.1`、0 外链 CDN、0 仓内 `.db`），集成三向检索、339 覆层浏览器、纯内联 SVG 200 年音韵/句法看板与本地高清原图查看器（`10/10` HTTP 单测全绿）。
+- **国际开放科学标准数据包**：确定性导出器 `literature/tools/export_cldf_tei.py` 自动同步全部 `339` 条覆层，产出 **CLDF 1.2**（[`exports/cldf/`](exports/cldf/README.md)，**`90,408`** 词形、`33,378` 概念、`6` 历史语种）、**TEI P5 XML**（[`exports/tei/`](exports/tei/README.md)，**`19`** 份有效 XML、`11,893,635` 字节，内嵌 `<app type="wave8-overlay">` 校勘装置）及 [`CITATION.cff`](CITATION.cff) / [`.zenodo.json`](.zenodo.json)（`7/7` 单测全绿）。
+- **5 篇可投稿学术论文与独立审稿审计**：[`docs/papers/`](docs/papers/) 收录 `PAPER_01`（马尼拉三部曲音译与对音）、`PAPER_02`（Díaz 1643 双抄本 5,733 字系谱）、`PAPER_03`（罗马本×巴黎本平行锚定）、`PAPER_04`（1604–1838 声调、正字法与句法演变）与 `PAPER_05`（大规模历史文献蜂群工程方法论与 RSI 同步），附独立多视角同行评审与数值核验报告 [`PEER_REVIEW_AUDIT_20261227.md`](docs/papers/PEER_REVIEW_AUDIT_20261227.md)。
 
 ## 3. 为什么整理这些文献
 
@@ -63,16 +79,22 @@ DHS 四栏分别记录西班牙语词头（L）、汉字（H）、闽南语原�
 
 | 路径 | 内容 |
 | --- | --- |
-| `corpus_index/` | 全库只读索引清单 `corpus_manifest.json`（18 书 / 5,691 页 / 106,756 条）与 `CORPUS_INDEX_README.md` |
-| `docs/DELIVERABLES_MASTER_CATALOG_20261226.md` | 18 部封存典籍、Wave 7/8/9 交付物的完整 SHA-256、字符数与 QA 差异率总目录 |
-| `docs/qa_cross_audit/` | Wave 7 六环零视觉交叉审计雷达（`LOOP1`–`LOOP6`）、ÖNB 21 页对齐定位器、Wave 8 非破坏性精修补丁 `wave8_overlay_patches.jsonl`（130 条）及报告 |
+| `corpus_index/` | 全库只读索引清单 `corpus_manifest.json`（`schema_version 2.0.0`，18 书 / 5,691 页 / 106,756 条 / 339 覆层 / DHS M4 & 声调解码）与 `CORPUS_INDEX_README.md` |
+| `docs/DELIVERABLES_MASTER_CATALOG_20261227.md` | Wave 10–14 Items 1–16 全部交付物实测字节数与 SHA-256 总账（衔接 [`2026-12-26`](docs/DELIVERABLES_MASTER_CATALOG_20261226.md) 18 书底本总账） |
+| `docs/qa_cross_audit/` | Wave 7 六环雷达（`LOOP1`–`LOOP6`）、ÖNB 21 页定位器、Wave 8A+8B 精修补丁 `wave8_overlay_patches.jsonl`（339 条）、精修报告及八大规范栏目分类法 `section_type_taxonomy.json`（268 标签） |
+| `derived_layers/spanish_latin_zh_glosses/` | 物理隔离的 17–18 世纪西/拉→现代白话中文派生译注层（12 册、52,304 条、3,334 词根、零原稿污染） |
+| `docs/bibliography_indices/` | 全库核心及扩展典籍学术书目总索引（含 `REF-INDEX_08` 覆盖 B02/B08/B09/B10/B12：`29` 本地 OA PDF + `30` 书目著录） |
 | `docs/comparative_editions/` | Wave 9 三部学术对勘版（Angelica × BnF、Díaz 1643 莱顿 × 柏林、马尼拉三部曲音译图谱，各含 `.md` + `.json`） |
+| `docs/empirical_audits/` | Wave 11 四项计量语言学实证审计（`AUDIT_01`–`AUDIT_04`，各含 `.json` + `.md`，`923/923` 原典引文核验） |
+| `docs/thematic_databases/` | Wave 12 四大专题历史数据库（`DB_01` 17,896 词头跨 8 书 `.xlsx` 辞典、`DB_02` 290 簇对音矩阵、`DB_03` 3,436 字官闽平行库、`DB_04` 2,051 条明末社会史选集） |
+| `docs/papers/` | Wave 14 五篇可投稿学术论文（`PAPER_01`–`PAPER_05.md`）与多视角同行评审及数值核验报告 `PEER_REVIEW_AUDIT_20261227.md` |
+| `exports/cldf/` · `exports/tei/` | 国际开放科学标准导出包：CLDF 1.2 Wordlist（90,408 词形 / 6 语种）与 TEI P5 XML（19 份标准 XML，含 Wave 8 校勘装置），配套根目录 `CITATION.cff` 与 `.zenodo.json` |
 | `literature/workspace_m1_dhs306/` | Line 1 辞典 835–1140 段封盘语料（5,762 条主卷 + 14 批次包 + 台账） |
-| `literature/workspace_m2_dhs834/` | 辞典 0030–0834 段盲读封存件、SHA-256 清单、非辞典页登记、人工校对队列 |
+| `literature/workspace_m2_dhs834/` | 辞典 0030–0834 段盲读封存件、SHA-256 清单、非辞典页登记、人工校对队列与 v2 M4 派生层 |
 | `literature/workspace_p2_*` · `literature/workspace_ext_*` | Phase 2 核心 7 书与 Wave 5/6 扩展 10 书的封存外交 JSONL、分片件与交付摘要 |
 | `literature/baseline_all22_extracted/` | 22 源全基线初稿（732 份 md 工作稿） |
 | `literature/historical_dhs/` · `literature/ledgers/` | 辞典全书初稿正文、未决字形台账 |
-| `literature/tools/` | 确定性引擎：全库三路检索引擎 `corpus_search.py`、预筛分片器 `p2_page_prescreen.py`、切片、17c 净化与封存管线 |
+| `literature/tools/` | 确定性工具链：检索引擎 v2 `corpus_search.py` + `hanzi_variants.py`、零 CDN 离线工作台 `corpus_workbench_server.py` + `workbench_ui/`、白话译注构建器 `build_derived_glosses.py` + `western_zh_lexicon.py`、CLDF/TEI 导出器 `export_cldf_tei.py`、预筛分片器 `p2_page_prescreen.py` 等 |
 | `architect_gatekeeper.py` | 首席架构师不可改验收门禁 |
 | `.zcode/workflow-drafts/` | 盲读施工协议实录（工作流脚本） |
 | `archive/` | 历史档案：历代交接书、构架宪章、Codex/ZCode 时代回执与审计、试点产物、构建脚本（清单见 [archive/README.md](archive/README.md)） |
@@ -82,35 +104,50 @@ DHS 四栏分别记录西班牙语词头（L）、汉字（H）、闽南语原�
 
 ## 5. 从哪里开始使用
 
-如果只想阅读、检索或引用材料，可以先看[总交付清单](docs/DELIVERABLES_MASTER_CATALOG_20261226.md)、[使用方法](docs/USAGE.md)和[Agent 检索与引用指南](docs/AGENT_GUIDE.md)。
+如果只想阅读、检索或引用材料，可以先看[总交付清单 2026-12-27](docs/DELIVERABLES_MASTER_CATALOG_20261227.md)、[使用方法](docs/USAGE.md)和[Agent 检索与引用指南](docs/AGENT_GUIDE.md)。
 
-### 5.1 全库三路检索与 Wave 8 Overlay 挂载（`corpus_search.py`）
+### 5.1 全库检索引擎 v2、白话译注与出版级导出（`corpus_search.py`）
 
-`literature/tools/corpus_search.py` 为零膨胀、L12 合规的只读检索引擎，支持汉字（`--hanzi`）、罗马字（`--rom`，自动折叠变音符）与西/拉/英释义（`--gloss`）三路检索，并在查询时自动挂载 `docs/qa_cross_audit/wave8_overlay_patches.jsonl`（同时保留原稿 `diplomatic_line` 与精修 `overlay_text` / `overlay_status` / `overlay_patch_id`）：
+`literature/tools/corpus_search.py`（v2）为零膨胀、L12 合规的只读检索引擎，默认开启繁简异体字折叠（`--hanzi-fuzzy`，`910` 组 / `1,943` 字，可用 `--exact` 关闭），支持现代台罗/POJ 模糊查古拼（`--tailo`）、规范栏目筛选（`--section`）、白话派生译注按需挂载（`--with-gloss`）、自动挂载全部 `339` 条 Wave 8A+8B 覆层与 DHS M4 / 声调解码，并支持直接导出 `.xlsx`、BibTeX 与 Chicago 脚注：
 
 ```bash
-# 重建全库只读索引清单（18 部书 / 5,691 页 / 106,756 条 / 130 条 Wave 8 Overlay）
+# 重建全库只读索引清单（18 部书 / 5,691 页 / 106,756 条 / 339 条 Overlay / DHS M4 & 声调解码）
 python literature/tools/corpus_search.py --build
 
 # 可选：构建本地 SQLite FTS5 加速缓存（位于 corpus_index/.cache/，不入库）
 python literature/tools/corpus_search.py --build --build-cache
 
-# 三路检索示例（汉字 / 罗马字 / 西语-拉丁-英语释义，支持按书源与年代筛选及 JSON 输出）
-python literature/tools/corpus_search.py --hanzi 僚氏
-python literature/tools/corpus_search.py --rom lang --year-range 1592-1650
-python literature/tools/corpus_search.py --gloss Dios --source DHS --json
+# 繁简异体模糊检索 / 现代台罗查古拼 / 挂载现代白话译注 / 规范栏目筛选
+python literature/tools/corpus_search.py --hanzi 妈祖 --hanzi-fuzzy
+python literature/tools/corpus_search.py --tailo khit --year-range 1592-1650
+python literature/tools/corpus_search.py --gloss Dios --source 17_BNE_MSS6040 --with-gloss
+python literature/tools/corpus_search.py --hanzi 蝙蝠蜉蝣 --section BODY_DOCTRINE_PROSE --json
 
-# 命中 Wave 8 Overlay 精修词条（同时回显原始 diplomatic_line 保持文献溯源）
-python literature/tools/corpus_search.py --hanzi 蝙蝠蜉蝣 --json
+# 出版级结果导出（Excel / BibTeX / Chicago 学术脚注）
+python literature/tools/corpus_search.py --hanzi 媽祖 --export-xlsx results.xlsx --export-bibtex refs.bib --export-chicago notes.txt
 ```
 
-### 5.2 维护方门禁与切片命令
+### 5.2 零外部 CDN 本地离线研究工作台与开放科学标准导出
 
-下面保留维护方使用的检查与切片命令；切片会生成本地文件，须持有原始 PDF，并在获准的施工范围内执行。
+```bash
+# 一键启动零外链离线 Web 研究工作台（仅绑回环 127.0.0.1:8765，支持本地高清原图查看与内联 SVG 音韵看板）
+python literature/tools/corpus_workbench_server.py
+
+# 一键重算 17c 西/拉→现代白话派生译注层（52,304 条）与 CLDF 1.2 + TEI P5 XML 国际数据包
+python literature/tools/build_derived_glosses.py
+python literature/tools/export_cldf_tei.py
+```
+
+### 5.3 维护方门禁、单元测试与切片命令
+
+下面保留维护方使用的检查、全套单测与切片命令；切片会生成本地文件，须持有原始 PDF，并在获准的施工范围内执行。
 
 ```bash
 python architect_gatekeeper.py                              # 校验全部 DHS 封存数据完整性
-python -m unittest -v tests/test_corpus_search.py           # 校验全库索引与 Wave 8 Overlay 单测
+python -m unittest -v tests/test_corpus_search.py           # 检索引擎 v2 + 339 Overlay + DHS M4 单测（24/24）
+python -m unittest -v tests/test_corpus_workbench.py        # 零 CDN 离线 Web 工作台 HTTP 路由单测（10/10）
+python -m unittest -v tests/test_derived_glosses.py         # 白话派生译注层单测（13/13）
+python -m unittest -v tests/test_cldf_tei_export.py         # CLDF 1.2 + TEI P5 + CFF/Zenodo 单测（7/7）
 python literature/tools/zcode_m2_pipeline.py status         # 查看辞典线施工进度
 python literature/tools/zcode_m2_pipeline.py slice --start 845 --end 849   # 从原始 PDF 重建页面切片
 ```
@@ -119,9 +156,14 @@ python literature/tools/zcode_m2_pipeline.py slice --start 845 --end 849   # 从
 
 ## 6. 状态
 
-> **最新里程碑（2026-12-26 · 18 书全量封存 + 六环审计 + Wave 8/9 交付）**：
-> - **全库封存**：18 部历史文献（1592–1838）全部封存验绿，共计 **5,691 物理页 / 106,756 条可检索记录**（全部独立盲抽 QA `QA_PASS`，主流字符差异率 `0–2%`）。详见 [总交付清单](docs/DELIVERABLES_MASTER_CATALOG_20261226.md)。
-> - **六环零视觉交叉审计 & Wave 8 非破坏性精修**：完成 6 环跨书互证雷达与 ÖNB 21 页 SIFT+DP 定位（确认 `131DA152` 零正文遗漏）；封存 130 条高清复核补丁 [`wave8_overlay_patches.jsonl`](docs/qa_cross_audit/wave8_overlay_patches.jsonl)（`62 CORRECTED` / `44 VERIFIED_VARIANT` / `24 VERIFIED_ILLEGIBLE`，12/12 独立盲复核 PASS，原始外交文件与冻结 DHS 零改动）。
+> **最新里程碑（2026-12-27 · Items 1–16 Grand Release 全量封存）**：
+> - **Wave 8A+8B 覆层扩展与架构归一**：高清视觉覆层扩至 **`339` 条**（`158 CORRECTED` / `126 VERIFIED_VARIANT` / `55 VERIFIED_ILLEGIBLE`，`QA_W10` 独立盲视 `12/12` PASS）；完成 **`268`→`8`** 规范栏目分类法、DHS v2 M4（`3,957` 匹配）与 `APPROVED_LOCKED` 声调解码（`20,373` 条）、**`52,304` 条**物理隔离白话中文派生译注层，以及扩展书目索引 **`REF-INDEX_08`**（`29` 本地 OA PDF + `30` 书目著录）。
+> - **实证审计与专题数据库闭环**：交付 **4 项计量语言学实证审计**（`AUDIT_01`–`04`，`QA_W11` `923/923` 原典引文核验、`50→0` 漂移清零）与 **4 大专题历史数据库**（`DB_01`–`04`，含 `17,896` 词头跨 8 书 `.xlsx` 辞典，`QA_W12` `62/62` 引文核验、`1→0` 漂移清零）。
+> - **研究软件、开放科学打包与学术论文**：交付 **检索引擎 v2**（`24/24` PASS）、**零 CDN 离线工作台**（`10/10` PASS）、自动同步全部 `339` 覆层的 **CLDF 1.2**（`90,408` 词形）+ **TEI P5 XML**（`19` 文件）+ `CITATION.cff` / `.zenodo.json`（`7/7` PASS），以及 **5 篇可投稿学术论文**（[`docs/papers/PAPER_01..05.md`](docs/papers/) + [`PEER_REVIEW_AUDIT_20261227.md`](docs/papers/PEER_REVIEW_AUDIT_20261227.md)）。全套哈希见 [总交付清单 2026-12-27](docs/DELIVERABLES_MASTER_CATALOG_20261227.md)，工程闭环见 [RSI-20261227-01](docs/rsi_records/RSI-20261227-01_ITEMS1_16_MEGA_ZERG_CLOSURE.md)。
+
+> **阶段里程碑（2026-12-26 · 18 书全量封存 + 六环审计 + Wave 8A/9 交付）**：
+> - **全库封存**：18 部历史文献（1592–1838）全部封存验绿，共计 **5,691 物理页 / 106,756 条可检索记录**（全部独立盲抽 QA `QA_PASS`，主流字符差异率 `0–2%`）。详见 [底本总交付清单 2026-12-26](docs/DELIVERABLES_MASTER_CATALOG_20261226.md)。
+> - **六环零视觉交叉审计 & Wave 8A 精修**：完成 6 环跨书互证雷达与 ÖNB 21 页 SIFT+DP 定位（确认 `131DA152` 零正文遗漏）；首批封存 130 条高清复核补丁（`62 CORRECTED` / `44 VERIFIED_VARIANT` / `24 VERIFIED_ILLEGIBLE`，12/12 独立盲复核 PASS）。
 > - **学术对勘版与方法论沉淀**：产出三部学术对勘版（[`docs/comparative_editions/`](docs/comparative_editions/)）与 RSI 工程记录 [`RSI-20261226-01`](docs/rsi_records/RSI-20261226-01_MEGA_SWARM_AND_CROSS_AUDIT.md)。
 
 > **历史节点（2026-12-22）**：施工移交 Google Antigravity（Gemini）接任视觉裁决主力；交接背景见 [ZCODE_TO_ANTIGRAVITY_HANDOFF_20261222.md](ZCODE_TO_ANTIGRAVITY_HANDOFF_20261222.md)。下文为 2026-11-15 DHS 收官时点状态。
@@ -137,12 +179,14 @@ python literature/tools/zcode_m2_pipeline.py slice --start 845 --end 849   # 从
 
 ## 8. 引用
 
+仓库根目录已提供机器可读的开放科学引用与归档元数据：[`CITATION.cff`](CITATION.cff)（CFF 1.2.0）与 [`.zenodo.json`](.zenodo.json)；完整 18 部原始典籍 BibTeX 著录见 [`exports/cldf/sources.bib`](exports/cldf/sources.bib)。
+
 ```bibtex
 @misc{minnan_spanish_corpus_2026,
-  title  = {minnan-spanish-corpus: 1592--1838 早期闽南—西班牙双语历史文献语料库与工具链（18 部封存典籍）},
-  author = {闽南文史工作区},
+  title  = {minnan-spanish-corpus: 1592--1838 早期闽南—西班牙双语历史文献语料库与工具链（18 部封存典籍 · Items 1--16 Grand Release）},
+  author = {Liu, Weibin},
   year   = {2026},
   url    = {https://github.com/laubeing-droid/minnan-spanish-corpus},
-  note   = {CC BY-NC-SA 4.0；源扫描件因版权未随库发布}
+  note   = {CLDF 1.2 / TEI P5 XML / 339 Wave 8A+8B Overlays；源扫描件因版权未随库发布}
 }
 ```
