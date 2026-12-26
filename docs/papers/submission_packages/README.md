@@ -39,22 +39,22 @@ xelatex PAPER_01.tex
 
 | File | Format | Bytes | SHA-256 |
 | --- | :---: | ---: | --- |
-| `PAPER_01.docx` | DOCX | 115,668 | `244b0af9a43ba0fbe58b3cf460a2e8afb9decfff88f07721cb958be094dfcc5d` |
+| `PAPER_01.docx` | DOCX | 115,668 | `0b039da1e6f734b58ae1f99c9cb612bb578ac09e47e6b57b250a023ee870278f` |
 | `PAPER_01.tex` | XeLaTeX | 107,120 | `e1124008b07972c3a16fe7259233cd3226ca35403e95e25213c41134b1fbcbef` |
 | `PAPER_01.bib` | BibTeX | 28,017 | `feae05ab23620e8dd0e7aa03d004458da1810dca4c7a74741536f32918d3f110` |
-| `PAPER_02.docx` | DOCX | 110,076 | `e7db4290e680eb35b5cf10e82ab5a8c038152e66e8f1b8571c2313eb22583b11` |
+| `PAPER_02.docx` | DOCX | 110,076 | `0b6ae4892735d9a00f104cb7a19d708151484245c8149d466178141ce03cdbdd` |
 | `PAPER_02.tex` | XeLaTeX | 108,222 | `9fdec866cdf48d7a48a84e1089ed4062c3ef2bfe278200e900ffb39ff1e08976` |
 | `PAPER_02.bib` | BibTeX | 12,736 | `0b5e969cdbb8bbfe33e459d7c9e7aa84f2c12d305acb1005ea51d5feb1d51658` |
-| `PAPER_03.docx` | DOCX | 99,550 | `699454af469b91af19a09a8075bafa936a1d5ca294a6b17d082453c270529939` |
-| `PAPER_03.tex` | XeLaTeX | 90,286 | `37dc6071c983d333970356babee9d43c6d2ec577d2cbf80262e90c1ccf5527ee` |
+| `PAPER_03.docx` | DOCX | 100,149 | `b67a118875e9982976d30c72ebb64061e4c040d33bb839eb18c7f1653271a783` |
+| `PAPER_03.tex` | XeLaTeX | 91,256 | `efa4680071e1a267ca27d2579f6ad7824edb9c0def90f23c977c0ba3904a119a` |
 | `PAPER_03.bib` | BibTeX | 16,189 | `3c1c9b450cde97751482a04deb193607a8d84674092f03d6eb615d2b18212f2f` |
-| `PAPER_04.docx` | DOCX | 113,164 | `b533670c56ec38349d751369ad19f9dfdd81a937d60ad55c415aeec077674231` |
+| `PAPER_04.docx` | DOCX | 113,164 | `af996324bfc47aa0ba761afad393ff06af5cb40ed540772bc636f2e0c4a0a218` |
 | `PAPER_04.tex` | XeLaTeX | 103,441 | `4f705f2c3e686ff90ca55fb25434970cb5dcc946c5a69790f6566e3162d921d9` |
 | `PAPER_04.bib` | BibTeX | 22,124 | `ee6a9500e6aaf502207edcf927a1d9c863b7a833fc1011c84736f94efe949bb0` |
-| `PAPER_05.docx` | DOCX | 111,741 | `65eb73844cdd30a7c21d909fdf51b8225f0eb7bef7c40dfd7e0be827df90e891` |
-| `PAPER_05.tex` | XeLaTeX | 105,544 | `12f33044abeed459df594bdb444361aae19488c2fda976ce3dcfb6ae24f04976` |
+| `PAPER_05.docx` | DOCX | 112,251 | `82e39f4dedf1fe4f5165f995a9c6bc1d9efc0fe9d3c8f6076c55e44f18f9190a` |
+| `PAPER_05.tex` | XeLaTeX | 106,593 | `2ddd7030cf08ede81bc7b321a13ca7b5dcb7e3f5959e3a60145c0a509e79b25d` |
 | `PAPER_05.bib` | BibTeX | 19,793 | `d0e6d35fb249133c5508ee7bab0e228fd1e663e2e75dae436db7845cafe782ce` |
 
-- **Total exported files**: `15` (`5 .docx + 5 .tex + 5 .bib`), combined `1,163,671` bytes.
+- **Total exported files**: `15` (`5 .docx + 5 .tex + 5 .bib`), combined `1,166,799` bytes.
 - **Encoding invariant**: Every `.tex`, `.bib`, and `.md` file is UTF-8 without BOM and LF-only (`cr=0`).
 - **Privacy & copyright invariant**: Zero personal emails, zero local filesystem paths, zero copyright images, and zero restricted third-party teacher-text leaks.
