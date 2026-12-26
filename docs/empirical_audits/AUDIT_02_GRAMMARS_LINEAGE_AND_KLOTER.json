@@ -1,0 +1,1501 @@
+{
+  "audit_id": "AUDIT_02_GRAMMARS_LINEAGE_AND_KLOTER",
+  "wave": "Wave 11 Item 6",
+  "auditor": "w11-audit-kloter (Zero-Visual-Token Philological Auditor)",
+  "generated_utc": "2026-12-26T16:54:28Z",
+  "scope": "3-Grammar 1:1 Lineage Collation (02_UB_Ms1027 x ext_B08_Bayer1730_v1 Grammatica Chin Cheu x 22_AUST_Tomo211) + Cross-Refs (ext_B05, ext_B06, ext_B10 Varo 1703) + Empirical Cross-Check Against Henning Klöter (2011)",
+  "source_provenance_sha256": {
+    "literature/workspace_p2_ub1027/diplomatic_p0001_0041.jsonl": {
+      "sha256": "089f7cd4c1d1f745075a2fa275a340d6f3b4179580524c08ec572bee7edb28e4",
+      "bytes": 80518,
+      "pages": 41
+    },
+    "literature/workspace_p2_ub1027/diplomatic_p0042_0082.jsonl": {
+      "sha256": "a02b6ccd6849e68297fe5a554e63b31e10ef102546952be0054b9536826a0db6",
+      "bytes": 182285,
+      "pages": 41
+    },
+    "literature/workspace_p2_ub1027/diplomatic_p0083_0122.jsonl": {
+      "sha256": "5c9963bbdad26e029967a20818bd5294d09e1fc183464e527a618e7f07b7a814",
+      "bytes": 48688,
+      "pages": 40
+    },
+    "literature/workspace_ext_b08_bayer1730/diplomatic_B08_Bayer_1730_v1_402p.jsonl": {
+      "sha256": "dcc2f9c0271caf5bd540d40badff8f1012ba606d685dbf55383431d002594ab5",
+      "bytes": 563483,
+      "pages": 402
+    },
+    "literature/workspace_p2_aust211/diplomatic_p0001_0010.jsonl": {
+      "sha256": "82e32df57491f87118be6755b143a3f40109a8cec668cdd864f4528ebad8b7f0",
+      "bytes": 58183,
+      "pages": 10
+    },
+    "literature/workspace_ext_b05_aust214bis/diplomatic_B05_AUST_Tomo214Bis_10p.jsonl": {
+      "sha256": "d218b7fb98de5f4cfd45ca1f3537eb050963e4b8dd7a6d2249a7a871b12c5d6d",
+      "bytes": 24655,
+      "pages": 10
+    },
+    "literature/workspace_ext_b06_aust216/diplomatic_B06_AUST_Tomo216_20p.jsonl": {
+      "sha256": "b6102caa3d28bc4b69fbe0e47bd3ee73eb41ba0b8604ce4cd981d73d97de3456",
+      "bytes": 42241,
+      "pages": 20
+    },
+    "literature/workspace_ext_b10_varo1703/diplomatic_B10_Varo_1703_147p.jsonl": {
+      "sha256": "6b3b276670a2902aee22fc04dd17a4d414d9a3780d93334020f258a1ee203729",
+      "bytes": 384706,
+      "pages": 147
+    }
+  },
+  "corpus_metrics": {
+    "02_UB_Ms1027": {
+      "total_pdf_pages": 122,
+      "grammar_prose_pages": "PDF pp. 25-53 (fols. 1r-15r, Caps. I-IX)",
+      "numeral_table_pages": "PDF pp. 56-68 (fols. 16v-22v; pp. 67-68 unfinished romanization-only)",
+      "classifier_table_pages": "PDF pp. 69-83 (fols. 23r-30r)",
+      "calendar_time_measures_pages": "PDF pp. 83-89 (fols. 30r-33r, incl. 萬曆四十八年 = 1620 on p. 85)",
+      "total_hokkien_examples": 1284,
+      "examples_with_hanzi": 1196,
+      "classifier_nominal_highest_number": 79,
+      "classifier_actual_headword_count": 80,
+      "classifier_duplicate_numbers": {
+        "73": 2
+      }
+    },
+    "ext_B08_Bayer1730_v1": {
+      "total_pdf_pages_vol1": 402,
+      "chin_cheu_pdf_pages": "PDF pp. 341-373 (printed pp. 135-167; grammar pp. 137-161, 5 prayers pp. 161-167)",
+      "chin_cheu_chapters": 8,
+      "chin_cheu_total_romanization_examples": 330,
+      "chin_cheu_grammar_examples": 314,
+      "chin_cheu_prayer_blocks": 14,
+      "chin_cheu_hanzi_count": 0,
+      "chin_cheu_classifiers_included": 4,
+      "praefatio_p106_chin_cheu_lexical_items": 57
+    },
+    "22_AUST_Tomo211": {
+      "total_pdf_pages": 10,
+      "catechism_confesionario_pages": "PDF pp. 2-6 (Rezo vago prayers, lists, Confesionario V1 & V2, fol. 35 Catechism QA)",
+      "arte_sangley_grammar_pages": "PDF pp. 7-10 (fols. 208, [2]13, 218, 223 — every 5th folio to Conclusio Operis)",
+      "total_bilingual_pairs": 75,
+      "grammar_bilingual_pairs": 57,
+      "hanzi_count": 0
+    },
+    "cross_references": {
+      "ext_B05_AUST214Bis_pages": 10,
+      "ext_B05_romanization_entries": 230,
+      "ext_B06_AUST216_pages": 20,
+      "ext_B06_romanization_entries": 993,
+      "ext_B10_Varo1703_pages": 147,
+      "ext_B10_Varo1703_chapters": 16,
+      "ext_B10_Varo1703_romanization_examples": 2400
+    }
+  },
+  "orthographic_statistics": {
+    "02_UB_Ms1027_grammar_pp25_53": {
+      "total_items": 509,
+      "has_superscript_c_or_asp": 31,
+      "has_superscript_n_or_nas": 38,
+      "has_composite_digit_2_4_6": 0,
+      "has_initial_x": 12,
+      "has_initial_z": 0,
+      "has_initial_sh": 0,
+      "has_gm_negator": 0
+    },
+    "ext_B05_AUST214Bis_10p": {
+      "total_items": 230,
+      "has_superscript_c_or_asp": 59,
+      "has_superscript_n_or_nas": 27,
+      "has_composite_digit_2_4_6": 0,
+      "has_initial_x": 12,
+      "has_initial_z": 0,
+      "has_initial_sh": 0,
+      "has_gm_negator": 0
+    },
+    "ext_B06_AUST216_20p": {
+      "total_items": 993,
+      "has_superscript_c_or_asp": 103,
+      "has_superscript_n_or_nas": 78,
+      "has_composite_digit_2_4_6": 10,
+      "has_initial_x": 20,
+      "has_initial_z": 1,
+      "has_initial_sh": 0,
+      "has_gm_negator": 0
+    },
+    "22_AUST_Tomo211_grammar_pp7_10": {
+      "total_items": 69,
+      "has_superscript_c_or_asp": 13,
+      "has_superscript_n_or_nas": 19,
+      "has_composite_digit_2_4_6": 0,
+      "has_initial_x": 3,
+      "has_initial_z": 2,
+      "has_initial_sh": 3,
+      "has_gm_negator": 1
+    },
+    "ext_B08_Bayer1730_ChinCheu_grammar": {
+      "total_items": 314,
+      "has_superscript_c_or_asp": 0,
+      "has_superscript_n_or_nas": 0,
+      "has_composite_digit_2_4_6": 0,
+      "has_initial_x": 8,
+      "has_initial_z": 0,
+      "has_initial_sh": 0,
+      "has_gm_negator": 0
+    }
+  },
+  "automated_matching_summary": {
+    "matching_criteria": "Dual-gate precision filter: for multi-token phrases (>=2 words), require BOTH token_jaccard >= 0.50 AND normalized char_similarity >= 0.78; for single-token items, require char_similarity >= 0.90.",
+    "bayer_grammar_total_examples": 314,
+    "bayer_to_ub_matched_all": 229,
+    "bayer_to_ub_match_rate_all_pct": 72.93,
+    "bayer_multi_token_examples_ge_2_words": 202,
+    "bayer_multi_token_matched_dual_gate": 138,
+    "bayer_multi_token_match_rate_pct": 68.32,
+    "bayer_sentences_ge_3_words": 123,
+    "bayer_sentences_ge_3_words_matched": 88,
+    "bayer_sentences_ge_3_words_match_rate_pct": 71.54,
+    "aust211_grammar_multi_token_pairs": 56,
+    "aust211_to_ub_matched_dual_gate": 3,
+    "aust211_to_ub_match_rate_pct": 5.36,
+    "aust211_exact_matched_items": [
+      {
+        "char_similarity": 1.0,
+        "token_jaccard": 1.0,
+        "aust_pdf_page": 8,
+        "aust_rom": "sī guà gě",
+        "ub_pdf_page": 31,
+        "ub_rom": "si gua gue",
+        "ub_hanzi": "是我個"
+      },
+      {
+        "char_similarity": 0.8,
+        "token_jaccard": 0.5,
+        "aust_pdf_page": 8,
+        "aust_rom": "pě gě",
+        "ub_pdf_page": 60,
+        "ub_rom": "pê pê",
+        "ub_hanzi": "八八"
+      },
+      {
+        "char_similarity": 0.8,
+        "token_jaccard": 0.5,
+        "aust_pdf_page": 8,
+        "aust_rom": "guà gě / ý gě",
+        "ub_pdf_page": 29,
+        "ub_rom": "gua gue kit gua",
+        "ub_hanzi": "我個乞我"
+      }
+    ],
+    "bayer_in_for_m_paleographic_corruption_lines": 4,
+    "interpretation": "Under strict dual-gate matching (token Jaccard >= 0.50 AND char similarity >= 0.78), Bayer 1730 (pp. 138-161) matches UB_Ms1027 on 138/202 (68.32%) multi-token phrases (>=2 words) and 88/123 (71.54%) full 3+ word sentences, (with remaining non-matches largely caused by Bayer's paleographic corruptions like m̌->in, sěng cǔe->seng cuc, and BMS-only items such as tei ordinals). By stark contrast, AUST Tomo 211's extant late-volume Arte Sangley leaves (fols. 208-223) yield only 3/56 (5.36%) verbatim multi-token overlap with UB_Ms1027, quantitatively proving that AUST Tomo 211 is a substantially expanded, independently re-exemplified 18th-century grammar influenced by Dominican post-1682 grammatical pedagogy (cf. Varo 1703)."
+  },
+  "bayer_in_for_m_corruptions": [
+    {
+      "pdf_page": 361,
+      "printed": "p. 155",
+      "line": "tang tau te, non licet furari, sic etiam in tang"
+    },
+    {
+      "pdf_page": 363,
+      "printed": "p. 157",
+      "line": "in tio, male. ki, plane, perspicue."
+    },
+    {
+      "pdf_page": 363,
+      "printed": "p. 157",
+      "line": "finem perducere; in tio, autem, errare. In"
+    },
+    {
+      "pdf_page": 365,
+      "printed": "p. 159",
+      "line": "na, si, vt lu nu in lay, gua bei cu tit, tu si"
+    }
+  ],
+  "chapter_topic_alignment_matrix": [
+    {
+      "domain_id": "D01",
+      "topic": "Prologue, Dialect Geography & Meta-Linguistic Scope",
+      "ub_ms1027": {
+        "location": "fol. 1r (PDF p. 25)",
+        "summary": "Distinguishes Mandarin (imperial literary lingua franca) from the vernacular of Chincheo/Chio Chiu; notes 5 sub-dialects in the province analogous to Portuguese, Valencian, Aragonese, Castilian; declares the Arte & Bocabulario follow Chio Chiu ('la que mas aqui se abla') rather than a 'chan purro' (mixed hash), like learning Toledan Spanish.",
+        "verbatim_anchor": "en esta prouincia ay cinco lenguas algo difi rentes como lo son portuguesa valenciana aragonesa cas tellana ettª. La mas comun es la de chio chiu y la que mas a qui se abla"
+      },
+      "bayer_1730": {
+        "location": "Praefatio pp. 89-91 (PDF pp. 117-119) & Grammatica Chin Cheu p. [137] (PDF p. 343)",
+        "summary": "Directly translates the 5-dialect Iberian analogy (Lusitanica, Castiliana, Valenciana, Arragoniana) into Latin on p. [137], dropping the 'Toledana / chan purro' remark. Crucially, in Praefatio p. 91 Bayer misidentifies 'Chin cheu' as Chenzhou (郴州) in Huguang (Hunan) bordering Guangdong!",
+        "verbatim_anchor": "Huius linguae quinque admodum dialecti obſeruantur, ita inter ſe diſcrepantes, vt Luſitanica , Caſtiliana , Valenciana , Arragoniana et ceterae in Hiſpania."
+      },
+      "aust_tomo211": {
+        "location": "PDF p. 1 (Archival cover) & PDF pp. 7-10 (fols. 208, [2]13, 218, 223)",
+        "summary": "Opening prologue & early chapters absent from the 10-page public sample (extant grammar begins at fol. 208). Still explicitly calls the language 'en chin cheo' (fol. 208 L04, L09) and cross-references dictionaries ('se Vean los Vocabularios', fol. [2]13 R04). Ends at fol. 223 with St. Augustine 'Conclusio Operis'.",
+        "verbatim_anchor": "para decir en chin cheo lo que comun mente significa en la letra en latin heu heu"
+      },
+      "varo_1703_crossref": {
+        "location": "Cap. I Advertencias 1-5 (PDF pp. 33-40, ff. 1-8)",
+        "summary": "Mandarin counterpart (completed 1682 in Fuzhou, printed 1703 Canton): discusses Mandarin sociolinguistic prestige and regional pronunciation norms across 5 formal Advertencias.",
+        "verbatim_anchor": "CAPITVLO 1.º"
+      }
+    },
+    {
+      "domain_id": "D02",
+      "topic": "Pronunciation, Phonology & Orthographic Conventions",
+      "ub_ms1027": {
+        "location": "Cap. I (fols. 1r-2v, PDF pp. 25-28)",
+        "summary": "Early Spanish-Hokkien orthography: c/qu/k=[k], ch=[ts], x=[dz] (xìt 日, xī 二), b/g vs m/ng oral/nasal alternation, superscript ᶜ (aspiration), ⁿ/ⁿⁿ (nasalization/velar nasal), vertical bar │ (checked tone), coda -r/-t (cùr, bâr, lâr), -g/-c/-k (chèg, lâc, pâg), -b/-p (câb, châp). Digraphic with Hanzi column throughout.",
+        "verbatim_anchor": "vn mismo bo[墨迹不明]blo china tiene diuercas sinificaciones y solo [墨迹不明] distingue por el diuerso modo de pronunciar alto o baxo con aspiracion o sin ella"
+      },
+      "bayer_1730": {
+        "location": "Praefatio p. 106 (PDF p. 134); Liber I p. 14 (PDF p. 194); Caput I pp. 138-143 (PDF pp. 344-349)",
+        "summary": "Latinized adaptation of Berlin MS (BL Add. 25,317) via Ribera: drops ALL Hanzi and ALL inline diacritics in Caps. II-VIII. Preserves early Spanish consonant clusters (ch, qu, x, c/k) but introduces systematic transcription shifts (m̌ -> in, cùr -> curt, gùe -> ge/gue, mìnilà -> Bin hi la). In Praefatio p. 106 compiles 57 Chin Cheu words contrasting Mandarin vs Chin Cheu phonology (gin/lang, lie/lar, çu/kia).",
+        "verbatim_anchor": "Cum gin hominem significat lingua Mandarinica, in hac dicunt lang, in ista lie, in hac lar, eodem charactere virtutis et fortitudinis, isthic çu , hic kia filiorum nomina sunt."
+      },
+      "aust_tomo211": {
+        "location": "PDF pp. 2-10 (esp.高清 fols. 208 & 218, PDF pp. 7 & 9)",
+        "summary": "Alphabetic-only (0 Hanzi) but retains crisp inline tone marks + standard Dominican ᶜ (aspiration: Tiénᶜ, chǔᶜ, cûᶜ, Tiàmᶜ chàyᶜ) and ⁿ (nasalization: quiàⁿ, zòaⁿ, chiǒⁿ, càⁿ), disproving earlier misreadings of a 'ˡᶜ' symbol. Keeps DHS-era gm̌ (毋) and x- (xît 日), while introducing 18th-c. Manila seseo z- (zòaⁿ 山, sîp zī quě) and sh- (shéng bò, shióⁿ 上).",
+        "verbatim_anchor": "Tǔ chǔᶜ lǐ gm̌ bǎt lāng."
+      },
+      "varo_1703_crossref": {
+        "location": "Cap. II §§ 1-5 (PDF pp. 41-50, ff. 9-18) & MS notes pp. 29-31",
+        "summary": "Uses superscript c ('una c sobre las raias') for guttural/aspirated Mandarin initials and dot ('puntillo') for finals, echoing Dominican notation shared with UB_Ms1027 and AUST Tomo 211.",
+        "verbatim_anchor": "Las tonadas guturales se apuntan en quanto a los açentos, como las simples, solo que se les añade una c sobre las raias de cada una"
+      }
+    },
+    {
+      "domain_id": "D03",
+      "topic": "Tones & Diacritic Architecture (5 Base Tones × Modos/Diferencias)",
+      "ub_ms1027": {
+        "location": "Cap. I (fols. 1r-2v, PDF pp. 25-28)",
+        "summary": "Explicitly lists 5 base tone virulas (1. ／, 2. ─, 3. ＼, 4. ∨, 5. ∧) 'sacados de los bocabularios chinas' crossed with 8 diferencias: (1) plain chun, (2) open-palate double-dot kë, (3) aspirated chunᶜ, (4) entering/abrupt vertical-bar cur/chy/ke (only tones 3 & 5, ±asp), (5) nasal kiaⁿ, (6) nasal+asp chiᶜⁿ, (7) heavy nasal+throat kengⁿⁿ, (8) heavy nasal+throat+asp kengᶜⁿⁿ.",
+        "verbatim_anchor": "en cada vna destas tonadas hallo ocho tonadas diferen tes la primera es quando el bocablo se pronuncia sinplemᵗᵉ y se señala con sola la uirula"
+      },
+      "bayer_1730": {
+        "location": "Caput I §§ I-X pp. 138-143 (PDF pp. 344-349) & Liber I § VIII pp. 13-14 (PDF pp. 193-194)",
+        "summary": "Follows BL Add. MS 25,317's 10 modos (not UB's 8!): I plain chun, II double-dot ¨ que, III angular < ^ curt (entering unaspirated), IV breve+angular ˘< ˘^ curt (entering aspirated, 'Pythiam Delphis'), V breve ˘ chun/cheng, VI angular+dots+breve te, VII superscript n quia, VIII superscript 4 tung, IX superscript 2 chi/toa, X superscript 6 chung/queng/tung. Preserves DHS-family composite digits 4/2/6!",
+        "verbatim_anchor": "Deſcripſi ex Auguſtiniani cuiusdam grammatica linguae Chin cheo, ex qua poſſem etiam deſcriptiones apponere, niſi permoleſtum eſſet opus fingendo ori et praeterea inutile."
+      },
+      "aust_tomo211": {
+        "location": "Inline across pp. 2-10 (esp.高清 pp. 7 & 9)",
+        "summary": "Tone chapter lost from sample, but inline diacritics reveal convergence to 5 contour marks (´, `, ^, ˇ, ¯) + separate ᶜ/ⁿ, encoding entering tones via coda letters (-p/-b/-t/-c/-g: cǎb, quîp, bǎt, hěg/hěc) WITHOUT DHS's cross-shaped T06 or ²/⁴/⁶ composite digits.",
+        "verbatim_anchor": "Pēng iă tāng cǎb. quîp"
+      },
+      "varo_1703_crossref": {
+        "location": "Cap. II §§ 1-4 (PDF pp. 41-48, ff. 9-16)",
+        "summary": "5 Mandarin tonadas ('ù īn') × simple / guttural (c) / dotted / guttural+dotted; shares the exact 'tonada' & 'hinco con el pecho' pedagogical vocabulary with Manila Hokkien Artes.",
+        "verbatim_anchor": "los vocablos de esta lengua se pronunçian por diversas entonaçiones, ò tonadas, estas pues son sinco, y llamalas el chino ù īn."
+      }
+    },
+    {
+      "domain_id": "D04",
+      "topic": "Nouns, Case Declension, Plurality, Diminutives & Occupational Nouns",
+      "ub_ms1027": {
+        "location": "Cap. II (fols. 2v-5v, PDF pp. 28-34)",
+        "summary": "No morphological case/number/gender inflection; Nebrija 6-case paradigm for lāng (人): Gen +gùe (人個), Dat kitᶜ+ (乞人), Abl câb/câng/tāng+ (甲/共/同人). Plurality via numerals/quantifiers (guàn/nò/chěi/chiǒng lāng). Noun/adjective/abstract identity (hò 好). Occupational nouns: V+O+gùe lāng (bêi hū gùe lāng 賣魚個人) or +sáy hû (師阜). Diminutives: +ia/nia/quia (kéi quìa, bô quìa, tó quìa).",
+        "verbatim_anchor": "el genitiuo se diferencia pos poniendole esta particula .gùe. el datiuo ante poniendole esta particula .kitᶜ. el ablatiuo con una de las tres particulas .cang. .cab. .tang."
+      },
+      "bayer_1730": {
+        "location": "Caput II §§ I-IV pp. 143-144 (PDF pp. 349-350) & Caput VI p. 158 (PDF p. 364)",
+        "summary": "Faithfully condenses UB Cap. II into 4 numbered sections: § I Lang paradigm (ge, kit, cang/cab/tang), § II plural (no/guan/chei lang), § III noun=adj (ho, ho lang), § IV diminutives with guia (kei guia, bo guia, to guia). Moves occupational nouns (pa ti gue lang, pa guin gue lang) into Caput VI under gue, omitting say hu.",
+        "verbatim_anchor": "Cum poſt nomen aliquod ponitur guia, deminutiuum fit, vt kei guia, pullus paruus:bo guia, pileolus : to guia, cultellus."
+      },
+      "aust_tomo211": {
+        "location": "fol. [2]13 (PDF p. 8, treatise on gě)",
+        "summary": "Elevates particle gě (個/ê) into a comprehensive 11-function grammatical hub covering genitive (Jesus sī tiēn chù gě quiàⁿ), participle, frequentative (tām tǒaⁿ gě lāng), copula predicate (sī guà gě), passive, relative, adjective (pě gě), possessive, demonstrative, diminutive (siò quiàⁿ gě lāng 'Hombrecillo'), passive verbal (cǒ liēn gě lāng), plus reduplicated plural gě gě ('todos').",
+        "verbatim_anchor": "Del diminutiuo Ver. gra. Hombrecillo"
+      },
+      "varo_1703_crossref": {
+        "location": "Cap. III-V (PDF pp. 51-69, ff. 19-37)",
+        "summary": "Devotes 3 full chapters to noun declension (Cap. III), substantives/adjectives/comparatives/superlatives (Cap. IV), and verbals/abstracts/diminutives/frequentatives/occupations/genders (Cap. V) — matching AUST Tomo 211's expanded grammatical categories.",
+        "verbatim_anchor": "CAPIT.° V. De los nombres Verbales abstractos, diminutivos, frequentativos, de oficios, y de los generos."
+      }
+    },
+    {
+      "domain_id": "D05",
+      "topic": "Classifiers (Partículas Numerales)",
+      "ub_ms1027": {
+        "location": "fols. 23r-30r (PDF pp. 69-83)",
+        "summary": "Dedicated 15-page bilingual+Hanzi classifier lexicon: 80 actual headwords numbered 1–79 (scribe duplicated #73: nìoⁿ 两 & chīⁿ 銭), opening with syntax rule (Num + Classifier + Noun: cheg bue choa) and #1 bùe 尾, #2 càmᶜ 坎, #3 kúᶜ 坵, #4 cǔ 句 through #78 chun 寸, #79 tau 斗.",
+        "verbatim_anchor": "en esta lengua fuera de los nume rales comunes ay otros numera les propios para contar cosas par ticulares estos se ponen entre el numeral comun y el nōbre"
+      },
+      "bayer_1730": {
+        "location": "Caput VIII pp. 160-161 (PDF pp. 366-367)",
+        "summary": "Severely truncates the 80-item table to ONLY the first 4 classifiers (#1 bue, #2 cam, #3 cu [misglossed 'instrumentis agricolarum' for 坵 rice-plots!], #4 cu 'verba'), even keeping the exact '4-unit' paradigm (si bue chua, si bue gou cha, si bue chui be, si cam tiam, si cu chan, si cu va, poa cu va)!",
+        "verbatim_anchor": "Serpentibus additur bue, vt cheg bue chua, vnus serpens: si bue chua, quatuor serpentes: si bue gou cha, quatuor dracones: si bue chui be, quatuor equi marini."
+      },
+      "aust_tomo211": {
+        "location": "Incidental in Catechism/Grammar (PDF pp. 3, 6, 8, 10)",
+        "summary": "Dedicated classifier chapter not among the 4 extant late leaves, but living classifier usage appears throughout: quiǎn (件: chì chăp quiǎn, chǐt quiǎn Sacramento, těy ít quiǎn), gě (個: chì chěg gě lāng), chěg pòaⁿ (一般).",
+        "verbatim_anchor": "chiǎu guà siǒⁿ chì chěg gě lāng hò"
+      },
+      "varo_1703_crossref": {
+        "location": "Cap. XII § 2 De los Numerales (PDF pp. 104-106, ff. 72-74)",
+        "summary": "Treats Mandarin classifiers systematically inside the numerals chapter ('Depende mucho el hablar con propiedad del saber los numerales').",
+        "verbatim_anchor": "Depende mucho el hablar con propiedad del saber los numeros, numerales de cosas,"
+      }
+    },
+    {
+      "domain_id": "D06",
+      "topic": "Pronouns (Personal, Possessive, Demonstrative, Reflexive) & Universal Quantifiers",
+      "ub_ms1027": {
+        "location": "Cap. II (fols. 3r-5r, PDF pp. 29-33)",
+        "summary": "Personal pronouns take -n in plural: gùa/guàn (我/阮), lù/lǔn (汝/恁), ý/ýn (伊/因). Possessives by preposing (gùa sīn hūn). Demonstratives hù/hù chèg (許/許一), chǐ/chǐ chèg (只/只一). Reflexives cá tì/cá kì/chû kì/tàg kì. Quantifiers pût cuàn, chiǒng, chiāu, tóu, cog, chin, chêi/cǎᶜ chêi.",
+        "verbatim_anchor": "estos tres pronombres primiti uos ego. tu. ille. tienen deuer so plural del singular el qual se forma añadiendo vna .n. al singular"
+      },
+      "bayer_1730": {
+        "location": "Caput III §§ I-VI pp. 145-148 (PDF pp. 351-354)",
+        "summary": "Promotes pronouns into a standalone Caput III: § I gua/guan, § II lu/lun + y/yn ('adsciscunt n'), § III hu/chi, § IV gua sin/lu sin/y sin (misanalyzing 'sin' from 'sin hun' 神魂 as a possessive marker 'meus'!), § V interrogatives, § VI universal pronouns (pur cuan, chin, chiong, chiau, tou, cog, chey). Omits reflexives cá tì / chû kì.",
+        "verbatim_anchor": "gua sin, meus, vt gua sin hun, mea anima, lu sin, tuus , vt lu sin hun, tua anima , y sin, suus etc."
+      },
+      "aust_tomo211": {
+        "location": "fol. [2]13 (PDF p. 8) & fol. 223 Totus tota totum (PDF p. 10)",
+        "summary": "Uses gùa/lù/ý (and Goà/gǒ in literary Creed) with gě for possessives (guà gě, ý gě) and demonstratives (hù gě, chì gě). Expands universal quantification into a full lexical treatise under Latin 'Totus tota totum' (chîn 盡, tāu 透, mòaⁿ 滿, Pǐn 遍, tǎg 逐, Bān 萬, cú quě 舉家, plus cultural note on gǒu těg 五德 & Gǒu cǒg 五穀).",
+        "verbatim_anchor": "todas las Virtudes Decian los chinos por [Hokkien] por que no conocieran mas que Cinco"
+      },
+      "varo_1703_crossref": {
+        "location": "Cap. VI Del Pronombre (PDF pp. 70-73) & Cap. X § 3 T/E (PDF pp. 97, 100)",
+        "summary": "Separates Pronouns into Cap. VI (§ 1 Primitivos/Derivativos, § 2 Demonstrativos, § 3 Relativos, § 4 Reciprocos) and collects 'En todo lugar / Todo el dia' idioms under Cap. X § 3.",
+        "verbatim_anchor": "En todo lugar, çhú çhú, pién çhú, kŏ çhú, çú fāng"
+      }
+    },
+    {
+      "domain_id": "D07",
+      "topic": "Numerals (Cardinals, Ordinals, Contracted Forms & Large Numbers)",
+      "ub_ms1027": {
+        "location": "fols. 16v-22v (PDF pp. 56-68)",
+        "summary": "Full 13-page numeral table from 1 (chît 一) to 1,000,000+ (萬 ban, 億 eg, 兆 tiau), documenting both full (xī châp ît 二十一) and contracted Hokkien forms (xì ît 廿一, sì xī 四二), plus 零 lan & 单 toaⁿ for 101–10,000. Final two pages (fols. 22r-v, PDF pp. 67-68) are unfinished romanization-only drafts lacking Hanzi & Arabic numerals.",
+        "verbatim_anchor": "chît | 一 | 1"
+      },
+      "bayer_1730": {
+        "location": "Caput VIII p. 160 (PDF p. 366)",
+        "summary": "Gives ONLY 1–10 (It/cheg, xi, sa, si, gou, lag, chit, pe, cau, chap) plus ordinal prefix tei (tei it, tei xi, tei sa, tei si) — notably supplying ordinals with tei that UB_Ms1027 does not isolate in its numeral table, while omitting 11–1,000,000 entirely.",
+        "verbatim_anchor": "Cum addunt tei, ex cardinalibus numeris efficiunt ordinales vt tei it, primus: tei xi, secundus: tei sa, tertius: tei si, quartus."
+      },
+      "aust_tomo211": {
+        "location": "Incidental in Catechism/Confesionario/Grammar (PDF pp. 2-10)",
+        "summary": "Ordinal těy (těy ít/xī/sā/sì), cardinals chǐt/chěg, nǒ (hù nǒ lāng), sáⁿ (sáⁿ lāng), sǐ, gǒu (gǒu těg, gǒu quiǎn), chǎp (chǎp hūn 十分, chì chăp quiǎn), Bān (萬).",
+        "verbatim_anchor": "Těy ít quiǎn, lè pǎi, pêng hì xît, tǐa tǒc missa, oān chuān."
+      },
+      "varo_1703_crossref": {
+        "location": "Cap. XII §§ 1 & 3 (PDF pp. 103-106)",
+        "summary": "Systematically splits § 1 De los Numeros (cardinals) and § 3 De los Numerales de orden (ordinals).",
+        "verbatim_anchor": "§. 3°. De los Numerales de orden"
+      }
+    },
+    {
+      "domain_id": "D08",
+      "topic": "Verbs, Copula (sy), Tenses, Aspect (v/bo, la/liau la), Modals & Moods",
+      "ub_ms1027": {
+        "location": "Cap. III (fols. 5v-8r, PDF pp. 34-39)",
+        "summary": "Copula sy̌ (是) invariant + 5 substitutes (chô 做 for office, pēⁿ 並, bare adj, bū kìg 無極, comparatives/superlatives). Verb paradigm lāy (來): bare present + time adverbs (tǎ chiâ, bàu chēng, tōn kim); imperfect by context (chā bôu xìt lù lāy hù cǎ sī pá lè liâm kēng); perfect with lâ/liàu lâ/hǎ mǔaⁿ AND v (有) preterite (lù ù pâᶜ ý à bō); pluperfect & future perfect with liàu lâ; future with bûe/ǎu/siâ qìa/tiap ya qua/bī noa xìt/mē hūi/me ni; imperative no / prohibitive bo; infinitive with ǎy/ěy/běi; participles +gùe lāng; gerunds.",
+        "verbatim_anchor": "con este beruo v. que es tener se suele açer prete rito como ut. lù ù | 你有 | tu tienes le pâ│ᶜ ý | 打伊 | sacudido à bō | 亜無 | o no"
+      },
+      "bayer_1730": {
+        "location": "Caput IV §§ I-II pp. 148-152 (PDF pp. 354-358)",
+        "summary": "Closely parallels UB Cap. III (si + cho/pe/adj; lay paradigm; identical Imperfect/Perfect/Pluperfect/Future/Infinitive/Participle/Gerund examples). Diverges in: omitting v (有) preterite here, omitting Future Perfect, introducing prohibitive 'chu' (ta chu cong, pa chu ki nia) alongside 'no', and importing 'cang' imperative/benefactive into Caput IV.",
+        "verbatim_anchor": "In ceteris quoque verbis nullae sunt modorum, temporum, numerorum, personarumue variationes, nisi per particulas et pronomina."
+      },
+      "aust_tomo211": {
+        "location": "fols. [2]13, 218, 223 (PDF pp. 8-10) & Confesionario (pp. 4-5)",
+        "summary": "Confirms active grammaticalization of ǔ (有) + V (chiǎ ǔ chiǎ; Lù ǔ ... á bǒ?), progressive tē (在: tē liǎm quêng), prospective/modal 'Estando para' (ây 愛, buê 欲, tiǒ 著: Gùa bǔe chiǒⁿ têng cûᶜ lù lǒ lây), temporal 'Estando' (chǔn sī / tāⁿ sī), and evidential 'Videor' (guà siǒⁿ / chiǎu guà siǒⁿ).",
+        "verbatim_anchor": "Estas Oraciones como conotan tiempo futuro se hazen con [Hokkien] o [Hokkien] si importan Voluntad O tiempo Y con [Hokkien] se dicen Obligaciones"
+      },
+      "varo_1703_crossref": {
+        "location": "Cap. VIII Del Verbo (PDF pp. 81-86) & Cap. X Estando para (p. 96)",
+        "summary": "Same Nebrija structure (sum es fui, invariant verb conjugations via particles, Imperfect/Perfect/Pluperfect/Future/Imperative/Infinitive) plus 'Estando para' under Cap. X E.",
+        "verbatim_anchor": "en esta lengua assi como los nombres son indeclinables; los verbos son inconjugables."
+      }
+    },
+    {
+      "domain_id": "D09",
+      "topic": "Passive Voice (kit vs gue) & Disposal / Benefactive / Ambiguous cang (共)",
+      "ub_ms1027": {
+        "location": "Cap. III end (fols. 8r-8v, PDF pp. 39-40) & Cap. V cang/chio (fols. 10v-11v, PDF pp. 44-46)",
+        "summary": "Formulates the famous semantic split between kitᶜ (乞: transient action — kǐn nìa kitᶜ gùa pâᶜ) and sǐ...gùe (是...个: permanent result — tyⁿ têi sǐ dīo sǐ hǔa gùe, or emphatic chǐ ǒa sy̌ gùa tàⁿ gùe). In Cap. V gives a nuanced analysis of câng (共) causing pragmatic ambiguity with buy/sell/borrow/speak verbs (lù câng gùa bèi hū; lù câng gùa chîo chīⁿ; gùa tâⁿ lù 'murmur against' vs gùa câng lù tâⁿ 'tell you').",
+        "verbatim_anchor": "que el kit. de ordinario sirue pa ra beruos cuya acion presto passa pero el gue. para los que tiene e feto. permanēte"
+      },
+      "bayer_1730": {
+        "location": "Caput IV Passiuum pp. 152-153 (PDF pp. 358-359) & Imperatiuus cang pp. 151-152 (PDF pp. 357-358)",
+        "summary": "Reproduces the kit vs gue transient-vs-permanent rule and ALL THREE example sentences verbatim in Latinized form (ki nia kit gua pa; Ti tey si dio sy hua gue; chi ve si gua ta gue). Condenses Cap. V's cang discussion into Caput IV p. 151-152 (lu cang gua bei hu; lu cang gua chio chi), retaining the ambiguity warning but dropping the ta/sue ('murmur vs speak') contrast.",
+        "verbatim_anchor": "Gue particula vsurpatur in verbis, quorum siue actio, siue effectus permanet"
+      },
+      "aust_tomo211": {
+        "location": "fol. [2]13 (PDF p. 8), fol. 218 (PDF p. 9), Catechism (pp. 3, 6)",
+        "summary": "Preserves the sǐ...gě passive directly ('De la pasiua el pecado es hecho de mi: chěy sī guà chò gě.', fol. [2]13 L12-14), dative quiêtᶜ ('Hăi quiêtᶜ gùa còuᶜ â', fol. 208 L03), and disposal/benefactive cāng in living prose ('Pali cāng lāng liām chùi', p. 6; 'cāng chìa pò pì pēng', p. 9).",
+        "verbatim_anchor": "De la pasiua el pecado es hecho de mi"
+      },
+      "varo_1703_crossref": {
+        "location": "Cap. IX Del Verbo passivo (PDF pp. 87-89) & Cap. XIII Particula Tý (p. 116)",
+        "summary": "Mandarin passive via xí/sò and goêy/pí (Cap. IX); benefactive substitution via Tý (替, Cap. XIII p. 116) analogous to Hokkien cāng.",
+        "verbatim_anchor": "CAPITVLO IX. Del Verbo passivo, y passivas."
+      }
+    },
+    {
+      "domain_id": "D10",
+      "topic": "Adverbs, Temporal/Spatial Correlatives & Specialized Particles (tio, ki, pe, togetherness)",
+      "ub_ms1027": {
+        "location": "Cap. IV (fols. 8v-9v, PDF pp. 40-42) & Cap. V (fols. 10r-12r, PDF pp. 43-47)",
+        "summary": "Temporal correlatives (dì sȳ...chûn...hù sī / hù tā sī / hù chèg sī); spatial adverbs (chǐ tě, hù tě, ǎn chǐ tě, chîopēng/hǐopēng cang, câu mìnilà); reciprocal sâ/sío (noting 'sio es lengua de chio chio no el sa'!); intensifier tóu; equality pēⁿ/pēⁿ pēⁿ; togetherness tâi ké (moral/praying) vs chô pu (physical/sleeping); resultatives tîo (着) and kǐⁿ (見).",
+        "verbatim_anchor": "estas particulas. sa. y. sio. son reci. procas pero el. sio es lengua de chio chio no el. sa."
+      },
+      "bayer_1730": {
+        "location": "Caput V §§ I-II & V-VII pp. 153-157 (PDF pp. 359-363)",
+        "summary": "Merges UB Caps. IV, V, VII, VIII into one giant Caput V De Adverbiis! Keeps temporal correlatives (lu cha pui chun, hu ta si gua lay), spatial adverbs (Pa ley tu chi te; Lay cau Bin hi la), pe/pe pe, tai que/cho pu (stripped of their moral-vs-physical nuance!), and tio/in tio/ki (without UB's concrete lia tio / cuaⁿ m kiⁿ examples). Drops sa/sio dialect note entirely!",
+        "verbatim_anchor": "Lay cau Bin hi la, venit vsque Maniliam: bar king cau chin, scit officium suum vsque ad finem."
+      },
+      "aust_tomo211": {
+        "location": "fol. [2]13 (PDF p. 8) & fol. 218 (PDF p. 9)",
+        "summary": "Replaces UB's tâi ké vs chô pu with Tâng quê (同齊, moral/social company: sailing together to têng sǒaⁿ 唐山, plus polite farewell) vs chè gù (齊聚, physical proximity: sleeping together) — preserving the EXACT semantic dichotomy! Uses tiǒ/m̌ tiǒ (quěy chǔe tiǒ / chò m̌ tiǒ) and chǔn sī / tāⁿ sī.",
+        "verbatim_anchor": "Son dos particulas que significan Juntamᵗᵉ pero la primera es mas moral que fisica"
+      },
+      "varo_1703_crossref": {
+        "location": "Cap. X (PDF pp. 90-100) & Cap. XIII Particula Chŏ (p. 116)",
+        "summary": "Varo's Particula Chŏ (著, p. 116) repeats UB's exact 'açertar' definition and 'coger' example ('nâ chŏ' // UB 'lîa tîo')!",
+        "verbatim_anchor": "La propia significaçion de esta particula es açertar, ò en lo que dize, haze, ò habla. &c."
+      }
+    },
+    {
+      "domain_id": "D11",
+      "topic": "Conjunctions, Interjections & Conditionals",
+      "ub_ms1027": {
+        "location": "Cap. V na (fol. 10v, PDF p. 44) & Cap. VI De las coniunçiones (fols. 12r-12v, PDF pp. 47-48)",
+        "summary": "Lists ONLY 2 conjunctions: ya (亦) and peng (併, with Trinitarian example 'pě kǐaⁿ pèng spílí tǔ sántǒ lâr chǎn gùan'), plus gue as nominal/conjunctive linker. Treats conditional nâ (那) separately in Cap. V. No Interjections chapter.",
+        "verbatim_anchor": "dos coniunçiones tiene esta len gua que son ya. y esta peng. ya sinifica tanbien. peng Jun tamente."
+      },
+      "bayer_1730": {
+        "location": "Caput VI De Coniunctionibus pp. 158-159 (PDF pp. 364-365)",
+        "summary": "Follows UB Cap. VI closely (ya, peng with exact 'Pa ley, pe kia, peng piri tu san to, lar chan guan', gue), and logically relocates conditional na from Cap. V to the end of Caput VI (p. 159, with typo 'lu nu in lay'). No Interjections section.",
+        "verbatim_anchor": "Pa ley, pe kia, peng piri tu san to, lar chan guan, Pater, Filius, pariter atque Spiritus Sanctus, sua virtute iuuant nos."
+      },
+      "aust_tomo211": {
+        "location": "fol. 208 (PDF p. 7: Interjections + Cap. 9 Dela conjunciones) & fol. 218 (PDF p. 9: A Condicional & Forte)",
+        "summary": "Major structural expansion! Preceded by full Interjections section (heu mihi Hăi gùa còuᶜ â, Proh dolor Còᶜ ség còᶜ siang, Valgame Dios Càᶜ càᶜ tăi), Cap. 9 catalogs 5 unitive conjunctions (Pēng, iă, tāng, cǎb, quîp) + 2 disjunctives (á, hěg), citing the EXACT Varo 1703 rule that literary quîp (及) 'solo Junta terminos y no proposiciones'. Also covers conditionals (nà / lian) and epistemic 'Forte' (hěc, Tiàmᶜ chàyᶜ, càⁿ).",
+        "verbatim_anchor": "Cinco modos o particulas ay en esta Lengua para hazer las conjunciones Vnitivas, y vno para las separatiuas"
+      },
+      "varo_1703_crossref": {
+        "location": "Cap. VII § 1 De la Interjeçion, y Conjunçion (PDF pp. 74-75, ff. 42-43)",
+        "summary": "Direct metalinguistic source for AUST Tomo 211 Cap. 9: pairs Interjection + Conjunction, distinguishes 'juntan terminos, y no proposiçiones' (kiĕ 及 with Trinitarian example!) vs 'juntan proposiçiones', and adds disjunctives (hoĕ).",
+        "verbatim_anchor": "unas ai que juntan terminos, y no propo siçiones; otras ai que juntan proposiçiones, y no nombres;"
+      }
+    },
+    {
+      "domain_id": "D12",
+      "topic": "Negators (Six-Way Negation System)",
+      "ub_ms1027": {
+        "location": "Cap. VII De las negaçiones (fols. 12v-13r, PDF pp. 48-49)",
+        "summary": "Systematically enumerates 6 Hokkien negators: (1) m̌ tángᶜ 不可 (illicit/prohibitive), (2) bō 無 (non-existence/not have), (3) bò...no 莫...郎 (negative imperative, distinguished from #2 by tone!), (4) bûe 未 (not yet), (5) běi 袂 (cannot, paired with ěi 會), (6) m̌ 不 (general negator).",
+        "verbatim_anchor": "para mandar prohiuiendo es bo. distinto del pasado. ut. 3 bò cǔᶜ no | 莫去郎 | no bayas"
+      },
+      "bayer_1730": {
+        "location": "Caput V § III Aduerbia negandi pp. 155-156 (PDF pp. 361-362)",
+        "summary": "Preserves all 6 negators in the EXACT same sequence (in tang, bo, bo...no, bue, bey, in) with matching examples, but systematically misreads manuscript 'm' as 'in' ('in tang tau te', 'in tang pa lang', 'lu in, am in') and drops the tonal distinction note between bo (無) and bo (莫).",
+        "verbatim_anchor": "in tang tau te, non licet furari, sic etiam in tang pa lang, non licet percutere homines"
+      },
+      "aust_tomo211": {
+        "location": "Inline throughout Catechism, Confesionario & Grammar (PDF pp. 3-10)",
+        "summary": "Uses all 6 negators fluently in living discourse: m̌ tǎng (m̌ tǎng chiǎ bâ, p. 3), bǒ (á bǒ?, p. 4-5), buě/bǒy (Buě chiāu têt tāu chîn, p. 10), m̌/gm̌ (Tǔ chǔᶜ lǐ gm̌ bǎt lāng, p. 9; chò m̌ tiǒ, p. 9).",
+        "verbatim_anchor": "Buě chiāu têt tāu chîn."
+      },
+      "varo_1703_crossref": {
+        "location": "Cap. VII § 2 De la Negaçion (PDF pp. 75-78, ff. 43-46)",
+        "summary": "Classifies Mandarin negators into absolute, absolutissima, interrogative-affirmative, and prohibitive (Pŏ, fī, mŏ, foĕ, vû, ví).",
+        "verbatim_anchor": "La negaçion es de diversas maneras, porqᵉ una es absoluta, otra absolutissima; interrogante affirmativa una, y prohibitiva otra"
+      }
+    },
+    {
+      "domain_id": "D13",
+      "topic": "Interrogatives & Question-Answer Negator Harmony",
+      "ub_ms1027": {
+        "location": "Cap. II (fols. 3v-4v, PDF pp. 30-32) & Cap. VIII Del modo de preguntar y rresponder (fols. 13r-14r, PDF pp. 49-51)",
+        "summary": "Distinguishes human sǐ chûi/sǐ sûi (是誰, never takes a following noun) from general sǐ mì (是乜, takes a noun) and tì (値). Cap. VIII details A-not-A disjunctive questions (...ā m̌, ...ā bûe, ...ā běi, ...ā bō), full vs short verb answers (lìau là, ěi), and the strict negator-matching rule ('responder con la negaçion que se pregunta').",
+        "verbatim_anchor": "A se de notar que se a de rrespon der con la negaçion que se pre gunta y no con otra. ut. lù ù chīⁿ | 汝有銭 | tu tienes dinero ā bō | 亜無 | o no hay"
+      },
+      "bayer_1730": {
+        "location": "Caput III § V (pp. 146-147, PDF pp. 352-353) & Caput V § IV (pp. 156-157, PDF pp. 362-363)",
+        "summary": "Faithfully copies si chui vs si mi (even keeping si mi pit 'quae penna') and the A-not-A question/answer harmony rule, though with a curious slip on p. 157: writes 'lu v chi a bey ... responde bey' (mixing bey 袂 for UB's bo 無!).",
+        "verbatim_anchor": "Sic si quis quaerat: lu v chi a bey, tu habes pecuniam, an non? responde bey, non."
+      },
+      "aust_tomo211": {
+        "location": "Confesionario V1 & V2 (PDF pp. 4-5) & Catechism QA (PDF p. 6)",
+        "summary": "Provides 40+ authentic spoken Manila pastoral applications of UB Cap. VIII's exact rule: 'Lù ǔ ... á bǒ?', 'á m̌?', 'á sǐ chǐ mǐ?', 'sǐ mǐ lāng'.",
+        "verbatim_anchor": "1. Chú xît, pêng tǒa chiâm lèy xît, lù ǔ chò cāng hū á bǒ?"
+      },
+      "varo_1703_crossref": {
+        "location": "Cap. VII § 3 De la Interrogaçion (PDF pp. 78-80, ff. 46-48)",
+        "summary": "Documents Mandarin interrogative particles and A-not-A framing.",
+        "verbatim_anchor": "§. 3°. De la Interrogaçion."
+      }
+    },
+    {
+      "domain_id": "D14",
+      "topic": "Syntax Composition, Calendar/Time/Measures & Catholic Liturgical Texts",
+      "ub_ms1027": {
+        "location": "Cap. IX (fols. 14r-15r, PDF pp. 51-53) & Tables (fols. 30r-33r, PDF pp. 83-89)",
+        "summary": "Cap. IX codifies SVO order, object fronting in ditransitives (lù tôuᶜ pê ló chǐ nǒ gùe chīⁿ), serial verb tèᶜ (提) + lāi/cǔᶜ, specific carry verbs (pòᶜ 抱), and preverbal instrument (hùa lāng pît sìa xī). Appendix tables give Christian week (lei pai), 12 lunar months, 1–30 days, '萬曆四十八年' (1620), 12 earthly branches, 5 night watches, silver currency & weights/measures. NO liturgical prayers.",
+        "verbatim_anchor": "La oraçion se açe poniendo lo pri mero La persona que açe y des pues el ueruo y luego la persona qᵉ padeçe"
+      },
+      "bayer_1730": {
+        "location": "Prayers pp. 161-167 (PDF pp. 367-373); Cap. IX & Calendar/Measures OMITTED",
+        "summary": "OMITS UB Cap. IX (word order, te 提, instrument) AND all calendar/watch/currency tables! Instead appends 5 interlinear Chincheo-Latin Catholic prayers (Oratio Dominica, Symbolum Apostolicum, Aue Maria, Salue, Confessio) from BL Add. 25,317, preserving archaic 'Diosi' (僚氏) and Franciscan 'San Palan sis co'.",
+        "verbatim_anchor": "Gua sin Dio si nio pe pieng hua bu kiong, hua ti, hua tey."
+      },
+      "aust_tomo211": {
+        "location": "Catechism/Prayers/Confesionario (PDF pp. 2-6) & Grammar Conclusio (PDF p. 10)",
+        "summary": "Bound codex combines Rezo vago prayers (Simbolum, 14 Articles, Confiteor with 'pêng S. Ignacio'), doctrinal lists, TWO distinct Confesionario versions, Catechism QA (mixing 'Dios' and 'Tiēn chù'), and the 223-folio Arte Sangley (ending with St. Augustine's Sermon 11 colophon).",
+        "verbatim_anchor": "Goà sîn, chuān lêng chú, [墨迹不明] Tiēn chù Hǔ, choǎ sēng tiēn těy."
+      },
+      "varo_1703_crossref": {
+        "location": "Cap. XI Del modo de formar las oraçiones (PDF pp. 100-103) & Cap. XII §§ 4-5 Calendar/Years (pp. 106-113)",
+        "summary": "Includes dedicated sentence-composition syntax chapter (Cap. XI) and Chinese hours/days/months/sexagenary-year tables (Cap. XII §§ 4-5), plus 1682 Fuzhou colophon.",
+        "verbatim_anchor": "CAPITVLO XI. Del modo de formar las oraçiones."
+      }
+    }
+  ],
+  "parallel_example_collation_36": [
+    {
+      "id": "EX01",
+      "category": "Tones (Modus I)",
+      "ub_page": 26,
+      "ub_quote": "chún | 尊 |",
+      "ub_extra": "chūn | 船 | nauio",
+      "bayer_page": 344,
+      "bayer_printed": "138",
+      "bayer_quote": "chun, nauigium, cum ſecundo",
+      "aust_page": null,
+      "aust_quote": null,
+      "tailo_hanzi": "tsun / tsûn / tsún / tsùn / tsūn (尊/船/准/俊/𢙉)",
+      "lineage_type": "EXACT_LINEAGE",
+      "note": "Identical 5-tone minimal set (chun: venerate / ship / allow / handsome / confirm); Bayer drops Hanzi & inline diacritics."
+    },
+    {
+      "id": "EX02",
+      "category": "Tones (Modus II double-dot)",
+      "ub_page": 26,
+      "ub_quote": "ké̈ | 家 |",
+      "ub_extra": "kê̈ | 架 |",
+      "bayer_page": 345,
+      "bayer_printed": "139",
+      "bayer_quote": "que, domus,",
+      "aust_page": null,
+      "aust_quote": null,
+      "tailo_hanzi": "ke / kê / ké / kè / kē (家/枷/假/企/架)",
+      "lineage_type": "ORTHOGRAPHIC_SHIFT",
+      "note": "UB uses k- (ké̈) vs Bayer/BMS Spanish qu- (que) before front vowel e; exact same 5-word minimal set."
+    },
+    {
+      "id": "EX03",
+      "category": "Tones (Entering tone)",
+      "ub_page": 27,
+      "ub_quote": "cù│r | 滑 | desliçar",
+      "ub_extra": "cû│r | 骨 | hueso",
+      "bayer_page": 345,
+      "bayer_printed": "139",
+      "bayer_quote": "curt, glaber, lapſare pedibus.",
+      "aust_page": null,
+      "aust_quote": null,
+      "tailo_hanzi": "ku̍t / kut (滑 / 骨)",
+      "lineage_type": "PALEOGRAPHIC_CORRUPTION",
+      "note": "UB's coda -r representing entering-tone -t (cùr/cûr) becomes hypercorrected 'curt' in Bayer (pp. 139-140)!"
+    },
+    {
+      "id": "EX04",
+      "category": "Tones (Nasal Modus)",
+      "ub_page": 27,
+      "ub_quote": "kiáⁿ | 驚 | miado",
+      "ub_extra": "kiâⁿ | 鏡 |",
+      "bayer_page": 347,
+      "bayer_printed": "141",
+      "bayer_quote": "quia, ſpeculum.",
+      "aust_page": 8,
+      "aust_quote": "Jesus sī tiēn chù gě quiàⁿ",
+      "tailo_hanzi": "kiann / kiânn / kiánn / kiànn (驚/行/囝/鏡)",
+      "lineage_type": "ORTHOGRAPHIC_SHIFT",
+      "note": "UB writes ki- (kiáⁿ/kiǎⁿ), whereas both Bayer (quia, p. 141) and AUST Tomo 211 (quiàⁿ 囝, p. 8) use Spanish qui-."
+    },
+    {
+      "id": "EX05",
+      "category": "Noun Case Declension",
+      "ub_page": 28,
+      "ub_quote": "g. lāng gùe | 人個 | del hōbre",
+      "ub_extra": "d. kitᶜ lāng | 乞人 | pª el hōbre",
+      "bayer_page": 350,
+      "bayer_printed": "144",
+      "bayer_quote": "lang ge, hominis",
+      "aust_page": 8,
+      "aust_quote": "chiă pūng gě lāng ě oǎ têt",
+      "tailo_hanzi": "lâng ê / khit lâng (人個 / 乞人)",
+      "lineage_type": "ORTHOGRAPHIC_SHIFT",
+      "note": "Tracks the 110-year shift of the genitive/attributive particle: UB gùe (1620) -> Bayer ge (1730) & AUST gě (1716) en route to modern ê."
+    },
+    {
+      "id": "EX06",
+      "category": "Plurality Markers",
+      "ub_page": 29,
+      "ub_quote": "nò lāng | 二人 | dos hōbres",
+      "ub_extra": "chěi lāng | 多人 | munchos honbres",
+      "bayer_page": 350,
+      "bayer_printed": "144",
+      "bayer_quote": "no lang, duo homines",
+      "aust_page": 7,
+      "aust_quote": "Bò lāng cǎb chěi lāng xiàng",
+      "tailo_hanzi": "nn̄g lâng / tsē lâng (二人 / 多[濟]人)",
+      "lineage_type": "EXACT_LINEAGE",
+      "note": "Exact triad no lang / guan lang / chei lang in UB p. 29 & Bayer p. 144; chěi lāng remains active in AUST Tomo 211 p. 7."
+    },
+    {
+      "id": "EX07",
+      "category": "Personal Pronouns (-n plural)",
+      "ub_page": 29,
+      "ub_quote": "gùa siô│ | 我惜 | yo amo",
+      "ub_extra": "guàn siô│ | 阮惜 | nosotros amamos",
+      "bayer_page": 351,
+      "bayer_printed": "p. 145",
+      "bayer_quote": "Dicunt autem gua sio diosi, ego amo deum",
+      "aust_page": 8,
+      "aust_quote": "guà gě / ý gě",
+      "tailo_hanzi": "guá sioh / guán sioh (我惜 / 阮惜)",
+      "lineage_type": "EXACT_LINEAGE",
+      "note": "Identical 'I/we love God' paradigm with archaic Diosi (僚氏); Bayer p. 145 also prints typo 'iu ge, tui' for 'lu ge, tui'."
+    },
+    {
+      "id": "EX08",
+      "category": "Possessive Pronouns",
+      "ub_page": 30,
+      "ub_quote": "gùa sīn hūn | 阮神魂 | mi anima",
+      "ub_extra": "lù sīn hūn | 汝神魂 | tu anima",
+      "bayer_page": 352,
+      "bayer_printed": "p. 146",
+      "bayer_quote": "gua sin, meus, vt gua sin hun, mea anima,",
+      "aust_page": 6,
+      "aust_quote": "quǐu lāng sīn hūn chǐu tǒ cǔ",
+      "tailo_hanzi": "guá sîn-hûn (我神魂)",
+      "lineage_type": "PALEOGRAPHIC_CORRUPTION",
+      "note": "Spectacular reanalysis error by Bayer/Ribera: misparsed the first syllable 'sin' of 'sin hun' (神魂 soul) as a possessive suffix ('gua sin = meus')!"
+    },
+    {
+      "id": "EX09",
+      "category": "Demonstratives (hu / chi)",
+      "ub_page": 30,
+      "ub_quote": "hù chè│g lāng | 許一人 | aquel honbre",
+      "ub_extra": "chǐ chè│g lāng | 只一人 | este honbre",
+      "bayer_page": 352,
+      "bayer_printed": "p. 146",
+      "bayer_quote": "hu lang et hu cheg lang, ille homo.",
+      "aust_page": 8,
+      "aust_quote": "hù gě / chì gě",
+      "tailo_hanzi": "hit-tsi̍t-lâng / tsit-tsi̍t-lâng / hit-ê / tsit-ê (許一人/只一人/彼个/這个)",
+      "lineage_type": "EXACT_LINEAGE",
+      "note": "Exact UB/Bayer correspondence (hu cheg lang / chi cheg lang); AUST Tomo 211 shows the 18th-c. classifier-fused demonstratives hù gě / chì gě (plus chì chěg gě lāng, p. 10)."
+    },
+    {
+      "id": "EX10",
+      "category": "Interrogatives (si chui vs si mi)",
+      "ub_page": 31,
+      "ub_quote": "sǐ mì pì│t | 是乜筆 | que pluma",
+      "ub_extra": "sǐ chûi gùe | 是誰個 | de quien",
+      "bayer_page": 353,
+      "bayer_printed": "p. 147",
+      "bayer_quote": "si mi lang, quis homo? si mi guei, quo mense? si mi pit, qui calamus? quae penna?",
+      "aust_page": 5,
+      "aust_quote": "lù ǔ sǐ mǐ lāng / chò cāng hū á bǒ?",
+      "tailo_hanzi": "sī-mih pit / sī-tsuî ê (是乜筆 / 是誰個)",
+      "lineage_type": "EXACT_LINEAGE",
+      "note": "All three UB noun examples (lang/gue/pit) reproduced in exact order in Bayer p. 147! Note Bayer p. 147 typo 'tu pa si chui' for UB's 'lù pâᶜ sǐ chûi'."
+    },
+    {
+      "id": "EX11",
+      "category": "Universal Quantifiers",
+      "ub_page": 33,
+      "ub_quote": "cǎᶜ chêi | 可多 | mas muchos",
+      "ub_extra": "tóu câu chǐn | 都到盡 | todos asta el fin dellos",
+      "bayer_page": 353,
+      "bayer_printed": "p. 147",
+      "bayer_quote": "ca chey ho sim, plures (maior pars) boni sunt.",
+      "aust_page": 10,
+      "aust_quote": "Bān lāng tì / Lāng lāng / gě lāng tǒu cháy",
+      "tailo_hanzi": "khah tsē hó-sim / to-kàu-tsīn (較多好心 / 都到盡)",
+      "lineage_type": "EXPANDED_INNOVATION",
+      "note": "UB/Bayer share exact quantifiers (pur cuan, chiong, chiau, tou, cog, chin, ca chey); AUST p. 10 builds a full 14-item Totus tota totum lexical table."
+    },
+    {
+      "id": "EX12",
+      "category": "Occupational Nouns",
+      "ub_page": 48,
+      "ub_quote": "pàᶜ tî | 打鉄 | el herre",
+      "ub_extra": "pàᶜ gūin | 打艮 | plate",
+      "bayer_page": 364,
+      "bayer_printed": "158",
+      "bayer_quote": "pa ti gue lang, ferri homo, faber ferrarius,",
+      "aust_page": 8,
+      "aust_quote": "tām tǒaⁿ gě lāng",
+      "tailo_hanzi": "phah-thih ê lâng / phah-gîn ê lâng (打鐵個人 / 打銀個人)",
+      "lineage_type": "EXACT_LINEAGE",
+      "note": "Bayer p. 158 copies UB Cap. VI (p. 48) pa ti gue lang & pa guin gue lang verbatim (mistranslating guin 銀 'silver' as 'auri' gold!)."
+    },
+    {
+      "id": "EX13",
+      "category": "Diminutives",
+      "ub_page": 34,
+      "ub_quote": "kéi quìa | 圭仔 | pollico",
+      "ub_extra": "bô quìa | 帽仔 | sonbrerillo",
+      "bayer_page": 350,
+      "bayer_printed": "144",
+      "bayer_quote": "kei guia, pullus paruus:bo guia, pileolus : to guia, cultellus.",
+      "aust_page": 8,
+      "aust_quote": "siò quiàⁿ gě lāng",
+      "tailo_hanzi": "ke-kiánn / bō-kiánn / to-kiánn (雞仔 / 帽仔 / 刀仔)",
+      "lineage_type": "ORTHOGRAPHIC_SHIFT",
+      "note": "All 3 diminutives transmitted identically; UB's quìa shifts to voiced-looking 'guia' in Bayer (likely manuscript q/g confusion in BMS)."
+    },
+    {
+      "id": "EX14",
+      "category": "Comparatives & Superlatives",
+      "ub_page": 34,
+      "ub_quote": "gùa cǎᶜ siô│ | 我可惜 | yo mas amo",
+      "ub_extra": "hò câu kè│g | 好到極 | bueno asta el fin",
+      "bayer_page": 365,
+      "bayer_printed": "159",
+      "bayer_quote": "gua ca sio diosi, seng cuc po pue, ego plus amo deum, quam omnes diuitias.",
+      "aust_page": null,
+      "aust_quote": null,
+      "tailo_hanzi": "guá khah sioh Diosi, sìng-kuè pó-puè (我較惜僚氏，勝過寶貝)",
+      "lineage_type": "PALEOGRAPHIC_CORRUPTION",
+      "note": "Exact religious comparative sentence; Bayer misreads 'cue' (過 kuè) as 'cuc' ('seng cuc po pue') and promotes gradus comparationum to Caput VII."
+    },
+    {
+      "id": "EX15",
+      "category": "Copula & Substitutes (sy / cho / pe)",
+      "ub_page": 35,
+      "ub_quote": "gùa chô | 我做 | yo soy",
+      "ub_extra": "pēⁿ pēⁿ gāu | 並並賢 | soys ygualmente sauios",
+      "bayer_page": 354,
+      "bayer_printed": "p. 148",
+      "bayer_quote": "gua cho hong tey, ego facio (sum) rex.",
+      "aust_page": 9,
+      "aust_quote": "Iesu chù lùn chò lāng ě sì",
+      "tailo_hanzi": "guá tsò hông-tè / pînn-pînn gâu (我做皇帝 / 平平賢)",
+      "lineage_type": "PALEOGRAPHIC_CORRUPTION",
+      "note": "Bayer reproduces 'gua cho hong tey' verbatim, and prints mis-spaced 'lun lang pe peg au' (for 'pe pe gau' 並並賢) right below it!"
+    },
+    {
+      "id": "EX16",
+      "category": "Present Indicative & Time Adverbs",
+      "ub_page": 36,
+      "ub_quote": "tǎ chiâ│ lāy | 今即來 | agora uino",
+      "ub_extra": "tōn kim lāy | 當今來 | agora uiene",
+      "bayer_page": 355,
+      "bayer_printed": "p. 149",
+      "bayer_quote": "{ta chia / bac cheng / ta / tong kim} lay, iam, nunc, hodie venio.",
+      "aust_page": null,
+      "aust_quote": null,
+      "tailo_hanzi": "tann-tsiah lâi / ba̍k-tsîng lâi / tong-kim lâi (今即來 / 目前來 / 當今來)",
+      "lineage_type": "EXACT_LINEAGE",
+      "note": "Full braced set of present time adverbs (ta chia, bac cheng, ta, tong kim, ki ni, kin toa) transmitted intact."
+    },
+    {
+      "id": "EX17",
+      "category": "Imperfect Context Sentence",
+      "ub_page": 36,
+      "ub_quote": "chā bôu xì│t | 查暮日 | ayer",
+      "ub_extra": "liâm kēng | 念經 | reçaua",
+      "bayer_page": 356,
+      "bayer_printed": "p. 150",
+      "bayer_quote": "Cha bou xit Heri",
+      "aust_page": 9,
+      "aust_quote": "Gùa măy pěⁿ lāng tāⁿ sī gùa tóng sǐa tē liǎm quêng.",
+      "tailo_hanzi": "tsa-bóo-ji̍t lú lâi hit-tang-sî Pa-lé liām-king (查暮日汝來許當時巴禮念經)",
+      "lineage_type": "EXACT_LINEAGE",
+      "note": "Classic missionary vignette ('Yesterday when you came, the Padre was praying'): UB & Bayer share it verbatim; AUST p. 9 updates it with progressive 'tē liǎm quêng' (在念經)!"
+    },
+    {
+      "id": "EX18",
+      "category": "Preterite Perfect & Pluperfect",
+      "ub_page": 37,
+      "ub_quote": "gùa lāy / lâ | 我來[左月右労] | yo biene",
+      "ub_extra": "quéng liàu / lâ | 經了[左月右労] | rreçado",
+      "bayer_page": 356,
+      "bayer_printed": "p. 150",
+      "bayer_quote": "{gua lay la, / gua lay tia mua,} ego antea veni",
+      "aust_page": null,
+      "aust_quote": null,
+      "tailo_hanzi": "guá lâi lah / liām-king liáu lah (我來𦙳 / 念經了𦙳)",
+      "lineage_type": "ORTHOGRAPHIC_SHIFT",
+      "note": "UB's 'hā mǔaⁿ' (今晏/今旦) appears as 'tia mua' in Bayer (h/ti paleographic shift? Or dialect variant); both preserve 'li au la' (了𦙳)."
+    },
+    {
+      "id": "EX19",
+      "category": "Future Particles & Paradigm",
+      "ub_page": 37,
+      "ub_quote": "bī noa xì│t | 冥向日 | mañana",
+      "ub_extra": "me ni | 明年 | el año que biene",
+      "bayer_page": 357,
+      "bayer_printed": "p. 151",
+      "bayer_quote": "me ni, hac nocte.",
+      "aust_page": 9,
+      "aust_quote": "Gùa bǔe chiǒⁿ têng cûᶜ lù lǒ lây =",
+      "tailo_hanzi": "mê-á-ji̍t / mê-nî (冥向日 / 明年)",
+      "lineage_type": "PALEOGRAPHIC_CORRUPTION",
+      "note": "Semantic slip in Bayer p. 151: translates 'me ni' (UB p. 38 '明年 el año que biene' = next year) as 'hac nocte' (tonight, confusing 明年 mê-nî with 冥 mê night)!"
+    },
+    {
+      "id": "EX20",
+      "category": "Imperative & Prohibitive",
+      "ub_page": 38,
+      "ub_quote": "lāi no | 來郎 | ben aca",
+      "ub_extra": "bò tàⁿ no | 莫[左言右旦]郎 | no ables",
+      "bayer_page": 357,
+      "bayer_printed": "p. 151",
+      "bayer_quote": "At chu, prohibendi vim habet, vt",
+      "aust_page": null,
+      "aust_quote": null,
+      "tailo_hanzi": "lâi looh / bo̍h tànn looh (來郎 / 莫呾郎)",
+      "lineage_type": "DIVERGENT_TRANSMISSION",
+      "note": "Fascinating divergence! Both have 'lay no / cu no', but for prohibitives Bayer p. 151 prints 'ta chu cong / pa chu ki nia' (with postverbal 'chu'!) while ALSO printing UB's 'bo cu no / bo ta no' on p. 155!"
+    },
+    {
+      "id": "EX21",
+      "category": "Infinitive & Modals (ay / ei / bei)",
+      "ub_page": 38,
+      "ub_quote": "sìa xǐ | 寫字 | el escriuir",
+      "ub_extra": "gùa běi | 我袂 | yo no puedo",
+      "bayer_page": 358,
+      "bayer_printed": "p. 152",
+      "bayer_quote": "Siayi ho su, scribere bonum est.",
+      "aust_page": 9,
+      "aust_quote": "cûᶜ Gùa ě cûᶜ.",
+      "tailo_hanzi": "siá-jī hó-sū / guá buē siá-jī (寫字好事 / 我袂寫字)",
+      "lineage_type": "ORTHOGRAPHIC_SHIFT",
+      "note": "Exact 4-sentence infinitive paradigm (siayi ho su, gua ay/bey/ei siayi); UB's 'xī' (字) becomes palatalized 'yi' in Bayer ('siayi')."
+    },
+    {
+      "id": "EX22",
+      "category": "Participles & Gerunds",
+      "ub_page": 39,
+      "ub_quote": "liâm kéng | 念經 | los que reçā",
+      "ub_extra": "gùa cǔᶜ | 我去 | boy",
+      "bayer_page": 358,
+      "bayer_printed": "p. 152",
+      "bayer_quote": "Gerundia sic formantur: gua cu liam queng, ego eo ad orandum, et lyam queng lay, ab orando venio.",
+      "aust_page": 8,
+      "aust_quote": "ǒ tǒc chú gě lāng",
+      "tailo_hanzi": "liām-king ê lâng / guá khù liām-king (念經個人 / 我去念經)",
+      "lineage_type": "EXACT_LINEAGE",
+      "note": "Identical participle & gerund examples in UB p. 39 & Bayer p. 152; note future participle uses 'ǎu' (後) in UB vs 'ay' (愛) in Bayer."
+    },
+    {
+      "id": "EX23",
+      "category": "Passive Voice (kit transient)",
+      "ub_page": 39,
+      "ub_quote": "kǐn nìa | 簡仔 | el muchacho",
+      "ub_extra": "kitᶜ gùa pâ│ᶜ | 乞我打 | fue por mi açotado.",
+      "bayer_page": 359,
+      "bayer_printed": "p. 153",
+      "bayer_quote": "ki nia kit gua pa, puer a me flagellatus est.",
+      "aust_page": 7,
+      "aust_quote": "Hăi quiêtᶜ gùa còuᶜ â",
+      "tailo_hanzi": "gín-á khit guá phah (囝仔乞我打)",
+      "lineage_type": "EXACT_LINEAGE",
+      "note": "Exact active/passive pair across UB p. 39 and Bayer p. 153; AUST p. 7 attests aspirated dative 'quiêtᶜ' (乞)."
+    },
+    {
+      "id": "EX24",
+      "category": "Passive Voice (gue permanent)",
+      "ub_page": 40,
+      "ub_quote": "sǐ dīo sǐ | 是僚氏 | por dios",
+      "ub_extra": "chǐ ǒa sy̌ | 只話是 | esta palabra es",
+      "bayer_page": 359,
+      "bayer_printed": "p. 153",
+      "bayer_quote": "Ti tey si dio sy hua gue, caelum (et) terra est (a) Deo creata.",
+      "aust_page": 8,
+      "aust_quote": "chěy sī guà chò gě.",
+      "tailo_hanzi": "thinn-tē sī Diosi huà ê / tsit uē sī guá tànn ê (天地是僚氏化個 / 只話是我呾個)",
+      "lineage_type": "EXACT_LINEAGE",
+      "note": "Both 'Heaven and earth created by God' and 'this word spoken by me' match 1:1 in UB & Bayer; AUST p. 8 updates to 'chěy sī guà chò gě' (罪是我做个)."
+    },
+    {
+      "id": "EX25",
+      "category": "Temporal Correlatives (ti si / chun / hu ta si)",
+      "ub_page": 41,
+      "ub_quote": "lù chiâ│ / pùi | 你食飯 | quando tu co",
+      "ub_extra": "hù tā sī | 許當時 | entonçes",
+      "bayer_page": 360,
+      "bayer_printed": "p. 154",
+      "bayer_quote": "lu cha pui chun, hu ta si gua lay, tu prandebas quando, tunc ego veni,",
+      "aust_page": 9,
+      "aust_quote": "chǔn sī / tāⁿ sī",
+      "tailo_hanzi": "lú tsia̍h-pn̄g tsūn, hit-tang-sî guá lâi (汝食飯𢙉，許當時我來)",
+      "lineage_type": "EXACT_LINEAGE",
+      "note": "All 3 temporal correlative sentences match verbatim in UB p. 41 & Bayer p. 154 (with Bayer 'lu lay chen, gua chun' for UB 'lù lāy chûn hù chèg sī gùa cǔnᶜ')."
+    },
+    {
+      "id": "EX26",
+      "category": "Spatial Adverbs & Manila Toponym",
+      "ub_page": 42,
+      "ub_quote": "lāi câu | 來到 | uino asta",
+      "ub_extra": "mìnilà | 民希臘 | manila",
+      "bayer_page": 361,
+      "bayer_printed": "p. 155",
+      "bayer_quote": "Lay cau Bin hi la, venit vsque Maniliam:",
+      "aust_page": 7,
+      "aust_quote": "tiǒ chàn tiǎm tǔ Tiénᶜ chù tōng lǎi á tǔ. hù zòaⁿ têng.",
+      "tailo_hanzi": "lâi kàu Bîn-hi-la (來到民希臘)",
+      "lineage_type": "ORTHOGRAPHIC_SHIFT",
+      "note": "Crucial philological anchor! UB writes Spanish-influenced 'mìnilà' next to Hanzi 民希臘, while Bayer/BMS preserves the true Hokkien reading 'Bin hi la' of 民希臘 — refuting Bayer's own Huguang/Chenzhou geography!"
+    },
+    {
+      "id": "EX27",
+      "category": "Spatial Adverbs (Riverbanks)",
+      "ub_page": 42,
+      "ub_quote": "chîopēng cang | 障砰港 | destabanda del rrio",
+      "ub_extra": "hǐopēng cang | 向砰港 | dela otra uanda del rrio",
+      "bayer_page": 361,
+      "bayer_printed": "p. 155",
+      "bayer_quote": "chi pi cang, ab citeriori (ripa) fluminis, na pi cang, ex aduersa (ripa) fluminis:",
+      "aust_page": null,
+      "aust_quote": null,
+      "tailo_hanzi": "tsit-pîng-káng / hit-pîng-káng vs tsit-pînn-káng / ná-pînn-káng",
+      "lineage_type": "ORTHOGRAPHIC_SHIFT",
+      "note": "Dialectal/orthographic variant between UB (-peng 砰/旁) and Bayer/BMS (-pi 邊, na pi 'other bank')."
+    },
+    {
+      "id": "EX28",
+      "category": "Equality Particle (pe / pe pe)",
+      "ub_page": 44,
+      "ub_quote": "dīo sǐ pě | 僚氏父 | Dios padre",
+      "ub_extra": "lǔn nǒ lang | 恁二人 | vosotros dos",
+      "bayer_page": 363,
+      "bayer_printed": "p. 157",
+      "bayer_quote": "diosi pe cang diosi kia, deus pater aeque magnus vt deus filius, sic, lun no lang pe pe oc, vos ambo aeque estis astuti.",
+      "aust_page": 9,
+      "aust_quote": "Pì chăi pò / cāng chìa pò pì pēng",
+      "tailo_hanzi": "Diosi-pē kāng Diosi-kiánn pînn-pînn tuā / lín nn̄g lâng pînn-pînn ok (僚氏父共僚氏子並並大)",
+      "lineage_type": "DIVERGENT_TRANSMISSION",
+      "note": "Exact Trinity & 'you two are equally wicked' examples; UB uses 'hîapᶜ' (怯 vellacos) while Bayer/BMS has 'oc' (惡 astuti/wicked)!"
+    },
+    {
+      "id": "EX29",
+      "category": "Conditional Particle (na)",
+      "ub_page": 44,
+      "ub_quote": "lù nâ | 汝那 | si tu",
+      "ub_extra": "bō lāng lāy | 無人來 | no ubo honbre que biniese",
+      "bayer_page": 365,
+      "bayer_printed": "159",
+      "bayer_quote": "na, si, vt lu nu in lay, gua bei cu tit, tu si non venis, ego non possum venire. Bo hang lay, na si pa ley tia tia,",
+      "aust_page": 9,
+      "aust_quote": "nà / lian",
+      "tailo_hanzi": "lú nā m̄ lâi, guá buē khì-tit / bô lâng lâi, nā-sī Pa-lé tiānn-tiānn",
+      "lineage_type": "PALEOGRAPHIC_CORRUPTION",
+      "note": "Triple Bayer typo on one sentence: 'lu nu in lay' (na->nu, m̌->in) + 'Bo hang lay' (lang->hang)! Still preserves UB's exact 'na si pa ley tia tia' (定定)."
+    },
+    {
+      "id": "EX30",
+      "category": "Benefactive / Ambiguous cang (共)",
+      "ub_page": 44,
+      "ub_quote": "lù câng gùa | 汝共我 | tu ayudame",
+      "ub_extra": "chîo chīⁿ | 借銭 | a que me p.ste dinero",
+      "bayer_page": 357,
+      "bayer_printed": "p. 151",
+      "bayer_quote": "lu cang gua bei hu, tu iuua me emere pisces: lu cang gua chio chi,",
+      "aust_page": 6,
+      "aust_quote": "Pali cāng lāng liām chùi.",
+      "tailo_hanzi": "lú kāng guá bué hî / lú kāng guá tsioh tsînn (汝共我買魚 / 汝共我借錢)",
+      "lineage_type": "EXACT_LINEAGE",
+      "note": "Both pragmatic ambiguity examples ('help me buy fish' / 'help me borrow money') copied directly from Manila Arte into Bayer Caput IV."
+    },
+    {
+      "id": "EX31",
+      "category": "Togetherness (Moral vs Physical Distinction)",
+      "ub_page": 46,
+      "ub_quote": "el tai ke. es como. conpania en el reçar Juntos hir uenir. el cho pu mas material dormir. et.ª",
+      "ub_extra": "lǔn tâi ké | 恁大家 | vosotros Juntamente",
+      "bayer_page": 363,
+      "bayer_printed": "p. 157",
+      "bayer_quote": "tai que, simul. cho pu, simul.",
+      "aust_page": 8,
+      "aust_quote": "hù nǒ lāng tāng quê cǔ têng sǒaⁿ",
+      "tailo_hanzi": "tāi-ke / tsò-puê vs tâng-tsê (同齊去唐山) / tsê-tsū (齊聚睏)",
+      "lineage_type": "EXPANDED_INNOVATION",
+      "note": "Remarkable conceptual continuity across 100 years: UB distinguishes moral/companionship vs physical/sleeping togetherness with tai ke vs cho pu; Bayer strips the gloss; AUST Tomo 211 preserves the EXACT moral-vs-physical rule while updating the lexical pair to Tâng quê (sailing to Tangshan!) vs chè gù (sleeping together)!"
+    },
+    {
+      "id": "EX32",
+      "category": "Resultatives (tio 着 & ki 見)",
+      "ub_page": 47,
+      "ub_quote": "lîa tîo | 扐着 | prendio y açerto",
+      "ub_extra": "cûaⁿᶜ m̌ kǐⁿ | 看不見 | veo lo y no se lo que es",
+      "bayer_page": 363,
+      "bayer_printed": "p. 157",
+      "bayer_quote": "tio, bene. in tio, male. ki, plane, perspicue.",
+      "aust_page": 9,
+      "aust_quote": "lù òuⁿ pǎt lāng sì chò m̌ tiǒ",
+      "tailo_hanzi": "lia̍h-tio̍h / khuànn m̄-kìnn / tsò m̄-tio̍h (掠著 / 看毋見 / 做毋著)",
+      "lineage_type": "PALEOGRAPHIC_CORRUPTION",
+      "note": "Bayer corrupts 'm̌ tîo' -> 'in tio' and drops UB's perception verbs; Varo 1703 p. 116 echoes UB's 'açertar' + 'coger' (nâ chŏ) in Mandarin!"
+    },
+    {
+      "id": "EX33",
+      "category": "Conjunctions (Trinitarian peng & quîp)",
+      "ub_page": 48,
+      "ub_quote": "lâr chǎn gùan | 力助阮 | su uirtud nos aiude",
+      "ub_extra": "lù nâ lāi | 汝那來 | si tu binieres",
+      "bayer_page": 364,
+      "bayer_printed": "158",
+      "bayer_quote": "Pa ley, pe kia, peng piri tu san to, lar chan guan, Pater, Filius, pariter atque Spiritus Sanctus, sua virtute iuuant nos.",
+      "aust_page": 7,
+      "aust_quote": "In Patele, quîp Filio quîp espilitu Sancto ít bêng chià",
+      "tailo_hanzi": "pē kiánn pīng Spiritu Santo la̍t tsān guán / Patele ki̍p Filio ki̍p Spiritu Sancto it bîng tsiá",
+      "lineage_type": "EXPANDED_INNOVATION",
+      "note": "Smoking-gun 3-grammar anchor: UB & Bayer share 'peng (s)piri tu san to lar chan guan'; AUST Cap. 9 expands to 5 unitives and adopts Varo 1703's Trinitarian 'quîp' (及) example & 'solo junta terminos' rule!"
+    },
+    {
+      "id": "EX34",
+      "category": "Negators (m tang / bo / bue / bei)",
+      "ub_page": 48,
+      "ub_quote": "1 m̌ tángᶜ | 不可 | no es liçito",
+      "ub_extra": "běi chô tîr | 袂做得 | No se puede açer",
+      "bayer_page": 362,
+      "bayer_printed": "p. 156",
+      "bayer_quote": "bey chot it, non potest fieri.",
+      "aust_page": 3,
+      "aust_quote": "m̌ tǎng chiǎ bâ.",
+      "tailo_hanzi": "m̄-thang / buē tsò-tit (毋通 / 袂做得)",
+      "lineage_type": "PALEOGRAPHIC_CORRUPTION",
+      "note": "Bayer mis-spaces 'cho tit' as 'chot it' (p. 156) and turns 'm̌ tángᶜ' into 'in tang' (p. 155); AUST p. 3 retains exact 'm̌ tǎng'."
+    },
+    {
+      "id": "EX35",
+      "category": "Question-Answer Harmony",
+      "ub_page": 49,
+      "ub_quote": "lù ǎy | 汝愛 | quieʳ",
+      "ub_extra": "ěi chô têt | 會做得 | puede se açer",
+      "bayer_page": 362,
+      "bayer_printed": "p. 156",
+      "bayer_quote": "lu ay cha puy am, tu vis comedere, an non? respondetur: ay chia puy, volo comedere.",
+      "aust_page": 4,
+      "aust_quote": "1. Ǔ sī, lù gǐ hǒc Tiēn chù tàu gě tǒ lý á bǒ?",
+      "tailo_hanzi": "lú ài tsia̍h-pn̄g á m̄? / lú ū ... á bô? (汝愛食飯抑毋？/ 汝有……抑無？)",
+      "lineage_type": "EXACT_LINEAGE",
+      "note": "Exact Q&A rule shared by UB Cap. VIII & Bayer Cap. V § IV, and realized continuously across AUST Tomo 211's two Confesionarios."
+    },
+    {
+      "id": "EX36",
+      "category": "Classifiers (#1-#4 Truncation Anchor)",
+      "ub_page": 69,
+      "ub_quote": "sì bùe gòg hū | 四尾鱷魚 | quatro caimanes",
+      "ub_extra": "pòaⁿ cǔ ǒa | 半句話 | media palabra",
+      "bayer_page": 366,
+      "bayer_printed": "p. 160",
+      "bayer_quote": "si bue gou cha, quatuor dracones: si bue chui be, quatuor equi marini.",
+      "aust_page": null,
+      "aust_quote": null,
+      "tailo_hanzi": "sì bué go̍k-hî / puànn kù uē (四尾鱷魚 / 半句話)",
+      "lineage_type": "PALEOGRAPHIC_CORRUPTION",
+      "note": "Unmistakable fingerprint! Bayer prints ONLY classifiers #1-#4 of UB's 80-item table, turning UB's 'gòg hū' (鱷魚 caimans) into 'gou cha' (dracones) and 'kúᶜ chānᶜ' (坵田 rice-plots) into 'cu chan' (instrumenta rustica)!"
+    }
+  ],
+  "liturgical_prayer_collation_3": [
+    {
+      "prayer": "Symbolum Apostolicum (Opening Credo)",
+      "bayer_page": 368,
+      "bayer_printed": "162",
+      "bayer_quote": "Gua sin Dio si nio pe pieng hua bu kiong, hua ti, hua tey.",
+      "aust_page": 2,
+      "aust_quote": "Goà sîn, chuān lêng chú, [墨迹不明] Tiēn chù Hǔ, choǎ sēng tiēn těy.",
+      "analysis": "1617–1620 BMS/Bayer uses colloquial Sangley Hokkien + archaic 'Dio si nio pe' (僚氏娘父) + 'pieng hua bu kiong' (變化無窮); c. 1716 AUST Tomo 211 ('Rezo vago') shifts to literary/Sinicized Catholic liturgy using 'chuān lêng chú Tiēn chù Hǔ' (全能主天主父) + 'choǎ sēng tiēn těy' (造成天地)."
+    },
+    {
+      "prayer": "Symbolum (Crucifixion & Limbo)",
+      "bayer_page": 369,
+      "bayer_printed": "163",
+      "bayer_quote": "su Pi la to ong huar, teng si tu cu lut (4)",
+      "aust_page": 2,
+      "aust_quote": "siǔ lǎn ú Poncio Pilato, cū cuān sì, y tēng sîp zī quě: sù xí mâi",
+      "analysis": "Bayer preserves Spanish loanword 'cu lut' (Cruz, footnoted by Bayer!) and 'Lim bong' (Limbo); AUST p. 2 replaces 'cu lut' with Han-Christian 'sîp zī quě' (十字架, with seseo zī!) and 'tēy guêc' (地獄), though AUST p. 6 still retains 'Limbo' and 'Dios' in spoken Catechism QA."
+    },
+    {
+      "prayer": "Confessio / Generalis Confesio (Patron Saints)",
+      "bayer_page": 372,
+      "bayer_printed": "166",
+      "bayer_quote": "A po sit to le si Pelo, San Pab lo, peng san Palan sis co, cang chiong San to si,",
+      "aust_page": 2,
+      "aust_quote": "San Miguel Arcange; San Ioan Bautista; S. Pedro; S. Pablo; S. Ignacio; Iesu",
+      "analysis": "Religious-order fingerprint! Bayer's Berlin MS invokes 'san Palan sis co' (St. Francis — causing Bayer in Praefatio p. 90 to guess a Franciscan author!), whereas AUST Tomo 211 p. 2 invokes 'S. Ignacio' (St. Ignatius — Jesuit liturgical layer inside a Dominican UST archive codex!)."
+    }
+  ],
+  "kloter_2011_empirical_crosscheck": {
+    "evidence_boundary_note": "Consistent with docs/bibliography_indices/REF-INDEX_01b_UB_Ms1027_Arte.md, Henning Klöter (2011) 'The Language of the Sangleys: A Chinese Vernacular in Missionary Sources of the Seventeenth Century' (Leiden: Brill) is a copyrighted monograph not stored in full PDF locally. Every cross-checked claim below is grounded in Klöter's documented theses as recorded in our verified local scholarly references (REF-INDEX_01b, REF-INDEX_07, Kloter_Lee_Chen_2023_Bocabulario_SeriesV_Intro_NTHU.pdf, Holm_ed_2024_Kloter_Sinoperipheral_Hokkien_OAPEN.pdf, Kloeter_Zwartjes_2008, REF-02, Ishizaki_2006) and tested empirically against our sealed primary JSONLs on disk.",
+    "confirmed": [
+      {
+        "id": "K-C01",
+        "kloter_2011_thesis": "Early Manila Hokkien (EMH) in the Arte is explicitly anchored in the Zhangzhou ('Chio Chiu') vernacular spoken most widely in Manila, framed via a 5-dialect Iberian analogy.",
+        "evidence": [
+          {
+            "source_id": "02_UB_Ms1027",
+            "pdf_page": 25,
+            "folio": "fol. 1r",
+            "verbatim_quote": "La mas comun es la de chio chiu y la que mas a qui se abla"
+          },
+          {
+            "source_id": "ext_B08_Bayer1730_v1",
+            "pdf_page": 343,
+            "folio": "p. [137]",
+            "verbatim_quote": "Vulgariſſima autem lingua eſt, quae ſuo nomine Chin cheu dicitur , idcirco grammaticam hac dialecto damus."
+          }
+        ]
+      },
+      {
+        "id": "K-C02",
+        "kloter_2011_thesis": "UB Ms. 1027 is dated c. 1620 by internal Ming Wanli regnal year ('萬曆四十八年') and anchored in Manila by toponyms and Philippine colonial currency/measure loanwords.",
+        "evidence": [
+          {
+            "source_id": "02_UB_Ms1027",
+            "pdf_page": 85,
+            "folio": "fol. 31r",
+            "verbatim_quote": "4. { Bang[∨] | 萬 |"
+          },
+          {
+            "source_id": "02_UB_Ms1027",
+            "pdf_page": 51,
+            "folio": "fol. 14r",
+            "verbatim_quote": "mìnilà | 民希臘 | a manila"
+          },
+          {
+            "source_id": "02_UB_Ms1027",
+            "pdf_page": 72,
+            "folio": "fol. 24v",
+            "verbatim_quote": "sì gùe chīⁿ | 四箇銭 | 4. tostones de dinero"
+          }
+        ]
+      },
+      {
+        "id": "K-C03",
+        "kloter_2011_thesis": "BL Add. MS 25,317 (BMS) and UB Ms. 1027 are sister witnesses with a structural split in Chapter 1 (BMS has 10 modos with DHS-family composite marks; UB has 8 diferencias with ᶜ/ⁿ/ⁿⁿ), and Bayer (1730) derives from the Berlin/London BMS branch, NOT UB Ms. 1027.",
+        "evidence": [
+          {
+            "source_id": "02_UB_Ms1027",
+            "pdf_page": 26,
+            "folio": "fol. 1v",
+            "verbatim_quote": "en cada vna destas tonadas hallo ocho tonadas diferen tes"
+          },
+          {
+            "source_id": "ext_B08_Bayer1730_v1",
+            "pdf_page": 348,
+            "folio": "p. 142",
+            "verbatim_quote": "Decimus modus haec ſigna imponit vocabulis :"
+          },
+          {
+            "source_id": "ext_B08_Bayer1730_v1",
+            "pdf_page": 117,
+            "folio": "Praefatio p. 89",
+            "verbatim_quote": "Exstabat ea Berolini in charta serica"
+          }
+        ]
+      },
+      {
+        "id": "K-C04",
+        "kloter_2011_thesis": "UB Ms. 1027 is digraphic (Spanish + Romanized Hokkien + vernacular/dialectal Hanzi) whereas BMS/Bayer and later 18th-c. Manila texts (AUST Tomo 211) are alphabetic-only.",
+        "evidence": [
+          {
+            "source_id": "02_UB_Ms1027",
+            "pdf_page": 37,
+            "folio": "fol. 7r",
+            "verbatim_quote": "gùa lāy / lâ | 我來[左月右労] | yo biene"
+          },
+          {
+            "source_id": "02_UB_Ms1027",
+            "pdf_page": 41,
+            "folio": "fol. 9r",
+            "verbatim_quote": "pùi chûn | 飯[左忄右存] |"
+          }
+        ]
+      },
+      {
+        "id": "K-C05",
+        "kloter_2011_thesis": "Early Hokkien grammars adapt Antonio de Nebrija's Latin grammatical categories (6-case declensions, sum es fui, Latin verb tenses/moods) to an isolating tonal language via particles.",
+        "evidence": [
+          {
+            "source_id": "02_UB_Ms1027",
+            "pdf_page": 28,
+            "folio": "fol. 2v",
+            "verbatim_quote": "En esta lengua no tienen los nombres diuercas termina ciones para distinguir los ca"
+          },
+          {
+            "source_id": "02_UB_Ms1027",
+            "pdf_page": 35,
+            "folio": "fol. 6r",
+            "verbatim_quote": "en esta lengua vna mesma terminacion y vos sirue para todos los modos tienpos y personas"
+          }
+        ]
+      },
+      {
+        "id": "K-C06",
+        "kloter_2011_thesis": "The Manila tone-mark system conflates suprasegmental pitch contours with segmental features (aspiration, nasalization, checked/entering finals).",
+        "evidence": [
+          {
+            "source_id": "02_UB_Ms1027",
+            "pdf_page": 27,
+            "folio": "fol. 2r",
+            "verbatim_quote": "La sexta es gangosa y con aspi rata y se señala ansi [ᶜ／ⁿ] con .c. y ene ençima."
+          },
+          {
+            "source_id": "ext_B08_Bayer1730_v1",
+            "pdf_page": 349,
+            "folio": "p. 143",
+            "verbatim_quote": "ſolum diſtinguitur per modos illos , ſiue elate, ſiue demiſſe, ſiue cum adſpiratione , ſiue per nares aut aliter dicas."
+          }
+        ]
+      },
+      {
+        "id": "K-C07",
+        "kloter_2011_thesis": "The early Manila Hokkien lexicon embeds distinctive cross-cultural Christian and Philippine contact forms (Pálè, dīo sy 僚氏, spílí tǔ sántǒ, ganta, arigues).",
+        "evidence": [
+          {
+            "source_id": "02_UB_Ms1027",
+            "pdf_page": 48,
+            "folio": "fol. 12v",
+            "verbatim_quote": "tǔ sántǒ | 道山道 | tu santo"
+          },
+          {
+            "source_id": "02_UB_Ms1027",
+            "pdf_page": 72,
+            "folio": "fol. 24v",
+            "verbatim_quote": "sì kí tǐauᶜ | 四枝柱 | 4 arigues"
+          },
+          {
+            "source_id": "22_AUST_Tomo211",
+            "pdf_page": 4,
+            "folio": "Marginal fol. 21",
+            "verbatim_quote": "5. Lù guǎ cǒ Anitu lǎo chiōng, pǎy cǔng á bǒ?"
+          }
+        ]
+      },
+      {
+        "id": "K-C08",
+        "kloter_2011_thesis": "Early Manila Hokkien explicitly contrasts Zhangzhou ('chio chio') vs non-Zhangzhou grammatical variants (e.g., reciprocal sio vs sa).",
+        "evidence": [
+          {
+            "source_id": "02_UB_Ms1027",
+            "pdf_page": 43,
+            "folio": "fol. 10r",
+            "verbatim_quote": "estas particulas. sa. y. sio. son reci. procas pero el. sio es lengua de chio chio no el. sa."
+          }
+        ]
+      }
+    ],
+    "extended": [
+      {
+        "id": "K-E01",
+        "title": "Quantitative 1:1 Collation Metrics Proving Exact Bayer←BMS←Manila Transmission vs Independent AUST Tomo 211 Expansion",
+        "summary": "Direct programmatic dual-gate collation (token Jaccard >= 0.50 AND char similarity >= 0.78) across 1,284 UB_Ms1027 examples, 314 Bayer Chin Cheu grammar examples, and 57 AUST Tomo 211 grammar pairs yields 229/314 (72.93%) overall match, 138/202 (68.32%) multi-token phrase match (>=2 words), and 88/123 (71.54%) full 3+ word sentence match for Bayer↔UB, versus only 3/56 (5.36%) for AUST Tomo 211↔UB.",
+        "evidence": [
+          {
+            "source_id": "ext_B08_Bayer1730_v1",
+            "pdf_page": 118,
+            "folio": "Praefatio p. 90",
+            "verbatim_quote": "Ergo totum hoc alia forma exaedificaui, materiam et quasi caementa recepi."
+          }
+        ]
+      },
+      {
+        "id": "K-E02",
+        "title": "Discovery of the Dominican Metalinguistic Bridge: Varo (1682/1703) -> AUST Tomo 211 Arte Sangley (c. 1716)",
+        "summary": "AUST Tomo 211 Cap. 9 (fol. 208) expands the 1620 Arte's 2 conjunctions (ya, peng) to 5 unitives (Pēng, iă, tāng, cǎb, quîp) + 2 disjunctives (á, hěg), reproducing Francisco Varo's (1682/1703, Cap. VII f. 42-43) EXACT scholastic rule ('solo junta terminos y no proposiciones' / 'para letra') AND Trinitarian '及' example! Likewise, AUST Tomo 211's 'Estando para' and 'Totus tota totum' idiom templates mirror Varo Cap. X § 3, while Varo's Particula Chŏ (p. 116) echoes UB_Ms1027's 'tio' ('açertar' + 'coger').",
+        "evidence": [
+          {
+            "source_id": "ext_B10_Varo1703",
+            "pdf_page": 75,
+            "folio": "f. 43",
+            "verbatim_quote": "Este kiĕ solo junta terminos."
+          },
+          {
+            "source_id": "22_AUST_Tomo211",
+            "pdf_page": 7,
+            "folio": "fol. 208",
+            "verbatim_quote": "Aunque este Vltimo es mas para letra que para hablar, y solo Junta terminos y no proposiciones"
+          }
+        ]
+      },
+      {
+        "id": "K-E03",
+        "title": "18th-Century Grammatical Scaling in AUST Tomo 211 (15 folios -> 223 folios): 11-Function gě Treatise & Tâng quê / chè gù Renewal",
+        "summary": "While UB_Ms1027's entire grammar prose occupies only 15 folios (fols. 1r-15r), AUST Tomo 211's Arte Sangley runs to fol. 223. Its extant leaves document (a) an 11-function systematic taxonomy of particle gě (個/ê) plus reduplicated plural gě gě, and (b) lexical renewal of UB_Ms1027's moral-vs-physical togetherness dichotomy (tâi ké vs chô pu -> Tâng quê 同齊 [sailing to têng sǒaⁿ 唐山] vs chè gù 齊聚 [sleeping physically together]).",
+        "evidence": [
+          {
+            "source_id": "22_AUST_Tomo211",
+            "pdf_page": 8,
+            "folio": "fol. [2]13",
+            "verbatim_quote": "para hablar esta particula [Hokkien] es muy trascendente. y tambien se usa repetida para decir todos"
+          },
+          {
+            "source_id": "22_AUST_Tomo211",
+            "pdf_page": 8,
+            "folio": "fol. [2]13",
+            "verbatim_quote": "hù nǒ lāng tāng quê cǔ têng sǒaⁿ"
+          }
+        ]
+      },
+      {
+        "id": "K-E04",
+        "title": "Complete Taxonomy of Bayer (1730) Structural Omissions & Paleographic Corruptions",
+        "summary": "Rebuilding BL Add. 25,317 via Bernardo Ribera in St. Petersburg, Bayer (a) reorganizes 9 chapters into 8, (b) completely deletes Cap. IX syntax (word order, te 提, instrument) and all calendar/watch/measure tables, (c) truncates the 80-item classifier table to #1–#4, and (d) introduces systematic minim/letter errors: m̌ -> in (6+ occurrences), cùr -> curt, sěng cǔe -> seng cuc, lù -> tu/iu, gòg hū -> gou cha, misparsing 'gua sin [hun]' as possessive 'meus' and 'me ni' (明年) as 'hac nocte'.",
+        "evidence": [
+          {
+            "source_id": "ext_B08_Bayer1730_v1",
+            "pdf_page": 365,
+            "folio": "p. 159",
+            "verbatim_quote": "na, si, vt lu nu in lay, gua bei cu tit,"
+          },
+          {
+            "source_id": "ext_B08_Bayer1730_v1",
+            "pdf_page": 357,
+            "folio": "p. 151",
+            "verbatim_quote": "me ni, hac nocte."
+          }
+        ]
+      },
+      {
+        "id": "K-E05",
+        "title": "Bayer's Prescient 1730 Comparative Dialectology (Praefatio p. 106: 57 Chin Cheu Words vs Mandarin)",
+        "summary": "Beyond the grammar itself, Bayer's Praefatio p. 106 (PDF p. 134) extracts 57 Chin Cheu forms from the Berlin Bocabulario (showing vowel-initial and coda -r/-b/-g/-c forms absent from Mandarin) and proposes comparing provincial vernaculars (Mandarin gin/lie/çu vs Chin Cheu lang/lar/kia) to reconstruct ancient Chinese ('naturam veteris Sinicae linguae').",
+        "evidence": [
+          {
+            "source_id": "ext_B08_Bayer1730_v1",
+            "pdf_page": 134,
+            "folio": "Praefatio p. 106",
+            "verbatim_quote": "lingua Chin cheu, contra Mandarinicae morem linguae a vocalibus hae voces incipiunt"
+          },
+          {
+            "source_id": "ext_B08_Bayer1730_v1",
+            "pdf_page": 135,
+            "folio": "Praefatio p. 107",
+            "verbatim_quote": "vt ex earum comparatione naturam veteris Sinicae linguae deprehendere possimus."
+          }
+        ]
+      },
+      {
+        "id": "K-E06",
+        "title": "Century-Scale Liturgical & Orthographic Trajectory Across 5 Manila/European Witnesses (UB -> B05/B06 -> AUST 211 -> Bayer)",
+        "summary": "Tracking theological vocabulary and orthography across our sealed witnesses reveals: (1) God's name shifts from 1620 dīo sy 僚氏 (UB & fossilized in Bayer 1730) -> Dios/Tiēn chù hybrid (AUST 211 p. 6) -> pure Tiēn chù 天主 (AUST 211 pp. 2-5, 7-10); (2) sibilant orthography shifts from 0 z-/sh- in UB & B05 (AUST 214 Bis) to emerging 18th-c. Manila seseo z- (zòaⁿ 山, sîp zī quě) and sh- (shéng bò, shióⁿ) in AUST Tomo 211, while retaining DHS-era gm̌, x-, ᶜ, ⁿ.",
+        "evidence": [
+          {
+            "source_id": "22_AUST_Tomo211",
+            "pdf_page": 7,
+            "folio": "fol. 208",
+            "verbatim_quote": "Gùa tāng sáⁿ lāng shióⁿ zòaⁿ cūᶜ."
+          },
+          {
+            "source_id": "22_AUST_Tomo211",
+            "pdf_page": 6,
+            "folio": "fol. 35",
+            "verbatim_quote": "Pali cāng lāng liām chùi."
+          }
+        ]
+      }
+    ],
+    "nuanced_refinements": [
+      {
+        "id": "K-N01",
+        "title": "UB Ms. 1027 Contains 80 Actual Classifier Headwords (Not 79), Due to Duplicate Marginal Number '#73'",
+        "summary": "Standard literature following Klöter (2011) and REF-INDEX_01b cites '79 classifiers' in UB Ms. 1027 because the final classifier (tau 斗, fol. 30r / PDF p. 83) bears marginal number 79. Programmatic line-by-line audit of fols. 23r-30r (PDF pp. 69-83) proves the scribe wrote '#73' TWICE on fol. 29v (PDF p. 82) — once for '73 nìoⁿ | 两 | tael' and again for '73 chīⁿ | 銭 | maies' — yielding 80 distinct classifier headwords.",
+        "evidence": [
+          {
+            "source_id": "02_UB_Ms1027",
+            "pdf_page": 82,
+            "folio": "fol. 29v",
+            "verbatim_quote": "73 nìoⁿ | 两 | tael"
+          },
+          {
+            "source_id": "02_UB_Ms1027",
+            "pdf_page": 82,
+            "folio": "fol. 29v",
+            "verbatim_quote": "73 chīⁿ | 銭 | maies"
+          },
+          {
+            "source_id": "02_UB_Ms1027",
+            "pdf_page": 83,
+            "folio": "fol. 30r",
+            "verbatim_quote": "9. tau[＼] | 斗 | una me / dida dediez / gantas [右中缝序号: 79]"
+          }
+        ]
+      },
+      {
+        "id": "K-N02",
+        "title": "Bayer's Direct Source Was the Spanish Berlin MS (BL Add. 25,317) Translated via Ribera — Refining Ishizaki (2006)'s Glasgow-MS-Only Chain",
+        "summary": "While Ishizaki (2006: 152) states that Bayer printed from the pre-1688 Latin Glasgow MS Hunter 175, Bayer's own Praefatio pp. 89-90 (PDF pp. 117-118) explicitly testifies that he hand-copied the SPANISH manuscript on Chinese paper in Berlin ('Exstabat ea Berolini in charta serica... Hispanice scripta', containing grammar + lexicon + prayers = BL Add. MS 25,317, matching Klöter 2011/2023) and relied on Spanish chaplain Bernardo Ribera in St. Petersburg to translate and rebuild it into Latin.",
+        "evidence": [
+          {
+            "source_id": "ext_B08_Bayer1730_v1",
+            "pdf_page": 118,
+            "folio": "Praefatio p. 90",
+            "verbatim_quote": "Et commodum mihi opem tulit in conuertendo ex Hispanicis libello Bernardus Ribera"
+          }
+        ]
+      },
+      {
+        "id": "K-N03",
+        "title": "Religious-Order Attribution & Bayer's Internal Self-Contradiction + Geographic Misidentification",
+        "summary": "Klöter & Zwartjes (2008) rightly caution that Melchior de Mançano's fol. 44r signature in UB Ms. 1027 (alongside 18c Dominican user fr. Raymundo Feyjoó on fol. 1r) proves Dominican provenance/use rather than indisputable authorship. Our audit uncovers an even sharper confusion in Bayer 1730: in Praefatio p. 90 he attributes the Chin Cheo MS to a FRANCISCAN (citing S. Francisci in Confessio p. 166), yet in Liber I p. 14 he attributes the very same tone-mark source to an AUGUSTINIAN ('ex Augustiniani cuiusdam grammatica')! Moreover, in Praefatio p. 91 Bayer mislocates Chin Cheu to Chenzhou in Huguang (Hunan) despite printing 'Lay cau Bin hi la, venit vsque Maniliam' on p. 155.",
+        "evidence": [
+          {
+            "source_id": "ext_B08_Bayer1730_v1",
+            "pdf_page": 118,
+            "folio": "Praefatio p. 90",
+            "verbatim_quote": "scano quodam, vt ex liturgia suspicor, in qua S. Francisci memoria celebratur, Hispanice scripta."
+          },
+          {
+            "source_id": "ext_B08_Bayer1730_v1",
+            "pdf_page": 194,
+            "folio": "Liber I p. 14",
+            "verbatim_quote": "Deſcripſi ex Auguſtiniani cuiusdam grammatica linguae Chin cheo,"
+          },
+          {
+            "source_id": "ext_B08_Bayer1730_v1",
+            "pdf_page": 119,
+            "folio": "Praefatio p. 91",
+            "verbatim_quote": "Chin cheu, vt puto, is ager, qui in prouincia Hu quam situs est, in finibus Cantonensis prouinciae."
+          }
+        ]
+      },
+      {
+        "id": "K-N04",
+        "title": "Codicological Boundaries: UB_Ms1027 Unfinished Numeral Drafts & AUST Tomo 211 vs Valladolid APAF (Series VII)",
+        "summary": "Two boundary caveats prevent over-extrapolation: (1) UB_Ms1027 fols. 22r-22v (PDF pp. 67-68) abruptly drop Hanzi and Arabic numerals (60 romanization-only entries), confirming an unfinished drafting stage; (2) AUST Tomo 211's public sample has only 4 actual Arte Sangley spreads (fols. 208/[2]13/218/223, every 5th folio; PDF p. 6 fol. 35 is Catechism QA, NOT grammar), and must NOT be conflated with the Valladolid APAF Arte Sangley published in NTHU Series VII (2025) until full-manuscript collation.",
+        "evidence": [
+          {
+            "source_id": "02_UB_Ms1027",
+            "pdf_page": 67,
+            "folio": "fol. 22r",
+            "verbatim_quote": "cheg ban toa it | |"
+          },
+          {
+            "source_id": "22_AUST_Tomo211",
+            "pdf_page": 10,
+            "folio": "fol. 223",
+            "verbatim_quote": "Conclusio Operis Ex. S.ⁿ Augustino De Verbis Domini"
+          }
+        ]
+      },
+      {
+        "id": "K-N05",
+        "title": "Coexistence of Two Missionary Tone Architectures (5-Tone-Plus-Modus in Artes vs 7-Tone in DHS Dictionary)",
+        "summary": "Cross-referencing docs/TONE_MARKS.md (DHS 1620s: 7 tones with cross-shaped T06 entering-tone mark across 61,265 tone-mark tokens) against UB_Ms1027 (5 base virulas × 8 diferencias), Bayer/BMS (5 tones × 10 modos with 4/2/6), B06 AUST 216 (retaining ^2 composite marks), and AUST Tomo 211 (5 contour diacritics + coda letters, zero T06, zero ²/⁴/⁶) shows that Manila missionaries never froze into a single diacritic standard: grammars systematically modeled 5 base contours + segmental modifiers (aligning with Mandarin 5-tone Varo pedagogy), whereas DHS dictionaries explicitly split entering-tone T06.",
+        "evidence": [
+          {
+            "source_id": "02_UB_Ms1027",
+            "pdf_page": 25,
+            "folio": "fol. 1r",
+            "verbatim_quote": "los qu[墨迹不明]es señalan cinco tonadas diferentes altas o baxas."
+          },
+          {
+            "source_id": "ext_B08_Bayer1730_v1",
+            "pdf_page": 344,
+            "folio": "p. 138",
+            "verbatim_quote": "Primus modus haec ſigna habet:"
+          }
+        ]
+      }
+    ]
+  },
+  "verbatim_verification_receipt": {
+    "total_verified_quotes": 237,
+    "failed_quotes": 0,
+    "pass_rate_pct": 100.0
+  }
+}

@@ -1,0 +1,3660 @@
+{
+  "schema_version": "1.0",
+  "audit_id": "AUDIT_01_VAN_DER_LOON_MANILA_TRILOGY",
+  "generated_utc": "2026-12-26T16:49:27Z",
+  "auditor": "w11-audit-vanderloon (Zero-Visual-Token Philological Auditor)",
+  "methodology": {
+    "zero_visual_tokens": true,
+    "verbatim_quote_verification": {
+      "total_quotes_verified": 92,
+      "passed": 92,
+      "pass_rate": 1.0,
+      "rule": "Every quote is extracted directly from the sealed diplomatic JSONL line arrays on disk and verified character-for-character verbatim."
+    },
+    "tag_stripping_rule": "Editorial bracket tags 〔...〕 and [...] are stripped solely for CJK & lexical frequency counts while preserved in verbatim diplomatic quotes.",
+    "wave8_overlay_integration": {
+      "overlay_file": "docs/qa_cross_audit/wave8_overlay_patches.jsonl",
+      "trilogy_patches_total": 55,
+      "raw_sealed_jsonls_modified": 0
+    }
+  },
+  "corpus_inventory": {
+    "works": {
+      "1593_Shilu": {
+        "source_id": "18_BNE_R33396",
+        "title_zh": "《無極天主正教真傳實錄》（《辯正教真傳實錄》）",
+        "title_es": "Apología de la Verdadera Religión / Shih-lu",
+        "author": "Juan Cobo, O.P.（高母羨 / 嗃呣𠵸 / 本廟僧羨）",
+        "year": 1593,
+        "place_printer": "Manila / Parián（民希蠟召良工刊著；学界常关联 Keng Yong 刊印脉络）",
+        "repository": "Biblioteca Nacional de España (BNE), R/33396",
+        "jsonl_rel": "literature/workspace_p2_cobo_shilu/diplomatic_18_BNE_R33396.jsonl",
+        "jsonl_bytes": 188479,
+        "jsonl_sha256": "66905d35b111de106ad8e3b592087b9222ac602770c4c1312b564f8689e693bb",
+        "physical_pages": 164,
+        "pages_with_hanzi": 136,
+        "pages_with_spanish": 0,
+        "hanzi_lines": 1364,
+        "hanzi_raw_chars": 29055,
+        "hanzi_nonws_chars": 28808,
+        "raw_cjk_chars": 24699,
+        "clean_cjk_chars": 24304,
+        "spanish_lines": 0,
+        "spanish_chars": 0,
+        "total_text_chars_raw": 29055,
+        "unclear_spans": 39,
+        "modal_columns_per_page": 10,
+        "modal_columns_page_count": 107,
+        "modal_cjk_per_column": 20,
+        "modal_cjk_column_count": 1003,
+        "column_count_top5": [
+          [
+            10,
+            107
+          ],
+          [
+            9,
+            10
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            11,
+            4
+          ],
+          [
+            7,
+            2
+          ]
+        ],
+        "cjk_per_col_top5": [
+          [
+            20,
+            1003
+          ],
+          [
+            19,
+            112
+          ],
+          [
+            10,
+            43
+          ],
+          [
+            4,
+            24
+          ],
+          [
+            3,
+            18
+          ]
+        ],
+        "wave8_overlay_summary": {
+          "total": 12,
+          "CORRECTED": 3,
+          "VERIFIED_VARIANT": 5,
+          "VERIFIED_ILLEGIBLE": 4
+        }
+      },
+      "1606_Bianlan": {
+        "source_id": "21_ONB_Sin282A_131DA152",
+        "title_zh": "《新刊僚氏正教便覽》",
+        "title_es": "Memorial de la vida christiana en lengua china",
+        "author": "Domingo de Nieva, O.P.（巴礼 罗明敖黎石媽）",
+        "year": 1606,
+        "place_printer": "Binondoc, en casa de Pedro de Vera, sangley impresor de libros",
+        "repository": "Österreichische Nationalbibliothek (ÖNB), Sin. 282-A ALT SIN / AC07987397 / 131DA152 (Endlicher CV.)",
+        "jsonl_rel": "literature/workspace_p2_onb_bianlan/diplomatic_21_ONB_Sin282A_131DA152.jsonl",
+        "jsonl_bytes": 465355,
+        "jsonl_sha256": "7f07aaf6ac143326a4bdadf43176b81da0eacfa3fcdfab000431f7fb1ce91295",
+        "physical_pages": 559,
+        "pages_with_hanzi": 536,
+        "pages_with_spanish": 15,
+        "hanzi_lines": 4802,
+        "hanzi_raw_chars": 71818,
+        "hanzi_nonws_chars": 71809,
+        "raw_cjk_chars": 67086,
+        "clean_cjk_chars": 67066,
+        "spanish_lines": 158,
+        "spanish_chars": 5405,
+        "total_text_chars_raw": 77223,
+        "unclear_spans": 212,
+        "modal_columns_per_page": 9,
+        "modal_columns_page_count": 524,
+        "modal_cjk_per_column": 15,
+        "modal_cjk_column_count": 3626,
+        "column_count_top5": [
+          [
+            9,
+            524
+          ],
+          [
+            8,
+            8
+          ],
+          [
+            6,
+            3
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        "cjk_per_col_top5": [
+          [
+            15,
+            3626
+          ],
+          [
+            14,
+            383
+          ],
+          [
+            13,
+            105
+          ],
+          [
+            16,
+            102
+          ],
+          [
+            8,
+            68
+          ]
+        ],
+        "wave8_overlay_summary": {
+          "total": 24,
+          "CORRECTED": 9,
+          "VERIFIED_VARIANT": 10,
+          "VERIFIED_ILLEGIBLE": 5
+        }
+      },
+      "1607_Gewu": {
+        "source_id": "B02_ONB_101F7281",
+        "title_zh": "《新刊格物窮理便覽》（序题《新刊格物窮理録便覧》）",
+        "title_es": "Símbolo de la fe, en lengua y letra china",
+        "author": "Tomás Mayor, O.P.（巴礼 哆媽氏 / 多麻氏）",
+        "year": 1607,
+        "place_printer": "Binondoc, en casa de Pedro de Vera, china christiano",
+        "repository": "Österreichische Nationalbibliothek (ÖNB), Sin. 267-A ALT SIN (ex 159424-A) / AC09640290 / 101F7281 (Endlicher CVI.)",
+        "jsonl_rel": "literature/workspace_ext_b02_gewu/diplomatic_B02_ONB_101F7281_677p.jsonl",
+        "jsonl_bytes": 700436,
+        "jsonl_sha256": "d64bac85c71cf2e0194f863217c898896fff3ffe23aebb129787728e0418f789",
+        "physical_pages": 677,
+        "pages_with_hanzi": 649,
+        "pages_with_spanish": 16,
+        "hanzi_lines": 5807,
+        "hanzi_raw_chars": 133196,
+        "hanzi_nonws_chars": 133183,
+        "raw_cjk_chars": 118462,
+        "clean_cjk_chars": 118438,
+        "spanish_lines": 240,
+        "spanish_chars": 12294,
+        "total_text_chars_raw": 145490,
+        "unclear_spans": 47,
+        "modal_columns_per_page": 9,
+        "modal_columns_page_count": 630,
+        "modal_cjk_per_column": 21,
+        "modal_cjk_column_count": 4641,
+        "column_count_top5": [
+          [
+            9,
+            630
+          ],
+          [
+            8,
+            7
+          ],
+          [
+            10,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "cjk_per_col_top5": [
+          [
+            21,
+            4641
+          ],
+          [
+            20,
+            290
+          ],
+          [
+            19,
+            259
+          ],
+          [
+            22,
+            165
+          ],
+          [
+            18,
+            131
+          ]
+        ],
+        "wave8_overlay_summary": {
+          "total": 19,
+          "CORRECTED": 4,
+          "VERIFIED_VARIANT": 12,
+          "VERIFIED_ILLEGIBLE": 3
+        }
+      }
+    },
+    "grand_totals": {
+      "physical_pages": 1400,
+      "pages_with_hanzi": 1321,
+      "pages_with_spanish": 31,
+      "hanzi_lines": 11973,
+      "hanzi_raw_chars": 234069,
+      "hanzi_nonws_chars": 233800,
+      "raw_cjk_chars": 210247,
+      "clean_cjk_chars": 209808,
+      "spanish_lines": 398,
+      "spanish_chars": 17699,
+      "total_text_chars_raw": 251768,
+      "unclear_spans": 298
+    }
+  },
+  "bibliographic_and_woodblock_verification": {
+    "onb_21page_discrepancy_proof": {
+      "source_a_google": {
+        "id": "10353A27",
+        "path": "literature/original_sources/06_新刊僚氏正教便览_ONB_Sin282-A.pdf",
+        "total_pages": 580
+      },
+      "source_b_onb_highres": {
+        "id": "131DA152",
+        "path": "literature/original_sources/ext_missing_books/ONB_131DA152_Xinkan_Liaoshi_Zhengjiao_Bianlan_highres_559p.pdf",
+        "total_pages": 559,
+        "diplomatic_jsonl": "literature/workspace_p2_onb_bianlan/diplomatic_21_ONB_Sin282A_131DA152.jsonl"
+      },
+      "summary": {
+        "page_count_diff_a_minus_b": 21,
+        "monotonic_matched_pairs": 553,
+        "out_of_order_matched_pairs": 1,
+        "total_shared_physical_pages": 554,
+        "monotonic_unmatched_in_10353A27": 27,
+        "monotonic_unmatched_in_131DA152": 6,
+        "classification_counts_10353A27": {
+          "DUPLICATE_SCAN": 24,
+          "BLANK_OR_FLYLEAF": 2,
+          "BINDING_OR_COLORBAR": 1,
+          "CANDIDATE_UNIQUE_TEXT_PAGE": 0
+        },
+        "candidate_unique_text_pages_in_10353A27": [],
+        "unique_text_pages_in_131DA152_missing_from_10353A27": [
+          380,
+          381
+        ],
+        "alignment_inlier_stats": {
+          "min": 6,
+          "p05": 124,
+          "median": 162,
+          "max": 208,
+          "pairs_with_gte_50_inliers": 550,
+          "pairs_below_50_inliers": [
+            {
+              "a_page": 5,
+              "b_page": 9,
+              "inliers": 6,
+              "b_folio": "flyleaf_2r"
+            },
+            {
+              "a_page": 575,
+              "b_page": 555,
+              "inliers": 15,
+              "b_folio": "blank_flyleaf"
+            },
+            {
+              "a_page": 576,
+              "b_page": 556,
+              "inliers": 41,
+              "b_folio": "blank_flyleaf"
+            }
+          ]
+        },
+        "reconciliation_formula": "580 - 559 = +21 = +24 (DUPLICATE_SCAN in 10353A27) + 2 (blank blue separator slips A141-A142) - 3 (calibration charts B1-B2 + spine B5 only in 131DA152) - 2 (skipped text opening B380-B381 missing in 10353A27)",
+        "verdict": "ZERO unique text pages exist in 10353A27 (580p) beyond 131DA152 (559p). Wave 8 visual inspection queue for 10353A27 is EMPTY (0 pages). Conversely, 131DA152 is strictly MORE complete: 10353A27 skipped one physical opening (B380 上八十v + B381 上七十九r), which is already transcribed in diplomatic_21_ONB_Sin282A_131DA152.jsonl."
+      },
+      "skipped_text_pages_verbatim": {
+        "B380": {
+          "source_id": "21_ONB_Sin282A_131DA152",
+          "pdf_page": 380,
+          "folio_label": "上八十（左下铅笔185)）",
+          "field": "diplomatic_hanzi_lines",
+          "line_indices": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "verbatim_quote": "交覧民厨乃饅頭與葡萄酒為之有所 | 取義在焉饅頭乃麺為之麺從麥中所 | 出、麥粒多匕積上磨麺做箇饅頭葡萄 | 多葩積上取汁釀成美酒比之世人雖 | 多后受高冒呀俱是一般心相和相愛 | 如饅頭酒之所由成初雖多粒后來合 | 成一物是故人有结冤不能受此沙交"
+        },
+        "B381": {
+          "source_id": "21_ONB_Sin282A_131DA152",
+          "pdf_page": 381,
+          "folio_label": "上七十九（右下铅笔186）",
+          "field": "diplomatic_hanzi_lines",
+          "line_indices": [
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "verbatim_quote": "凡所有之大罪、俱能損失神魂之宝呀 | 膀舍、惟此二罪尤害沙交覧民厨之所 | 得、一结冤、一姦淫、 | ○第一件害、乃與人结冤此高冒呀之 | 沙交覧民厨乃欲众人相和相愛此沙"
+        }
+      }
+    },
+    "physical_anomalies": {
+      "1593_Shilu": {
+        "woodblock_leaves": 62,
+        "foldout_diagrams": 4,
+        "foldout_pages": [
+          80,
+          83,
+          86,
+          89
+        ],
+        "center_margin_chapter_misprints": [
+          {
+            "pages": [
+              92,
+              93,
+              94,
+              95
+            ],
+            "carved": "章之五",
+            "actual_chapter": "章之四（論地理之事情）"
+          },
+          {
+            "pages": [
+              98,
+              99,
+              100,
+              101
+            ],
+            "carved": "章之四",
+            "actual_chapter": "章之五（論世界萬物之事實）"
+          }
+        ],
+        "price_annotation_p16": "Tassada en quatro reales Juan de cuellar"
+      },
+      "1606_Bianlan": {
+        "binding_order": "European L-to-R Spanish preliminaries (p.11-18) + Reverse-bound Chinese woodblocks (下卷末 p.20 -> 下卷首 p.280 -> 上卷末 p.282 -> 上卷首 p.538 -> 目錄 p.539-550 -> 序 p.551-554)",
+        "duplicated_bound_leaves": "p.187-198 (3 consecutive leaves 下四十七/四十六, 下四十五/四十四, 下四十三/四十二 bound twice)",
+        "inserted_folio": "p.238 (下廿二前b, pencil 114v)",
+        "missing_upper_volume_leaves": "8 leaves skipped between p.282 (上一百廿九a) and p.283 (上乙百二十b), i.e., 上卷 ff. 121-128",
+        "wave8_restored_gutter_columns": [
+          "W8-054 (p.102)",
+          "W8-056 (p.204)",
+          "W8-057 (p.478)"
+        ]
+      },
+      "1607_Gewu": {
+        "survival_status": "COMPLETE Vienna ÖNB exemplar (Endlicher CVI., Sin 267-A ALT SIN / 101F7281, 677p)",
+        "structure_leaves": "1 Chinese title leaf (p.12-13) + 8 preface leaves (p.14-29) + 316 physical body leaves (p.30-661) + 1 blank leaf (p.662) + 9 rear-bound Spanish preliminary pages (p.663-671)",
+        "woodblock_folio_jump_proof": "Carver jumped woodblock folio numbering by +10 from 三百十一 (p.650, pencil 319r) to 三百二十一v (p.651, pencil 319v) on the SAME physical leaf, reconciling highest folio label 326 with exact physical body count 316 (326 - 10 = 316)."
+      }
+    },
+    "key_paratext_proofs": {
+      "shilu_title_and_colophon_p16": {
+        "source_id": "18_BNE_R33396",
+        "pdf_page": 16,
+        "folio_label": "卷首頁／章之一葉一正面（一a）",
+        "field": "diplomatic_hanzi_lines",
+        "line_indices": [
+          1,
+          3,
+          14,
+          15,
+          17
+        ],
+        "verbatim_quote": "〔天頭橫題，右起〕辯正教真傳章之首 | 〔版框右外題署〕新刻僧師嗃呣𠵸撰無極天主正教真傳實錄章之一 | 〔版框左外牌記・行一〕此書之作非敢專製乃奉命頒下　和尚王國王始就民希 | 〔版框左外牌記・行二〕蠟召良工刊著此版係　西土乙千伍百九十三年仲春立 | 〔地腳西文核價簽署〕Tassada en quatro reales　Juan de cuellar"
+      },
+      "shilu_cobo_closing_colophon_p150": {
+        "source_id": "18_BNE_R33396",
+        "pdf_page": 150,
+        "folio_label": "叶六十二a（版心章之九／六十二，卷末高母羨自跋）",
+        "field": "diplomatic_hanzi_lines",
+        "line_indices": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "verbatim_quote": "夫天主之說傳之者久而無能得其旨趣真傳者 | 本廟僧羨遵述古典辨析唐字校正数章梓以廣 | 傳焉冀從教者深習此書之旨率由中正之道如 | 撥雲霧而覩青天剪荊棘而由大路矣但聊述幾 | 篇餘功未完適奉委國度之役候来年再加詳盡 | 編撰竊附為實録全章姑畧此以為首引"
+      },
+      "bianlan_spanish_title_p11": {
+        "source_id": "21_ONB_Sin282A_131DA152",
+        "pdf_page": 11,
+        "folio_label": "1r",
+        "field": "spanish_lines",
+        "line_indices": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "verbatim_quote": "MEMORIAL DE | LA VIDA CHRISTIANA | EN LENGVA CHINA | Compueſto Por el Padre Fr. Domin- | go denieba Prior del | conuento de S. | Domingo. | Con liçençia en Binondoc en caſa de Pedro de | Vera ſãgley Impreſor de libros Año de 1606."
+      },
+      "bianlan_herrera_date_p13": {
+        "source_id": "21_ONB_Sin282A_131DA152",
+        "pdf_page": 13,
+        "folio_label": "2r（右下铅笔2）",
+        "field": "spanish_lines",
+        "line_indices": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "verbatim_quote": "que conviene imprimirſe fecho enbinondoc a | 22.de Iunio. de 1606. | Fray franciſco | De Herrera."
+      },
+      "bianlan_acuna_price_p14": {
+        "source_id": "21_ONB_Sin282A_131DA152",
+        "pdf_page": 14,
+        "folio_label": "2v（左下铅笔2)）",
+        "field": "spanish_lines",
+        "line_indices": [
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "verbatim_quote": "thenor yforma por tiempo de diez años ycada | vno delos dichos libros ſepueda Vender en pa | pel a Quatro rreales ynomas en manila a Veyn | teyſeis de agoſto de 1605. Años. | Donpedro | de acuña."
+      },
+      "bianlan_benavides_license_p15": {
+        "source_id": "21_ONB_Sin282A_131DA152",
+        "pdf_page": 15,
+        "folio_label": "3r（右下铅笔3）",
+        "field": "spanish_lines",
+        "line_indices": [
+          15,
+          16,
+          17,
+          18
+        ],
+        "verbatim_quote": "que ſeleponga porello ympedimento alguno da | da enmanila a veynte ytres de Iulio de milyſeis | çientos ycinco años. | Fray.M.Archiepiſcopus Manilę"
+      },
+      "bianlan_san_jacinto_license_p16": {
+        "source_id": "21_ONB_Sin282A_131DA152",
+        "pdf_page": 16,
+        "folio_label": "3v（左下铅笔3)）",
+        "field": "spanish_lines",
+        "line_indices": [
+          12,
+          13,
+          14,
+          15
+        ],
+        "verbatim_quote": "quepudiere ẽfeedeloqual puſe aqui minombre | enmanila 26.demayo .de 1605. | Fray Miguel | de S.Iacintho."
+      },
+      "bianlan_hanzi_preface_p554": {
+        "source_id": "21_ONB_Sin282A_131DA152",
+        "pdf_page": 554,
+        "folio_label": "序一a（左下铅笔271'）",
+        "field": "diplomatic_hanzi_lines",
+        "line_indices": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "verbatim_quote": "巴礼 罗明敖黎石媽新刊僚氏正 | 教便覧 | 夫道之不行語塞之也教之不明字異 | 跡、也僧因行道教周流至此幸與大明 | 学者交談有既粗知字語有感于心乃 | 述旧本变成大明字語着作此書以便"
+      },
+      "bianlan_upper_colophon_p282": {
+        "source_id": "21_ONB_Sin282A_131DA152",
+        "pdf_page": 282,
+        "folio_label": "上一百廿九a (136))",
+        "field": "diplomatic_hanzi_lines",
+        "line_indices": [
+          4,
+          5,
+          6
+        ],
+        "verbatim_quote": "奇尼实典儒效西士之所為有多受益 | 得升天而見僚氏榮樂無穷心足止矣 | 新刊僚氏正教便覽上卷終"
+      },
+      "bianlan_lower_title_p280": {
+        "source_id": "21_ONB_Sin282A_131DA152",
+        "pdf_page": 280,
+        "folio_label": "下一a (135))",
+        "field": "diplomatic_hanzi_lines",
+        "line_indices": [
+          1,
+          2,
+          8,
+          9
+        ],
+        "verbatim_quote": "新刊僚氏正教便覽卷之下 | 序曰僚氏律法乃僚氏賜人能得呀膀 | 若倦瘦亦不能行此乃山啞愚实珎之 | 言包涵甚廣奇尼实典儒之妙道悉"
+      },
+      "bianlan_skipped_B380": {
+        "source_id": "21_ONB_Sin282A_131DA152",
+        "pdf_page": 380,
+        "folio_label": "上八十（左下铅笔185)）",
+        "field": "diplomatic_hanzi_lines",
+        "line_indices": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "verbatim_quote": "交覧民厨乃饅頭與葡萄酒為之有所 | 取義在焉饅頭乃麺為之麺從麥中所 | 出、麥粒多匕積上磨麺做箇饅頭葡萄 | 多葩積上取汁釀成美酒比之世人雖 | 多后受高冒呀俱是一般心相和相愛 | 如饅頭酒之所由成初雖多粒后來合 | 成一物是故人有结冤不能受此沙交"
+      },
+      "bianlan_skipped_B381": {
+        "source_id": "21_ONB_Sin282A_131DA152",
+        "pdf_page": 381,
+        "folio_label": "上七十九（右下铅笔186）",
+        "field": "diplomatic_hanzi_lines",
+        "line_indices": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "verbatim_quote": "凡所有之大罪、俱能損失神魂之宝呀 | 膀舍、惟此二罪尤害沙交覧民厨之所 | 得、一结冤、一姦淫、 | ○第一件害、乃與人结冤此高冒呀之 | 沙交覧民厨乃欲众人相和相愛此沙"
+      },
+      "gewu_chinese_title_p12": {
+        "source_id": "B02_ONB_101F7281",
+        "pdf_page": 12,
+        "folio_label": "title_page",
+        "field": "diplomatic_hanzi_lines",
+        "line_indices": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "verbatim_quote": "山峇罗曰世上絶無餘 | 事物可欣吾心 | 惟有咱本頭垔奇 | 厘实道居律氏記号而已 | 山厨罗明敖院巴礼 | 多麻氏 | 新刊格物窮理 | 便覧 | 西士一千六百单 | 七年七月　日立"
+      },
+      "gewu_preface_opening_p14": {
+        "source_id": "B02_ONB_101F7281",
+        "pdf_page": 14,
+        "folio_label": "序1a (乙 / 1)",
+        "field": "diplomatic_hanzi_lines",
+        "line_indices": [
+          1,
+          2,
+          5,
+          6
+        ],
+        "verbatim_quote": "巴礼　哆媽氏新刊格物窮理録便覧　　：： | 序曰僧自我国受風波瀝涉三載始到此吕宋 | 汝中華人尤聡明特達才貌恢偉勝於方外之 | 類者也亦尤暁礼義廉耻於別等之徒但覩兹"
+      },
+      "gewu_spanish_title_p671": {
+        "source_id": "B02_ONB_101F7281",
+        "pdf_page": 671,
+        "folio_label": "329v",
+        "field": "spanish_lines",
+        "line_indices": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "verbatim_quote": "SIMBOLO DELA FE, | EN LENGVA Y LETRA CHINA. | Compuesto por el Padre fray Thomas Mayor, de la | orden de Sancto Domingo de la prouincia del | Sancto Rosario, en las Islas Philippinas. | [emblem] + MIHI AVTEM ABSIT GLORIARI NISI IN CRVCE DNI NRI IESV XPI. AD GAL. 6. | Con licencia en Binondoc en casa de Pedro de vera | china Christiano Año de 1607."
+      },
+      "gewu_herrera_chars_all_china_p670": {
+        "source_id": "B02_ONB_101F7281",
+        "pdf_page": 670,
+        "folio_label": "329r",
+        "field": "spanish_lines",
+        "line_indices": [
+          21,
+          22,
+          23,
+          24,
+          25,
+          28,
+          29,
+          30
+        ],
+        "verbatim_quote": "china, en elqual aun que ay diuersidad de lenguas segun la vari | edad delas prouincias, pero este libro, nosolo puede aprouechar | en vna o otra prouincia sino en toda la china, por quanto va es | crito en caracteres Chinos que corren en todo el Reyno. yasi | me parece que cõuiene que el dicho libro salga aluz yse impri | gabriel de Binondoc en 19 de Nouiembre de 1606 Años. | Fray francisco | de Herrera."
+      },
+      "gewu_dedication_sig_p663": {
+        "source_id": "B02_ONB_101F7281",
+        "pdf_page": 663,
+        "folio_label": "325v (pencil 325')",
+        "field": "spanish_lines",
+        "line_indices": [
+          11,
+          12
+        ],
+        "verbatim_quote": "Vuestro sieruo invtil. | Fray Tho. Mayor."
+      },
+      "gewu_folio_jump_p650": {
+        "source_id": "B02_ONB_101F7281",
+        "pdf_page": 650,
+        "folio_label": "311a (三百十一 / 319)",
+        "field": "diplomatic_hanzi_lines",
+        "line_indices": [
+          1
+        ],
+        "verbatim_quote": "知其非天地之本力。而有天地主之運用。誠不能庇祐"
+      },
+      "gewu_folio_jump_p651": {
+        "source_id": "B02_ONB_101F7281",
+        "pdf_page": 651,
+        "folio_label": "三百二十一v (pencil 319')",
+        "field": "diplomatic_hanzi_lines",
+        "line_indices": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "verbatim_quote": "行而百物生焉故謂之曰天夫地婦能生继不息耳或 | 者記其妻名知低啞與天地啞音同義異而訛傳之如 | 此歟故華人以天為夫以地為婦常呼之以求庇抑亦 | 嘗聞懦挨妻知低啞之名或遇苦難則呼之如今人疾"
+      }
+    }
+  },
+  "deity_and_core_term_matrix": {
+    "天主": {
+      "1593_Shilu": 131,
+      "1606_Bianlan": 91,
+      "1607_Gewu": 441,
+      "total": 663
+    },
+    "無極": {
+      "1593_Shilu": 78,
+      "1606_Bianlan": 7,
+      "1607_Gewu": 96,
+      "total": 181
+    },
+    "太極": {
+      "1593_Shilu": 25,
+      "1606_Bianlan": 0,
+      "1607_Gewu": 0,
+      "total": 25
+    },
+    "僚氏": {
+      "1593_Shilu": 0,
+      "1606_Bianlan": 963,
+      "1607_Gewu": 791,
+      "total": 1754
+    },
+    "寮氏": {
+      "1593_Shilu": 2,
+      "1606_Bianlan": 0,
+      "1607_Gewu": 0,
+      "total": 2
+    },
+    "礼音氏": {
+      "1593_Shilu": 1,
+      "1606_Bianlan": 0,
+      "1607_Gewu": 0,
+      "total": 1
+    },
+    "本頭": {
+      "1593_Shilu": 0,
+      "1606_Bianlan": 93,
+      "1607_Gewu": 618,
+      "total": 711
+    },
+    "西士": {
+      "1593_Shilu": 3,
+      "1606_Bianlan": 329,
+      "1607_Gewu": 384,
+      "total": 716
+    },
+    "西士氏": {
+      "1593_Shilu": 0,
+      "1606_Bianlan": 160,
+      "1607_Gewu": 48,
+      "total": 208
+    },
+    "和尚王": {
+      "1593_Shilu": 1,
+      "1606_Bianlan": 0,
+      "1607_Gewu": 9,
+      "total": 10
+    },
+    "巴礼": {
+      "1593_Shilu": 0,
+      "1606_Bianlan": 94,
+      "1607_Gewu": 20,
+      "total": 114
+    }
+  },
+  "polymorphic_transliteration_inventory": {
+    "DIOS_phonetic": {
+      "1593_Shilu": {
+        "total": 3,
+        "forms": {
+          "寮氏": 2,
+          "礼音氏": 1
+        }
+      },
+      "1606_Bianlan": {
+        "total": 963,
+        "forms": {
+          "僚氏": 963
+        }
+      },
+      "1607_Gewu": {
+        "total": 791,
+        "forms": {
+          "僚氏": 791
+        }
+      },
+      "grand_total": 1757
+    },
+    "JESUS_bianlan_gewu": {
+      "1593_Shilu": {
+        "total": 3,
+        "forms": {
+          "西士": 3
+        }
+      },
+      "1606_Bianlan": {
+        "total": 329,
+        "forms": {
+          "西士": 169,
+          "西士氏": 160
+        }
+      },
+      "1607_Gewu": {
+        "total": 384,
+        "forms": {
+          "西士": 336,
+          "西士氏": 48
+        }
+      },
+      "grand_total": 716
+    },
+    "CRISTO": {
+      "1593_Shilu": {
+        "total": 0,
+        "forms": {}
+      },
+      "1606_Bianlan": {
+        "total": 131,
+        "forms": {
+          "奇兀实道": 78,
+          "奇厘实道": 25,
+          "奇乙实道": 8,
+          "奇厄实道": 8,
+          "奇石实道": 6,
+          "奇乞实道": 5,
+          "奇尼实道": 1
+        }
+      },
+      "1607_Gewu": {
+        "total": 245,
+        "forms": {
+          "奇兀实道": 135,
+          "奇乞实道": 76,
+          "奇尼实道": 20,
+          "奇无实道": 12,
+          "奇厘实道": 1,
+          "奇乙实道": 1
+        }
+      },
+      "grand_total": 376
+    },
+    "CRISTIANO": {
+      "1593_Shilu": {
+        "total": 0,
+        "forms": {}
+      },
+      "1606_Bianlan": {
+        "total": 21,
+        "forms": {
+          "奇兀实典儒": 8,
+          "奇厄实典儒": 4,
+          "奇尼实典儒": 2,
+          "奇乞实典儒": 2,
+          "奇里实典儒": 1,
+          "奇厘实典儒": 1,
+          "奇无実典儒": 1,
+          "奇石实典儒": 1,
+          "音正実典儒": 1
+        }
+      },
+      "1607_Gewu": {
+        "total": 5,
+        "forms": {
+          "奇石实典懦": 1,
+          "奇元实典懦": 1,
+          "奇兀实典儒": 1,
+          "奇兀实典懦": 1,
+          "奇乞実典儒": 1
+        }
+      },
+      "grand_total": 26
+    },
+    "ESPIRITU_SANTO": {
+      "1593_Shilu": {
+        "total": 0,
+        "forms": {}
+      },
+      "1606_Bianlan": {
+        "total": 30,
+        "forms": {
+          "卑兀厨山厨": 17,
+          "卑厘厨山厨": 4,
+          "卑兀厨山道": 3,
+          "卑厘厨山道": 2,
+          "挨氏卑兀除山道": 1,
+          "卑老厨山厨": 1,
+          "卑厄厨山厨": 1,
+          "卑乞厨山厨": 1
+        }
+      },
+      "1607_Gewu": {
+        "total": 27,
+        "forms": {
+          "挨氏卑兀厨山道": 14,
+          "挨氏卑元厨": 3,
+          "卑乞厨山厨": 3,
+          "卑兀厨山厨": 2,
+          "一氏卑尼厨山道": 2,
+          "挨氏卑兀除山道": 1,
+          "卑兀厨山道": 1,
+          "挨氏卑兀厨山厨": 1
+        }
+      },
+      "grand_total": 57
+    },
+    "SANTA_MARIA": {
+      "1593_Shilu": {
+        "total": 0,
+        "forms": {}
+      },
+      "1606_Bianlan": {
+        "total": 193,
+        "forms": {
+          "山礁媽厘啞": 39,
+          "山礁媽尼啞": 35,
+          "山磋媽厘唖": 26,
+          "媽尼啞": 18,
+          "媽厘啞": 16,
+          "山硂媽厘啞": 14,
+          "媽厘唖": 12,
+          "山碓媽兀啞": 8,
+          "媽兀啞": 5,
+          "麻厘啞": 5,
+          "山礁媽厘唖": 4,
+          "山礁媽兀唖": 2,
+          "山碓媽厘唖": 2,
+          "山礁麻厘啞": 2,
+          "山碓媽厘啞": 1,
+          "媽兀唖": 1,
+          "山礁媽里唖": 1,
+          "媽厄唖": 1,
+          "山礁媽兀啞": 1
+        }
+      },
+      "1607_Gewu": {
+        "total": 55,
+        "forms": {
+          "山礁媽尼唖": 27,
+          "媽尼啞": 8,
+          "山礁媽尼啞": 7,
+          "山礁媽乞唖": 3,
+          "山礁媽兀唖": 3,
+          "仙礁媽尼啞": 2,
+          "媽尼唖": 2,
+          "山礁媽石唖": 1,
+          "山礁媽厘啞": 1,
+          "山礁媽厘唖": 1
+        }
+      },
+      "grand_total": 248
+    },
+    "AVE_MARIA": {
+      "1593_Shilu": {
+        "total": 0,
+        "forms": {}
+      },
+      "1606_Bianlan": {
+        "total": 52,
+        "forms": {
+          "啞迷媽尼啞": 17,
+          "啞迷媽厘啞": 16,
+          "唖迷媽厘唖": 7,
+          "啞迷媽兀啞": 5,
+          "啞迷麻厘啞": 4,
+          "啞还媽尼啞": 1,
+          "唖迷媽兀唖": 1,
+          "唖迷媽厄唖": 1
+        }
+      },
+      "1607_Gewu": {
+        "total": 1,
+        "forms": {
+          "啞迷媽尼啞": 1
+        }
+      },
+      "grand_total": 53
+    },
+    "VIRGEN": {
+      "1593_Shilu": {
+        "total": 0,
+        "forms": {}
+      },
+      "1606_Bianlan": {
+        "total": 24,
+        "forms": {
+          "微里矧": 18,
+          "美里矧": 5,
+          "美理矧": 1
+        }
+      },
+      "1607_Gewu": {
+        "total": 15,
+        "forms": {
+          "微里矧": 13,
+          "美里矧": 2
+        }
+      },
+      "grand_total": 39
+    },
+    "PERSONA": {
+      "1593_Shilu": {
+        "total": 0,
+        "forms": {}
+      },
+      "1606_Bianlan": {
+        "total": 1,
+        "forms": {
+          "别孫耶": 1
+        }
+      },
+      "1607_Gewu": {
+        "total": 154,
+        "forms": {
+          "别孫耶": 103,
+          "別孫仔": 31,
+          "別孫耶": 16,
+          "别孫仔": 3,
+          "別孫那": 1
+        }
+      },
+      "grand_total": 155
+    },
+    "GRACIA": {
+      "1593_Shilu": {
+        "total": 0,
+        "forms": {}
+      },
+      "1606_Bianlan": {
+        "total": 115,
+        "forms": {
+          "呀膀舍": 98,
+          "呀勝舍": 11,
+          "牙膀舍": 6
+        }
+      },
+      "1607_Gewu": {
+        "total": 11,
+        "forms": {
+          "呀膀舍": 10,
+          "牙勝舍": 1
+        }
+      },
+      "grand_total": 126
+    },
+    "SACRAMENTO": {
+      "1593_Shilu": {
+        "total": 0,
+        "forms": {}
+      },
+      "1606_Bianlan": {
+        "total": 28,
+        "forms": {
+          "沙交覧民厨": 23,
+          "沙膠覧民厨": 4,
+          "沙膠覧民除": 1
+        }
+      },
+      "1607_Gewu": {
+        "total": 15,
+        "forms": {
+          "沙膠覽民厨": 8,
+          "沙膠覧民厨": 4,
+          "沙交覽民尉": 2,
+          "沙膠覓民厨": 1
+        }
+      },
+      "grand_total": 43
+    },
+    "COMULGAR": {
+      "1593_Shilu": {
+        "total": 0,
+        "forms": {}
+      },
+      "1606_Bianlan": {
+        "total": 85,
+        "forms": {
+          "高冒呀": 74,
+          "高冒牙": 6,
+          "高胃呀": 5
+        }
+      },
+      "1607_Gewu": {
+        "total": 0,
+        "forms": {}
+      },
+      "grand_total": 85
+    },
+    "EUCARISTIA": {
+      "1593_Shilu": {
+        "total": 0,
+        "forms": {}
+      },
+      "1606_Bianlan": {
+        "total": 1,
+        "forms": {
+          "邀巧石实爹": 1
+        }
+      },
+      "1607_Gewu": {
+        "total": 1,
+        "forms": {
+          "腰巧乞实爹": 1
+        }
+      },
+      "grand_total": 2
+    },
+    "HOSTIA": {
+      "1593_Shilu": {
+        "total": 0,
+        "forms": {}
+      },
+      "1606_Bianlan": {
+        "total": 10,
+        "forms": {
+          "阿实爹": 10
+        }
+      },
+      "1607_Gewu": {
+        "total": 15,
+        "forms": {
+          "阿实爹": 15
+        }
+      },
+      "grand_total": 25
+    },
+    "CRUZ": {
+      "1593_Shilu": {
+        "total": 0,
+        "forms": {}
+      },
+      "1606_Bianlan": {
+        "total": 54,
+        "forms": {
+          "居律": 40,
+          "居律氏": 14
+        }
+      },
+      "1607_Gewu": {
+        "total": 44,
+        "forms": {
+          "居律氏": 29,
+          "居律": 15
+        }
+      },
+      "grand_total": 98
+    },
+    "MISA": {
+      "1593_Shilu": {
+        "total": 0,
+        "forms": {}
+      },
+      "1606_Bianlan": {
+        "total": 28,
+        "forms": {
+          "綿世": 14,
+          "綿丗": 9,
+          "綿卅": 4,
+          "弥撒": 1
+        }
+      },
+      "1607_Gewu": {
+        "total": 6,
+        "forms": {
+          "綿卅": 5,
+          "綿世": 1
+        }
+      },
+      "grand_total": 34
+    },
+    "PURGATORIO": {
+      "1593_Shilu": {
+        "total": 0,
+        "forms": {}
+      },
+      "1606_Bianlan": {
+        "total": 15,
+        "forms": {
+          "匏呂交刀寮": 14,
+          "匏交刀寮": 1
+        }
+      },
+      "1607_Gewu": {
+        "total": 2,
+        "forms": {
+          "鮑呂交刀寮": 2
+        }
+      },
+      "grand_total": 17
+    },
+    "LIMBO": {
+      "1593_Shilu": {
+        "total": 0,
+        "forms": {}
+      },
+      "1606_Bianlan": {
+        "total": 0,
+        "forms": {}
+      },
+      "1607_Gewu": {
+        "total": 22,
+        "forms": {
+          "臨暮": 21,
+          "餡墓": 1
+        }
+      },
+      "grand_total": 22
+    },
+    "INDULGENCIA": {
+      "1593_Shilu": {
+        "total": 0,
+        "forms": {}
+      },
+      "1606_Bianlan": {
+        "total": 5,
+        "forms": {
+          "因間生舍": 5
+        }
+      },
+      "1607_Gewu": {
+        "total": 0,
+        "forms": {}
+      },
+      "grand_total": 5
+    },
+    "COFRADIA": {
+      "1593_Shilu": {
+        "total": 0,
+        "forms": {}
+      },
+      "1606_Bianlan": {
+        "total": 23,
+        "forms": {
+          "高弗膀黎": 21,
+          "高弗勝黎": 2
+        }
+      },
+      "1607_Gewu": {
+        "total": 0,
+        "forms": {}
+      },
+      "grand_total": 23
+    },
+    "SILENCIO": {
+      "1593_Shilu": {
+        "total": 0,
+        "forms": {}
+      },
+      "1606_Bianlan": {
+        "total": 2,
+        "forms": {
+          "施能鞘": 2
+        }
+      },
+      "1607_Gewu": {
+        "total": 0,
+        "forms": {}
+      },
+      "grand_total": 2
+    },
+    "BAUTISMO": {
+      "1593_Shilu": {
+        "total": 0,
+        "forms": {}
+      },
+      "1606_Bianlan": {
+        "total": 0,
+        "forms": {}
+      },
+      "1607_Gewu": {
+        "total": 2,
+        "forms": {
+          "孛知氏冒": 2
+        }
+      },
+      "grand_total": 2
+    },
+    "CONFIRMACION": {
+      "1593_Shilu": {
+        "total": 0,
+        "forms": {}
+      },
+      "1606_Bianlan": {
+        "total": 0,
+        "forms": {}
+      },
+      "1607_Gewu": {
+        "total": 2,
+        "forms": {
+          "光丕馬松": 2
+        }
+      },
+      "grand_total": 2
+    },
+    "EXTREMAUNCION": {
+      "1593_Shilu": {
+        "total": 0,
+        "forms": {}
+      },
+      "1606_Bianlan": {
+        "total": 0,
+        "forms": {}
+      },
+      "1607_Gewu": {
+        "total": 1,
+        "forms": {
+          "挨氏馬温松": 1
+        }
+      },
+      "grand_total": 1
+    },
+    "ORDEN": {
+      "1593_Shilu": {
+        "total": 0,
+        "forms": {}
+      },
+      "1606_Bianlan": {
+        "total": 0,
+        "forms": {}
+      },
+      "1607_Gewu": {
+        "total": 1,
+        "forms": {
+          "阿陵": 1
+        }
+      },
+      "grand_total": 1
+    },
+    "SANTO_OLEO": {
+      "1593_Shilu": {
+        "total": 0,
+        "forms": {}
+      },
+      "1606_Bianlan": {
+        "total": 0,
+        "forms": {}
+      },
+      "1607_Gewu": {
+        "total": 3,
+        "forms": {
+          "山厨油": 3
+        }
+      },
+      "grand_total": 3
+    },
+    "MARTIRES": {
+      "1593_Shilu": {
+        "total": 0,
+        "forms": {}
+      },
+      "1606_Bianlan": {
+        "total": 0,
+        "forms": {}
+      },
+      "1607_Gewu": {
+        "total": 2,
+        "forms": {
+          "馬低氏": 2
+        }
+      },
+      "grand_total": 2
+    },
+    "SANTO_PAPA": {
+      "1593_Shilu": {
+        "total": 0,
+        "forms": {}
+      },
+      "1606_Bianlan": {
+        "total": 8,
+        "forms": {
+          "山厨巴罷": 8
+        }
+      },
+      "1607_Gewu": {
+        "total": 12,
+        "forms": {
+          "山厨巴罷": 12
+        }
+      },
+      "grand_total": 20
+    },
+    "IGLESIA": {
+      "1593_Shilu": {
+        "total": 0,
+        "forms": {}
+      },
+      "1606_Bianlan": {
+        "total": 12,
+        "forms": {
+          "山礁益礼社": 11,
+          "益礼社": 1
+        }
+      },
+      "1607_Gewu": {
+        "total": 33,
+        "forms": {
+          "山礁益礼社": 25,
+          "山硨益礼社": 7,
+          "益礼社": 1
+        }
+      },
+      "grand_total": 45
+    },
+    "CATOLICA": {
+      "1593_Shilu": {
+        "total": 0,
+        "forms": {}
+      },
+      "1606_Bianlan": {
+        "total": 0,
+        "forms": {}
+      },
+      "1607_Gewu": {
+        "total": 0,
+        "forms": {}
+      },
+      "grand_total": 0
+    },
+    "PILATO": {
+      "1593_Shilu": {
+        "total": 0,
+        "forms": {}
+      },
+      "1606_Bianlan": {
+        "total": 8,
+        "forms": {
+          "卑膀厨": 6,
+          "本事卑膀厨": 2
+        }
+      },
+      "1607_Gewu": {
+        "total": 13,
+        "forms": {
+          "卑膀厨": 6,
+          "卑𦛨厨": 6,
+          "本事卑膀尉": 1
+        }
+      },
+      "grand_total": 21
+    },
+    "CALVARIO": {
+      "1593_Shilu": {
+        "total": 0,
+        "forms": {}
+      },
+      "1606_Bianlan": {
+        "total": 1,
+        "forms": {
+          "膠膀猶番": 1
+        }
+      },
+      "1607_Gewu": {
+        "total": 1,
+        "forms": {
+          "交𦛨猫寮": 1
+        }
+      },
+      "grand_total": 2
+    },
+    "JUDIOS": {
+      "1593_Shilu": {
+        "total": 0,
+        "forms": {}
+      },
+      "1606_Bianlan": {
+        "total": 3,
+        "forms": {
+          "孚番氏": 2,
+          "乎番氏": 1
+        }
+      },
+      "1607_Gewu": {
+        "total": 44,
+        "forms": {
+          "孚番氏": 44
+        }
+      },
+      "grand_total": 47
+    },
+    "HEBREOS": {
+      "1593_Shilu": {
+        "total": 0,
+        "forms": {}
+      },
+      "1606_Bianlan": {
+        "total": 0,
+        "forms": {}
+      },
+      "1607_Gewu": {
+        "total": 92,
+        "forms": {
+          "下迷番": 92
+        }
+      },
+      "grand_total": 92
+    },
+    "JUDAS": {
+      "1593_Shilu": {
+        "total": 0,
+        "forms": {}
+      },
+      "1606_Bianlan": {
+        "total": 3,
+        "forms": {
+          "孚膀氏": 2,
+          "宇子膀氏": 1
+        }
+      },
+      "1607_Gewu": {
+        "total": 2,
+        "forms": {
+          "孚膀氏": 2
+        }
+      },
+      "grand_total": 5
+    },
+    "AGUSTIN": {
+      "1593_Shilu": {
+        "total": 1,
+        "forms": {
+          "亞遇是塵": 1
+        }
+      },
+      "1606_Bianlan": {
+        "total": 1,
+        "forms": {
+          "山啞愚实珎": 1
+        }
+      },
+      "1607_Gewu": {
+        "total": 6,
+        "forms": {
+          "山唖余实珎": 4,
+          "啞余实珎": 1,
+          "唖余实珎": 1
+        }
+      },
+      "grand_total": 8
+    },
+    "SAN_PABLO": {
+      "1593_Shilu": {
+        "total": 0,
+        "forms": {}
+      },
+      "1606_Bianlan": {
+        "total": 5,
+        "forms": {
+          "山峇罗": 5
+        }
+      },
+      "1607_Gewu": {
+        "total": 3,
+        "forms": {
+          "山峇罗": 3
+        }
+      },
+      "grand_total": 8
+    },
+    "SAN_PEDRO": {
+      "1593_Shilu": {
+        "total": 0,
+        "forms": {}
+      },
+      "1606_Bianlan": {
+        "total": 4,
+        "forms": {
+          "山敝罗": 3,
+          "山敝啰": 1
+        }
+      },
+      "1607_Gewu": {
+        "total": 16,
+        "forms": {
+          "山敝罗": 16
+        }
+      },
+      "grand_total": 20
+    },
+    "SAN_JOSE": {
+      "1593_Shilu": {
+        "total": 0,
+        "forms": {}
+      },
+      "1606_Bianlan": {
+        "total": 5,
+        "forms": {
+          "山須習": 5
+        }
+      },
+      "1607_Gewu": {
+        "total": 5,
+        "forms": {
+          "山唆習": 5
+        }
+      },
+      "grand_total": 10
+    },
+    "SAN_JUAN_BAUTISTA": {
+      "1593_Shilu": {
+        "total": 0,
+        "forms": {}
+      },
+      "1606_Bianlan": {
+        "total": 2,
+        "forms": {
+          "山羨茅知实踏": 2
+        }
+      },
+      "1607_Gewu": {
+        "total": 0,
+        "forms": {}
+      },
+      "grand_total": 2
+    },
+    "SAN_JERONIMO": {
+      "1593_Shilu": {
+        "total": 0,
+        "forms": {}
+      },
+      "1606_Bianlan": {
+        "total": 0,
+        "forms": {}
+      },
+      "1607_Gewu": {
+        "total": 1,
+        "forms": {
+          "山奚倫里冒": 1
+        }
+      },
+      "grand_total": 1
+    },
+    "SANTA_EULALIA": {
+      "1593_Shilu": {
+        "total": 0,
+        "forms": {}
+      },
+      "1606_Bianlan": {
+        "total": 0,
+        "forms": {}
+      },
+      "1607_Gewu": {
+        "total": 4,
+        "forms": {
+          "阿来耶": 3,
+          "阿未耶": 1
+        }
+      },
+      "grand_total": 4
+    },
+    "ANGELES_PHONETIC": {
+      "1593_Shilu": {
+        "total": 0,
+        "forms": {}
+      },
+      "1606_Bianlan": {
+        "total": 1,
+        "forms": {
+          "厎奚黎氏": 1
+        }
+      },
+      "1607_Gewu": {
+        "total": 2,
+        "forms": {
+          "延奚黎氏": 1,
+          "亞奚江奚黎氏": 1
+        }
+      },
+      "grand_total": 3
+    },
+    "CARIDAD": {
+      "1593_Shilu": {
+        "total": 0,
+        "forms": {}
+      },
+      "1606_Bianlan": {
+        "total": 5,
+        "forms": {
+          "交乙力": 5
+        }
+      },
+      "1607_Gewu": {
+        "total": 0,
+        "forms": {}
+      },
+      "grand_total": 5
+    },
+    "FE_PHONETIC": {
+      "1593_Shilu": {
+        "total": 0,
+        "forms": {}
+      },
+      "1606_Bianlan": {
+        "total": 2,
+        "forms": {
+          "大灰": 2
+        }
+      },
+      "1607_Gewu": {
+        "total": 0,
+        "forms": {}
+      },
+      "grand_total": 2
+    },
+    "CASTILLA": {
+      "1593_Shilu": {
+        "total": 0,
+        "forms": {}
+      },
+      "1606_Bianlan": {
+        "total": 0,
+        "forms": {}
+      },
+      "1607_Gewu": {
+        "total": 4,
+        "forms": {
+          "干施耶": 2,
+          "干施蠟": 1,
+          "干系蠟": 1
+        }
+      },
+      "grand_total": 4
+    },
+    "EGIPTO": {
+      "1593_Shilu": {
+        "total": 0,
+        "forms": {}
+      },
+      "1606_Bianlan": {
+        "total": 3,
+        "forms": {
+          "挨習道": 3
+        }
+      },
+      "1607_Gewu": {
+        "total": 35,
+        "forms": {
+          "挨習道": 35
+        }
+      },
+      "grand_total": 38
+    },
+    "CANAAN": {
+      "1593_Shilu": {
+        "total": 0,
+        "forms": {}
+      },
+      "1606_Bianlan": {
+        "total": 0,
+        "forms": {}
+      },
+      "1607_Gewu": {
+        "total": 8,
+        "forms": {
+          "干那罕": 8
+        }
+      },
+      "grand_total": 8
+    },
+    "BELEN": {
+      "1593_Shilu": {
+        "total": 0,
+        "forms": {}
+      },
+      "1606_Bianlan": {
+        "total": 6,
+        "forms": {
+          "默領": 6
+        }
+      },
+      "1607_Gewu": {
+        "total": 10,
+        "forms": {
+          "默嶺": 10
+        }
+      },
+      "grand_total": 16
+    },
+    "NAZARET": {
+      "1593_Shilu": {
+        "total": 0,
+        "forms": {}
+      },
+      "1606_Bianlan": {
+        "total": 0,
+        "forms": {}
+      },
+      "1607_Gewu": {
+        "total": 3,
+        "forms": {
+          "那沙陵": 2,
+          "那以陵": 1
+        }
+      },
+      "grand_total": 3
+    },
+    "JERUSALEN": {
+      "1593_Shilu": {
+        "total": 0,
+        "forms": {}
+      },
+      "1606_Bianlan": {
+        "total": 3,
+        "forms": {
+          "西呂沙陵": 1,
+          "西呂沙凌": 1,
+          "西吕沙凌": 1
+        }
+      },
+      "1607_Gewu": {
+        "total": 19,
+        "forms": {
+          "西呂沙陵": 11,
+          "西吕沙陵": 7,
+          "西呂以陵": 1
+        }
+      },
+      "grand_total": 22
+    },
+    "ROMA": {
+      "1593_Shilu": {
+        "total": 0,
+        "forms": {}
+      },
+      "1606_Bianlan": {
+        "total": 2,
+        "forms": {
+          "罗瑪": 2
+        }
+      },
+      "1607_Gewu": {
+        "total": 31,
+        "forms": {
+          "羅瑪": 15,
+          "罗瑪": 13,
+          "罗馬": 3
+        }
+      },
+      "grand_total": 33
+    },
+    "WEEKDAYS": {
+      "1593_Shilu": {
+        "total": 0,
+        "forms": {}
+      },
+      "1606_Bianlan": {
+        "total": 10,
+        "forms": {
+          "綿挨氏": 7,
+          "沙無呂": 2,
+          "綿高黎氏": 1
+        }
+      },
+      "1607_Gewu": {
+        "total": 0,
+        "forms": {}
+      },
+      "grand_total": 10
+    },
+    "ADAN": {
+      "1593_Shilu": {
+        "total": 1,
+        "forms": {
+          "啞難": 1
+        }
+      },
+      "1606_Bianlan": {
+        "total": 4,
+        "forms": {
+          "啞蘭": 2,
+          "唖蘭": 2
+        }
+      },
+      "1607_Gewu": {
+        "total": 42,
+        "forms": {
+          "唖蘭": 24,
+          "啞蘭": 18
+        }
+      },
+      "grand_total": 47
+    },
+    "NOE": {
+      "1593_Shilu": {
+        "total": 0,
+        "forms": {}
+      },
+      "1606_Bianlan": {
+        "total": 0,
+        "forms": {}
+      },
+      "1607_Gewu": {
+        "total": 48,
+        "forms": {
+          "儒挨": 44,
+          "懦挨": 4
+        }
+      },
+      "grand_total": 48
+    }
+  },
+  "confirmed_claims": [
+    {
+      "id": "C01",
+      "vdl_ref": "van der Loon (1966: 2–6)",
+      "claim_zh": "1593年《实录》为高母羡（Juan Cobo）在马尼拉刊行，汉字题署作「僧師嗃呣𠵸」，西历年号作「西土乙千伍百九十三年仲春立」，地名音译「民希蠟」",
+      "empirical_result": "100% 证实：`18_BNE_R33396` p.16（一a）版框右外题署、左外牌记完好保存所有要素，确认 1593 年仲春马尼拉刻成。",
+      "evidence": {
+        "source_id": "18_BNE_R33396",
+        "pdf_page": 16,
+        "folio_label": "卷首頁／章之一葉一正面（一a）",
+        "field": "diplomatic_hanzi_lines",
+        "line_indices": [
+          3,
+          14,
+          15
+        ],
+        "verbatim_quote": "〔版框右外題署〕新刻僧師嗃呣𠵸撰無極天主正教真傳實錄章之一 | 〔版框左外牌記・行一〕此書之作非敢專製乃奉命頒下　和尚王國王始就民希 | 〔版框左外牌記・行二〕蠟召良工刊著此版係　西土乙千伍百九十三年仲春立"
+      }
+    },
+    {
+      "id": "C02",
+      "vdl_ref": "van der Loon (1966: 3–5); cf. Mojarro (2020: 5)",
+      "claim_zh": "1593 年总督达斯马林纳斯奏疏所记核定售价「cuatro reales」可在《实录》原件得到互证",
+      "empirical_result": "100% 证实：`18_BNE_R33396` p.16（一a）地脚留存马尼拉公证人 Juan de Cuéllar 墨笔核价签注 `Tassada en quatro reales Juan de cuellar`（并与 1606《便览》p.14 总督许可 `a Quatro rreales y no mas` 跨书呼应）。",
+      "evidence": {
+        "source_id": "18_BNE_R33396",
+        "pdf_page": 16,
+        "folio_label": "卷首頁／章之一葉一正面（一a）",
+        "field": "diplomatic_hanzi_lines",
+        "line_indices": [
+          17
+        ],
+        "verbatim_quote": "〔地腳西文核價簽署〕Tassada en quatro reales　Juan de cuellar"
+      }
+    },
+    {
+      "id": "C03",
+      "vdl_ref": "van der Loon (1966: 2–3, 6)",
+      "claim_zh": "《实录》共九章六十二叶，因高母羡奉使日本（「委國度之役」）而仓促告成，卷末亲署「本廟僧羨」自跋",
+      "empirical_result": "100% 证实：`18_BNE_R33396` p.150（叶六十二a）完整保存高母羡自跋，明言「餘功未完適奉委國度之役候来年再加詳盡」。",
+      "evidence": {
+        "source_id": "18_BNE_R33396",
+        "pdf_page": 150,
+        "folio_label": "叶六十二a（版心章之九／六十二，卷末高母羨自跋）",
+        "field": "diplomatic_hanzi_lines",
+        "line_indices": [
+          5,
+          7,
+          8,
+          9
+        ],
+        "verbatim_quote": "本廟僧羨遵述古典辨析唐字校正数章梓以廣 | 撥雲霧而覩青天剪荊棘而由大路矣但聊述幾 | 篇餘功未完適奉委國度之役候来年再加詳盡 | 編撰竊附為實録全章姑畧此以為首引"
+      }
+    },
+    {
+      "id": "C04",
+      "vdl_ref": "van der Loon (1966: 4–6)",
+      "claim_zh": "《实录》以宋明理学「無極」「天主」与儒学对话，同时偶见「寮氏」「礼音氏」解释西语 Dios 之音",
+      "empirical_result": "100% 证实：全书剔除编注后「天主」131次、「無極」78次、「太極」25次，而「寮氏」(2次)、「礼音氏」(1次) 仅集中出现于章之二第 22 叶（p.58–59）。",
+      "evidence": {
+        "source_id": "18_BNE_R33396",
+        "pdf_page": 58,
+        "folio_label": "章之二・廿二a",
+        "field": "diplomatic_hanzi_lines",
+        "line_indices": [
+          9,
+          10
+        ],
+        "verbatim_quote": "不同。外語者。亦是以佛郎機者聞聲稱之。此則由寮 | 氏音則與礼音氏。其則因遙而稱揚。隨世雖異其名。"
+      }
+    },
+    {
+      "id": "C05",
+      "vdl_ref": "van der Loon (1966: 2–5)",
+      "claim_zh": "《实录》第四章含托勒密地心十重天、地圆说与太平洋舆图等四幅木刻折页图版，以「舖」计量地球周长",
+      "empirical_result": "100% 证实：`18_BNE_R33396` p.80/83/86/89 四幅整页折图俱全，标注「大明国」「東洋 呂宋」「西洋 蔴力甲」「微色果」（墨西哥）及「地形四分之一該一千五百七十五舖週圍共六千三百舖」。",
+      "evidence": {
+        "source_id": "18_BNE_R33396",
+        "pdf_page": 89,
+        "folio_label": "折頁四正面（展開全幅，背面鉛筆36）",
+        "field": "diplomatic_hanzi_lines",
+        "line_indices": [
+          1,
+          6
+        ],
+        "verbatim_quote": "欲知天地度数之詳當遵先賢所製備具天之週圍度数共三百六十所備具之 | 〔小字〕地形四分之一該一千五百七十五舖週圍共六千三百舖"
+      }
+    },
+    {
+      "id": "C06",
+      "vdl_ref": "van der Loon (1966: 6, 19–20)",
+      "claim_zh": "《实录》与高母羡所译《明心宝鉴》关系密切，且直接批判闽台海神信仰（如妈祖）",
+      "empirical_result": "100% 证实：`18_BNE_R33396` p.57 直引「明心宝鑑天理篇有曰」，p.51 明斥「真治媽祖之祭」「灵鬼奧竈之祭」。",
+      "evidence": {
+        "source_id": "18_BNE_R33396",
+        "pdf_page": 51,
+        "folio_label": "章之二・十八b（鉛筆53）",
+        "field": "diplomatic_hanzi_lines",
+        "line_indices": [
+          2,
+          3
+        ],
+        "verbatim_quote": "祭乎。於戲。況於真治媽祖之祭云乎哉。又況於灵鬼 | 奧竈之祭云乎哉。是此無極之主。非此天之形体所"
+      }
+    },
+    {
+      "id": "C07",
+      "vdl_ref": "van der Loon (1966: 28–29)",
+      "claim_zh": "1606 年《新刊僚氏正教便覽》（ÖNB Sin. 282）为黎尼妈（Domingo de Nieva）编译、比农多华裔教徒 Pedro de Vera 刊印，西文扉页与四叶活字审批装订于书首，正文倒装自下卷末页起读",
+      "empirical_result": "100% 证实：`21_ONB_Sin282A_131DA152` p.11–18 为完整西文活字扉页/审批/许可/献辞（印工明署 `Pedro de Vera ſãgley Impreſor de libros Año de 1606`），p.20–554 依次倒装为下卷→上卷→目录→序。",
+      "evidence": {
+        "source_id": "21_ONB_Sin282A_131DA152",
+        "pdf_page": 11,
+        "folio_label": "1r",
+        "field": "spanish_lines",
+        "line_indices": [
+          1,
+          2,
+          3,
+          8,
+          9
+        ],
+        "verbatim_quote": "MEMORIAL DE | LA VIDA CHRISTIANA | EN LENGVA CHINA | Con liçençia en Binondoc en caſa de Pedro de | Vera ſãgley Impreſor de libros Año de 1606."
+      }
+    },
+    {
+      "id": "C08",
+      "vdl_ref": "van der Loon (1966: 29)",
+      "claim_zh": "1606 年《便览》汉文雕版行款为半叶 9 行、每行 15 字",
+      "empirical_result": "100% 证实：全书 536 个含汉字页中，**524/536 页（97.8%）为 9 行**（Wave 8 更恢复了 3 处书口漏栏 `W8-054/056/057`）；全书 4,802 行中 **3626 行（75.6%）精确为 15 字**。",
+      "evidence": {
+        "source_id": "21_ONB_Sin282A_131DA152",
+        "pdf_page": 554,
+        "folio_label": "序一a（左下铅笔271'）",
+        "field": "diplomatic_hanzi_lines",
+        "line_indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "verbatim_quote": "巴礼 罗明敖黎石媽新刊僚氏正 | 教便覧 | 夫道之不行語塞之也教之不明字異 | 跡、也僧因行道教周流至此幸與大明"
+      }
+    },
+    {
+      "id": "C09",
+      "vdl_ref": "van der Loon (1966: 29–30)",
+      "claim_zh": "1606 年《便览》卷之下末尾（ff. 107b–131a）收录玫瑰经（Rosario）十五端奥迹、玫瑰会规矩与大赦条目",
+      "empirical_result": "100% 证实：`21_ONB_Sin282A_131DA152` p.67（`下一百〇七b`）精准起「教人数珠微妙道理〇全数珠一百五十粒」，历经玫瑰会规矩（`高弗膀黎`）与大赦（`因間生舍`），止于 p.20（`下一百卅一`）。",
+      "evidence": {
+        "source_id": "21_ONB_Sin282A_131DA152",
+        "pdf_page": 67,
+        "folio_label": "下一百〇七b (p.29)",
+        "field": "diplomatic_hanzi_lines",
+        "line_indices": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "verbatim_quote": "教人数珠微妙道理〇全数珠一百 | 五十粒是念唖迷媽厘唖十五粒是天 | 上俺爹此数珠分作三分首一分五十 | 粒唖迷媽厘唖五粒天上俺爹是山磋"
+      }
+    },
+    {
+      "id": "C10",
+      "vdl_ref": "van der Loon (1966: 30; 1967: 96, 103)",
+      "claim_zh": "1606《便览》与 1607《格物穷理便览》全面改以闽南语音译「僚氏」译 Dios、「西士/西士氏」译 Jesús（即 1700 年 Filippucci 礼仪之争文献所引据之早期道明会译名）",
+      "empirical_result": "100% 证实：两书合计「僚氏」达 **1,754 次**（便览 963 + 格物 791），「西士/西士氏」合计 **713 次**。",
+      "evidence": {
+        "source_id": "21_ONB_Sin282A_131DA152",
+        "pdf_page": 280,
+        "folio_label": "下一a (135))",
+        "field": "diplomatic_hanzi_lines",
+        "line_indices": [
+          1,
+          2,
+          3
+        ],
+        "verbatim_quote": "新刊僚氏正教便覽卷之下 | 序曰僚氏律法乃僚氏賜人能得呀膀 | 舍呀膀舍乃使人能遵僚氏律法苟人"
+      }
+    },
+    {
+      "id": "C11",
+      "vdl_ref": "van der Loon (1966: 31–37)",
+      "claim_zh": "1607 年《新刊格物窮理便覽》（*Símbolo de la fe*）乃多明我会士多麻氏（Tomás Mayor）据 Luis de Granada 原著改编，由 Pedro de Vera 在比农多印行，实与 1606《便览》为两部独立巨著",
+      "empirical_result": "100% 证实：`B02_ONB_101F7281` p.12（中文十字架扉页署「山厨罗明敖院巴礼 多麻氏 新刊格物窮理便覧 西士一千六百单七年七月日立」）与 p.671（西文扉页 `Fray Thomas Mayor... en casa de Pedro de vera china Christiano Año de 1607`）双重铁证。",
+      "evidence": {
+        "source_id": "B02_ONB_101F7281",
+        "pdf_page": 671,
+        "folio_label": "329v",
+        "field": "spanish_lines",
+        "line_indices": [
+          1,
+          2,
+          3,
+          7,
+          8
+        ],
+        "verbatim_quote": "SIMBOLO DELA FE, | EN LENGVA Y LETRA CHINA. | Compuesto por el Padre fray Thomas Mayor, de la | Con licencia en Binondoc en casa de Pedro de vera | china Christiano Año de 1607."
+      }
+    },
+    {
+      "id": "C12",
+      "vdl_ref": "van der Loon (1966: 33–36)",
+      "claim_zh": "1607《格物穷理便览》分三卷：上卷论自然神学与天地万物（含天文与人体），第二卷论圣史与基督生平（附闽南白话《信经》），第三卷论七圣事、殉道圣人与批驳中国民间崇拜",
+      "empirical_result": "100% 证实：`B02_ONB_101F7281` 完整呈现三卷结构：序（p.14–29）、上卷（p.30–272，含脑神经/地圆/四重地狱/十一重天图版）、第二卷（p.273–534，以 `淨水人常念的经` 闽南话信经收束）、第三卷（p.534–661）。",
+      "evidence": {
+        "source_id": "B02_ONB_101F7281",
+        "pdf_page": 533,
+        "folio_label": "260v",
+        "field": "diplomatic_hanzi_lines",
+        "line_indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "verbatim_quote": "○此淨水人正道。予自始書至此。合而言之。止有一经。 | 乃我淨水人常念的。○ | ○经曰。我信僚氏娘父变化無窮。化天化地。亦信伊止 | 有一子。名叫西士奇乞实道。是阮本頭。投胎在山礁媽"
+      }
+    },
+    {
+      "id": "C13",
+      "vdl_ref": "van der Loon (1966: 35); cf. Mojarro (2020: 9)",
+      "claim_zh": "1606 年 Herrera 在《格物穷理便览》审批中特别指出：尽管中国各省方言互异，但汉字通行全国，故此书可传遍全中国",
+      "empirical_result": "100% 证实：`B02_ONB_101F7281` p.670（`329r`，1606 年 11 月 19 日）完整保存 Herrera 原文：`aun que ay diuersidad de lenguas segun la variedad delas prouincias... por quanto va escrito en caracteres Chinos que corren en todo el Reyno.`",
+      "evidence": {
+        "source_id": "B02_ONB_101F7281",
+        "pdf_page": 670,
+        "folio_label": "329r",
+        "field": "spanish_lines",
+        "line_indices": [
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "verbatim_quote": "china, en elqual aun que ay diuersidad de lenguas segun la vari | edad delas prouincias, pero este libro, nosolo puede aprouechar | en vna o otra prouincia sino en toda la china, por quanto va es | crito en caracteres Chinos que corren en todo el Reyno. yasi | me parece que cõuiene que el dicho libro salga aluz yse impri"
+      }
+    },
+    {
+      "id": "C14",
+      "vdl_ref": "van der Loon (1966: 29–30); cf. Xiao Yin (2025)",
+      "claim_zh": "1606《便览》在告解省察中反映晚明闽南华侨社会实态，提及通俗艳情读物《十八嬌》",
+      "empirical_result": "100% 证实：`21_ONB_Sin282A_131DA152` p.453（`上四十三b`）告解省察第六诫明载「或讀十八嬌、淫穢詩詞、以動人之慾心否」。",
+      "evidence": {
+        "source_id": "21_ONB_Sin282A_131DA152",
+        "pdf_page": 453,
+        "folio_label": "上四十三b (pencil 222)",
+        "field": "diplomatic_hanzi_lines",
+        "line_indices": [
+          1,
+          2,
+          3
+        ],
+        "verbatim_quote": "人或有招引他人為姦事、或與人言淫 | 穢之事、或讀十八嬌、淫穢詩詞、以動人 | 之慾心否、"
+      }
+    },
+    {
+      "id": "C15",
+      "vdl_ref": "van der Loon (1966: 13–22, 30–37; 1967: 114–117)",
+      "claim_zh": "三书译音系统扎根于 16–17 世纪漳州闽南语底层（如以 l-/n- 对译西语 d-/r-/l-，入声塞尾配西语闭音节与辅音丛）",
+      "empirical_result": "100% 证实：全库呈现系统性漳泉闽南音对应，如 `Dios`→`僚氏`(liau-sī)、`Cruz`→`居律氏`(ku-lut-sī)、`Cristo`→`奇兀/乞/厘/尼实道`(kî-gút/lî-sít-tō)、`Padre`→`巴礼`(pa-lé)、`Iglesia`→`益礼社`(ik-lé-siā)、`Castilla`→`干施蠟`(kan-si-làh)。",
+      "evidence": {
+        "source_id": "B02_ONB_101F7281",
+        "pdf_page": 477,
+        "folio_label": "二百二十四 (232v)",
+        "field": "diplomatic_hanzi_lines",
+        "line_indices": [
+          1,
+          2,
+          3
+        ],
+        "verbatim_quote": "往取箇重大柴木做一居律氏汝等唐人名之為十字 | 号令西士氏自負至西呂沙陵城外一山名曰交𦛨猫 | 寮及至山时将西士氏手足鐙在居律氏上卑𦛨厨書"
+      }
+    },
+    {
+      "id": "C16",
+      "vdl_ref": "van der Loon (1966: 34–37)",
+      "claim_zh": "1607《格物穷理便览》在天文地理实证上直接继承并扩充 1593《实录》的科学图式与论据",
+      "empirical_result": "100% 证实：`B02_ONB_101F7281` p.204 重绘 1593《实录》p.83/86 的「体方烛影则方」「地形既方必有方隅」烛影与方地反证图，p.242 沿用「地大有六千三百舖」，p.255–256 更由十重天扩至十一重天。",
+      "evidence": {
+        "source_id": "B02_ONB_101F7281",
+        "pdf_page": 242,
+        "folio_label": "107a (七〇百乙 / pencil 115)",
+        "field": "diplomatic_hanzi_lines",
+        "line_indices": [
+          1,
+          2,
+          6,
+          7
+        ],
+        "verbatim_quote": "曰日蝕及少頃間日行过月其光自有矣亦不須從流 | 俗鳴鼓以救之又此日雖蝕不能尽暗為其日極大而 | 亊物此日形尤大於地々大有六千三百舖此日有地 | 六百六十六倍大汝看此日有這等之大而所居之天"
+      }
+    }
+  ],
+  "new_attestations": {
+    "spanish_hokkien_transliterations": [
+      {
+        "concept": "Nine Angelic Choirs (九品天使全表)",
+        "spanish_etymon": "Ángeles / Arcángeles / Virtudes / Potestades / Principados / Dominaciones / Tronos / Querubines / Serafines",
+        "attested_hanzi_forms": "延奚黎氏、亞奚江奚黎氏、微尔誅奚黎氏、保茶礁低氏、賓氏巴勝氏、罗民勝訟挨氏、陀罗儒士、佳庐民挨氏、西勝品挨氏（另见便览 `厎奚黎氏`）",
+        "frequency_summary": "1607_Gewu: 完整九品各1×; 1606_Bianlan: 厎奚黎氏 1×",
+        "evidence": {
+          "source_id": "B02_ONB_101F7281",
+          "pdf_page": 265,
+          "folio_label": "126v",
+          "field": "diplomatic_hanzi_lines",
+          "line_indices": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "verbatim_quote": "之下。第一品名曰延奚黎氏。此等天人。乃天主差之為 | 人傳报消息。第二品名曰亞奚江奚黎氏。此等天人乃 | 天主差之傳报重情。第三品名曰微尔誅奚黎氏。此等 | 天人乃天主差之代行变化。第四品名曰保茶礁低氏。 | 此等天人乃天主差之助人破敵冤家。第五名曰賓氏 | 巴勝氏。此乃天人首者。能管別天人。第六品名曰罗民 | 勝訟挨氏。此尤尊大。能使喚別天人。第七品名曰陀罗 | 儒士。此乃隨從天主以判人。第八品名曰佳庐民挨氏。 | 尤尊大于众。高明聰敏。善識天主。第九品名曰西勝品"
+        }
+      },
+      {
+        "concept": "Seven Sacraments — Baptism (圣洗圣事)",
+        "spanish_etymon": "Bautismo",
+        "attested_hanzi_forms": "孛知氏冒（并释为「淨水之沙膠覧民厨」）",
+        "frequency_summary": "1607_Gewu: 2×",
+        "evidence": {
+          "source_id": "B02_ONB_101F7281",
+          "pdf_page": 547,
+          "folio_label": "267v",
+          "field": "diplomatic_hanzi_lines",
+          "line_indices": [
+            4,
+            5,
+            7
+          ],
+          "verbatim_quote": "有第一件大微妙之事。名曰。孛知氏冒。是巴礼與人淨 | 首时。言彼几句微妙之話。乃昔时咱本頭西士奇乞实 | 礼與人淨水时言彼微妙之言。名曰。淨水之沙膠覧民"
+        }
+      },
+      {
+        "concept": "Seven Sacraments — Confirmation (坚振圣事)",
+        "spanish_etymon": "Confirmación / Santo Óleo",
+        "attested_hanzi_forms": "光丕馬松（并释为「和尚王與人抹山厨油」）",
+        "frequency_summary": "1607_Gewu: 光丕馬松 2×, 山厨油 3×",
+        "evidence": {
+          "source_id": "B02_ONB_101F7281",
+          "pdf_page": 549,
+          "folio_label": "268v",
+          "field": "diplomatic_hanzi_lines",
+          "line_indices": [
+            2,
+            3,
+            9
+          ],
+          "verbatim_quote": "○第二件大微妙之事。我名曰。光丕馬松。解釋是和尚 | 王與人抹山厨油。亦言有几句微妙之話。是咱本頭西 | 壮。尤未能專心信僚氏正道。故有此光丕馬松大微妙"
+        }
+      },
+      {
+        "concept": "Seven Sacraments — Eucharist (圣体圣事)",
+        "spanish_etymon": "Eucaristía",
+        "attested_hanzi_forms": "邀巧石实爹（1606 便览）／ 腰巧乞实爹（1607 格物）",
+        "frequency_summary": "1606_Bianlan: 1×; 1607_Gewu: 1× (总 2×)",
+        "evidence": {
+          "source_id": "B02_ONB_101F7281",
+          "pdf_page": 550,
+          "folio_label": "269r (woodblock 二百六十一)",
+          "field": "diplomatic_hanzi_lines",
+          "line_indices": [
+            2,
+            3,
+            5
+          ],
+          "verbatim_quote": "○第三件大微妙之事。我名之曰。腰巧乞实爹。釋義乃 | 巴礼做綿世时。念彼大微妙之言。是咱本頭西士奇乞 | 西士奇乞实道之身。便在彼巴礼手中阿实爹内。可使"
+        }
+      },
+      {
+        "concept": "Seven Sacraments — Extreme Unction (终傅圣事)",
+        "spanish_etymon": "Extremaunción",
+        "attested_hanzi_forms": "挨氏馬温松（临死抹山厨油）",
+        "frequency_summary": "1607_Gewu: 1×",
+        "evidence": {
+          "source_id": "B02_ONB_101F7281",
+          "pdf_page": 552,
+          "folio_label": "二百六十二r / 270",
+          "field": "diplomatic_hanzi_lines",
+          "line_indices": [
+            3,
+            4
+          ],
+          "verbatim_quote": "〇第五件大微妙之事。我名之曰。挨氏馬温松釋義是 | 我净水人於病臨死时。巴礼與之抹山厨油。念几句微"
+        }
+      },
+      {
+        "concept": "Seven Sacraments — Holy Orders (圣秩圣事)",
+        "spanish_etymon": "Orden",
+        "attested_hanzi_forms": "阿陵（释为「和尚王陞別人為和尚」）",
+        "frequency_summary": "1607_Gewu: 1×",
+        "evidence": {
+          "source_id": "B02_ONB_101F7281",
+          "pdf_page": 553,
+          "folio_label": "二百六十二v / 270'",
+          "field": "diplomatic_hanzi_lines",
+          "line_indices": [
+            5,
+            6
+          ],
+          "verbatim_quote": "〇第六件大微妙之事。我名之曰。阿陵乃和尚王陞。别 | 人為和尚。與之抹山厨油。亦作有好多别事。但我今不"
+        }
+      },
+      {
+        "concept": "Limbo (古圣所 / 灵薄狱)",
+        "spanish_etymon": "Limbo",
+        "attested_hanzi_forms": "臨暮（21×，含地狱四重图）／ 餡墓（信经 1×）",
+        "frequency_summary": "1607_Gewu: 22× (臨暮21, 餡墓1)",
+        "evidence": {
+          "source_id": "B02_ONB_101F7281",
+          "pdf_page": 216,
+          "folio_label": "f.94a (九十四 / 102)",
+          "field": "diplomatic_hanzi_lines",
+          "line_indices": [
+            3,
+            4,
+            8
+          ],
+          "verbatim_quote": "〇第三重。名曰臨暮。此處只幽暗而已。並無火刑悪鬼 | 等毒。乃幼小兒女。未受一大事。名曰沙交覽民尉。與之 | 〇第四重。亦名曰臨暮。此處亦無火燒悪鬼等刑。只幽"
+        }
+      },
+      {
+        "concept": "Purgatory (炼狱)",
+        "spanish_etymon": "Purgatorio",
+        "attested_hanzi_forms": "匏呂交刀寮（14×，便览）／ 匏交刀寮（1×，便览）／ 鮑呂交刀寮（1×，格物地狱图）",
+        "frequency_summary": "1606_Bianlan: 15×; 1607_Gewu: 2×",
+        "evidence": {
+          "source_id": "21_ONB_Sin282A_131DA152",
+          "pdf_page": 39,
+          "folio_label": "下一百廿一b (pencil 15)",
+          "field": "diplomatic_hanzi_lines",
+          "line_indices": [
+            2,
+            3
+          ],
+          "verbatim_quote": "矩所得𡙇多𡙇好准抵还罰罪不須入 | 匏呂交刀寮中受刑、"
+        }
+      },
+      {
+        "concept": "Indulgence & Confraternity (大赦与玫瑰会)",
+        "spanish_etymon": "Indulgencia / Cofradía",
+        "attested_hanzi_forms": "因間生舍（5×）；高弗膀黎（21×）／ 高弗勝黎（2×）",
+        "frequency_summary": "1606_Bianlan: 因間生舍 5×, 高弗膀/勝黎 23×",
+        "evidence": {
+          "source_id": "21_ONB_Sin282A_131DA152",
+          "pdf_page": 38,
+          "folio_label": "下一百廿二a (pencil 14v)",
+          "field": "diplomatic_hanzi_lines",
+          "line_indices": [
+            6,
+            7,
+            8
+          ],
+          "verbatim_quote": "典人如富者有餘米谷積聚在義倉中 | 要分典飢貧者故此因間生舍乃山厨 | 巴罷掌管替西士奇尼実道分典人但"
+        }
+      },
+      {
+        "concept": "Host / Consecrated Bread (圣体面饼)",
+        "spanish_etymon": "Hostia",
+        "attested_hanzi_forms": "阿实爹（释为「干施耶之言，乃饅頭变易為西士氏之身」）",
+        "frequency_summary": "1606_Bianlan: 10×; 1607_Gewu: 15× (总 25×)",
+        "evidence": {
+          "source_id": "B02_ONB_101F7281",
+          "pdf_page": 454,
+          "folio_label": "f.213r (二百一十三 / pencil 221r)",
+          "field": "diplomatic_hanzi_lines",
+          "line_indices": [
+            1,
+            2,
+            3
+          ],
+          "verbatim_quote": "之巳身。雖與众徒弟坐席言論。而亦在于阿实爹中。此 | 名阿实爹。乃我干施耶之言。乃饅頭变易為西士氏之 | 身。故名之為阿实爹。亦执銀鍾斟少許葡萄酒。乃言曰。"
+        }
+      },
+      {
+        "concept": "Cross (十字架)",
+        "spanish_etymon": "Cruz",
+        "attested_hanzi_forms": "居律氏（43×）／ 居律（55×），并注「汝等唐人名之為十字号令」",
+        "frequency_summary": "1606_Bianlan: 54×; 1607_Gewu: 44× (总 98×)",
+        "evidence": {
+          "source_id": "B02_ONB_101F7281",
+          "pdf_page": 477,
+          "folio_label": "二百二十四 (232v)",
+          "field": "diplomatic_hanzi_lines",
+          "line_indices": [
+            1,
+            2
+          ],
+          "verbatim_quote": "往取箇重大柴木做一居律氏汝等唐人名之為十字 | 号令西士氏自負至西呂沙陵城外一山名曰交𦛨猫"
+        }
+      },
+      {
+        "concept": "Mass (弥撒：闽南俗译三形与官话译名并存)",
+        "spanish_etymon": "Misa",
+        "attested_hanzi_forms": "綿世（15×）／ 綿丗（9×）／ 綿卅（9×）／ 弥撒（1×）",
+        "frequency_summary": "1606_Bianlan: 28×; 1607_Gewu: 6× (总 34×)",
+        "evidence": {
+          "source_id": "21_ONB_Sin282A_131DA152",
+          "pdf_page": 42,
+          "folio_label": "下一百二十a (pencil 16v)",
+          "field": "diplomatic_hanzi_lines",
+          "line_indices": [
+            3,
+            4
+          ],
+          "verbatim_quote": "○高弗膀黎人帯着匏呂交刀寮人魂 | 捨施典巴礼做綿世或念一串全数珠"
+        }
+      },
+      {
+        "concept": "Silence (守默戒)",
+        "spanish_etymon": "Silencio",
+        "attested_hanzi_forms": "施能鞘（释为「勿妄言乃清心之本」）",
+        "frequency_summary": "1606_Bianlan: 2×",
+        "evidence": {
+          "source_id": "21_ONB_Sin282A_131DA152",
+          "pdf_page": 284,
+          "folio_label": "上乙百二十a (137))",
+          "field": "diplomatic_hanzi_lines",
+          "line_indices": [
+            1,
+            2
+          ],
+          "verbatim_quote": "曰施能鞘解釋為勿妄言乃清心之本 | 管善者之心門人要有施能鞘須常閉"
+        }
+      },
+      {
+        "concept": "Faith & Charity (信德与爱德音译)",
+        "spanish_etymon": "Fe / Caridad",
+        "attested_hanzi_forms": "灰 / 大灰（2×）；交乙力（5×，「交乙力惜僚氏」）",
+        "frequency_summary": "1606_Bianlan: 大灰 2×, 交乙力 5×",
+        "evidence": {
+          "source_id": "21_ONB_Sin282A_131DA152",
+          "pdf_page": 268,
+          "folio_label": "下七a (pencil 129v)",
+          "field": "diplomatic_hanzi_lines",
+          "line_indices": [
+            1,
+            2,
+            8
+          ],
+          "verbatim_quote": "尤能助人負重能輕第一、乃交乙力惜 | 僚氏為其交乙力之性甘甜如蜜雖酸 | 重若有羽翼便輕能飛人有交乙力如"
+        }
+      },
+      {
+        "concept": "Holy Pope & Catholic Church (教宗与公教会)",
+        "spanish_etymon": "Santo Papa / Santa Iglesia Católica",
+        "attested_hanzi_forms": "山厨巴罷（20×）；山礁/山硨益礼社；加多力咬（1×）",
+        "frequency_summary": "山厨巴罷 20× (B:8, G:12); 益礼社 45×; 加多力咬 1×",
+        "evidence": {
+          "source_id": "B02_ONB_101F7281",
+          "pdf_page": 511,
+          "folio_label": "249v",
+          "field": "diplomatic_hanzi_lines",
+          "line_indices": [
+            6,
+            7,
+            8
+          ],
+          "verbatim_quote": "○第三件。是咱淨水人正教门。名曰。山礁益礼社。解釋 | 天下万邦众淨水人。止有一頭人。名山厨巴罷。御位在 | 罗瑪之處。此處是咱本頭西士奇兀实道。指定要與此"
+        }
+      },
+      {
+        "concept": "Martyrs (殉道圣人)",
+        "spanish_etymon": "Mártires",
+        "attested_hanzi_forms": "馬低氏（释为「為証」「最好之干証」）",
+        "frequency_summary": "1607_Gewu: 2×",
+        "evidence": {
+          "source_id": "B02_ONB_101F7281",
+          "pdf_page": 556,
+          "folio_label": "二百六十四r / 272",
+          "field": "diplomatic_hanzi_lines",
+          "line_indices": [
+            4,
+            5,
+            8
+          ],
+          "verbatim_quote": "我净水人之正道。有多善心者。証实此山硨益礼社之 | 道理。乃真实之道理。我名之曰。馬低氏。釋義乃為証。亦 | 教门之道。特專信極寧。自棄其性命。及世之珍宝。尤不"
+        }
+      },
+      {
+        "concept": "Spanish Weekdays (西班牙语星期名)",
+        "spanish_etymon": "Viernes / Sábado / Miércoles",
+        "attested_hanzi_forms": "綿挨氏（7×，星期五）；沙無呂日（2×，星期六）；綿高黎氏（1×，星期三）",
+        "frequency_summary": "1606_Bianlan: 10×",
+        "evidence": {
+          "source_id": "21_ONB_Sin282A_131DA152",
+          "pdf_page": 40,
+          "folio_label": "下一百廿一a (pencil 15v)",
+          "field": "diplomatic_hanzi_lines",
+          "line_indices": [
+            6,
+            7
+          ],
+          "verbatim_quote": "高弗膀黎人礼拜日或沙無呂日或好 | 日若来山厨罗明敖礼拜内看沙迷得"
+        }
+      },
+      {
+        "concept": "Pontius Pilate & Calvary & Simon of Cyrene (受难史专名)",
+        "spanish_etymon": "Poncio Pilato / Calvario / Simón Cirineo",
+        "attested_hanzi_forms": "本事卑膀厨 / 卑膀厨 / 卑𦛨厨 / 本事卑膀尉（21×）；膠膀猶番 / 交𦛨猫寮（2×）；心文时黎娘（1×）",
+        "frequency_summary": "Pilato 21× (B:8, G:13); Calvario 2× (B:1, G:1)",
+        "evidence": {
+          "source_id": "21_ONB_Sin282A_131DA152",
+          "pdf_page": 58,
+          "folio_label": "下一百十二a (p.24')",
+          "field": "diplomatic_hanzi_lines",
+          "line_indices": [
+            4,
+            5,
+            9
+          ],
+          "verbatim_quote": "悪人做一居律氏極大極重令西士奇 | 厘实道自負往彼山名膠膀猶番伊母 | 僱一人名曰心文时黎娘替他負去"
+        }
+      },
+      {
+        "concept": "Hebrews, Jews & Biblical Geography (希伯来/犹太与圣经地名)",
+        "spanish_etymon": "Hebreos / Judíos / Egipto / Canaán / Belén",
+        "attested_hanzi_forms": "下迷番（92×）；孚番氏/乎番氏（47×）；挨習道（38×）；干那罕（8×）；默領/默嶺（16×）",
+        "frequency_summary": "下迷番 92×; 孚/乎番氏 47×; 挨習道 38×; 干那罕 8×; 默領/嶺 16×",
+        "evidence": {
+          "source_id": "B02_ONB_101F7281",
+          "pdf_page": 356,
+          "folio_label": "f.164r (一百六十四 / pencil 172r)",
+          "field": "diplomatic_hanzi_lines",
+          "line_indices": [
+            1,
+            5,
+            8,
+            9
+          ],
+          "verbatim_quote": "往遍挨習道。合屬諸處。查勘民間收積如何。是年稻麥 | 此凶荒。本国人民。啓奏花腊王。乞賑救飢民。王曰。汝当 | 此救飢。雖外国亦來此挨習道糶麥。时干那罕沙果聞 | 知挨習道有麥。命十子來此糶麥救飢。止存一幼子明"
+        }
+      },
+      {
+        "concept": "Biblical & Patristic Figures (圣经与教父专名谱系)",
+        "spanish_etymon": "San Juan Bautista / San Jerónimo / Augusto César / Santa Eulalia de Mérida / San Agustín",
+        "attested_hanzi_forms": "山羨茅知实踏、山奚倫里冒、唖愚述道西沙、阿来耶（冥里膀）、亞遇是塵→山啞愚实珎→山唖余实珎",
+        "frequency_summary": "贯穿三书：1593–1607 完整谱系",
+        "evidence": {
+          "source_id": "B02_ONB_101F7281",
+          "pdf_page": 529,
+          "folio_label": "258v",
+          "field": "diplomatic_hanzi_lines",
+          "line_indices": [
+            1,
+            3,
+            4
+          ],
+          "verbatim_quote": "亦不能加焉。又有一得道人。名曰山唖余实珎。率性極 | 如何受福。想彼福之何等浩大。要書之寄與別得道人 | 名曰山奚倫里冒。此山唖余实珎將下筆要書彼上天"
+        }
+      },
+      {
+        "concept": "Hasmonean Kings & Pompey (马加比王朝与罗马名将庞培)",
+        "spanish_etymon": "Antíoco / Matatías / Hircano / Aristóbulo / Alejandro / Pompeyo",
+        "attested_hanzi_forms": "安趙高、媽礁知哩氏、奚尼干懦、啞尼实道無呂（6×）、啞黎双螺、啞黎双勝、旁蔽",
+        "frequency_summary": "1607_Gewu p.412–413 集中出现",
+        "evidence": {
+          "source_id": "B02_ONB_101F7281",
+          "pdf_page": 413,
+          "folio_label": "200v",
+          "field": "diplomatic_hanzi_lines",
+          "line_indices": [
+            2,
+            3,
+            7,
+            8
+          ],
+          "verbatim_quote": "筭○啞黎双勝既死。二子爭位。各欲私往羅瑪大国 | 求託英雄助戰。貪奪帝位。時有羅瑪一名將。名曰旁蔽。 | 地。名將將至。啞尼实道無呂阻之。不許入境。名將不得 | 已。與之拒敵。啞尼实道無呂敗兵。被占此地。生擒啞尼"
+        }
+      },
+      {
+        "concept": "Spanish Folk-Botanical Loanword (白屈菜眼药草)",
+        "spanish_etymon": "Celidonia (swallow-wort)",
+        "attested_hanzi_forms": "西理羅仔（带闽南语「仔」尾，治眼科，燕母衔草愈雏目典故）",
+        "frequency_summary": "1593_Shilu: 1× (p.145)",
+        "evidence": {
+          "source_id": "18_BNE_R33396",
+          "pdf_page": 145,
+          "folio_label": "叶五十九b（鉛筆頁碼8）",
+          "field": "diplomatic_hanzi_lines",
+          "line_indices": [
+            5,
+            6
+          ],
+          "verbatim_quote": "二言之○佛郎機之醫藥○有用藥草類○名曰西理羅仔○ | 此草性可以治眼科○昔時之人○未知此草之有驗○及"
+        }
+      }
+    ],
+    "hokkien_dialectal_syntax_spectrum": [
+      {
+        "term": "俺",
+        "gloss": "第一人称复数（含「天上俺爹」44×）",
+        "counts": {
+          "1593_Shilu": 0,
+          "1606_Bianlan": 67,
+          "1607_Gewu": 27,
+          "total": 94
+        },
+        "per_10k_cjk": {
+          "1593_Shilu": 0.0,
+          "1606_Bianlan": 9.99,
+          "1607_Gewu": 2.28
+        }
+      },
+      {
+        "term": "咱",
+        "gloss": "第一人称复数包含式（lán；格物剧增至338×）",
+        "counts": {
+          "1593_Shilu": 0,
+          "1606_Bianlan": 3,
+          "1607_Gewu": 338,
+          "total": 341
+        },
+        "per_10k_cjk": {
+          "1593_Shilu": 0.0,
+          "1606_Bianlan": 0.45,
+          "1607_Gewu": 28.54
+        }
+      },
+      {
+        "term": "阮",
+        "gloss": "第一人称复数排除式（gún；「阮本頭」）",
+        "counts": {
+          "1593_Shilu": 0,
+          "1606_Bianlan": 2,
+          "1607_Gewu": 1,
+          "total": 3
+        },
+        "per_10k_cjk": {
+          "1593_Shilu": 0.0,
+          "1606_Bianlan": 0.3,
+          "1607_Gewu": 0.08
+        }
+      },
+      {
+        "term": "伊",
+        "gloss": "第三人称单数代词（i）",
+        "counts": {
+          "1593_Shilu": 0,
+          "1606_Bianlan": 13,
+          "1607_Gewu": 5,
+          "total": 18
+        },
+        "per_10k_cjk": {
+          "1593_Shilu": 0.0,
+          "1606_Bianlan": 1.94,
+          "1607_Gewu": 0.42
+        }
+      },
+      {
+        "term": "典汝",
+        "gloss": "闽南语与格/受惠介词「典汝」（给/为您）",
+        "counts": {
+          "1593_Shilu": 0,
+          "1606_Bianlan": 24,
+          "1607_Gewu": 0,
+          "total": 24
+        },
+        "per_10k_cjk": {
+          "1593_Shilu": 0.0,
+          "1606_Bianlan": 3.58,
+          "1607_Gewu": 0.0
+        }
+      },
+      {
+        "term": "典人",
+        "gloss": "闽南语与格「典人」（给众人）",
+        "counts": {
+          "1593_Shilu": 0,
+          "1606_Bianlan": 20,
+          "1607_Gewu": 0,
+          "total": 20
+        },
+        "per_10k_cjk": {
+          "1593_Shilu": 0.0,
+          "1606_Bianlan": 2.98,
+          "1607_Gewu": 0.0
+        }
+      },
+      {
+        "term": "本頭",
+        "gloss": "闽南语 pún-thâu（主/君主/Señor）",
+        "counts": {
+          "1593_Shilu": 0,
+          "1606_Bianlan": 93,
+          "1607_Gewu": 618,
+          "total": 711
+        },
+        "per_10k_cjk": {
+          "1593_Shilu": 0.0,
+          "1606_Bianlan": 13.87,
+          "1607_Gewu": 52.18
+        }
+      },
+      {
+        "term": "淨水",
+        "gloss": "洗礼（tsīng-tsuí，正体）",
+        "counts": {
+          "1593_Shilu": 0,
+          "1606_Bianlan": 0,
+          "1607_Gewu": 59,
+          "total": 59
+        },
+        "per_10k_cjk": {
+          "1593_Shilu": 0.0,
+          "1606_Bianlan": 0.0,
+          "1607_Gewu": 4.98
+        }
+      },
+      {
+        "term": "浄水",
+        "gloss": "洗礼（俗体）",
+        "counts": {
+          "1593_Shilu": 0,
+          "1606_Bianlan": 3,
+          "1607_Gewu": 58,
+          "total": 61
+        },
+        "per_10k_cjk": {
+          "1593_Shilu": 0.0,
+          "1606_Bianlan": 0.45,
+          "1607_Gewu": 4.9
+        }
+      },
+      {
+        "term": "解罪",
+        "gloss": "告解/忏悔（kái-tsuē）",
+        "counts": {
+          "1593_Shilu": 0,
+          "1606_Bianlan": 38,
+          "1607_Gewu": 0,
+          "total": 38
+        },
+        "per_10k_cjk": {
+          "1593_Shilu": 0.0,
+          "1606_Bianlan": 5.67,
+          "1607_Gewu": 0.0
+        }
+      },
+      {
+        "term": "分曉",
+        "gloss": "闽南语 hun-hiáu（理智/明辨，entendimiento）",
+        "counts": {
+          "1593_Shilu": 0,
+          "1606_Bianlan": 5,
+          "1607_Gewu": 82,
+          "total": 87
+        },
+        "per_10k_cjk": {
+          "1593_Shilu": 0.0,
+          "1606_Bianlan": 0.75,
+          "1607_Gewu": 6.92
+        }
+      },
+      {
+        "term": "記性",
+        "gloss": "记忆力（memoria，灵魂三司之一）",
+        "counts": {
+          "1593_Shilu": 0,
+          "1606_Bianlan": 2,
+          "1607_Gewu": 14,
+          "total": 16
+        },
+        "per_10k_cjk": {
+          "1593_Shilu": 0.0,
+          "1606_Bianlan": 0.3,
+          "1607_Gewu": 1.18
+        }
+      },
+      {
+        "term": "主意",
+        "gloss": "意志（voluntad，灵魂三司之一）",
+        "counts": {
+          "1593_Shilu": 0,
+          "1606_Bianlan": 26,
+          "1607_Gewu": 43,
+          "total": 69
+        },
+        "per_10k_cjk": {
+          "1593_Shilu": 0.0,
+          "1606_Bianlan": 3.88,
+          "1607_Gewu": 3.63
+        }
+      },
+      {
+        "term": "謹細",
+        "gloss": "闽南语 kín-sè（谨慎/谦逊）",
+        "counts": {
+          "1593_Shilu": 0,
+          "1606_Bianlan": 21,
+          "1607_Gewu": 1,
+          "total": 22
+        },
+        "per_10k_cjk": {
+          "1593_Shilu": 0.0,
+          "1606_Bianlan": 3.13,
+          "1607_Gewu": 0.08
+        }
+      },
+      {
+        "term": "看怙",
+        "gloss": "闽南语 khuànn-kòo（看顾/照护）",
+        "counts": {
+          "1593_Shilu": 0,
+          "1606_Bianlan": 26,
+          "1607_Gewu": 13,
+          "total": 39
+        },
+        "per_10k_cjk": {
+          "1593_Shilu": 0.0,
+          "1606_Bianlan": 3.88,
+          "1607_Gewu": 1.1
+        }
+      },
+      {
+        "term": "看惜",
+        "gloss": "闽南语 khuànn-sioh（怜惜/疼爱）",
+        "counts": {
+          "1593_Shilu": 0,
+          "1606_Bianlan": 8,
+          "1607_Gewu": 0,
+          "total": 8
+        },
+        "per_10k_cjk": {
+          "1593_Shilu": 0.0,
+          "1606_Bianlan": 1.19,
+          "1607_Gewu": 0.0
+        }
+      },
+      {
+        "term": "小可",
+        "gloss": "闽南语 sió-khuá（微薄/些微）",
+        "counts": {
+          "1593_Shilu": 0,
+          "1606_Bianlan": 7,
+          "1607_Gewu": 31,
+          "total": 38
+        },
+        "per_10k_cjk": {
+          "1593_Shilu": 0.0,
+          "1606_Bianlan": 1.04,
+          "1607_Gewu": 2.62
+        }
+      },
+      {
+        "term": "抵还",
+        "gloss": "大赦抵偿罚罪",
+        "counts": {
+          "1593_Shilu": 0,
+          "1606_Bianlan": 34,
+          "1607_Gewu": 0,
+          "total": 34
+        },
+        "per_10k_cjk": {
+          "1593_Shilu": 0.0,
+          "1606_Bianlan": 5.07,
+          "1607_Gewu": 0.0
+        }
+      },
+      {
+        "term": "仔",
+        "gloss": "闽南语名词小称后缀（-á；如「別孫仔」「西理羅仔」）",
+        "counts": {
+          "1593_Shilu": 1,
+          "1606_Bianlan": 5,
+          "1607_Gewu": 34,
+          "total": 40
+        },
+        "per_10k_cjk": {
+          "1593_Shilu": 0.41,
+          "1606_Bianlan": 0.75,
+          "1607_Gewu": 2.87
+        }
+      },
+      {
+        "term": "十粒",
+        "gloss": "闽南语量词 liáp（十粒玫瑰经珠）",
+        "counts": {
+          "1593_Shilu": 0,
+          "1606_Bianlan": 22,
+          "1607_Gewu": 0,
+          "total": 22
+        },
+        "per_10k_cjk": {
+          "1593_Shilu": 0.0,
+          "1606_Bianlan": 3.28,
+          "1607_Gewu": 0.0
+        }
+      },
+      {
+        "term": "一粒",
+        "gloss": "闽南语量词 liáp（一粒天主经）",
+        "counts": {
+          "1593_Shilu": 0,
+          "1606_Bianlan": 15,
+          "1607_Gewu": 0,
+          "total": 15
+        },
+        "per_10k_cjk": {
+          "1593_Shilu": 0.0,
+          "1606_Bianlan": 2.24,
+          "1607_Gewu": 0.0
+        }
+      },
+      {
+        "term": "一隻",
+        "gloss": "闽南语量词 tsiah（一隻小羊羔/船一隻）",
+        "counts": {
+          "1593_Shilu": 0,
+          "1606_Bianlan": 1,
+          "1607_Gewu": 5,
+          "total": 6
+        },
+        "per_10k_cjk": {
+          "1593_Shilu": 0.0,
+          "1606_Bianlan": 0.15,
+          "1607_Gewu": 0.42
+        }
+      },
+      {
+        "term": "舖",
+        "gloss": "闽南里程单位 phòo（1舖=10里）",
+        "counts": {
+          "1593_Shilu": 3,
+          "1606_Bianlan": 0,
+          "1607_Gewu": 4,
+          "total": 7
+        },
+        "per_10k_cjk": {
+          "1593_Shilu": 1.23,
+          "1606_Bianlan": 0.0,
+          "1607_Gewu": 0.34
+        }
+      },
+      {
+        "term": "唐人",
+        "gloss": "闽南语自称 Tông-lâng（华人）",
+        "counts": {
+          "1593_Shilu": 2,
+          "1606_Bianlan": 0,
+          "1607_Gewu": 36,
+          "total": 38
+        },
+        "per_10k_cjk": {
+          "1593_Shilu": 0.82,
+          "1606_Bianlan": 0.0,
+          "1607_Gewu": 3.04
+        }
+      },
+      {
+        "term": "番人",
+        "gloss": "闽南语 huan-lâng（非华人/外邦人）",
+        "counts": {
+          "1593_Shilu": 0,
+          "1606_Bianlan": 1,
+          "1607_Gewu": 77,
+          "total": 78
+        },
+        "per_10k_cjk": {
+          "1593_Shilu": 0.0,
+          "1606_Bianlan": 0.15,
+          "1607_Gewu": 6.5
+        }
+      },
+      {
+        "term": "尪佛",
+        "gloss": "闽南语 ang-pu̍t（偶像/神像）",
+        "counts": {
+          "1593_Shilu": 0,
+          "1606_Bianlan": 0,
+          "1607_Gewu": 3,
+          "total": 3
+        },
+        "per_10k_cjk": {
+          "1593_Shilu": 0.0,
+          "1606_Bianlan": 0.0,
+          "1607_Gewu": 0.25
+        }
+      },
+      {
+        "term": "牽手",
+        "gloss": "闽南语 khan-tshiú（婚配/配偶）",
+        "counts": {
+          "1593_Shilu": 0,
+          "1606_Bianlan": 0,
+          "1607_Gewu": 1,
+          "total": 1
+        },
+        "per_10k_cjk": {
+          "1593_Shilu": 0.0,
+          "1606_Bianlan": 0.0,
+          "1607_Gewu": 0.08
+        }
+      },
+      {
+        "term": "大手邊",
+        "gloss": "闽南语 tuā-tshiú-pîng（右手边）",
+        "counts": {
+          "1593_Shilu": 0,
+          "1606_Bianlan": 0,
+          "1607_Gewu": 1,
+          "total": 1
+        },
+        "per_10k_cjk": {
+          "1593_Shilu": 0.0,
+          "1606_Bianlan": 0.0,
+          "1607_Gewu": 0.08
+        }
+      },
+      {
+        "term": "無了",
+        "gloss": "闽南语 bô-liáu（无穷无尽）",
+        "counts": {
+          "1593_Shilu": 0,
+          "1606_Bianlan": 0,
+          "1607_Gewu": 2,
+          "total": 2
+        },
+        "per_10k_cjk": {
+          "1593_Shilu": 0.0,
+          "1606_Bianlan": 0.0,
+          "1607_Gewu": 0.17
+        }
+      },
+      {
+        "term": "一張批",
+        "gloss": "闽南语 tsi̍t-tiunn phue（一封信）",
+        "counts": {
+          "1593_Shilu": 0,
+          "1606_Bianlan": 1,
+          "1607_Gewu": 0,
+          "total": 1
+        },
+        "per_10k_cjk": {
+          "1593_Shilu": 0.0,
+          "1606_Bianlan": 0.15,
+          "1607_Gewu": 0.0
+        }
+      },
+      {
+        "term": "消耍",
+        "gloss": "闽南语 siau-sńg（嬉戏消遣）",
+        "counts": {
+          "1593_Shilu": 0,
+          "1606_Bianlan": 1,
+          "1607_Gewu": 0,
+          "total": 1
+        },
+        "per_10k_cjk": {
+          "1593_Shilu": 0.0,
+          "1606_Bianlan": 0.15,
+          "1607_Gewu": 0.0
+        }
+      },
+      {
+        "term": "謾匕",
+        "gloss": "闽南语 bān-bān（慢慢，叠字号匕）",
+        "counts": {
+          "1593_Shilu": 0,
+          "1606_Bianlan": 1,
+          "1607_Gewu": 0,
+          "total": 1
+        },
+        "per_10k_cjk": {
+          "1593_Shilu": 0.0,
+          "1606_Bianlan": 0.15,
+          "1607_Gewu": 0.0
+        }
+      },
+      {
+        "term": "蟳",
+        "gloss": "闽南海产名 tsîm（锯缘青蟹）",
+        "counts": {
+          "1593_Shilu": 10,
+          "1606_Bianlan": 0,
+          "1607_Gewu": 0,
+          "total": 10
+        },
+        "per_10k_cjk": {
+          "1593_Shilu": 4.11,
+          "1606_Bianlan": 0.0,
+          "1607_Gewu": 0.0
+        }
+      },
+      {
+        "term": "蚶",
+        "gloss": "闽南海产名 ham（血蚶）",
+        "counts": {
+          "1593_Shilu": 16,
+          "1606_Bianlan": 0,
+          "1607_Gewu": 0,
+          "total": 16
+        },
+        "per_10k_cjk": {
+          "1593_Shilu": 6.58,
+          "1606_Bianlan": 0.0,
+          "1607_Gewu": 0.0
+        }
+      },
+      {
+        "term": "虼蚤",
+        "gloss": "闽南虫名 ka-tsáu（跳蚤）",
+        "counts": {
+          "1593_Shilu": 6,
+          "1606_Bianlan": 0,
+          "1607_Gewu": 0,
+          "total": 6
+        },
+        "per_10k_cjk": {
+          "1593_Shilu": 2.47,
+          "1606_Bianlan": 0.0,
+          "1607_Gewu": 0.0
+        }
+      }
+    ],
+    "gewu_natural_philosophy_highlights": [
+      {
+        "domain": "人体解剖与血液循环（脑/心/肝/血筋）",
+        "terms": "頭腦(6×), 腦(10×), 血筋(8×), 肝(8×), 脾(3×), 肺(1×), 胃(3×), 腸(2×)",
+        "finding": "详述消化生血（肝化血→分补心与四肢血筋→心脏重煮极精者沿「二倍厚」血筋上输头脑），为 1607 年马尼拉极早的西式生理学汉译。",
+        "evidence": {
+          "source_id": "B02_ONB_101F7281",
+          "pdf_page": 55,
+          "folio_label": "21v",
+          "field": "diplomatic_hanzi_lines",
+          "line_indices": [
+            1,
+            2,
+            6,
+            7,
+            8
+          ],
+          "verbatim_quote": "乃入大腸。為大便。彼物中膏脂。在於肝下。再煮至紅。化 | 為血。中有余渣。分出補脾補胆。其正血分與四肢為血 | 分血與四肢。亦一半分與心。此血至心中。又在心中重 | 煮。分有頗粗者。在此補心。盇精者。分補頭腦。此血筋在 | 心中引血去頭腦。此血筋之皮。有別血筋二倍厚。為其"
+        }
+      },
+      {
+        "domain": "脑神经与五官/内感官木刻图版",
+        "terms": "人身五孔頭髓圖, 五孔之母, 知見之力, 知香臭之力, 知味之力, 知听之力, 知夢寐, 識恩怨, 記性",
+        "finding": "p.72（`30r 廿二`）刊刻带 10 处图签的人脑感官图，完整对应中世纪经院哲学五外感官 + 内感官（common sense / imaginatio / aestimativa / memoria）体系。",
+        "evidence": {
+          "source_id": "B02_ONB_101F7281",
+          "pdf_page": 72,
+          "folio_label": "30r (廿二)",
+          "field": "diplomatic_hanzi_lines",
+          "line_indices": [
+            1,
+            2,
+            5,
+            6,
+            7,
+            9,
+            10
+          ],
+          "verbatim_quote": "[右一牌] 五孔之母 | [右二牌] 知見之力 | [左一牌] 知夢寐 | [左二牌] 識恩怨 | [左三牌] 記性 | 知冷熱澁滑之 | 力浑身有之"
+        }
+      },
+      {
+        "domain": "奥古斯丁—阿奎那「灵魂三司」闽南语译名",
+        "terms": "神魂(179×), 分曉(82×, intellectus), 主意(43×, voluntas), 記性(14×, memoria)",
+        "finding": "在阐述「三位一体（三別孫耶）」时，以纯熟的闽南语认知词「分曉」「主意」「記性」阐释灵魂本性（*tres potencias del alma*），贯穿全书。",
+        "evidence": {
+          "source_id": "B02_ONB_101F7281",
+          "pdf_page": 173,
+          "folio_label": "f.72v (pencil 80')",
+          "field": "diplomatic_hanzi_lines",
+          "line_indices": [
+            1,
+            5,
+            6,
+            7,
+            8
+          ],
+          "verbatim_quote": "○五節釋僚氏有三別孫仔 | 已。凡有分曉。有主意。有智慧識事理者。俱稱之曰別孫 | 耶。如世人亦乃別孫耶。為其本頭僚氏分與之有分曉。 | 有主意。有知能之良贵。及天上之天人。亦乃別孫耶。因 | 他有分曉。有主意。有記性識事理。至於魔鬼。亦謂之別"
+        }
+      },
+      {
+        "domain": "十一重天宇宙论图版与日蚀量化辩驳",
+        "terms": "十一重天(3×), 十重天(28×), 九重天(10×), 日蝕(8×), 月蝕(3×), 六千三百舖, 六百六十六倍",
+        "finding": "由 1593《实录》十重天扩至十一重天（第九重无星、第十重原动天「水似霜結固如琉璃之耀」、第十一重天主居所），并定量驳斥「鸣鼓救日」旧俗。",
+        "evidence": {
+          "source_id": "B02_ONB_101F7281",
+          "pdf_page": 255,
+          "folio_label": "121v",
+          "field": "diplomatic_hanzi_lines",
+          "line_indices": [
+            1,
+            3,
+            4
+          ],
+          "verbatim_quote": "第十一重之天乃不動而天神境人之得道者在光明見天主 | 第九重之天無星 | 第八重之天眾星之所麗也"
+        }
+      },
+      {
+        "domain": "地心「四重地狱」同心圆木刻图版",
+        "terms": "地獄四重, 臨暮(21×, Limbo), 鮑呂交刀寮(1×, Purgatorio), 沙交覽民尉",
+        "finding": "p.219–220 对开同心圆木刻图直观划分地狱四重：最底永火地狱、炼狱（鮑呂交刀寮）、未洗婴儿灵薄狱（第三重臨暮）、古圣灵薄狱（第四重臨暮）。",
+        "evidence": {
+          "source_id": "B02_ONB_101F7281",
+          "pdf_page": 219,
+          "folio_label": "f.95b (103')",
+          "field": "diplomatic_hanzi_lines",
+          "line_indices": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "verbatim_quote": "福自西士氏降世受刑贖罪今無人到此矣 | 此第三重名曰臨暮乃幼小兒 | 女未受淨水之沙交覽民尉 | 因被始祖之累故羈在此 | 地獄在底"
+        }
+      },
+      {
+        "domain": "闽南语语音考据与中西古史比附",
+        "terms": "儒挨/懦挨(Noé), 禹, 萬曆, 唐山, 知低啞(Titea) vs 天地啞",
+        "finding": "p.301 将大禹治水至万历年数与诺亚洪水比对，推测华人源自诺亚后裔入唐山；p.651 更以闽南语「知低啞」与「天地啞」音近，附会中国人祭天祭地之源。",
+        "evidence": {
+          "source_id": "B02_ONB_101F7281",
+          "pdf_page": 301,
+          "folio_label": "乙百三十六v (144')",
+          "field": "diplomatic_hanzi_lines",
+          "line_indices": [
+            2,
+            7,
+            8,
+            9
+          ],
+          "verbatim_quote": "俱乃下迷番之字語。此字語乃始祖啞蘭傳至儒挨。以 | 比汝唐人皆曰相似。況我稽考年数。自萬曆算上至禹。 | 我自今算上至儒挨。又相同。予愈疑汝唐人乃洪水休 | 息时。或儒挨。或其子孫。幾人便往々唐山。後至一百三十"
+        }
+      }
+    ],
+    "catechetical_and_local_culture_highlights": [
+      {
+        "topic": "1606《便览》玫瑰经计数与晨昏钟礼俗",
+        "work": "1606_Bianlan",
+        "finding": "大量固定闽南语祈祷套式：`十粒啞迷媽尼啞一粒天上俺爹`（22×）、`黄昏打啞迷媽兀啞鐘`（Angelus 晚钟）、`看沙迷`（Salve Regina）、`做/看綿世/綿丗/綿卅`（27×）。",
+        "evidence": {
+          "source_id": "21_ONB_Sin282A_131DA152",
+          "pdf_page": 26,
+          "folio_label": "下一百廿八a (pencil 8v)",
+          "field": "diplomatic_hanzi_lines",
+          "line_indices": [
+            4,
+            5,
+            6
+          ],
+          "verbatim_quote": "士氏、、○送尾五件作樂事実 | 山礁媽尼啞、我念此十粒啞迷媽尼啞 | 一粒天上俺爹我送典汝因為汝子西"
+        }
+      },
+      {
+        "topic": "1606《便览》欧式书口遗失之「麦粒/葡萄多葩」圣体合一喻",
+        "work": "1606_Bianlan",
+        "finding": "Google 扫本 `10353A27` 整组漏拍之 `B380–B381`，完整保留闽南语量词「葡萄多葩」（phā，一串/一挂）及「結冤」「姦淫」二大罪妨碍领圣体（高冒呀）之核心教理。",
+        "evidence": {
+          "source_id": "21_ONB_Sin282A_131DA152",
+          "pdf_page": 380,
+          "folio_label": "上八十（左下铅笔185)）",
+          "field": "diplomatic_hanzi_lines",
+          "line_indices": [
+            1,
+            3,
+            4,
+            5
+          ],
+          "verbatim_quote": "交覧民厨乃饅頭與葡萄酒為之有所 | 出、麥粒多匕積上磨麺做箇饅頭葡萄 | 多葩積上取汁釀成美酒比之世人雖 | 多后受高冒呀俱是一般心相和相愛"
+        }
+      },
+      {
+        "topic": "1607《格物》漳州南靖籍华人协译铁证：「南靖縣城隍」",
+        "work": "1607_Gewu",
+        "finding": "卷三批驳张天师接茶神通时，竟指名「嘉靖年间」「南靖縣城隍伺候直日」（福建漳州府南靖县），为 Tomás Mayor 幕后漳州籍华人协译者留下确凿地缘指纹！",
+        "evidence": {
+          "source_id": "B02_ONB_101F7281",
+          "pdf_page": 626,
+          "folio_label": "299a (二百九十九 / 307)",
+          "field": "diplomatic_hanzi_lines",
+          "line_indices": [
+            7,
+            8,
+            9
+          ],
+          "verbatim_quote": "降。至当朝嘉靖年间。又被奏追俸。聖上召至。賜茶两盞。 | 試他如何承接。誰想天師时有南靖縣城隍伺候直日。 | 天師先接一盞茶與城隍接着。然后復接一盞。不致失"
+        }
+      },
+      {
+        "topic": "1607《格物》早期西洋文献所载妈祖（「娘媽」）与郑和（「三宝和番」）传说",
+        "work": "1607_Gewu",
+        "finding": "p.646–648 完整叙录妈祖织机梦救五兄（「两手足各扶船一隻。口咬船一隻」）及「三宝欲和番，船泊旻澳」「自称娘媽」「永樂皇帝封之為天妃」，随后驳之为邪神。",
+        "evidence": {
+          "source_id": "B02_ONB_101F7281",
+          "pdf_page": 646,
+          "folio_label": "309a (三百〇九 / 317)",
+          "field": "diplomatic_hanzi_lines",
+          "line_indices": [
+            2,
+            3,
+            6,
+            8,
+            9
+          ],
+          "verbatim_quote": "夢魂真見五兄五船。在海遇颶風大作。险没。娘两手足 | 各扶船一隻。口咬船一隻。因嫂出見娘昏寝在机。拍肩 | 嫁夫。不從。溺水而死。至当朝。三宝欲和番。船泊旻澳。将 | 自称娘媽。欲扶三宝同往和番。后来平善船回。永樂皇 | 帝見其有功。乃封之為天妃。令行船者均祀之。以求庇"
+        }
+      },
+      {
+        "topic": "1607《格物》卷二收束完整闽南白话《宗徒信经》",
+        "work": "1607_Gewu",
+        "finding": "p.533–534 录存整篇「淨水人常念的经」，密集融合 `僚氏娘父`、`伊`、`阮本頭`、`化箇`/`生箇`、`乞本事卑膀尉`、`餡墓`、`大手邊坐`、`落来判人生`、`加多力咬`、`永世無了` 等最纯正的 1607 闽南语语法。",
+        "evidence": {
+          "source_id": "B02_ONB_101F7281",
+          "pdf_page": 533,
+          "folio_label": "260v",
+          "field": "diplomatic_hanzi_lines",
+          "line_indices": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "verbatim_quote": "○经曰。我信僚氏娘父变化無窮。化天化地。亦信伊止 | 有一子。名叫西士奇乞实道。是阮本頭。投胎在山礁媽 | 乞唖美里矧腹内。是卑乞厨山厨化箇。是山礁媽乞唖 | 美里矧生箇。乞本事卑膀尉枉法釘死在居律上。埋在 | 石壙内。落去餡墓内。第三日復生起来。上天上去。在無 | 極僚氏娘父大手邊坐。后落来判人生。判人死。我信僚"
+        }
+      },
+      {
+        "topic": "1607《格物》「知低啞」与「天地啞」闽南语音讹论",
+        "work": "1607_Gewu",
+        "finding": "p.651 将诺亚之妻 *Titea* 音译为「知低啞」，直指其与闽南语「天地啞」音同义异而致华人讹拜天地，展示 1607 年传教士已自觉运用闽南语音系作比较宗教学论证。",
+        "evidence": {
+          "source_id": "B02_ONB_101F7281",
+          "pdf_page": 651,
+          "folio_label": "三百二十一v (pencil 319')",
+          "field": "diplomatic_hanzi_lines",
+          "line_indices": [
+            3,
+            4,
+            5,
+            6
+          ],
+          "verbatim_quote": "行而百物生焉故謂之曰天夫地婦能生继不息耳或 | 者記其妻名知低啞與天地啞音同義異而訛傳之如 | 此歟故華人以天為夫以地為婦常呼之以求庇抑亦 | 嘗聞懦挨妻知低啞之名或遇苦難則呼之如今人疾"
+        }
+      }
+    ]
+  },
+  "refinements_and_corrections": [
+    {
+      "id": "R01",
+      "target_prior_view": "van der Loon (1966: 31–37) 依托莱顿残本（缺西文扉页与审批），且后世书志及本库早期索引（REF-INDEX_06）多谓维也纳 Endlicher `CVI.` 本 1607《格物穷理便览》已佚",
+      "correction_zh": "维也纳奥地利国家图书馆 **Endlicher `CVI.` 原件现存且完好无缺**（索书号 `Sin 267-A ALT SIN` / 旧号 `159424-A` / 数位对象 `101F7281`，共 677 物理页），含完整 9 页后装西文活字扉页/审批/献辞、中文十字架扉页、8 叶序及完整三卷；并精准解开馆藏著录「316 叶」与版心末叶「三百二十六」相差 10 叶之谜——实因 p.650–651（铅笔 `319`→`319'` 同一纸叶正反面）刻工将叶码由 `三百十一` 径跳刻为 `三百二十一`（跳号 +10，实存正文正好 316 叶 = 632 面）！",
+      "evidence_list": [
+        {
+          "source_id": "B02_ONB_101F7281",
+          "pdf_page": 671,
+          "folio_label": "329v",
+          "field": "spanish_lines",
+          "line_indices": [
+            1,
+            2,
+            7,
+            8
+          ],
+          "verbatim_quote": "SIMBOLO DELA FE, | EN LENGVA Y LETRA CHINA. | Con licencia en Binondoc en casa de Pedro de vera | china Christiano Año de 1607."
+        },
+        {
+          "source_id": "B02_ONB_101F7281",
+          "pdf_page": 650,
+          "folio_label": "311a (三百十一 / 319)",
+          "field": "diplomatic_hanzi_lines",
+          "line_indices": [
+            1
+          ],
+          "verbatim_quote": "知其非天地之本力。而有天地主之運用。誠不能庇祐"
+        },
+        {
+          "source_id": "B02_ONB_101F7281",
+          "pdf_page": 651,
+          "folio_label": "三百二十一v (pencil 319')",
+          "field": "diplomatic_hanzi_lines",
+          "line_indices": [
+            1
+          ],
+          "verbatim_quote": "德彼二国人及年久忘記懦挨夫妻之名思欲集録彼"
+        }
+      ]
+    },
+    {
+      "id": "R02",
+      "target_prior_view": "van der Loon (1966: 28–29) 著录 1606《便览》叶数为 `2+4+121+131`（Retana 1911: 181 记 `272` 叶）；且学界近年多用 580 页 Google 扫本（`10353A27`），易误以为 559 页 ÖNB 高清本（`131DA152`）少了 21 页正文",
+      "correction_zh": "逐叶转写 + SIFT/RANSAC 数学证明彻底厘清两重版本悬案：(1) 维也纳原册实装存在 **3 处装订异常**——下卷 `p.187–198` 连续重装 3 叶（`下四十七`–`下四十二` 双份装订）、`p.238` 插增 `下廿二前`、上卷 `p.282`（`上一百廿九a`）直跳 `p.283`（`上乙百二十b`）实缺 `ff. 121–128` 共 8 叶（恰合 van der Loon 121 叶之数！）；(2) 580p vs 559p 精确守恒方程 `580 - 559 = +21 = +24(Google重扫) + 2(蓝隔纸A141–A142) - 3(色卡/书脊B1–B2,B5) - 2(Google漏拍正文B380–B381)`，证明 `10353A27` 含 **0 页独有正文**，反倒漏拍 `B380–B381` 两面圣体合一喻正文！",
+      "evidence_list": [
+        {
+          "source_id": "21_ONB_Sin282A_131DA152",
+          "pdf_page": 282,
+          "folio_label": "上一百廿九a (136))",
+          "field": "diplomatic_hanzi_lines",
+          "line_indices": [
+            6
+          ],
+          "verbatim_quote": "新刊僚氏正教便覽上卷終"
+        },
+        {
+          "source_id": "21_ONB_Sin282A_131DA152",
+          "pdf_page": 283,
+          "folio_label": "上乙百二十b (137)",
+          "field": "diplomatic_hanzi_lines",
+          "line_indices": [
+            1
+          ],
+          "verbatim_quote": "而言則當言之又不可隱諱正所謂時"
+        },
+        {
+          "source_id": "21_ONB_Sin282A_131DA152",
+          "pdf_page": 380,
+          "folio_label": "上八十（左下铅笔185)）",
+          "field": "diplomatic_hanzi_lines",
+          "line_indices": [
+            3,
+            4
+          ],
+          "verbatim_quote": "出、麥粒多匕積上磨麺做箇饅頭葡萄 | 多葩積上取汁釀成美酒比之世人雖"
+        }
+      ]
+    },
+    {
+      "id": "R03",
+      "target_prior_view": "Retana (1911: 181) 转录 1606《便览》Francisco de Herrera 审批日期为 `12 junio 1606`（后世多沿引）",
+      "correction_zh": "据 ÖNB 超高清原件 `131DA152` p.13（`2r`）核实，印刷原面实刻 **`22.de Iunio. de 1606.`**（非 `12` 日）；且同册另三份许可均署于 **1605 年**（5 月 26 日、7 月 23 日、8 月 26 日），显示 Herrera 审批署年 `1606` 很可能是 1606 年排印西文活字扉页时由 `1605` 误植或补签所致。",
+      "evidence_list": [
+        {
+          "source_id": "21_ONB_Sin282A_131DA152",
+          "pdf_page": 13,
+          "folio_label": "2r（右下铅笔2）",
+          "field": "spanish_lines",
+          "line_indices": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "verbatim_quote": "que conviene imprimirſe fecho enbinondoc a | 22.de Iunio. de 1606. | Fray franciſco | De Herrera."
+        },
+        {
+          "source_id": "21_ONB_Sin282A_131DA152",
+          "pdf_page": 14,
+          "folio_label": "2v（左下铅笔2)）",
+          "field": "spanish_lines",
+          "line_indices": [
+            12,
+            13
+          ],
+          "verbatim_quote": "pel a Quatro rreales ynomas en manila a Veyn | teyſeis de agoſto de 1605. Años."
+        }
+      ]
+    },
+    {
+      "id": "R04",
+      "target_prior_view": "Endlicher (1837: 132, CV.) 将 1606《便览》印工误印为 `Pedro de Cra`，致使 Retana (1911: 56, 141) 早先在马尼拉印工年表中虚设一位「1606 — Cra, chino: Binondo」",
+      "correction_zh": "原件 `131DA152` p.11 明刊 `Pedro de / Vera ſãgley Impreſor de libros Año de 1606.`，`101F7281` p.671 明刊 `Pedro de vera / china Christiano Año de 1607.`，彻底证实 `Cra` 系 Endlicher 误认行首破损 `Ve-` 所致之幽灵印工，同时揭示 Pedro de Vera 身份标注一年间由 `sangley impresor de libros`（生理人印书工）转为 `china christiano`（天主教华人）。",
+      "evidence_list": [
+        {
+          "source_id": "21_ONB_Sin282A_131DA152",
+          "pdf_page": 11,
+          "folio_label": "1r",
+          "field": "spanish_lines",
+          "line_indices": [
+            8,
+            9
+          ],
+          "verbatim_quote": "Con liçençia en Binondoc en caſa de Pedro de | Vera ſãgley Impreſor de libros Año de 1606."
+        },
+        {
+          "source_id": "B02_ONB_101F7281",
+          "pdf_page": 671,
+          "folio_label": "329v",
+          "field": "spanish_lines",
+          "line_indices": [
+            7,
+            8
+          ],
+          "verbatim_quote": "Con licencia en Binondoc en casa de Pedro de vera | china Christiano Año de 1607."
+        }
+      ]
+    },
+    {
+      "id": "R05",
+      "target_prior_view": "部分现代译名演历表（如 Liu 2024 Tabla 1 及本库早期自动聚类 `COMP_03`）将 1593《实录》中 3 处「西士」计入 Jesús（耶稣）音译首见",
+      "correction_zh": "**全量语境精读推翻此说**：1593《实录》全部 3 处「西士」（p.21「私譏議於西士聖道夫」、p.22「想彼西士之聖道。西士之聖教」）均意指 **「西洋之士 / 西方僧师」**（与「大明先聖學者」对举，Wave 8 `W8-043` 亦作墨迹核实），无一处指涉 *Jesús*！闽南语音译 `西士`/`西士氏`（*Se-sū* = Jesús）在三部曲中的**真实首见为 1606《便览》**（封存原件 329×，经 Wave 8 `W8-050` 补正「西二氏→西士氏」后 330×），1607《格物》续用（384×）。",
+      "evidence_list": [
+        {
+          "source_id": "18_BNE_R33396",
+          "pdf_page": 21,
+          "folio_label": "章之一・第三葉背面（鉛筆68）",
+          "field": "diplomatic_hanzi_lines",
+          "line_indices": [
+            8
+          ],
+          "verbatim_quote": "也入吾門者幸勿外斯教而私譏議於西士聖道夫"
+        },
+        {
+          "source_id": "18_BNE_R33396",
+          "pdf_page": 22,
+          "folio_label": "章之一・第四葉正面",
+          "field": "diplomatic_hanzi_lines",
+          "line_indices": [
+            5
+          ],
+          "verbatim_quote": "華不藥矣。想彼西士之聖道。西士之聖教。何以異此。"
+        }
+      ]
+    },
+    {
+      "id": "R06",
+      "target_prior_view": "传统选摘式研究（含 van der Loon 1966/1967 举隅）多举少数规范字形（如 `奇厘实道`、`山礁媽厘啞`、`挨氏卑兀厨山道`）代表 1606–1607 音译",
+      "correction_zh": "234k 全文穷举揭示晚明比农多木刻坊存在**惊人的多形异写谱系（Orthographic Polymorphism）**：`Cristo` 实有 **8 种字形共 376 次**，其中最高频者乃 **`奇兀实道`(213×) 与 `奇乞实道`(81×)**，而非 `奇厘实道`(26×)（另有 `奇尼/无/乙/厄/石实道`）；`Santa María / María` 达 **24 异形共 248 次**；`Cristiano` 达 **13 异形共 26 次**；圣奥古斯丁则呈三书递变链 `亞遇是塵`(1593) → `山啞愚实珎`(1606) → `山唖余实珎`(1607)。",
+      "evidence_list": [
+        {
+          "source_id": "21_ONB_Sin282A_131DA152",
+          "pdf_page": 444,
+          "folio_label": "上四十八",
+          "field": "diplomatic_hanzi_lines",
+          "line_indices": [
+            2,
+            3,
+            4
+          ],
+          "verbatim_quote": "第三條、每年於西士奇石实道復生之 | 日、当受邀巧石实爹、 | 众入教人、一年一度、於西士奇石实道"
+        },
+        {
+          "source_id": "B02_ONB_101F7281",
+          "pdf_page": 476,
+          "folio_label": "二百二十四 (232r)",
+          "field": "diplomatic_hanzi_lines",
+          "line_indices": [
+            2,
+            3
+          ],
+          "verbatim_quote": "頑性愈堅嫉妬愈甚斉曰当殺死西士奇乞实道时卑 | 𦛨厨乃曰我無路可入他死罪汝若欲害他我今送汝"
+        }
+      ]
+    },
+    {
+      "id": "R07",
+      "target_prior_view": "学界常认为早期马尼拉道明会文献仅以闽南语音译「綿世」译 *Misa*，而「弥撒」系大陆耶稣会/官话系统较晚通行之译名",
+      "correction_zh": "全库检索在 **1606《便览》p.439（`上五十`）** 捕获确凿孤证 **`看弥撒`**（与便览 27 次 `綿世`/`綿丗`/`綿卅` 及 1607《格物》1 次 `綿世` + 5 次 `綿卅` 并存，合计 34×），证明早在 1606 年比农多雕版中「弥撒」已与闽南俗译「綿世/綿丗/綿卅」同框出现。",
+      "evidence_list": [
+        {
+          "source_id": "21_ONB_Sin282A_131DA152",
+          "pdf_page": 439,
+          "folio_label": "上五十",
+          "field": "diplomatic_hanzi_lines",
+          "line_indices": [
+            8,
+            9
+          ],
+          "verbatim_quote": "人有□□□笑他、不敢作好事、念经、看 | 弥撒、觧眾□□□□□善心者為伴否、"
+        },
+        {
+          "source_id": "B02_ONB_101F7281",
+          "pdf_page": 554,
+          "folio_label": "二百六十三r / 271",
+          "field": "diplomatic_hanzi_lines",
+          "line_indices": [
+            1
+          ],
+          "verbatim_quote": "实道法赦人罪。與人净水。做綿卅。及諸微妙等事。此乃"
+        }
+      ]
+    },
+    {
+      "id": "R08",
+      "target_prior_view": "宗教术语演历常作线性二分：1593《实录》借用佛教词「僧」「和尚王」，1606–1607 全面改用闽南语音译「巴礼」（Padre）",
+      "correction_zh": "全库统计表明「佛教借词→西语音译」并非一刀切替代：**1607《格物》** 在使用「巴礼」（20 次）的同时，于卷三七圣事仍密集保留 **`和尚王`（9 次，专指主教 Obispo）** 与 **`和尚`（神父）**，如 p.549「和尚王與人抹山厨油」、p.553「阿陵乃和尚王陞別人為和尚」。",
+      "evidence_list": [
+        {
+          "source_id": "B02_ONB_101F7281",
+          "pdf_page": 549,
+          "folio_label": "268v",
+          "field": "diplomatic_hanzi_lines",
+          "line_indices": [
+            2,
+            3
+          ],
+          "verbatim_quote": "○第二件大微妙之事。我名曰。光丕馬松。解釋是和尚 | 王與人抹山厨油。亦言有几句微妙之話。是咱本頭西"
+        },
+        {
+          "source_id": "B02_ONB_101F7281",
+          "pdf_page": 553,
+          "folio_label": "二百六十二v / 270'",
+          "field": "diplomatic_hanzi_lines",
+          "line_indices": [
+            5,
+            6
+          ],
+          "verbatim_quote": "〇第六件大微妙之事。我名之曰。阿陵乃和尚王陞。别 | 人為和尚。與之抹山厨油。亦作有好多别事。但我今不"
+        }
+      ]
+    },
+    {
+      "id": "R09",
+      "target_prior_view": "既有论文手动统计存在偏差（如 Martínez Esquivel & Rodríguez Durán 2016 计《实录》「無極」62次、「太極」27次），且常误以为 1606–1607 改用「僚氏」后即弃用「天主」「無極」",
+      "correction_zh": "剔除编者括号注后的全库精确计数：**1593《实录》** `天主` **131×**、`無極` **78×**、`太極` **25×**、`寮氏` **2×**、`礼音氏` **1×**；**1606《便览》** `僚氏` **963×**、`天主` **91×**、`無極` **7×**、`太極` **0×**；**1607《格物》** `僚氏` **791×**、`天主` **441×**、`無極` **96×**、`太極` **0×**。可见 `太極` 彻底退出，而 `天主` 与 `無極` 在 1607《格物》中强势回归并与 `僚氏` 长期双轨并用！",
+      "evidence_list": [
+        {
+          "source_id": "B02_ONB_101F7281",
+          "pdf_page": 16,
+          "folio_label": "序2a (二 / 2)",
+          "field": "diplomatic_hanzi_lines",
+          "line_indices": [
+            1,
+            2
+          ],
+          "verbatim_quote": "心俾予劳神殫思欲以驗汝中華人維風原始曾 | 知此一位無極天主之理否予初看汝鑑断暨覧"
+        },
+        {
+          "source_id": "B02_ONB_101F7281",
+          "pdf_page": 533,
+          "folio_label": "260v",
+          "field": "diplomatic_hanzi_lines",
+          "line_indices": [
+            7,
+            8
+          ],
+          "verbatim_quote": "石壙内。落去餡墓内。第三日復生起来。上天上去。在無 | 極僚氏娘父大手邊坐。后落来判人生。判人死。我信僚"
+        }
+      ]
+    },
+    {
+      "id": "R10",
+      "target_prior_view": "本库上游自动音译图谱（`COMP_03_MANILA_TRILOGY_PHONETIC_ATLAS.json`）在未做全句语境消歧时，将 `啞尼实道`(6×) 归作 *Aristóteles*、`安歇`(3×) 归作 *Ángel*、`如大/如太/猶太`(10×) 归作 *Judea*，并漏计 `奇乞/无/乙/厄/石实道`(116×)",
+      "correction_zh": "**零视觉语境精读完成 4 项关键自检修正**：(1) 格物 p.412–413 全部 6 处 `啞尼实道` 连文作 **`啞尼实道無呂`**，实乃犹太哈斯蒙尼王朝国王 **Aristóbulo（亚里斯多布鲁）**，非亚里士多德；(2) `安歇`(3×) 均为汉语动词「歇宿」，天使音译实为 **`厎奚黎氏`/`延奚黎氏`/`亞奚江奚黎氏`**；(3) `如大`/`如太`/`猶太`(10×) 均为汉语比喻「如大厦/如太阳/猶太陽」，犹太人/希伯来人实译 **`孚番氏`(46×)/`乎番氏`(1×)** 与 **`下迷番`(92×)**；(4) 补全 `CRISTO` 漏计异形 116 次（使 `Cristo` 总频由 262 升至 **376 次**）。",
+      "evidence_list": [
+        {
+          "source_id": "B02_ONB_101F7281",
+          "pdf_page": 412,
+          "folio_label": "200r (乙百九十二)",
+          "field": "diplomatic_hanzi_lines",
+          "line_indices": [
+            6,
+            7
+          ],
+          "verbatim_quote": "八年。又記筭○心文既沒。子名曰奚尼干懦。管廿六 | 年。又記筭○子名曰啞尼实道無呂。繼父位。復稱皇"
+        },
+        {
+          "source_id": "B02_ONB_101F7281",
+          "pdf_page": 428,
+          "folio_label": "208r (woodblock 二百)",
+          "field": "diplomatic_hanzi_lines",
+          "line_indices": [
+            5
+          ],
+          "verbatim_quote": "留住他。不得已。夫妻姑出城外。有一駐馬寮中安歇。寮"
+        },
+        {
+          "source_id": "18_BNE_R33396",
+          "pdf_page": 96,
+          "folio_label": "叶三十五a（版心章之五／三十五）",
+          "field": "diplomatic_hanzi_lines",
+          "line_indices": [
+            4
+          ],
+          "verbatim_quote": "充足不遺之化○昭々於斯世斯民○亦猶太陽之光照"
+        }
+      ]
+    }
+  ]
+}
