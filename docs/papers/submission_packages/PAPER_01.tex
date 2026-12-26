@@ -1,0 +1,612 @@
+% !TEX program = xelatex
+% PAPER_01: Compile-ready XeLaTeX submission manuscript
+% Build command: xelatex PAPER_01.tex && bibtex PAPER_01 && xelatex PAPER_01.tex && xelatex PAPER_01.tex
+% Recommended fonts on TeX Live / Overleaf for full CJK + IPA + CJK Ext-B coverage:
+%   Latin/IPA: Times New Roman / Charis SIL / Brill / Linux Libertine O
+%   CJK + Ext-B: SimSun / Songti SC / Noto Serif CJK SC (+ BabelStone Han / SimSun-ExtB)
+\documentclass[11pt,a4paper]{ctexart}
+\usepackage[a4paper,margin=2.54cm]{geometry}
+\usepackage{fontspec}
+\usepackage{xeCJK}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{ragged2e}
+\usepackage{fancyhdr}
+\usepackage{setspace}
+\usepackage{xcolor}
+\usepackage[round,authoryear]{natbib}
+\usepackage[hidelinks,unicode]{hyperref}
+
+% Uncomment below to pin explicit system/Overleaf fonts with CJK Ext-B & IPA fallback:
+% \setmainfont{Times New Roman}
+% \setCJKmainfont{SimSun}[AutoFakeBold=2.5]
+% \setCJKfallbackfamilyfont{\CJKrmdefault}{SimSun-ExtB}
+\onehalfspacing
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[R]{\footnotesize\color{gray} 1593–1607 马尼拉汉文木刻三部曲西闽对音与早期闽南语音系}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+\title{\textbf{1593–1607 年马尼拉汉文木刻三部曲的西闽对音与早期闽南语音系构拟}\\[0.5em]\large\textit{Spanish-to-Hokkien Phonetic Transliterations and the Phonology of \textasciitilde{}1600 Zhangzhou/Manila Hokkien in the 1593–1607 Manila Woodblock Trilogy}}
+\author{[Anonymized Author / Submission Manuscript]}
+\date{}
+
+\begin{document}
+\maketitle
+\thispagestyle{plain}
+
+\noindent\rule{\textwidth}{0.4pt}
+
+\section*{摘要}
+
+本文基于 1593 年《無極天主正教真傳實錄》（BNE \texttt{R/33396}）、1606 年《新刊僚氏正教便覽》（ÖNB \texttt{Sin. 282-A}）与 1607 年《新刊格物窮理便覽》（ÖNB \texttt{Sin. 267-A}）共 1,400 页、209,808 封存净正文汉字（初轮叠层校订后 209,900 字）的全文本外交语料，开展书志、俗字与历史音韵实证。书志方面，确证 ÖNB \texttt{Sin. 267-A} 即 Endlicher \texttt{CVI.} 完本，以 \texttt{p.650→p.651} 跳刻解开 316 叶悬案，并建立 1606 年馆本（559 页）与 Google 扫本（580 页）的 21 页守恒方程，找回漏拍圣体正文两面（\texttt{B380–B381}）。语文学方面，整理 290 词群、553 异形、6,009 例次（分 77 组制度化借词与 213 组专名音译），破译 \texttt{膀/勝/𦛨＝臘 la̍h} 与 \texttt{兀/乞/乙＝兒 jî/lî} 两大雕版俗字律，释读完整九品天使与七圣事，纠正 \textit{Aristóbulo} 及 1593 年「西士」误判。音韵方面，借非对称三角互证框架与 1,076 组音节对齐构拟 1600 年漳州闽南语音系，说明 \texttt{b/m} 鼻化韵互补、高元音化及 \texttt{-s}／\texttt{-sC-} 位置互补修复，并在全 553 异形口径下定量剖析西语 \texttt{/ʃ\textasciitilde{}ʒ/ → /x/} 的 \texttt{s-}（969 例）与 \texttt{h-}（93 例）分层共存，补正前人判断九项。
+
+\noindent \textbf{关键词}：马尼拉摇篮本；早期闽南语；西闽对音；历史音韵构拟；雕版俗字假借；龙彼得
+
+\noindent\rule{\textwidth}{0.4pt}
+
+\section*{Abstract}
+
+This study analyzes the first full-text diplomatic corpus of the three surviving 1593–1607 Manila woodblock Catholic treatises: Juan Cobo’s \textit{Shilu} (1593; BNE \texttt{R/33396}), Domingo de Nieva’s \textit{Bianlan} (1606; ÖNB \texttt{Sin. 282-A}), and the complete Vienna exemplar of Tomás Mayor’s \textit{Gewu} (1607; ÖNB \texttt{Sin. 267-A}), spanning 1,400 pages, 209,808 sealed diplomatic Chinese characters (209,900 after first-round visual overlay), and 17,699 Spanish characters. First, codicological verification confirms ÖNB \texttt{Sin. 267-A} as Endlicher’s \texttt{CVI.}, solves the 316-versus-326 folio discrepancy via a +10 carver jump on leaf \texttt{319r/v} (\texttt{p.650–651}), and proves via SIFT+RANSAC and dynamic programming the 21-page conservation equation between the 580-page Google scan and the 559-page ÖNB scan of 1606 \textit{Bianlan}, recovering two omitted Eucharistic pages (\texttt{B380–B381}). Second, exhaustive extraction documents 290 transliteration clusters (553 variants, 6,009 tokens), stratified into 77 institutionalized loanwords and 213 proper-name transliterations, deciphers two Binondo woodblock graphic-loan laws (\texttt{膀/勝/𦛨} = \texttt{臘 la̍h}; \texttt{兀/乞/乙} = \texttt{兒 jî/lî}), recovers complete Nine Angelic Choirs and Seven Sacraments lists, and corrects misidentifications such as \textit{Aristóbulo} and 1593 \texttt{西士}. Third, an asymmetric triangulation framework using 1,076 syllable alignments (314 forms; 78.4\% of tokens) reconstructs \textasciitilde{}1600 Zhangzhou Hokkien phonology, explaining rime-conditioned \texttt{b/m} allophony, vowel raising, and positional \texttt{-s} versus \texttt{-sC-} repair. A complete 553-variant census of Spanish \texttt{/ʃ\textasciitilde{}ʒ/ → /x/} shows conservative \texttt{s-} (969 tokens) alongside innovative \texttt{h-} (93 tokens). Finally, we advance nine refinements to prior scholarship and compare Manila Dominican printing with Nagasaki Kirishitan and Mainland Jesuit networks.
+
+\noindent \textbf{Keywords}: Manila Incunabula; Early Hokkien; Spanish–Hokkien Transliteration; Historical Phonology; Woodblock Graphic Loans; Piet van der Loon
+
+\noindent\rule{\textwidth}{0.4pt}
+
+\section*{一、引言与学术史语境}
+
+十六世纪末至十七世纪初，随着马尼拉大帆船贸易展开，大批福建漳州、泉州闽南商民聚居于马尼拉涧内（Parián）与比农多（Binondoc）。西班牙文献习称这批旅菲华人为 \textit{sangley}（语源学界历来有闽南语「生理」\textit{sing-lí} 与「常来」\textit{siông-lâi} 两说；参见 Boxer, 1947; Klöter, 2011）。1587 年西班牙多明我会创立菲律宾玫瑰省后，即以漳州闽南语为媒介展开译经与雕版刊书活动（Busquets, 2023; Xiao, 2025/2026）。1593–1607 年间，马尼拉华人雕版坊以中式木刻与欧式活字合装，刊印了三部现存体量最大的早期汉文闽南语天主教著作，合称「马尼拉三部曲」：
+
+\begin{enumerate}
+  \item 1593 年《無極天主正教真傳實錄》（简称《實錄》），高母羡（Juan Cobo, O.P.）撰，西班牙国家图书馆（BNE \texttt{R/33396}）孤本；高母羡此前于马尼拉亦完成汉西双语写本《明心寶鑑》（BNE \texttt{MSS/6040}; Zhang \& Gil-Oslé, 2023）。
+  \item 1606 年《新刊僚氏正教便覽》（\textit{Memorial de la vida christiana en lengua china}，简称《便覽》），黎尼妈（Domingo de Nieva, O.P.）据路易斯·德·格拉纳达（Luis de Granada, 1565）同名原著编译，比农多印工 Pedro de Vera 刊，奥地利国家图书馆（ÖNB \texttt{Sin. 282-A ALT SIN}）孤本。
+  \item 1607 年《新刊格物窮理便覽》（\textit{Símbolo de la fe, en lengua y letra China}，简称《格物》），多麻氏（Tomás Mayor, O.P.）据路易斯·德·格拉纳达（Luis de Granada, 1583）原著编译，Pedro de Vera 刊，维也纳 ÖNB 完本（\texttt{Sin. 267-A ALT SIN}，即 Endlicher 1837 目录第 \texttt{CVI.} 号原本），另存莱顿大学汉学研究院（\texttt{1981.2 / Acc. 1096}）残本。
+\end{enumerate}
+
+这套文献在早期中西语言接触、东亚印刷史与汉语方言历史音韵学上均具枢纽位置。十九世纪以来，Endlicher（1837）、Medina（1896）、Retana（1897, 1911）、Bernard（1942）与 Sanz（1958）确立了书志目录基础；龙彼得（Piet van der Loon, 1966, 1967）在 \textit{Asia Major} 发表两篇奠基长文，结合早期修会编年史（Fernández, 1611; Aduarte, 1640; Filippucci, 1700）与闽南语音韵学，厘清 1606《便覽》与 1607《格物》系两部独立巨著，并指明其漳州闽南语底层。近四十年来，Villarroel（1986）、Chan（1989）、Liu（2004）、Chia（2011）、Martínez Esquivel \& Rodríguez Durán（2016）、Cervera Jiménez（2016, 2021, 2023, 2025）、Padrón（2020）、Mojarro（2020, 2024）、刘莉美（Liu, 2020, 2024）、Gil-Oslé \& Zhang（2022）、Jurilla（2023）、肖音（Xiao, 2020/2021, 2022, 2025/2026）以及李毓中、陈宗仁等主编《閩南–西班牙歷史文獻叢刊》（Lee et al., 2021, 2022, 2024）的影印出版，持续推进了相关研究。
+
+在历史闽南语音韵学与西语史两条脉络上，既往研究同样积累了可资比照的独立坐标。闽南语方面，丁邦新（1983）、杨秀芳（1991）、洪惟仁（1996, 2013）与连金发（2001, 2015）依据《荔鏡記》等明清闽南戏文及方言比较，系统梳理了漳泉分片、\texttt{b/m}、\texttt{l/n}、\texttt{g/ŋ} 及日母演变；Coblin（2000）评估了明代传教士音系材料的历史校勘方法；Klöter（2011）对约 1620 年《漳州话语法》（\textit{Arte de la lengua chio chiu}）的整理更提供了与三部曲几乎同时代的漳州话罗马字标音参照。西班牙语史方面，Alonso（1955, 1969）、Boyd-Bowman（1976）、Lapesa（1981）与 Penny（2002）已勾勒出十六至十七世纪大擦音推移（\texttt{/ʃ\textasciitilde{}ʒ/ → /x/}）、齿擦音合流（\textit{seseo}）与殖民地 \textit{yeísmo} 的时空分期。明末天主教东亚译名网络方面，Dudink \& Standaert（2001）梳理了大陆耶稣会自罗明坚 1584 年《天主實錄》至利玛窦 1603 年《天主實義》的术语演变。然而，三部曲本身长期未有全量数字化底本，致使四类具体问题久悬未决：第一，龙彼得（1966: 31–37）误谓维也纳 1607 年《格物》已佚，仅凭莱顿残本立论，且 1606 年《便覽》580 页 Google 扫本与 559 页 ÖNB 官本的 21 页出入未得实证交代；第二，局部抽样无法穷举逾二十万字中的全部音译异形与坊刻俗字，甚至误将 1593 年《實錄》的「西士」计为 \textit{Jesús} 首见（Liu, 2024: 29）；第三，既有研究尚未结合借词音系学理论（Silverman, 1992; Paradis \& LaCharité, 1997; Peperkamp \& Dupoux, 2003; Kang, 2003, 2011; Hsieh, Kenstowicz \& Mou, 2009），在打破西闽双向循环论证的前提下建立全量音节对音矩阵；第四，古籍数字化常将原貌转写与校改混为一谈，难以兼顾文献可追溯性与统计信度。下文即基于三部曲全本外交语料与非破坏性高清目视复核，逐一回应上述问题。
+
+\section*{二、语料基础、书志实证与非破坏性校勘方法}
+
+\subsection*{2.1 全量数字化基线、行款演变与比农多作坊分工}
+
+本研究以马尼拉三部曲逐页外交转写语料库为底本，原件封存不作改动。下文统计严格区分两套口径：封存外交底本剔除编者方括号栏注后，三部净正文 CJK 汉字共 209,808 字（原始汉字层含标点与栏标 234,069 字符，西文层 17,699 字符，双语总计 251,768 字符）；在内存中非破坏性加载初轮高清目视复核的 55 条三部曲补丁后（含 3 处订口漏录整栏复原及多处漫漶字位校订），叠层净正文汉字为 209,900 字（净增 92 字）。二轮复核续增 89 条三部曲补丁（累计 144 条），其具体校改详见 §2.4。三书物理体量与书志指标见表 1。
+
+\begin{center}\small\textbf{\textbf{表 1：1593–1607 年马尼拉汉文木刻三部曲全量数字化与书志基线}}\end{center}
+
+{
+\small
+\setlength{\tabcolsep}{5pt}
+\begin{longtable}{>{\RaggedRight\arraybackslash}p{3.62cm}>{\RaggedLeft\arraybackslash}p{2.58cm}>{\RaggedLeft\arraybackslash}p{2.66cm}>{\RaggedLeft\arraybackslash}p{2.84cm}>{\RaggedLeft\arraybackslash}p{2.42cm}}
+\toprule
+\textbf{计量与书志指标} & \textbf{1593《實錄》（BNE \texttt{R/33396}）} & \textbf{1606《便覽》（ÖNB \texttt{Sin. 282-A}）} & \textbf{1607《格物》（ÖNB \texttt{Sin. 267-A}）} & \textbf{三部曲合计} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{计量与书志指标} & \textbf{1593《實錄》（BNE \texttt{R/33396}）} & \textbf{1606《便覽》（ÖNB \texttt{Sin. 282-A}）} & \textbf{1607《格物》（ÖNB \texttt{Sin. 267-A}）} & \textbf{三部曲合计} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{5}{r}{\footnotesize\itshape (Continued on next page)} \\
+\endfoot
+\bottomrule
+\endlastfoot
+物理总页数 & 164 & 559 & 677 & \textbf{1,400} \\
+含汉字页数 / 含西文页数 & 136 / 0* & 536 / 15 & 649 / 16 & \textbf{1,321 / 31} \\
+外交汉字栏（行）数 & 1,364 & 4,802 & 5,807 & \textbf{11,973} \\
+汉字层原始字符数（含标点栏标） & 29,055 & 71,818 & 133,196 & \textbf{234,069} \\
+封存底本净正文 CJK 汉字数 & 24,304 & 67,066 & 118,438 & \textbf{209,808} \\
+初轮叠层后净正文汉字数 & 24,328 & 67,109 & 118,463 & \textbf{209,900} \\
+西文层行数 / 字符数 & 0* / 0* & 158 / 5,405 & 240 / 12,294 & \textbf{398 / 17,699} \\
+双语原始文本总字符数 & 29,055 & 77,223 & 145,490 & \textbf{251,768} \\
+众数木刻行款（栏/面 × 字/栏） & 10 栏 × 20 字 & 9 栏 × 15 字 & 9 栏 × 21 字 & 三种梯级版式 \\
+封存存疑字位（漫漶或待辨） & 39 & 212 & 47 & \textbf{298} \\
+初轮高清复核条目（校改/存异/残损） & 12 (\texttt{3 / 5 / 4}) & 24 (\texttt{9 / 10 / 5}) & 19 (\texttt{4 / 12 / 3}) & \textbf{55 (}\textbf{\texttt{16 / 27 / 12}}\textbf{)} \\
+两轮合计高清复核条目（校改/存异/残损） & 24 (\texttt{11 / 7 / 6}) & 50 (\texttt{12 / 21 / 17}) & 70 (\texttt{13 / 47 / 10}) & \textbf{144 (}\textbf{\texttt{36 / 75 / 33}}\textbf{)} \\
+\end{longtable}
+}
+
+\begin{quote}
+注：* BNE \texttt{R/33396} 卷首及卷尾手写西文题记与十四行诗（\texttt{p.2, 9–10, 16, 153–159}；详参 Gil-Oslé \& Zhang, 2022）依原件物理层记入汉字栏注，未单设西文活字层。封存存疑字位按逐处无法确辨的单字或连字缺位统计；1606 年《便覽》212 处存疑中，两轮高清复核优先核查全部高风险音译、版式异常及关键句位共 50 处，其余多为普通汉文语句之墨蚀单字。
+\end{quote}
+
+逐页版式统计显示，马尼拉华人雕版坊在十四年间经历了由方正疏朗到紧凑密刻的工艺调整。1593 年《實錄》为半叶 10 行×20 字（107/136 含汉字页精确 10 栏，1,003/1,364 栏精确 20 字），全书 9 章 62 叶，内夹 4 幅整页展开天文地理木刻折图（\texttt{p.80} 十重天、\texttt{p.83} 方地辨驳与太平洋五带舆图、\texttt{p.86} 烛影月蚀图、\texttt{p.89} 象限仪与地球周长「六千三百舖」图；参见 Liu, 2004; Padrón, 2020）。逐叶核对查出两处版心误刻：\texttt{p.92–95}（叶 33–34）版心误刻「章之五」，正文实属章之四；\texttt{p.98–101}（叶 36–37）版心反误刻「章之四」，正文实属章之五。\texttt{p.16}（一a）右栏首题「新刻僧師嗃呣𠿢撰」，经二轮高清切片覆核，第三字实刻 \texttt{𠿢}（\texttt{U+20FE2}，从口从羨，而非此前误录的 \texttt{𠵸}），与高母羡姓名对音全合；版框左外牌记刻「此書之作非敢專製乃奉命頒下　和尚王國王始就民希｜蠟召良工刊著此版係　西土乙千伍百九十三年仲春立」，地脚存马尼拉公证人 Juan de Cuéllar 墨笔核价 \texttt{Tassada en quatro reales Juan de cuellar}，与 1593 年 6 月 20 日总督达斯马林纳斯奏疏记载吻合（Mojarro, 2020: 235）。
+
+1606 年《便覽》（ÖNB \texttt{Sin. 282-A}，官本高清档 \texttt{131DA152}）呈「西式活字前置、中式木刻倒装」形制。书首 \texttt{p.11–18} 为左开西文活字扉页、审批、许可与献辞，自 \texttt{p.20} 起汉文木刻正文由下卷末叶（\texttt{下一百卅一}）倒读至 \texttt{p.554}（\texttt{序一a}）。标准半叶 9 行×15 字（524/536 页精确 9 栏，占 97.8\%；3,626/4,802 栏精确 15 字，占 75.6\%）。全册查出三处实体装订异常：下卷 \texttt{p.187–198} 连续重装 3 叶（\texttt{下四十七/四十六}、\texttt{下四十五/四十四}、\texttt{下四十三/四十二} 均双份装入）；\texttt{p.238} 插增 \texttt{下廿二前b}；上卷 \texttt{p.282}（\texttt{上一百廿九a}「新刊僚氏正教便覽上卷終」）直跳 \texttt{p.283}（\texttt{上乙百二十b}），实缺上卷 \texttt{ff. 121–128} 共 8 叶。这一发现恰可解释龙彼得（1966: 28–29）所录叶数 \texttt{2+4+121+131} 何以上卷少 8 叶。卷首西文部分亦提供两处关键书志证辞：\texttt{p.11} 扉页明刊 \texttt{Con liçençia en Binondoc en caſa de Pedro de Vera ſãgley Impreſor de libros Año de 1606.}，直接纠正 Endlicher（1837: 132）因纸缘残破误识出「幽灵印工」\texttt{Pedro de Cra}（Retana, 1911: 56, 141 沿误）的旧讹；\texttt{p.13–16} 共载四通审批与许可，时间依次为玫瑰省会长 Fray Miguel de S. Iacintho 许可（\texttt{p.16}, \texttt{26. de mayo de 1605}）、马尼拉总主教 Don Fray Miguel de Benavides 许可（\texttt{p.15}, \texttt{23 de julio de 1605}）、菲律宾总督 Don Pedro de Acuña 十年印行特许与最高定价 \texttt{a Quatro rreales y no mas}（\texttt{p.14}, \texttt{26 de agosto de 1605}），以及审查官 Fray Francisco de Herrera 审批（\texttt{p.13}, \texttt{fecho enbinondoc a 22. de Iunio. de 1606.}）。原件高清图版清楚显示 Herrera 审批日为 \texttt{22} 日，可正 Retana（1911: 181）误录 \texttt{12 junio 1606} 之失；其署年晚于前述三件 1605 年文书约十个月，既可能系 1606 年正式开印前之最终审定，亦不排除西文活字排年时偶植，尚待其他马尼拉早期公牍旁证。
+
+讨论三部曲的语言与字形变异时，须将译著与刻印过程拆解为三层主体分工：其一，西班牙多明我会修士口授或释讲路易斯·德·格拉纳达西文原著；其二，通晓西闽双语的华人协译者与写样人拟定闽南语译文并择定对音汉字；其三，比农多坊刻工在 Pedro de Vera 主持下上版镌刻。三层主体各司其职，方能解释为何同一部书内既保持严整的音韵对应，又呈现高度的雕版字形分化（例如 \textit{Cristo} 一词同书多达 11 种写法）、涉上衍文与叶码跳刻。1606 年《便覽》扉页称 Pedro de Vera 为 \texttt{sãgley Impresor de libros}（生理人印书工），翌年 1607 年《格物》西文扉页则改署 \texttt{china Christiano}（天主教华人）。此一称谓变化正值 1603 年马尼拉华人惨案（大屠杀）之后三至四年，殖民当局对非基督徒华商心存戒备，改以宗教身份替代族群商帮称谓，折射出比农多华人基督徒工坊在惨案后的生存策略。
+
+\subsection*{2.2 1607 年《格物》维也纳完本确证与 316 叶悬案}
+
+学界长期以为 Endlicher（1837: 132）目录第 \texttt{CVI.} 号所载维也纳藏 1607 年《新刊格物窮理便覽》业已散佚，龙彼得（1966: 31–37）亦只能据缺去西文扉页与审批的莱顿残本立论。经核验，奥地利国家图书馆高清数字本 \texttt{101F7281}（目录号 \texttt{AC09640290}，索书号 \texttt{Sin. 267-A ALT SIN}，条码 \texttt{+Z173272100}，缩微号 \texttt{MF 6591}，凡 677 物理页）即 Endlicher \texttt{CVI.} 原本，全书完好。
+
+与 1606 年《便覽》相反，1607 年《格物》采中式右开顺装：\texttt{p.12–13} 为中文十字架扉页，题「山厨罗明敖院巴礼 多麻氏 新刊格物窮理便覧 西士一千六百单七年七月日立」，继以 \texttt{p.14–29} 序 8 叶、\texttt{p.30–272} 上卷、\texttt{p.273–534} 第二卷、\texttt{p.534–661} 第三卷，而将 9 页西文活字扉页、审批与献辞（\texttt{p.663–671}）倒装于卷尾。版式为三部曲中最密之 9 行×21 字（630/649 含汉字页精确 9 栏，4,641/5,807 栏精确 21 字；末面 \texttt{p.661} 为收束正文挤刻 10 栏）。
+
+逐叶转写直接解开了维也纳馆藏目录著录正文 316 叶与版心末叶标号「三百二十六」相差 10 叶的百年疑案。在物理同一纸叶（铅笔编号 \texttt{319}）的正反两面，正面 \texttt{p.650}（\texttt{319r}）版心刻作「三百十一」（正文论「知其非天地之本力。而有天地主之運用」），翻至反面 \texttt{p.651}（\texttt{319v}）版心骤跳为「三百二十一」（正文续论诺亚夫妇「德彼二国人及年久忘記懦挨夫妻之名」），此后顺次递增至末叶 \texttt{p.661}（\texttt{三百二十六v}，铅笔 \texttt{324'}）。实测正文 \texttt{p.30–661} 恰为 632 面即 316 物理叶，满足 \texttt{326 - 10 = 316}，与馆藏编目完全吻合。
+
+\subsection*{2.3 1606 年《便覽》两份数位副本的 21 页守恒证明}
+
+奥地利国家图书馆同一目录号 \texttt{AC07987397} 下并存两份 1606 年《便覽》公开副本：2014 年 Google 合作扫本 \texttt{10353A27}（580 页，紧密裁切版框）与馆方直达高清本 \texttt{131DA152}（559 页，保留黑色台边）。前者多出 21 页，历来易令研究者误以为馆方本缺页。
+
+我们对两本全部页面提取 OpenCV SIFT 局部特征（\texttt{nfeatures=350}，CLAHE 对比度均衡，480 px 尺度），以 RANSAC 仿射估计（\texttt{estimateAffinePartial2D}，克服裁切、缩放与倾斜）结合 Needleman–Wunsch 单调动态规划执行全局序列对齐。结果查明两本共享 553 对严格单调 1:1 匹配物理页（其中 550 对 RANSAC 内点数达 50–208，中位数 162；仅 3 对空白护叶 \texttt{A5↔B9}、\texttt{A575↔B555}、\texttt{A576↔B556} 低于 50 内点，经目视核验确认确系无墨空白纸叶），外加 1 对倒序封底匹配（\texttt{A580↔B4}），合计共享 554 个物理页。两本 21 页之差服从精确守恒方程：
+
+\[
+580 - 559 = +21 = +24\;(\text{Google 重扫页}) + 2\;(\text{蓝隔纸 } A141\text{–}A142) - 3\;(\text{ÖNB 色卡与书脊 } B1,B2,B5) - 2\;(\text{Google 漏拍正文 } B380\text{–}B381)
+\]
+
+Google 扫本全部 24 页重复扫描集中于三处回退批次（\texttt{A131–A148} 16 页、\texttt{A232–A235} 4 页、\texttt{A244–A247} 4 页），每页自匹配 SIFT 内点 190–242、跨本匹配内点 123–196；\texttt{A141–A142} 为插入中段的纯蓝色馆藏隔纸正反面（墨迹密度 \texttt{0.000}，饱和度 \texttt{0.90–0.91}，并经目视确认）。因此 Google 扫本独有正文页数为 0。相反，Google 扫本在 \texttt{A401 (= B379)} 径跳至 \texttt{A402 (= B382)}，整组漏拍 \texttt{B380}（\texttt{上八十}，左下铅笔 \texttt{185)}）与 \texttt{B381}（\texttt{上七十九}，右下铅笔 \texttt{186}）两面满刻正文（全本最高 SIFT 内点 \texttt{≤ 6}）。该两面幸存于馆方本 \texttt{131DA152}，保存了以闽南语量词「葡萄多葩」（\textit{phā}，「一串／一挂」）阐发圣体合一教理的珍贵段落：
+
+\begin{quote}
+交覧民厨乃饅頭與葡萄酒為之有所｜取義在焉饅頭乃麺為之麺從麥中所｜出、麥粒多匕積上磨麺做箇饅頭葡萄｜多葩積上取汁釀成美酒比之世人雖｜多后受高冒呀俱是一般心相和相愛｜如饅頭酒之所由成初雖多粒后來合｜成一物是故人有结冤不能受此沙交（ÖNB \texttt{Sin. 282-A} \texttt{p.380}, 上八十v）
+
+\textit{English gloss}: "The sacrament (\textit{sacramento}) is made of bread and grape wine with a specific meaning: bread is made from flour, and flour comes from wheat, where many grains are gathered and ground into one loaf; grapes in many clusters (\textit{phā}) are pressed to make fine wine. Likewise, though people are many, after receiving Communion (\textit{comulgar}) they become of one heart in harmony and love, just as bread and wine begin as many grains and clusters and unite into one substance. Therefore, whoever harbors enmity cannot receive this sacrament."
+\end{quote}
+
+\begin{quote}
+凡所有之大罪、俱能損失神魂之宝呀｜膀舍、惟此二罪尤害沙交覧民厨之所｜得、一结冤、一姦淫、｜○第一件害、乃與人结冤此高冒呀之｜沙交覧民厨乃欲众人相和相愛此沙（ÖNB \texttt{Sin. 282-A} \texttt{p.381}, 上七十九r）
+
+\textit{English gloss}: "All mortal sins destroy grace (\textit{gracia}), the treasure of the soul, yet two sins are especially harmful to the fruit of the sacrament: enmity and lust. The first harm is harboring enmity against others, for this sacrament of Communion desires that all people dwell in harmony and love..."
+\end{quote}
+
+由此可见，馆方 559 页高清本 \texttt{131DA152} 严格完备于 Google 580 页本，应作为 1606 年《便覽》的标准研究底本。
+
+\subsection*{2.4 非破坏性外交底本与两轮高清目视复核}
+
+为兼顾古籍原貌可追溯性与计量信度，本研究保持三部曲原始外交转写文件零改动，所有针对高风险音译异形、版式栏数异常与存疑字位的高分辨率局部切片核验，均独立沉淀为外部结构化补丁集，并遵循「墨迹唯一权威原则」：凡原版墨迹明确刻作异体或刻工衍讹者，标为「存异」而不跨书规范；凡原件墨蚀或透背难以确辨者，封存为「残损」。
+
+两轮高清目视复核在同期 18 部早期中西闽南文献中共形成 339 条记录（初轮 130 条、二轮 209 条；每轮均抽检 12 条独立盲核，一致率 100\%），其中归属马尼拉三部曲者共 144 条（初轮 55 条，含校改 16、存异 27、残损 12；二轮 89 条，含校改 20、存异 48、残损 21）。下文 §3–§4 的词库与音节对音统计基于初轮 55 条补丁完整载入内存后的 209,900 字叠层底本；二轮 89 条补丁则已逐条覆核并直接纳入本文的文字与考证修订。两轮复核取得三类具体语文学收获：
+
+\begin{enumerate}
+  \item 抢救 1606 年《便覽》三处贴近订口之漏录第 1 栏：\texttt{p.102}（\texttt{下九十a}）复原「能完美不致失滅、」，\texttt{p.204}（\texttt{下卅九a}）复原「念汝一毫世物我亦不要惟要見汝面、」，\texttt{p.478}（\texttt{上卅一}）复原「文、」，三页均回归众数 9 栏版式。
+  \item 校订高频西闽音译与方言字误读：初轮校改包括 1607《格物》\texttt{p.631} \texttt{沙膠覓民厨→沙膠覧民厨}、\texttt{p.16} \texttt{山礁媽石唖→山礁媽尼唖}、\texttt{p.524} \texttt{西士部兀实道→西士奇兀实道}，以及 1606《便覽》\texttt{p.477} \texttt{山礁媽厘即→山礁媽厘耶}、\texttt{p.126} \texttt{山礁媽里唖→山礁媽厘唖}、\texttt{p.20} \texttt{澇舍→膀舍}、\texttt{西二氏→西士氏}、\texttt{p.185} \texttt{山礁麻厘啞→山礁麻兀啞}。二轮续改 1593《實錄》\texttt{p.16} \texttt{嗃呣𠵸→嗃呣𠿢} 与 \texttt{p.62} 透背遮蔽字位复原「和尚王」（使 1593 年《實錄》「和尚王」由 1 例增至 2 例）、1606《便覽》\texttt{p.129} \texttt{亦𠽋愛之→亦唚愛之}（闽南语 \textit{tsim}「亲吻」）与 \texttt{p.360} \texttt{山羨茅知实[𥆁]→山羨茅知实踏}，以及 1607《格物》\texttt{p.418} \texttt{牙勝舍→呀膀舍}、\texttt{p.216/219} \texttt{沙交覽民尉→沙交/膠覽民厨}、\texttt{p.618} \texttt{別孫那→別孫耶} 及 \texttt{p.142–143} 三处 \texttt{挨氏卑元厨→挨氏卑兀厨}。
+  \item 证实若干罕见雕版异形确属原刻：如 1606《便覽》\texttt{p.505} \texttt{沙膠覧民除}、1607《格物》\texttt{p.422} \texttt{仙礁媽尼啞}、\texttt{p.510} \texttt{挨氏卑兀厨山厨}、\texttt{p.615} \texttt{一氏卑尼厨} 及 1593《實錄》\texttt{p.21} \texttt{西士聖道夫}，避免过度规范化抹平真实坊刻语料。须坦承的是，144 条核验聚焦于高风险音译与存疑字位，尚未对剩余 209,808 封存正文字位实施全库随机抽页字符错误率（CER）评测，此为现阶段语料工程的明确局限（详见 §6.3）。
+\end{enumerate}
+
+\section*{三、西闽音译词谱系、双层分类与雕版俗字假借律}
+
+\subsection*{3.1 290 词群的双层接触语言学分层与跨书分布}
+
+在初轮叠层后的 209,900 净正文汉字中，经逐句语境排检与人工复核，共析出 290 个西／拉丁语向 1600 年闽南语音译词群，涵盖 553 种正字与异体写法、6,009 实证例次；另有 10 组西洋自然哲学、天文与历法意译词群（569 例次，如「十一重天／十重天／九重天」44 例、「日蝕／月蝕」13 例、「舖」7 例、「點鐘」8 例、「神魂／記性」421 例）严格剥离，不混入纯音译统计。
+
+接触语言学明确区分已进入目标语社团日常交际的制度化借词与仅见于翻译文本的临时专名音译（Poplack \& Sankoff, 1984; Haspelmath, 2009）。若将圣经旧约孤例人名与高频教理词混为一谈，势必夸大口语借词的渗透规模。为此，表 2 将 290 个词群明确分为两层：第一层为制度化宗教与文化借词（教理神学、圣事礼仪、教会神职、历法时令与西洋博物器物，共 77 词群，占词群数 26.6\%，却占全部 6,009 例次的 79.5\%，词群均值 62.0 次）；第二层为文本专名音译（圣徒教父、圣经与历史人物、地名族名，共 213 词群，占词群数 73.4\%，例次仅占 20.5\%，词群均值 5.8 次，其中单次出现的孤例词群 87 个，占全库 115 个孤例的 75.7\%）。聚类边界遵循两项显性规则：凡冠以敬称「山／山厨」（\textit{San/Santo}）的固定圣徒复合称谓（圣人类 41 词群中占 24 组，如 \texttt{山敝罗}、\texttt{山羨}、\texttt{山峇罗}、\texttt{山厨罗明敖}），因在教区礼仪中作为整体词条固化，均独立成群；九品天使中的 \textit{Ángeles} 与 \textit{Arcángeles} 属不同品级专称，亦分列统计。
+
+按典籍分布，1593 年《實錄》仅见 10 词群、20 例次；1606 年《便覽》增至 114 词群、2,868 例次；1607 年《格物》达 227 词群、3,121 例次。跨书重叠结构清晰呈现出词汇连续性：独见于 1593 年者 5 词群（\texttt{嗃呣𠿢}、\texttt{民希蠟}、\texttt{馬勝甲/蔴力甲}、\texttt{微色果}、\texttt{西理羅仔}），独见于 1606 年者 58 词群，独见于 1607 年者 169 词群；仅跨 1593 与 1607 年者 2 词群（\texttt{佛郎機}、\texttt{呂宋}），仅跨 1593 与 1606 年者 0 词群，跨 1606 与 1607 年者 53 词群，贯穿全部三部曲者仅 3 词群，即 \textit{Dios}（\texttt{寮氏/礼音氏/僚氏}）、\textit{San Agustín}（\texttt{亞遇是塵/山啞愚实珎/山唖余实珎}）与 \textit{Adán}（\texttt{啞蘭/唖蘭}）。三书词群合计数 \texttt{10 + 114 + 227 = 351}，恰等于 \texttt{290 + 55（双书共享） + 3×2（三书共享）}。
+
+\begin{center}\small\textbf{\textbf{表 2：马尼拉三部曲 290 个西／拉丁语闽南语音译词群的双层语义分类矩阵}}\end{center}
+
+{
+\footnotesize
+\setlength{\tabcolsep}{5pt}
+\begin{longtable}{>{\RaggedRight\arraybackslash}p{2.69cm}>{\RaggedLeft\arraybackslash}p{0.81cm}>{\RaggedLeft\arraybackslash}p{0.81cm}>{\RaggedLeft\arraybackslash}p{0.81cm}>{\RaggedLeft\arraybackslash}p{0.81cm}>{\RaggedLeft\arraybackslash}p{0.81cm}>{\RaggedRight\arraybackslash}p{6.66cm}}
+\toprule
+\textbf{分层与语义类} & \textbf{词群数} & \textbf{异形数} & \textbf{实证例次} & \textbf{例次占比} & \textbf{孤例词群} & \textbf{代表词群与 1600 闽南语音译示例} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{分层与语义类} & \textbf{词群数} & \textbf{异形数} & \textbf{实证例次} & \textbf{例次占比} & \textbf{孤例词群} & \textbf{代表词群与 1600 闽南语音译示例} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{7}{r}{\footnotesize\itshape (Continued on next page)} \\
+\endfoot
+\bottomrule
+\endlastfoot
+\textbf{第一层：制度化宗教与文化借词} & \textbf{77} & \textbf{202} & \textbf{4,775} & \textbf{79.5\%} & \textbf{28} & 均值 62.0 例/词群（核心礼仪与教区借词） \\
+一、神学、三位一体、基督论、九品天使与来世 & 28 & 97 & 4,129 & 68.7\% & 9 & \texttt{僚氏/寮氏/礼音氏}(1,759* )、\texttt{西士/西士氏}(714)、\texttt{奇兀实道}(448)、\texttt{山礁/山厨}(418)、\texttt{山礁媽尼啞}(241)、\texttt{别孫耶}(156)、\texttt{呀膀舍}(127)、\texttt{臨暮}(22)、\texttt{匏呂交刀寮}(19) \\
+二、七件圣事、弥撒礼仪、祈祷与神学诸德 & 30 & 78 & 434 & 7.2\% & 10 & \texttt{居律/居律氏}(98)、\texttt{高冒呀}(86)、\texttt{益礼社}(46)、\texttt{沙交覧民厨}(43)、\texttt{綿世/綿卅/弥撒}(39)、\texttt{阿实爹}(25)、\texttt{高弗膀黎}(23)、\texttt{交兀力}(21)、\texttt{因間生舍}(6) \\
+三、教会神职、爵位称谓与宗教群体 & 8 & 13 & 190 & 3.2\% & 2 & \texttt{巴礼}(114)、\texttt{山厨巴罷}(26)、\texttt{啞褒士多黎氏}(25)、\texttt{華黎西由}(19)、\texttt{馬低氏}(2)、\texttt{卜厘交懦}(2)、\texttt{阿微釋彞}(1)、\texttt{陁丕勝律}(1) \\
+四、星期历法与斋期瞻礼时令 & 6 & 9 & 14 & 0.2\% & 3 & \texttt{綿挨氏}(\textit{Viernes}, 7)、\texttt{沙無呂}(\textit{Sábado}, 2)、\texttt{微希里啞}(\textit{Vigilia}, 2)、\texttt{綿高黎氏}(\textit{Miércoles}, 1)、\texttt{衰微日}(\textit{Jueves}, 1)、\texttt{高黎氏馬}(\textit{Cuaresma}, 1) \\
+五、西洋博物、医药本草与古典名目 & 5 & 5 & 8 & 0.1\% & 4 & \texttt{唖保罗}(4)、\texttt{西理羅仔}(\textit{Celidonia}, 1)、\texttt{灰啤氏}(\textit{Fénix}, 1)、\texttt{綿知勝提氏}(\textit{Mitrídates}, 1)、\texttt{厘々胃}(\textit{Dídimo}, 1) \\
+\textbf{第二层：文本专名音译} & \textbf{213} & \textbf{351} & \textbf{1,234} & \textbf{20.5\%} & \textbf{87} & 均值 5.8 例/词群（多为翻译文本临时音译） \\
+六、在菲译著者、圣人、教父与殉道圣女 & 41 & 83 & 243 & 4.0\% & 16 & \texttt{唆習/山須習}(73)、\texttt{山敝罗}(30)、\texttt{山羨}(16)、\texttt{山峇罗}(15)、\texttt{山唖余实珎/亞遇是塵}(12)、\texttt{山厨罗明敖}(9)、\texttt{施劳膀}(7)、\texttt{預須膀}(5)、\texttt{山奚倫里冒/山西論里胃}(3) \\
+七、圣经旧约／新约人物与罗马／犹大史王 & 127 & 183 & 642 & 10.7\% & 50 & \texttt{唖蘭}(51)、\texttt{儒挨/懦挨}(49)、\texttt{毛以西氏}(32)、\texttt{花膀王/花腊王}(29)、\texttt{勝蜜/膀蜜}(27)、\texttt{卑膀厨}(26)、\texttt{挨罗黎氏}(23)、\texttt{沙果/夏各}(22)、\texttt{依揀}(22)、\texttt{偕因}(21)、\texttt{啞尼实道無呂}(6) \\
+八、伊比利亚、欧亚菲美与圣经地理族名 & 45 & 85 & 349 & 5.8\% & 21 & \texttt{下迷番}(94)、\texttt{孚番氏/孚留氏}(49)、\texttt{挨習道}(39)、\texttt{罗瑪/羅瑪}(33)、\texttt{西呂沙陵}(23)、\texttt{默嶺}(17)、\texttt{佛郎機}(17)、\texttt{干那罕}(8)、\texttt{干施蠟/干施耶}(4)、\texttt{馬勝甲/蔴力甲}(3)、\texttt{微色果}(1)、\texttt{民希蠟}(1) \\
+\textbf{总计（马尼拉三部曲音译总库）} & \textbf{290} & \textbf{553} & \textbf{6,009} & \textbf{100.0\%} & \textbf{115} & 代表对齐形式 314 组（占 4,712 例次，78.4\%）；音节对音 1,076 条；不重复对音汉字 323 个 \\
+\end{longtable}
+}
+
+\begin{quote}
+注：* 本表「僚氏／寮氏／礼音氏」合计 1,759 例（1593 年 3 例、1606 年 963 例、1607 年 793 例），系全书连续文本口径，包含 1607 年《格物》两处跨页连文（\texttt{p.349} 末字「僚」接 \texttt{p.350} 首字「氏」，及 \texttt{p.423} 末字「僚」接 \texttt{p.424} 首字「氏」）；表 9 按逐页封存正文统计作 1,757 例（1607 年 791 例），两表恰差此 2 处跨页连文。
+\end{quote}
+
+\subsection*{3.2 晚明马尼拉木刻两大俗字假借律}
+
+传统识读马尼拉摇篮本时，若仅凭现代标准字形望文生音，常将 \texttt{呀膀舍}、\texttt{呀勝舍}、\texttt{奇兀实道} 误读为 \texttt{gâ-póng-sià}、\texttt{gâ-sìng-sià}、\texttt{kî-gút-si̍t-tō}。将 290 个词群的音节横向排比后，可确认比农多坊写样人与刻工普遍沿用两条系统性的晚明雕版俗字假借律（表 3）。
+
+第一条规律为肉月旁俗字 \texttt{膀 / 勝 / 𦛨} 假借作晚明俗写 \texttt{臘 / 臈}（闽南白读 \texttt{la̍h}）。就文字形体演变而言，明清福建坊刻本（如《荔鏡記》与闽南歌仔册）通行俗体「臈／臘」，其右旁「巤」在草楷连写与木刻省笔中常简化为「𦛨」，继而类化误作笔画相近的「膀」或「勝」。该组俗字在对齐矩阵中跨越 33 个词群、35 组音节对齐，主要对应西／拉丁语 \texttt{/la, ɾa, da, rra/}，且三部曲内部存在五组直接正字互证：1593 年《實錄》\texttt{p.83} \textit{Malaca} 并作 \texttt{蔴力甲}（1 例）与 \texttt{馬勝甲}（2 例）；1607 年《格物》\texttt{p.277} \textit{Virago} 直刻 \texttt{微臈}（1 例），\texttt{p.326} \textit{Sara} 作 \texttt{沙臘}（2 例），\texttt{p.360} \textit{Judá} 作 \texttt{須腊}（5 例），\texttt{p.351} 起 \textit{Faraón} 同书并见 \texttt{花膀王}（15 例）、\texttt{花腊王}（9 例）、\texttt{花朥王}（4 例）、\texttt{花膜王}（1 例），俗形与正字「腊」自由交替。不过，该律并不局限于流音与浊齿音：表 4 第六品天使 \textit{Dominaciones} 译作 \texttt{罗民勝訟挨氏}，以 \texttt{勝}（\texttt{la̍h}）对译鼻音 \texttt{-na-}，正反映出闽南语 \texttt{l-} 与 \texttt{n-} 在口语借词音位切分中的相近性与自由替换倾向。
+
+第二条规律为三画俗字 \texttt{兀}（及刻工形讹变体 \texttt{乞}、\texttt{乙}、\texttt{无}、\texttt{厄}、\texttt{石}）实系晚明刻本「兒」字草楷省笔，读作 \texttt{jî / lî}（其中 \texttt{石} 在 \texttt{罗明敖黎石媽} 等处亦兼涉「尼」字省讹），在西语 \texttt{/ɾi, li, ni, di/} 位置与正字 \texttt{厘}（\texttt{lî}）、\texttt{尼}（\texttt{nî}）自由交替，覆盖 14 个词群。以 \textit{Cristo}（11 式合计 448 例）为例，最高频形式为 \texttt{奇兀实道}（217 例）与 \texttt{奇乞实道}（81 例），远多于正字 \texttt{奇厘实道}（26 例）及 \texttt{奇尼実/实道}（54 例）。此前 1607 年《格物》\texttt{p.142–143} 三处暂录为「元」的 \texttt{挨氏卑元厨}，经二轮高清复核亦证实原版实刻单顶横之三画 \texttt{兀}（\texttt{挨氏卑兀厨}），进一步印证该俗字在比农多刻工群体中的高度惯性。
+
+\begin{center}\small\textbf{\textbf{表 3：比农多木刻坊两大雕版俗字假借律及书内互证总表}}\end{center}
+
+{
+\footnotesize
+\setlength{\tabcolsep}{5pt}
+\begin{longtable}{>{\RaggedRight\arraybackslash}p{2.46cm}>{\RaggedRight\arraybackslash}p{1.03cm}>{\RaggedRight\arraybackslash}p{1.57cm}>{\RaggedRight\arraybackslash}p{1.07cm}>{\RaggedRight\arraybackslash}p{3.81cm}>{\RaggedRight\arraybackslash}p{3.81cm}}
+\toprule
+\textbf{假借律与底层本字} & \textbf{1600 闽南语读音} & \textbf{对应西／拉丁语音节} & \textbf{覆盖规模} & \textbf{典范对音词例（含异体频次）} & \textbf{三部曲内部正字互证} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{假借律与底层本字} & \textbf{1600 闽南语读音} & \textbf{对应西／拉丁语音节} & \textbf{覆盖规模} & \textbf{典范对音词例（含异体频次）} & \textbf{三部曲内部正字互证} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{6}{r}{\footnotesize\itshape (Continued on next page)} \\
+\endfoot
+\bottomrule
+\endlastfoot
+律一：\texttt{膀 / 勝 / 𦛨} ← \texttt{臘 / 臈}（右旁省笔类化） & \texttt{la̍h}（白读） & \texttt{/la, ɾa, da, rra/}；偶及 \texttt{/na/}（\texttt{l/n} 对应） & 33 词群、35 音节对齐 & \textit{Gracia} \texttt{呀膀舍}(109)/\texttt{呀勝舍}(11)；\textit{Pilato} \texttt{卑膀厨}(12)/\texttt{卑𦛨厨}(6)/\texttt{卑勝厨}(3)；\textit{David} \texttt{勝蜜}(15)/\texttt{膀蜜}(10)；\textit{Cofradía} \texttt{高弗膀黎}(21)；\textit{Judas} \texttt{扶勝氏}(5)/\texttt{孚膀氏}(4)；\textit{Dominaciones} \texttt{罗民勝訟挨氏}（\texttt{-na-}） & \textit{Faraón} \texttt{花膀王}(15)↔\texttt{花腊王}(9)↔\texttt{花朥王}(4)；\textit{Malaca} \texttt{馬勝甲}(2)↔\texttt{蔴力甲}(1)；\textit{Virago} \texttt{微臈}；\textit{Sara} \texttt{沙臘}；\textit{Judá} \texttt{須腊} \\
+律二：\texttt{兀 / 乞 / 乙 / 无 / 厄 / 石} ← \texttt{兒}（三画省笔；\texttt{石} 兼涉 \texttt{尼}） & \texttt{jî / lî}（兼 \texttt{nî}） & \texttt{/ɾi, li, ni, di/} & 14 词群、14 音节对齐 & \textit{Cristo} \texttt{奇兀实道}(217)/\texttt{奇乞实道}(81)/\texttt{奇无実道}(17)/\texttt{奇乙实道}(9)/\texttt{奇厄实道}(8)/\texttt{奇石实道}(6)；\textit{Espíritu} \texttt{卑兀厨}(19)/\texttt{卑乞厨}(4)；\textit{Caridad} \texttt{交兀力}(14)/\texttt{交乙力}(5)；\textit{Eucaristía} \texttt{腰巧乞实爹}(2) & \textit{Cristo} \texttt{奇兀实道}↔\texttt{奇厘实道}(26)↔\texttt{奇尼实道}(54)；\textit{Santa María} \texttt{山礁媽兀啞}↔\texttt{媽厘啞}↔\texttt{媽尼啞}；\textit{Espíritu} \texttt{卑兀厨}↔\texttt{卑厘厨}↔\texttt{卑尼厨} \\
+\end{longtable}
+}
+
+\subsection*{3.3 完整「九品天使」与「七件圣事」音译谱系}
+
+维也纳完本 1607 年《格物》与 1606 年《便覽》的全文本整理，释放出两组此前未见完整收录的系统天主教音译表：1607 年《格物》\texttt{p.265–266}（\texttt{126v–127r}）的完整「九品天使」（表 4）与 \texttt{p.547–554}（参合 1606 年《便覽》）的完整「七件圣事」（表 5）。
+
+\begin{center}\small\textbf{\textbf{表 4：1607 年《格物》（}\textbf{\texttt{p.265–266}}\textbf{）完整「九品天使」西闽对音及校勘注}}\end{center}
+
+{
+\small
+\setlength{\tabcolsep}{5pt}
+\begin{longtable}{>{\Centering\arraybackslash}p{1.23cm}>{\RaggedRight\arraybackslash}p{1.74cm}>{\RaggedRight\arraybackslash}p{1.91cm}>{\RaggedRight\arraybackslash}p{3.11cm}>{\RaggedRight\arraybackslash}p{6.12cm}}
+\toprule
+\textbf{品级} & \textbf{西班牙语原词} & \textbf{1607《格物》实刻译名} & \textbf{1600 闽南语拟音} & \textbf{原文教理界说与校勘说明} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{品级} & \textbf{西班牙语原词} & \textbf{1607《格物》实刻译名} & \textbf{1600 闽南语拟音} & \textbf{原文教理界说与校勘说明} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{5}{r}{\footnotesize\itshape (Continued on next page)} \\
+\endfoot
+\bottomrule
+\endlastfoot
+第一品 & \textit{Ángeles} & \texttt{延奚黎氏}（便览 \texttt{p.69} 作 \texttt{厎奚黎氏}） & \texttt{ian-he-lê-sī} & 「此等天人。乃天主差之為人傳报消息。」（1606 年 \texttt{厎} 作厂下巨／巳，疑为 \texttt{延/安} 刻讹） \\
+第二品 & \textit{Arcángeles} & \texttt{亞奚江奚黎氏} & \texttt{a-he-kang-he-lê-sī} & 「此等天人乃天主差之傳报重情。」 \\
+第三品 & \textit{Virtudes} & \texttt{微尔誅奚黎氏} & \texttt{bî-jí-tu-[he-lê]-sī} & 「此等天人乃天主差之代行变化。」（\texttt{-奚黎氏} 显系涉前两行 \texttt{延奚黎氏}、\texttt{亞奚江奚黎氏} 致衍） \\
+第四品 & \textit{Potestades} & \texttt{保茶礁低氏} & \texttt{pó-tê-ta-te-sī} & 「此等天人乃天主差之助人破敵冤家。」 \\
+第五品 & \textit{Principados} & \texttt{賓氏巴勝氏} & \texttt{pin-sī-pa-la̍h-sī} & 「此乃天人首者。能管別天人。」 \\
+第六品 & \textit{Dominaciones} & \texttt{罗民勝訟挨氏} & \texttt{lô-bîn-la̍h-siōng-ai-sī} & 「此尤尊大。能使喚別天人。」（\texttt{勝 la̍h} 译 \texttt{-na-}，见 \texttt{l/n} 对应） \\
+第七品 & \textit{Tronos} & \texttt{陀罗儒士} & \texttt{tô-lô-jû-sū} & 「此乃隨從天主以判人。」（\texttt{儒} 译 \texttt{-no-}，与 \texttt{儒挨} \textit{Noé} 同例） \\
+第八品 & \textit{Querubines} & \texttt{佳庐民挨氏}（另见 \texttt{佳府民}） & \texttt{ka-lô-bîn-ai-sī} & 「尤尊大于众。高明聰敏。善識天主。」 \\
+第九品 & \textit{Serafines} & \texttt{西勝品挨氏} & \texttt{se-la̍h-phín-ai-sī} & 「第九品名曰西勝品挨氏」（\texttt{p.265} 底接 \texttt{p.266} 首） \\
+\end{longtable}
+}
+
+\begin{center}\small\textbf{\textbf{表 5：马尼拉三部曲完整「七件圣事」（}\textbf{\textit{Siete Sacramentos}}\textbf{）音译与闽南语释义}}\end{center}
+
+{
+\small
+\setlength{\tabcolsep}{5pt}
+\begin{longtable}{>{\Centering\arraybackslash}p{1.22cm}>{\RaggedRight\arraybackslash}p{1.45cm}>{\RaggedRight\arraybackslash}p{3.18cm}>{\RaggedRight\arraybackslash}p{2.38cm}>{\RaggedRight\arraybackslash}p{5.88cm}}
+\toprule
+\textbf{序次} & \textbf{西班牙语原词} & \textbf{实证汉字音译异形（跨书总频）} & \textbf{1600 闽南语拟音} & \textbf{典范原件定位与闽南语教理释义} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{序次} & \textbf{西班牙语原词} & \textbf{实证汉字音译异形（跨书总频）} & \textbf{1600 闽南语拟音} & \textbf{典范原件定位与闽南语教理释义} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{5}{r}{\footnotesize\itshape (Continued on next page)} \\
+\endfoot
+\bottomrule
+\endlastfoot
+总称 & \textit{Sacramento} & \texttt{沙交覧民厨}/\texttt{沙膠覧民厨} 等 5 式（43 例） & \texttt{sa-ka-lám-bîn-tû} & 1606《便覽》\texttt{p.113}、1607《格物》\texttt{p.499}：「此乃微妙之事」 \\
+第一件 & \textit{Bautismo} & \texttt{孛知氏冒}、\texttt{茅知氏冒} 等 4 式（6 例） & \texttt{po̍t/bâu-ti-sī-bō} & 1607《格物》\texttt{p.547}（\texttt{267v}）：「淨水之沙膠覧民厨」 \\
+第二件 & \textit{Confirmación} & \texttt{光丕馬松}（2 例）；配 \texttt{山厨油}（3 例） & \texttt{kong-phi-má-siông} & 1607《格物》\texttt{p.549}（\texttt{268v}）：「解釋是和尚王與人抹山厨油」 \\
+第三件 & \textit{Eucaristía} & \texttt{腰巧乞实爹}（格物 2 例）；\texttt{邀巧石实爹}（便览 1 例） & \texttt{iau-kháu-lî-si̍t-tia} & 1607《格物》\texttt{p.550}（\texttt{269r}）：「巴礼做綿世时，念彼大微妙之言……便在彼巴礼手中阿实爹内」 \\
+第四件 & \textit{Penitencia} & \texttt{平厄定舍}（便览 \texttt{p.324} 1 例）；意译 \texttt{解罪}（38 例） & \texttt{pîng-lî-tīng-sià} & 1606《便覽》\texttt{p.324} 音译补赎苦行；两书大量以闽南语「解罪」释告解 \\
+第五件 & \textit{Extremaunción} & \texttt{挨氏馬温松}（1 例） & \texttt{ai-sī-má-un-siông} & 1607《格物》\texttt{p.552}（\texttt{二百六十二r}）：「於病臨死时，巴礼與之抹山厨油」 \\
+第六件 & \textit{Orden} & \texttt{阿陵}（1 例） & \texttt{o-lîng} & 1607《格物》\texttt{p.553}（\texttt{二百六十二v}）：「乃和尚王陞別人為和尚，與之抹山厨油」 \\
+第七件 & \textit{Matrimonio} & 采闽南白话意译 \texttt{牽手}（嫁娶，1 例） & \texttt{khan-tshiú} & 1607《格物》\texttt{p.554}（\texttt{二百六十三r}，铅笔 \texttt{271}）：「〇第七件大微妙之事。乃净水者牽手嫁娶之沙膠覽民厨」 \\
+\end{longtable}
+}
+
+表 4 与表 5 展现出鲜明的译词层级：多明我会一方面保留拉丁系圣事专名的纯音译（如 \texttt{沙膠覧民厨}、\texttt{腰巧乞实爹}），另一方面在基层教理讲授中配以高度口语化的闽南日常隐喻（「淨水」、「解罪」、「牽手」、「葡萄多葩」），以降低华社信徒的记忆门槛。全库还系统检出 1607 年《格物》地心四重地狱图（\texttt{p.216, 219–220}）的灵薄狱 \texttt{臨暮}（\textit{Limbo}，21 例；信经 \texttt{p.533} 作 \texttt{餡墓} 1 例）与炼狱 \texttt{匏呂交刀寮 / 鮑呂交刀寮}（\textit{Purgatorio}，19 例）；1606 年《便覽》独有的大赦 \texttt{因間生舍}（\textit{Indulgencia}，6 例，含全大赦 \texttt{弼陵那里} \textit{Plenaria} 1 例）、玫瑰会 \texttt{高弗膀黎 / 高弗勝黎}（\textit{Cofradía}，23 例）、守默戒 \texttt{施能鞘}（\textit{Silencio}，2 例）、诸德音译群（\texttt{灰} \textit{Fe}、\texttt{挨氏卑闌舍} \textit{Esperanza}、\texttt{交兀力} \textit{Caridad}、\texttt{于民力} \textit{Humildad}、\texttt{葛施知力} \textit{Castidad}、\texttt{丁巴闌舍} \textit{Temperancia}、\texttt{阿微能舍} \textit{Obediencia}、\texttt{拔辛舍} \textit{Paciencia}），以及西语星期名与 1593 年《實錄》\texttt{p.145} 带闽南小称后缀「仔」的欧洲本草词 \texttt{西理羅仔}（\textit{Celidonia}，白屈菜）。
+
+\subsection*{3.4 语境精读质控：五类假阳性与误判之清除}
+
+历史汉文语料的自动初筛极易混入汉语常规词句。我们在建库质控环节逐条回查原件全句语境，清除了初步检索及既有研究中的五项假阳性：
+
+\begin{enumerate}
+  \item 将 1607 年《格物》\texttt{p.412–414} 出现 6 次的 \texttt{啞尼实道無呂} 正名为犹太哈斯蒙尼王朝国王 \textit{Aristóbulo}（亚里斯多布卢一世、二世），而非古希腊哲学家亚里士多德（\textit{Aristóteles}）。六处原句均作六字连文，紧承马加比起义叙事（\texttt{安趙高} \textit{Antíoco} → \texttt{媽礁知哩氏} \textit{Matatías} → \texttt{奚尼干懦} \textit{Hircano} → \texttt{啞黎双勝} \textit{Alejandro} → 罗马名将 \texttt{旁蔽} \textit{Pompeyo} 生擒 \texttt{啞尼实道無呂}），全书并未音译亚里士多德。
+  \item 剔除 \texttt{安歇}（3 例）误归 \textit{Ángel}：1606《便覽》\texttt{p.63}「遇見一馬房就在其中安歇」与 1607《格物》\texttt{p.428}「有一駐馬寮中安歇」均为汉语「歇宿」义，两书音译 \textit{Ángeles} 实作 \texttt{厎奚黎氏} 与 \texttt{延奚黎氏}。
+  \item 剔除 \texttt{如大 / 如太 / 猶太}（10 例）误归 \textit{Judea}：原件分别作「如大厦之将顛」（1606 \texttt{p.238}）、「如太阳之有」（1607 \texttt{p.186}）、「亦猶太陽之光照臨天下」（1593 \texttt{p.96}），全属文言比喻；三部曲音译犹太人／希伯来人的实证词群为 \texttt{孚番氏 / 孚留氏 / 乎番氏}（\textit{Judíos}，49 例）与 \texttt{下迷番}（\textit{Hebreo}，94 例）。
+  \item 剔除 1593 年《實錄》「西士」（3 例）与 1607 年《格物》「西士一千」（1 例）误归 \textit{Jesús}（参见 Liu, 2024: 29）：1593 年《實錄》\texttt{p.21}「私譏議於西士聖道夫」、\texttt{p.22}「想彼西士之聖道。西士之聖教」均与「大明先聖學者」对举，义为「西洋之士／西方僧师」；1607 年《格物》\texttt{p.12} 扉页「西士一千六百单七年」乃「西土」之刻误。剔除此 4 处后，\texttt{西士 / 西士氏}（\textit{Jesús}）实始见于 1606 年《便覽》（330 例），1607 年《格物》续用（384 例），合计 714 例（\texttt{西士} 504 例 + \texttt{西士氏} 210 例）。
+  \item 统一校正前期初表依现代字面暂注的 \texttt{膀/勝} 与 \texttt{兀} 读音，全面回归明末雕版底层音值 \texttt{la̍h} 与 \texttt{jî/lî}。
+\end{enumerate}
+
+\section*{四、1600 年漳州／马尼拉闽南语音系构拟与西语对音机制}
+
+利用异语对音构拟历史音韵，最大的逻辑陷阱在于双向循环论证：既把十六世纪末西班牙语当作已知标尺去推演 1600 年闽南语音值，又反过来用尚未独立锚定的闽南语汉字去测定同期西班牙语的音变进度。为打破这一循环，本研究采用\textbf{非对称三角互证框架}：
+
+\begin{enumerate}
+  \item \textbf{稳定西语锚点 → 推演闽南语音系（§4.1–4.2）}：依据西班牙语历史音韵学共识（Alonso, 1955, 1969; Lapesa, 1981; Penny, 2002），1593–1607 年间西班牙语核心塞音与响音（\texttt{/p, t, k, b\textasciitilde{}β, d, ɡ, m, n, l, ɾ, r, f, s/}）及五元音格局（\texttt{/a, e, i, o, u/}）高度稳固。本文仅以这批稳定音位为外部音值探针，推演 1600 年闽南语声母、韵母、鼻音尾与入声塞尾。
+  \item \textbf{独立锚定的闽南语对照 → 观测变动中的西语擦音与边音（§4.3）}：西班牙语大擦音推移（\texttt{/ʃ\textasciitilde{}ʒ/ → /x/}）与早期 \textit{yeísmo}（\texttt{/ʎ/ → /j/}）在 1600 年前后处于剧烈变动期，绝不用作构拟闽南语的依据；相反，闽南语中古心／审母 \texttt{s-} 与晓／匣母 \texttt{h-} 的对立已由明代《荔鏡記》（连金发, 2001, 2015）、约 1620 年马尼拉《漳州话语法》罗马字标音（Klöter, 2011）及现代漳泉比较（洪惟仁, 1996, 2013）独立确立，因而可安全用作观测西语擦音分层的探针。同时，本文按三位西班牙译著者的方言籍贯（高母羡生于托莱多／拉曼恰，黎尼妈生于旧卡斯蒂利亚帕伦西亚，多麻氏生于巴伦西亚哈蒂瓦）及卡斯蒂利亚口语与教会拉丁语来源分层剖析，避免将方言与语源差异混作单一时间轴演进。
+  \item \textbf{借词音系学理论与当代漳州坐标}：本文参照 1913 年甘为霖《厦门音新字典》（Campbell, 1913）作为统一台罗检索基准，同时直接引入杜嘉德（Douglas, 1873）漳州标注、Klöter（2011）\textit{Arte} 及明清漳泉方言史研究（丁邦新, 1983; 杨秀芳, 1991; 洪惟仁, 1996, 2013）开展漳泉特征检验，并借助借词适配理论（Silverman, 1992; Paradis \& LaCharité, 1997; Peperkamp \& Dupoux, 2003; Kang, 2003, 2011; Kenstowicz, 2003; Miao, 2005; Hsieh, Kenstowicz \& Mou, 2009），区分感知驱动修复、音位保持与书写中介三种机制。
+\end{enumerate}
+
+计量口径亦须明确交待。表 6 与表 7 的 1,076 组音节对齐覆盖全部 290 个词群中的 314 组代表形式（每词群至少录入 1 个核心形，21 个高频多形词群兼录 2 至 4 个变体），涵盖 323 个不重复对音汉字与 4,712 例次，占全库 6,009 例次的 78.4\%。数据库虽为每条音节标记 1 项主导适配类别（16 类合计 1,076 条，其中直接对音 432、流音与浊齿音合流 130、鼻音尾存留 104、元音介音适配 65、词尾 \texttt{-s} 增音 63、浊双唇音 56、塞流尾配入声 36、俗字 \texttt{臘} 35、保守 \texttt{s-} 27、明母口韵 \texttt{b-} 22、疑母 \texttt{g-} 21、复辅音拆解 20、\texttt{/f/→h-} 19、创新 \texttt{h-} 17、\texttt{-sC-→si̍t} 15、俗字 \texttt{兒} 14），但下文音韵分析采用多特征正交视角，将声母、韵腹、韵尾与俗字机制分别统计，避免单一互斥标签掩盖复合现象（如 \texttt{勝 la̍h} 同时涉流音合流与俗字假借，\texttt{实 si̍t} 同时涉入声替代与高元音映射）。针对备受关注的西语擦音推移（§4.3），本文进一步将统计扩展至全部 553 种异形、100\% 实证例次，以消除子样本与全库计数间的任何落差。
+
+\subsection*{4.1 声母对应矩阵、\texttt{b/m} 互补分布与漳州方言诊断}
+
+表 6 列出 314 组代表形式中西班牙语／拉丁语主要声母向 1600 年闽南语声母的映射结果，所有拆分行均补齐「其他」残余项，确保每行类型数合计 100\%。
+
+\begin{center}\small\textbf{\textbf{表 6：西／拉丁语声母 → 1600 年马尼拉闽南语声母定量对应矩阵（314 组代表形式，行和 100\%）}}\end{center}
+
+{
+\small
+\setlength{\tabcolsep}{5pt}
+\begin{longtable}{>{\RaggedRight\arraybackslash}p{1.14cm}>{\RaggedLeft\arraybackslash}p{1.14cm}>{\RaggedLeft\arraybackslash}p{1.14cm}>{\RaggedRight\arraybackslash}p{7.30cm}>{\RaggedRight\arraybackslash}p{3.41cm}}
+\toprule
+\textbf{西／拉声母 (IPA)} & \textbf{音节类型数} & \textbf{代表形式例次} & \textbf{1600 闽南语声母对应（类型数／占比／例次；含残余项）} & \textbf{代表对音汉字与典范例词} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{西／拉声母 (IPA)} & \textbf{音节类型数} & \textbf{代表形式例次} & \textbf{1600 闽南语声母对应（类型数／占比／例次；含残余项）} & \textbf{代表对音汉字与典范例词} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{5}{r}{\footnotesize\itshape (Continued on next page)} \\
+\endfoot
+\bottomrule
+\endlastfoot
+\texttt{d} & 50 & 1,924 & \texttt{l} (44, 88.0\%, \textit{n}=1,910); \texttt{n} (2, 4.0\%); 其他 \texttt{t/k/p/j} (4, 8.0\%) & 僚、黎、罗、勝、蘭（\texttt{僚氏}、\texttt{勝蜜}、\texttt{唖蘭}） \\
+\texttt{l} & 65 & 238 & \texttt{l} (64, 98.5\%, \textit{n}=235); 其他 \texttt{Ø} (1, 1.5\%) & 黎、里、罗、勝、陵（\texttt{敖罗里耶}、\texttt{延奚黎氏}） \\
+\texttt{ɾ} & 83 & 723 & \texttt{l} (76, 91.6\%, \textit{n}=666); \texttt{n} (6, 7.2\%, \textit{n}=52); 其他 \texttt{b} (1, 1.2\%) & 黎、兀(兒)、膀(臘)、厘（\texttt{奇兀实道}、\texttt{媽厘啞}） \\
+\texttt{r} & 6 & 25 & \texttt{l} (5, 83.3\%, \textit{n}=23); 其他 \texttt{h} (1, 16.7\%) & 羅、罗、膀、黎（\texttt{猫膀識氏}、\texttt{罗老蛮}） \\
+\texttt{b\textasciitilde{}β} & 57 & 194 & \texttt{b} (49, 86.0\%, \textit{n}=171); \texttt{m} (5, 8.8\%, \textit{n}=18); 其他 \texttt{p/s/l} (3, 5.3\%) & 微、迷、默、猫、民、蜜（\texttt{啞迷}、\texttt{微里矧}、\texttt{默嶺}） \\
+\texttt{m} & 65 & 330 & \texttt{m} (41, 63.1\%, \textit{n}=255); \texttt{b} (22, 33.8\%, \textit{n}=70); 其他 \texttt{l} (2, 3.1\%) & 媽、馬、麻、綿、冒；民、冥、文（\texttt{媽尼啞}、\texttt{民希蠟}） \\
+\texttt{ɡ} & 16 & 125 & \texttt{g} (12, 75.0\%, \textit{n}=102); \texttt{k} (3, 18.8\%, \textit{n}=22); 其他 \texttt{h} (1, 6.3\%) & 敖、呀、愚、遇、牙（\texttt{高冒呀}、\texttt{罗明敖}） \\
+\texttt{ɡɾ} & 6 & 124 & \texttt{g} (5, 83.3\%, \textit{n}=123); 其他 \texttt{k} (1, 16.7\%) & 呀、敖、倪、義（\texttt{呀膀舍}、\texttt{綿膀敖羅}） \\
+\texttt{k} & 48 & 229 & \texttt{k} (47, 97.9\%, \textit{n}=227); 其他 \texttt{kh} (1, 2.1\%) & 高、交、干、果、膠、居（\texttt{高冒呀}、\texttt{交兀力}） \\
+\texttt{kɾ} & 7 & 326 & \texttt{k} (7, 100.0\%, \textit{n}=326) & 奇、居（\texttt{奇兀实道}、\texttt{居律氏}） \\
+\texttt{p} & 32 & 332 & \texttt{p} (30, 93.8\%, \textit{n}=323); 其他 \texttt{ph/b} (2, 6.3\%) & 巴、卑、別、保（\texttt{巴礼}、\texttt{卑膀厨}、\texttt{別孫耶}） \\
+\texttt{t} & 82 & 823 & \texttt{t} (79, 96.3\%, \textit{n}=820); 其他 \texttt{l/g/th} (3, 3.7\%) & 知、礁、道、厨（\texttt{山礁}、\texttt{奇兀实道}） \\
+\texttt{f} & 16 & 48 & \texttt{h} (12, 75.0\%, \textit{n}=40); \texttt{p/ph} (4, 25.0\%, \textit{n}=8) & 灰、花、華、伐、伏、輝（\texttt{灰}、\texttt{花腊王}） \\
+\texttt{fɾ} & 5 & 31 & \texttt{h} (5, 100.0\%, \textit{n}=31) & 弗、佛（\texttt{高弗膀黎}、\texttt{佛郎機}） \\
+\texttt{s} & 106 & 1,490 & \texttt{s} (105, 99.1\%, \textit{n}=1,470); 其他 \texttt{k} (1, 0.9\%) & 山、沙、西、施、氏（\texttt{山厨}、\texttt{沙交覧民厨}） \\
+\texttt{ts\textasciitilde{}s̪} & 37 & 181 & \texttt{s} (34, 91.9\%, \textit{n}=177); 其他 \texttt{h/g/k} (3, 8.1\%) & 舍、鞘、西、山（\texttt{呀膀舍}、\texttt{施能鞘}） \\
+\texttt{ʃ\textasciitilde{}ʒ→x} & 53 & 917* & \texttt{s} (27, 50.9\%, \textit{n}=875*); \texttt{h} (17, 32.1\%, \textit{n}=29*); \texttt{Ø} (7, 13.2\%); 其他 \texttt{l/ph} (2, 3.8\%) & 西、羨、唆、沙、須；奚、希、夏、華、孚、扶（全 553 异形统计见表 8） \\
+\texttt{Ø} & 160 & 754 & \texttt{Ø} (149, 93.1\%, \textit{n}=635); \texttt{h} (8, 5.0\%, \textit{n}=116); 其他 \texttt{ts/l/k} (3, 1.9\%) & 啞、挨、耶、阿、安（\texttt{挨氏卑兀厨}、\texttt{啞民}） \\
+\end{longtable}
+}
+
+\begin{quote}
+注：* \texttt{ʃ\textasciitilde{}ʒ→x} 行例次为 314 组代表形式子集计数（\texttt{s-} 875、\texttt{h-} 29，因该子集在 \texttt{JUDIOS} 与 \texttt{JUDAS} 分别取代表形 \texttt{孚留氏} 1 例与 \texttt{扶膀氏} 1 例）；全库 553 异形 100\% 例次统计（\texttt{s-} 969、\texttt{h-} 93）详见表 8。
+\end{quote}
+
+表 6 呈现四组清晰声母格局。第一，西语 \texttt{/d, l, ɾ, r/} 四音分别以 88.0\%、98.5\%、91.6\% 与 83.3\% 汇入闽南语 \texttt{l-} 汉字，元音间 \texttt{/ɾi/} 则自由交替于 \texttt{厘 lî}、\texttt{尼 nî} 与俗字 \texttt{兒(兀/乞/乙)}，证 1600 年闽南语缺乏独立的 \texttt{/d/ : /l/ : /r/} 音位对立。第二，中古明母与疑母去鼻化业已定型，且严格受韵母鼻化条件制约：西语浊双唇音 \texttt{/b\textasciitilde{}β/} 有 86.0\%（49/57）对译中古明母字（\texttt{微/迷/默/明/民/蜜/無}；\texttt{猫/貓} 译 \textit{Barrabás}、\textit{Babilonia} 亦取闽南旧口语读 \texttt{bâ}，参 Douglas, 1873: 8）；而西语鼻音 \texttt{/m/} 的分流更直接印证闽南语 \texttt{b/m} 的音位互补分布（洪惟仁, 1996, 2013）：表 6 中 \texttt{/m/ → m-} 全部 41 型均选用带鼻化韵母的汉字（\texttt{媽 má} 9、\texttt{馬 má} 8、\texttt{麻 mâ} 7、\texttt{瑪 má} 3、\texttt{冒 mō͘} 4、\texttt{綿 mî} 5、\texttt{毛 mô͘} 2 等），相反，\texttt{/m/ → b-} 的 22 型中有 20 型（90.9\%）为口元音接塞鼻韵尾（\texttt{-n/-ng/-k}）的文读字（\texttt{民 bîn} 7、\texttt{冥 bîng} 4、\texttt{明 bîng} 2、\texttt{汶/文 bûn} 4、\texttt{蛮/目/綿} 3）。这说明译者并非遭遇「\texttt{b-} 向 \texttt{m-} 渗透」，而是受制于闽南语「鼻化韵前现 \texttt{[m]}、口元音前必现 \texttt{[b]}」的音系准则，当西语闭音节 \texttt{-men/-món} 在闽南语中缺乏对应鼻化韵字时，只能借用口元音阳声韵的 \texttt{b-} 字对译。第三，西语 \texttt{/ɡ/}（75.0\%）与 \texttt{/ɡɾ/}（83.3\%）整齐对应疑母 \texttt{g-}（\texttt{呀/牙}、\texttt{敖}、\texttt{倪}、\texttt{愚/遇}、\texttt{義}），与清软腭塞音 \texttt{/k/}（97.9\%）界限清晰。第四，1600 年闽南语无唇齿擦音 \texttt{/f/}，西语 \texttt{/f/}（75.0\%）与 \texttt{/fɾ/}（100.0\%）均以喉擦音 \texttt{h-}（\texttt{灰/花/華/弗/佛/伐}）为主代译。
+
+就方言归属而言，三部曲的对音用字包含三项明确的漳州话诊断特征，可与泉州话及晚期厦门混合语区分开来。其一，保留典型漳州 \texttt{-e} 韵（对应泉州 \texttt{-ue/-ə}），如 \texttt{茶 tê}（\textit{Potestades} \texttt{保茶礁低氏}）、\texttt{迷 bê}（\textit{Ave} \texttt{啞迷}）、\texttt{西 se}（\textit{Jesús} \texttt{西士}、\textit{Jerusalén} \texttt{西呂沙陵}）与 \texttt{黎 lê}（\textit{Ángeles} \texttt{延奚黎氏}）。其二，采用漳州 \texttt{-ian} 韵（对应泉州 \texttt{-in} 或不同主元音），如 \texttt{延 ian}（\texttt{延奚黎氏}）与 \texttt{羨 siān}（\texttt{山羨}、\texttt{嗃呣𠿢}）。其三，中古日母（\texttt{*ɲ-}）在三部曲中的表现与约 1620 年《漳州话语法》（Klöter, 2011: 112–118）所记漳州 \texttt{j-}（\texttt{[dz\textasciitilde{}z]}）尚存、但部分语境已向 \texttt{l-/n-} 靠拢的格局吻合：俗字 \texttt{兒(兀/乞/乙)} 在 \texttt{/ɾi/} 位与 \texttt{厘 lî}、\texttt{尼 nî} 自由混用，而日母字 \texttt{儒}（\texttt{jû}，文读；古白读近 \texttt{nō}）既用于译西语 \texttt{-no-}（\texttt{儒挨} \textit{Noé}、\texttt{陀罗儒士} \textit{Tronos}、\texttt{奇兀实典儒} \textit{Cristiano}、\texttt{猫黎嗹儒} \textit{Valeriano}），亦偶用于 \texttt{-do-}（\texttt{那巫高儒羅梭} \textit{Nabucodonosor}），显示 1600 年前后漳州话日母与来、泥母在边音／闪音感知通道上已出现功能交叠。
+
+\subsection*{4.2 元音韵腹、高元音化机制与韵尾修复策略}
+
+表 7 汇总 1,076 组音节对齐中的核心元音韵腹、鼻音韵尾与入声塞尾对应，各行均含残余项以保证行和精确 100\%。
+
+\begin{center}\small\textbf{\textbf{表 7：西／拉丁语元音韵腹与韵尾 → 1600 年闽南语定量适配矩阵（314 组代表形式，行和 100\%）}}\end{center}
+
+{
+\footnotesize
+\setlength{\tabcolsep}{5pt}
+\begin{longtable}{>{\RaggedRight\arraybackslash}p{0.93cm}>{\RaggedRight\arraybackslash}p{0.93cm}>{\RaggedLeft\arraybackslash}p{0.93cm}>{\RaggedLeft\arraybackslash}p{0.93cm}>{\RaggedRight\arraybackslash}p{6.52cm}>{\RaggedRight\arraybackslash}p{3.51cm}}
+\toprule
+\textbf{类别} & \textbf{西／拉特征} & \textbf{音节类型数} & \textbf{代表形式例次} & \textbf{1600 闽南语主要对应（类型数／占比或例次；含残余项）} & \textbf{代表对音汉字与典范例词} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{类别} & \textbf{西／拉特征} & \textbf{音节类型数} & \textbf{代表形式例次} & \textbf{1600 闽南语主要对应（类型数／占比或例次；含残余项）} & \textbf{代表对音汉字与典范例词} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{6}{r}{\footnotesize\itshape (Continued on next page)} \\
+\endfoot
+\bottomrule
+\endlastfoot
+元音 & \texttt{a} & 347 & 2,015 & \texttt{a} (292, 84.1\%); \texttt{ia} (23, 6.6\%); \texttt{ua} (10, 2.9\%); 其他 \texttt{i/ai/o/au/e/io/ui/ue} (22, 6.3\%) & 啞、山、沙、那、膀、勝（\texttt{安治奇兀实道}） \\
+元音 & \texttt{o} & 172 & 1,177 & \texttt{o} (111, 64.5\%); \texttt{u} (43, 25.0\%); \texttt{ɔ} (10, 5.8\%); 其他 \texttt{a/iau/ia/iu/i} (8, 4.7\%) & 罗、阿、道、高、敖、厨（\texttt{奇兀实道}） \\
+元音 & \texttt{e} & 166 & 1,741 & \texttt{e} (68, 41.0\%); \texttt{i} (59, 35.5\%); \texttt{ai} (19, 11.4\%); \texttt{ia} (8, 4.8\%); 其他 \texttt{a/u/ue/o/ua} (12, 7.2\%) & 黎、西、奚、迷、民、陵、挨（\texttt{西士氏}、\texttt{挨習道}） \\
+元音 & \texttt{i} & 150 & 849 & \texttt{i} (138, 92.0\%); \texttt{e} (7, 4.7\%); 其他 \texttt{a/iau/ia/ai/ui} (5, 3.3\%) & 里、知、施、微、兀(兒)、厘（\texttt{微里矧}） \\
+元音 & \texttt{u} & 39 & 936 & \texttt{u} (31, 79.5\%); \texttt{o} (3, 7.7\%); \texttt{au} (2, 5.1\%); 其他 \texttt{i/ɔ/a} (3, 7.7\%) & 誅、士、厨、愚、孚、須（\texttt{西士}、\texttt{挨氏卑兀厨}） \\
+复元音 & \texttt{io} & 24 & 1,813 & \texttt{iau} (9, 37.5\%, \textit{n}=1,781); \texttt{io} (9, 37.5\%); \texttt{iu} (4, 16.7\%); \texttt{u} (2, 8.3\%) & 寮、僚、鞘（\texttt{僚氏}、\texttt{施能鞘}） \\
+复元音 & \texttt{ia} & 24 & 248 & \texttt{ia} (19, 79.2\%, \textit{n}=223); \texttt{i} (3, 12.5\%); 其他 \texttt{e/a} (2, 8.3\%) & 舍、爹、耶、典（\texttt{呀膀舍}、\texttt{阿实爹}） \\
+复元音 & \texttt{ue} & 4 & 8 & \texttt{ue} (4, 100.0\%, \textit{n}=8) & 衰、梅、稅（\texttt{衰微日}、\texttt{和稅}） \\
+鼻音尾 & \texttt{-m} & 15 & 52 & \texttt{-m} (11, 73.3\%, \textit{n}=44); \texttt{-ng} (2, 13.3\%); \texttt{-n} (1, 6.7\%); \texttt{Ø} (1, 6.7\%) & 臨、南、心、甚、甘、錦、談、陰（\texttt{臨暮}、\texttt{心文}） \\
+鼻音尾 & \texttt{-n} & 140 & 861 & \texttt{-n} (101, 72.1\%, \textit{n}=751); \texttt{-ng} (32, 22.9\%, \textit{n}=97); \texttt{-m} (7, 5.0\%) & 山、安、民、因、羨；陵、明、松（\texttt{西呂沙陵}、\texttt{光丕馬松}） \\
+塞音尾 & \texttt{-p} & 2 & 44 & \texttt{-p} (2, 100.0\%, \textit{n}=44) & \texttt{習} si̍p（\texttt{挨習道}、\texttt{山唆習}） \\
+塞音尾 & \texttt{-b} & 6 & 28 & \texttt{-k} (3, 50.0\%); \texttt{-p} (2, 33.3\%); \texttt{Ø} (1, 16.7\%) & \texttt{押} ap（\texttt{押朗} \textit{Abdón}、\texttt{押沙郎}） \\
+塞音尾 & \texttt{-d} & 9 & 46 & \texttt{-k} (5, 55.6\%, \textit{n}=23); \texttt{-t} (3, 33.3\%, \textit{n}=20); \texttt{Ø} (1, 11.1\%) & \texttt{蜜} bi̍t（\texttt{勝蜜}）、\texttt{力} li̍k（\texttt{交兀力}） \\
+塞音尾 & \texttt{-t} & 6 & 25 & \texttt{-t} (3, 50.0\%); \texttt{Ø} (3, 50.0\%) & \texttt{伐} hua̍t（\texttt{吕沙花伐}）、\texttt{力} la̍t（\texttt{唖膀力}） \\
+塞音尾 & \texttt{-k} & 6 & 30 & \texttt{-k} (4, 66.7\%); \texttt{-n} (1, 16.7\%); \texttt{Ø} (1, 16.7\%) & \texttt{駱} lo̍k（\texttt{挨駱}、\texttt{沙駱}）、\texttt{歷} li̍k \\
+塞音尾 & \texttt{-ɡ} & 4 & 56 & \texttt{-k} (3, 75.0\%, \textit{n}=55); \texttt{Ø} (1, 25.0\%) & \texttt{益} ik（\texttt{益礼社}）、\texttt{各} kok（\texttt{夏各}） \\
+流音尾 & \texttt{-l} & 17 & 109 & \texttt{Ø} (5, 29.4\%); \texttt{-t} (5, 29.4\%); \texttt{-k} (4, 23.5\%); \texttt{-n} (2, 11.8\%); \texttt{-h} (1, 5.9\%) & \texttt{滅} bia̍t（\texttt{山呀膀滅}）、\texttt{乙} it（\texttt{阿多尼乙}） \\
+流音尾 & \texttt{-ɾ} & 36 & 287 & \texttt{Ø}/增音 (21, 58.3\%, \textit{n}=151); \texttt{-t} (10, 27.8\%, \textit{n}=120); \texttt{-h} (3, 8.3\%); \texttt{-n/-k} (2, 5.6\%) & \texttt{別} pia̍t（\texttt{別孫耶}）、\texttt{律} lu̍t（\texttt{居律氏}） \\
+擦音尾 & \texttt{-s} & 76 & 2,508 & 词尾增音 \texttt{Ø} (\texttt{氏 sī}/\texttt{士 sū} 等 61, 80.3\%, \textit{n}=2,192); 辅音前 \texttt{-sC-} → \texttt{-t} (\texttt{实/実 si̍t} 12, \texttt{述 su̍t} 1, 共 13, 17.1\%, \textit{n}=314); 其他 \texttt{-k} (2, 2.6\%) & 词尾：\texttt{僚氏}、\texttt{西士氏}；\texttt{sC} 丛：\texttt{奇兀实道}、\texttt{阿实爹}、\texttt{山啞愚实珎}、\texttt{預実班啞} \\
+擦音尾 & \texttt{-s̪\textasciitilde{}z} & 3 & 45 & 词尾增音 \texttt{Ø} (\texttt{氏 sī} 3, 100.0\%, \textit{n}=45) & \texttt{居律氏}(\textit{Cruz})、\texttt{啞膠氏}(\textit{Acaz})、\texttt{唆啞咬氏}(\textit{Joacaz}) \\
+\end{longtable}
+}
+
+\begin{quote}
+注：另有两处罕见闭音节韵尾未单列行，即 \texttt{-ks} 1 型（\textit{Fénix} \texttt{灰啤氏} → \texttt{Ø}）与 \texttt{-f} 1 型（\textit{Jefté} \texttt{翁短} → \texttt{-ng}）。
+\end{quote}
+
+表 7 揭示出三项具有音系学与借词理论意义的规律。其一，\textbf{韵母结构空缺驱动的高元音化}：西班牙语中元音 \texttt{/e/} 有 35.5\%（59/166）映射为高前元音 \texttt{i}，\texttt{/o/} 有 25.0\%（43/172）映射为高后元音 \texttt{u}。逐字核查显示，\texttt{/e/ → i} 高度集中于闭音节（\texttt{-men- → 民 bîn}、\texttt{-gen → 矧 sín / 生 sing}、\texttt{-el → 乙 it / 翼 i̍k}、\texttt{-ten- → 定 tīng}、\texttt{-den → 陵 lîng}、\texttt{Pe- → 平 pîng}），根源在于漳州闽南语缺少带辅音尾的 \texttt{*-en / *-em / *-et} 韵母，\texttt{/e/} 仅能出现于开音节或喉塞／鼻化韵，遂迫使西语闭音节 \texttt{-eC} 整体抬升至 \texttt{-iC}。同理，\texttt{/o/ → u} 既受制于闽南语缺乏 \texttt{*-on / *-or} 韵而须以 \texttt{-un / -ut} 代译（\texttt{-món → 汶/文 bûn}、\texttt{-rón → 倫/論 lûn}、\texttt{-dor → 律 lu̍t}），亦缘于西班牙语闭中后元音 \texttt{[o]} 舌位高于闽南语开中元音 \texttt{/ɔ/}（\texttt{oo}），在词尾 \texttt{-to / -do / -no} 处遂广泛借用文读 \texttt{-u} 字（\texttt{厨 tû}、\texttt{呂 lū}、\texttt{儒 jû}）逼近其音色。
+
+其二，\textbf{三套鼻音韵尾（}\textbf{\texttt{-m / -n / -ng}}\textbf{）与三套入声塞尾（}\textbf{\texttt{-p / -t / -k}}\textbf{）完备}：拉丁语及圣经收 \texttt{-m} 尾专名以 73.3\%（11/15，\textit{n}=44）稳定选用 \texttt{-m} 尾汉字（\texttt{甚 sīm} \textit{Sem}、\texttt{甘 kam} \textit{Cam}、\texttt{錦 kím} \textit{Joaquín}、\texttt{南 lâm} \textit{Joram}、\texttt{臨 lîm} \textit{Limbo}、\texttt{陰 im} \textit{Infierno}、\texttt{心 sim} \textit{Simón}、\texttt{三 sam} \textit{Sansón}），与 \texttt{-n} 尾（\texttt{-n} 101 型、\texttt{-ng} 32 型）分流清晰。入声塞尾方面，\texttt{-p/-b → -p}（\texttt{挨習道}、\texttt{山唆習}、\texttt{押朗}）、\texttt{-d/-t/-l/-r → -t/-k}（\texttt{勝蜜}、\texttt{交兀力}、\texttt{沙鬱}、\texttt{阿多尼乙}、\texttt{吕沙花伐}、\texttt{山呀膀滅}、\texttt{別孫耶}）、\texttt{-c/-g → -k}（\texttt{益礼社}、\texttt{挨駱}、\texttt{夏各}、\texttt{花慄}）各司其职；同一汉字「力」在 \texttt{交兀力}（\textit{Caridad} \texttt{-dad}）取文读 \texttt{li̍k}，而在 \texttt{唖膀力}（\textit{Ararat} \texttt{-rat}）与 \texttt{蔴力甲}（\textit{Malaca} \texttt{-la-}）则可体现白读 \texttt{la̍t} 的音色靠近。
+
+其三，\textbf{感知线索驱动的 }\textbf{\texttt{-s}}\textbf{ 与 }\textbf{\texttt{-sC-}}\textbf{ 位置互补修复}：在借词音系学关于「音位修复」与「感知修复」的争论中（Paradis \& LaCharité, 1997; Peperkamp \& Dupoux, 2003; Kang, 2003, 2011），三部曲提供了一组罕见的 1600 年历史例证。西班牙语词尾擦音 \texttt{-s / -z}（发音除阻充分、时长较长）几乎一律采取元音增音策略，补成独立开音节 \texttt{氏 sī}（56 型，含 \texttt{-z} 3 型，共 59 型）或 \texttt{士 sū}（5 型），形成 \texttt{僚氏}、\texttt{居律氏}、\texttt{西士氏}；但同一音位处于词中清塞音前（\texttt{-sC-} 复辅音，如 \textit{Cristo, Agustín, Esteban, Bautista, Eucaristía, Hostia, España, Augusto}）时，译者几乎不再增音作 \texttt{氏}，而是整齐替换为促调入声 \texttt{实 / 実 si̍t}（12 型，\textit{n}=313）或 \texttt{述 su̍t}（1 型）。从声学感知视角看，塞音前的 \texttt{-s-} 过渡时长受后续闭塞压短，其清擦噪声与短促阻断线索更接近闽南语阳入促音 \texttt{-t}，从而触发入声替代而非开音节增音。
+
+\subsection*{4.3 西语大擦音推移（\texttt{/ʃ\textasciitilde{}ʒ/ → /x/}）的全量 553 异形检验与早期 \textit{Yeísmo}}
+
+1593–1607 年正值早期近代西班牙语大擦音推移（中古清浊腭擦音 \texttt{/ʃ \textasciitilde{} ʒ/}，拼作 \texttt{x, j, g(e,i)}，后移清化为软腭擦音 \texttt{/x/}）的过渡阶段（Alonso, 1955, 1969; Lapesa, 1981; Penny, 2002）。前文表 6 提示，若仅统计 314 组代表形式子集，\texttt{/x/ → h-} 层的 17 个词群仅计得 29 例，这是因为该子集在 \textit{Judíos}（全群 49 例）与 \textit{Judas}（全群 13 例）分别只对齐了低频代表形 \texttt{孚留氏}（1 例）与 \texttt{扶膀氏}（1 例），漏计了高频异形 \texttt{孚番氏}（46 例）、\texttt{扶勝氏}（5 例）与 \texttt{孚膀氏}（4 例）。为消除抽样偏差，表 8 对涉及 \texttt{/ʃ\textasciitilde{}ʒ→x/} 的全部 48 个词群、553 异形口径下的 100\% 实证例次（共 1,081 例）作分层统计，并实施 Fisher 精确检验。
+
+\begin{center}\small\textbf{\textbf{表 8：西班牙语 }\textbf{\texttt{/ʃ\textasciitilde{}ʒ/ → /x/}}\textbf{ 闽南语对音分层统计（全 553 异形 100\% 例次口径与 314 代表形式对照）}}\end{center}
+
+{
+\small
+\setlength{\tabcolsep}{5pt}
+\begin{longtable}{>{\RaggedRight\arraybackslash}p{3.33cm}>{\RaggedLeft\arraybackslash}p{1.93cm}>{\RaggedLeft\arraybackslash}p{1.61cm}>{\RaggedLeft\arraybackslash}p{1.53cm}>{\RaggedRight\arraybackslash}p{5.71cm}}
+\toprule
+\textbf{统计维度} & \textbf{保守腭擦音层 \texttt{s-}} & \textbf{创新软腭擦音层 \texttt{h-}} & \textbf{零声母／其他（\texttt{Ø/l/ph} 等）} & \textbf{统计检验（\texttt{s-} vs \texttt{h-}）} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{统计维度} & \textbf{保守腭擦音层 \texttt{s-}} & \textbf{创新软腭擦音层 \texttt{h-}} & \textbf{零声母／其他（\texttt{Ø/l/ph} 等）} & \textbf{统计检验（\texttt{s-} vs \texttt{h-}）} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{5}{r}{\footnotesize\itshape (Continued on next page)} \\
+\endfoot
+\bottomrule
+\endlastfoot
+314 代表形式子集（音节类型 / 例次） & 27 型 / 875 例 & 17 型 / 29 例 & 9 型 / 13 例 & 子集漏计 \texttt{孚番氏}(46) 等高频异形 \\
+\textbf{全库 553 异形合计（词群* / 例次）} & \textbf{23 词群 / 969 例} & \textbf{17 词群 / 93 例} & \textbf{10 词群 / 19 例} & 全库 \texttt{s- : h-} 例次比 \texttt{91.2\% : 8.8\%} \\
+剔除两大高频极值（\texttt{西士} 714、\texttt{唆習} 73）后例次 & \textbf{182 例（66.2\%）} & \textbf{93 例（33.8\%）} & 19 例 & 高频礼仪词占 \texttt{s-} 总例次 \texttt{81.2\%} \\
+分书例次：1593《實錄》（高母羡，托莱多） & 2 例（\texttt{嗃呣𠿢} 1、\texttt{微色果} 1） & 0 例 & 0 例 & 样本极小，仅 2 词群 \\
+分书例次：1606《便覽》（黎尼妈，旧卡斯蒂利亚） & 404 例（13 词群） & 14 例（6 词群） & 4 例 & 例次 Fisher 检验（1606 vs 1607）：$p = 1.78 \times 10^{-7}$ \\
+分书例次：1607《格物》（多麻氏，巴伦西亚） & 563 例（15 词群） & 79 例（14 词群） & 15 例 & 词群 Fisher 检验（1606 vs 1607）：$p = 0.370$（不显著） \\
+词层分布：第一层礼仪词群（词群 / 例次） & 4 词群 / 762 例 & 3 词群 / 5 例 & 0 & 词群 Fisher 检验（礼仪 vs 专名）：$p = 1.000$ \\
+词层分布：第二层专名词群（词群 / 例次） & 19 词群 / 207 例 & 14 词群 / 88 例 & 10 词群 / 19 例 & 词群 Fisher 检验（前元音 \texttt{e/i} vs 非前元音 \texttt{a/o/u}）：$p = 0.336$ \\
+\end{longtable}
+}
+
+\begin{quote}
+注：* \texttt{SAN\_JERONIMO}（\textit{San Jerónimo}）与 \texttt{JACOB}（\textit{Jacob}）同时含 \texttt{s-} 与 \texttt{h-} 双式，故分列词群合计大于 48。全库 \texttt{h-} 层 93 例明细为：\texttt{孚番氏/孚留氏/乎番氏/乎留氏}（\textit{Judíos}, 49）、\texttt{扶勝氏/孚膀氏/孚勝氏/扶膀氏}（\textit{Judas}, 12；另有形讹 \texttt{子膀氏} 1 例归入其他）、\texttt{奚省}（\textit{Gessen}, 6）、\texttt{和稅}（\textit{Josué}, 5）、\texttt{華錦/華謹}（\textit{Joaquín}, 4）、\texttt{矣黎綿耶氏}（\textit{Jeremías}, 3）、\texttt{延奚黎氏/厎奚黎氏}（\textit{Ángeles}, 2）、\texttt{微希里啞}（\textit{Vigilia}, 2）、\texttt{奚西媽哖}（\textit{Getsemaní}, 2），以及 \texttt{亞奚江奚黎氏}、\texttt{奚黎王}、\texttt{夏各}、\texttt{華氏}、\texttt{扶華談}、\texttt{分那達氏}、\texttt{孚里耶}、\texttt{山奚倫里冒} 各 1 例（8 例）。
+\end{quote}
+
+表 8 的全量核查同时厘清了两处重要语文学细节与一项核心历史语言学解释。在语文学考证上：其一，1593 年《實錄》\texttt{p.16}「僧師嗃呣𠿢」对译 Fray \textbf{Cobo Juan}（\texttt{嗃}=Ko、\texttt{呣}=bó、\texttt{𠿢}=siān，van der Loon, 1966: 2–3），仅第三字 \texttt{𠿢}（\texttt{U+20FE2}）对应 \textit{Juan}，不可将三字全称笼统注作 \textit{Juan}；其二，1607 年《格物》\texttt{p.371, 388–389} 六次出现的 \texttt{奚省}（\texttt{he-síng}）对应的并非现代西班牙语 \textit{Gosén}（\texttt{\textless{}go-\textgreater{}} 为浊软腭塞音 \texttt{/ɡo-/}，从未参与大擦音推移），而是武加大拉丁本与十六世纪西班牙语圣经及路易斯·德·格拉纳达原著通行的 \textit{Gessen}（\textit{Gesén}），其 \texttt{\textless{}ge-\textgreater{}} 音节依十六世纪末音变读作 \texttt{/xe-/}，故精确译为 \texttt{奚}（\texttt{he}）。
+
+在历史语言学解释上，表 8 打破了「1593 至 1607 年间比农多印坊内部十四年实时音变」的简化设想。表面上看，1607 年《格物》的 \texttt{h-} 例次比例（12.3\%）显著高于 1606 年《便覽》（3.3\%，例次 Fisher 检验 $p = 1.78 \times 10^{-7}$），但这主要由 1607 年旧约与圣史叙事中 \texttt{孚番氏}（44 例）与 \texttt{扶勝氏}（10 例）高频复现驱动；一旦改按词群类型检验，1606 年（\texttt{13:6}）与 1607 年（\texttt{15:14}）并无统计学显著差异（$p = 0.370$），前元音 \texttt{e/i} 与非前元音 \texttt{a/o/u} 语境间亦无显著差异（$p = 0.336$）。更有说服力的解释是词汇沉积层与译者方言来源的双重叠加：早在 1580–1590 年代马尼拉建教初期，\texttt{西士}（\textit{Jesús}，714 例）、\texttt{山須習/唆習}（\textit{San José}，73 例）、\texttt{山羨}（\textit{San Juan}，16 例）、\texttt{微里矧}（\textit{Virgen}，41 例）、\texttt{挨習道}（\textit{Egipto}，39 例）与 \texttt{西呂沙陵}（\textit{Jerusalén}，23 例）便已随口头教理与拉丁／葡式读音固化为高频礼仪沉积层，稳守旧腭擦音 \texttt{s-}（剔除 \texttt{西士} 与 \texttt{唆習} 两极值后，\texttt{s-} 与 \texttt{h-} 例次比即由 \texttt{91:9} 缩窄为 \texttt{66:34}）；而 1606–1607 年新译的天使品级、圣徒与旧约专名（\texttt{延奚黎氏}、\texttt{奚省}、\texttt{奚黎王}、\texttt{和稅}、\texttt{華錦}、\texttt{夏各}、\texttt{山奚倫里冒}）则直接吸纳了当时卡斯蒂利亚口语中已推进至 \texttt{/x/} 的新读，甚至在同一专名上留下新旧双式并存（\textit{San Jerónimo}：1606 年 \texttt{山西論里胃/山西罗倫僚} vs 1607 年 \texttt{山奚倫里冒}；\textit{Jacob}：\texttt{沙果} 21 例 vs \texttt{夏各} 1 例）。此外，1607 年《格物》译 \textit{Castilla} 同时出现保守边音式 \texttt{干施蠟}（\texttt{p.122}）、\texttt{干系蠟}（\texttt{p.417}）与半元音式 \texttt{干施耶}（\texttt{p.454}, 2 例），虽然与十七世纪初安达卢西亚及美洲殖民地西班牙语早期 \textit{yeísmo}（\texttt{/ʎ/ \textgreater{} /j/}；Boyd-Bowman, 1976; Penny, 2002）相呼应，但鉴于全库仅存四例单一地名，且不能完全排除受 \textit{Italia/Sicilia} 等 \texttt{-ia} 地名尾类推（\texttt{啞/耶}）或写刻替代之可能，宜视作有待扩充语料复证的线索，而不遽断为定论。
+
+\subsection*{4.4 白话读音层、闽南地方文化语境与语体／译者个体差异}
+
+三部曲大量对音唯依 1600 年漳州闽南口语白读层方可成立，例如 \texttt{礁 ta}（\textit{Santa}）、\texttt{交/膠/咬 ka}（\textit{Sacramento}, \textit{Caridad}）、\texttt{貓/猫 bâ}（\textit{Barrabás}, \textit{Abraham}）、\texttt{峇 bā}（\textit{San Pablo}）、\texttt{茶 tê}（\textit{Potestades}）、\texttt{識 bat}（\textit{Barrabás}）、\texttt{嶺 niá}（\textit{Armenia}）、\texttt{力 la̍t}（\textit{Ararat}, \textit{Malaca}）、\texttt{綿 mî}（\textit{Misa}）、\texttt{梅 buê}（\textit{Buenaventura}）、\texttt{螺 lê}（\textit{Caldea}）、\texttt{燋 ta}（\textit{Taré}）、\texttt{仔 á}（\textit{Celidonia}）与 \texttt{双 sang}（\textit{Alejandro}）。1607 年《格物》\texttt{p.651}（\texttt{三百二十一v}）更借闽南语音近作宗教考辩，将诺亚之妻 \textit{Titea} 译作 \texttt{知低啞}（\texttt{ti-te-a}），推测华人因与闽南语「天地啞」音近义异而讹拜天地：「或者記其妻名知低啞與天地啞音同義異而訛傳之如此歟」。
+
+在地方文化层面，1607 年《格物》卷三保存了两则极具价值的晚明闽南民俗记载：\texttt{p.626}（\texttt{二百九十九a}）批驳张天师接茶神通时言及漳州属县南靖：「至当朝嘉靖年间……誰想天師时有南靖縣城隍伺候直日。天師先接一盞茶與城隍接着。然后復接一盞。」紧隔二十叶后，\texttt{p.646–648}（\texttt{三百〇九a}）又以更长篇幅详述莆田湄洲妈祖（「娘媽」）织机梦救五兄与护佑郑和下西洋故事（「娘两手足各扶船一隻。口咬船一隻……至当朝。三宝欲和番。船泊旻澳……自称娘媽……永樂皇帝見其有功。乃封之為天妃」）。若仅凭「南靖縣城隍」一则轶闻便断言多麻氏的华人协译者必为南靖籍人，未免以偏概全，因为同样详赡的妈祖传说并不能证明协译者出自莆田。更审慎的判断是，这两则故事连同 1593 年《實錄》\texttt{p.51}「真治媽祖之祭」、1606 年《便覽》\texttt{p.453} 斥责晚明通俗艳情读物「或讀十八嬌、淫穢詩詞」（《十八嬌》为明季坊间流行艳情词曲读本；参见 Xiao, 2025/2026）及 1607 年《格物》\texttt{p.533–534} 整篇闽南白话《宗徒信经》（「我信僚氏娘父变化無窮……是阮本頭……乞本事卑膀尉枉法釘死在居律上……落去餡墓内……在無極僚氏娘父大手邊坐……永世無了」），共同呈现出漳州府域及闽南沿海民间信仰在马尼拉华社中的鲜活流传。
+
+表 9 按封存净正文基线统计三书核心闽南语法词、题材词与神圣称谓的频次与每万字密度，并对体量最接近、刊刻仅隔一年的 1606 年《便覽》与 1607 年《格物》施加对数似然比 $G^2$ 检验。
+
+\begin{center}\small\textbf{\textbf{表 9：1593–1607 马尼拉三部曲核心闽南语法词、题材词与神圣称谓分布（封存净正文基线与 1606 vs 1607 }$G^2$\textbf{ 检验）}}\end{center}
+
+{
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{longtable}{>{\RaggedRight\arraybackslash}p{1.18cm}>{\RaggedRight\arraybackslash}p{1.50cm}>{\RaggedRight\arraybackslash}p{2.96cm}>{\RaggedLeft\arraybackslash}p{1.49cm}>{\RaggedLeft\arraybackslash}p{1.32cm}>{\RaggedLeft\arraybackslash}p{1.56cm}>{\RaggedLeft\arraybackslash}p{1.64cm}>{\RaggedLeft\arraybackslash}p{2.51cm}}
+\toprule
+\textbf{词类与功能分组} & \textbf{核心词汇} & \textbf{语法或语文学释义} & \textbf{三书总频} & \textbf{1593《實錄》（次 / 每万字）} & \textbf{1606《便覽》（次 / 每万字）} & \textbf{1607《格物》（次 / 每万字）} & \textbf{1606 vs 1607 $G^2$} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{词类与功能分组} & \textbf{核心词汇} & \textbf{语法或语文学释义} & \textbf{三书总频} & \textbf{1593《實錄》（次 / 每万字）} & \textbf{1606《便覽》（次 / 每万字）} & \textbf{1607《格物》（次 / 每万字）} & \textbf{1606 vs 1607 $G^2$} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{8}{r}{\footnotesize\itshape (Continued on next page)} \\
+\endfoot
+\bottomrule
+\endlastfoot
+语法功能词（代词） & \texttt{俺} & 第一人称复数（含「天上俺爹」44 例） & 94 & 0 (\texttt{0.00}) & 67 (\texttt{9.99}) & 27 (\texttt{2.28}) & 47.83$^{\ast\ast\ast}$ \\
+语法功能词（代词） & \texttt{咱} & 第一人称包含式复数（\textit{lán}） & 341 & 0 (\texttt{0.00}) & 3 (\texttt{0.45}) & 338 (\texttt{28.54}) & 275.04$^{\ast\ast\ast}$ \\
+语法功能词（代词） & \texttt{阮} / \texttt{伊} & 排除式复数（\textit{gún}）/ 第三人称单数（\textit{i}） & 3 / 18 & 0 / 0 & 2 / 13 & 1 / 5 & 1.15 / 9.67$^{\ast\ast}$ \\
+语法功能词（介词） & \texttt{典汝} / \texttt{典人} & 与格／受惠介词「典」（为／给） & 44 & 0 (\texttt{0.00}) & 44 (\texttt{6.56}) & 0 (\texttt{0.00}) & 89.53$^{\ast\ast\ast}$ \\
+语法功能词（后缀） & \texttt{仔} & 闽南名词小称后缀（\textit{-á}） & 40 & 1 (\texttt{0.41}) & 5 (\texttt{0.75}) & 34 (\texttt{2.87}) & 10.81$^{\ast\ast}$ \\
+教理与常词 & \texttt{本頭} & \textit{pún-thâu}（主／君主 \textit{Señor}） & 711 & 0 (\texttt{0.00}) & 93 (\texttt{13.87}) & 618 (\texttt{52.18}) & 192.21$^{\ast\ast\ast}$ \\
+教理与常词 & \texttt{淨水} / \texttt{浄水} & \textit{tsīng-tsuí}（洗礼，正俗两体合计） & 120 & 0 (\texttt{0.00}) & 3 (\texttt{0.45}) & 117 (\texttt{9.88}) & 83.04$^{\ast\ast\ast}$ \\
+教理与常词 & \texttt{謹細} / \texttt{看怙} / \texttt{小可} & 谦逊 / 看顾 / 微薄 & 22 / 39 / 38 & 0 / 0 / 0 & 21 / 26 / 7 & 1 / 13 / 31 & 35.49$^{\ast\ast\ast}$ / 14.92$^{\ast\ast\ast}$ / 5.76* \\
+灵魂三司 & \texttt{分曉} / \texttt{主意} / \texttt{記性} & \textit{entendimiento / voluntad / memoria} & 87 / 69 / 16 & 0 / 0 / 0 & 5 / 26 / 2 & 82 / 43 / 14 & 45.49$^{\ast\ast\ast}$ / 0.07 / 4.58* \\
+题材限定词 & \texttt{解罪} / \texttt{抵还} & 告解 / 大赦抵偿（1606 告解专章） & 38 / 34 & 0 / 0 & 38 / 34 & 0 / 0 & 77.32$^{\ast\ast\ast}$ / 69.18$^{\ast\ast\ast}$ \\
+题材限定词 & \texttt{十粒} / \texttt{一粒} & 玫瑰经珠量词 \textit{liáp}（1606 玫瑰经章） & 37 & 0 & 37 (\texttt{5.52}) & 0 & 75.29$^{\ast\ast\ast}$ \\
+题材限定词 & \texttt{蟳} / \texttt{蚶} / \texttt{虼蚤} / \texttt{舖} & 青蟹 / 血蚶 / 跳蚤 / 里程 \textit{phòo} & 10 / 16 / 6 / 7 & 10 / 16 / 6 / 3 & 0 / 0 / 0 / 0 & 0 / 0 / 0 / 4 & 1593 博物专章 \\
+神圣称谓 & \texttt{天主} / \texttt{無極} / \texttt{太極} & 理学与天主教神名体系 & 663 / 181 / 25 & 131 / 78 / 25 & 91 / 7 / 0 & 441 / 96 / 0 & 94.07$^{\ast\ast\ast}$ / 49.23$^{\ast\ast\ast}$ / 0 \\
+神圣称谓 & \texttt{僚氏} / \texttt{寮氏} / \texttt{礼音氏} & \textit{Dios} 闽南语音译（逐页基线* ） & 1,754 / 2 / 1 & 0 / 2 / 1 & 963 / 0 / 0 & 791 / 0 / 0 & 254.67$^{\ast\ast\ast}$ \\
+神职称谓 & \texttt{和尚王} / \texttt{巴礼} & 主教 \textit{Obispo} / 神父 \textit{Padre} & 10* / 114 & 1* / 0 & 0 / 94 & 9 / 20 & 8.08$^{\ast\ast}$ / 103.33$^{\ast\ast\ast}$ \\
+\end{longtable}
+}
+
+\begin{quote}
+注：* $p < 0.05$（$G^2 \ge 3.84$），$^{\ast\ast}$ $p < 0.01$（$G^2 \ge 6.63$），$^{\ast\ast\ast}$ $p < 0.001$（$G^2 \ge 10.83$）。逐页封存基线计 \texttt{僚氏} 1,754 例（合 \texttt{寮氏} 2、\texttt{礼音氏} 1 共 1,757 例），较表 2 连续全文统计（1,759 例）少 1607 年《格物》两处跨页连文（\texttt{p.349→350}, \texttt{p.423→424}）。1593 年《實錄》封存底本计「和尚王」1 例（\texttt{p.16}），经二轮高清复核 \texttt{p.62} 透背处新复原 1 例，实存 2 例。
+\end{quote}
+
+表 9 的显著差异切忌简单归结为「1593 → 1606 → 1607 十四年线性历时语言演变」。1606 年《便覽》与 1607 年《格物》出自同一座比农多木刻坊，刊行仅隔十二个月，自然语言绝不可能在一年内将受惠介词 \texttt{典}（44 例 → 0 例，$G^2 = 89.53$；早期闽南语与格／受惠标记在《荔鏡記》与《西班牙–华语辞典》中亦有对应句式，参连金发, 2001; Klöter, 2011）完全淘汰，也不可能将 \texttt{俺 / 咱} 比例由 \texttt{22:1} 逆转为 \texttt{1:12.5}。驱动表 9 分化的真正变量是\textbf{文类题材}与\textbf{华人协译者个体语用习惯}的交织：1593 年《實錄》属士大夫问答护教体兼海事博物志，故 \texttt{蟳、蚶、虼蚤} 仅见于此；1606 年《便覽》属教友日常祈祷、告解与玫瑰经手册，因而集中出现题材词 \texttt{解罪}、\texttt{抵还}、\texttt{十粒/一粒}，且个人祷文倾向使用虔敬式 \texttt{俺}（「天上俺爹」44 例）与受惠介词 \texttt{典汝/典人}；1607 年《格物》属自然神学百科论著（内含 \texttt{p.55} 肝心输脑生理说、\texttt{p.72} 十图签《人身五孔頭髓圖》、《p.255–256 十一重天图及以 \texttt{分曉、主意、記性} 译阿奎那灵魂三司），其宏观宣教语体倾向使用包含式第一人称复数 \texttt{咱}（338 例）与敬称 \texttt{本頭}（618 例），同时也反映了黎尼妈与多麻氏幕后华人协译者各自的方言与文风偏好。
+
+\section*{五、重估龙彼得（1966/1967）：印证与九项实证补正}
+
+龙彼得（Piet van der Loon, 1966, 1967）在半个多世纪前凭借有限馆藏与手工翻检奠定的马尼拉摇篮本学术框架，经全文本定量复核，展现出极高的稳健度。我们对龙彼得两篇长文中的十六项核心判断逐一核对原件，全部得到逐字印证：涵盖 1593 年《實錄》\texttt{p.16} 题署（\texttt{嗃呣𠿢}）、地名 \texttt{民希蠟}、核价 \texttt{quatro reales}、\texttt{p.150} 奉使日本自跋（「委國度之役」）、\texttt{p.57} 直引《明心宝鑑天理篇》及四幅科学折图；1606 年《便覽》Pedro de Vera 刊刻、9 行×15 字版式、卷尾玫瑰经十五端奥迹（\texttt{p.67–20}）、\texttt{僚氏/西士} 译名格局与《十八嬌》记载；以及 1607 年《格物》独立成书、三卷架构、Herrera 审批语「汉字通行全中国」（\texttt{p.670} \texttt{caracteres Chinos que corren en todo el Reyno}）、承袭 1593 年《實錄》烛影图（\texttt{p.204}）与「六千三百舖」周长（\texttt{p.242}），以及三书归属明末漳州闽南语底层的总体定性。
+
+全文本检索与维也纳两部高清完本的获取，亦使我们得以对 Endlicher（1837）、Retana（1911）、van der Loon（1966, 1967）、Martínez Esquivel \& Rodríguez Durán（2016）及 Liu（2024）中的九项具体判断作出实证补正（表 10）。前文 §3.4 所述自动化初筛词表的误检清理属本研究内部质控程序，不计入对前人学术文献之补正。
+
+\begin{center}\small\textbf{\textbf{表 10：全量实证语料对既有学术文献之九项具体补正}}\end{center}
+
+{
+\small
+\setlength{\tabcolsep}{5pt}
+\begin{longtable}{>{\Centering\arraybackslash}p{1.52cm}>{\RaggedRight\arraybackslash}p{4.41cm}>{\RaggedRight\arraybackslash}p{4.41cm}>{\RaggedRight\arraybackslash}p{4.15cm}}
+\toprule
+\textbf{序号} & \textbf{既有文献判断} & \textbf{全文本实证补正} & \textbf{原件定位依据} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{序号} & \textbf{既有文献判断} & \textbf{全文本实证补正} & \textbf{原件定位依据} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{4}{r}{\footnotesize\itshape (Continued on next page)} \\
+\endfoot
+\bottomrule
+\endlastfoot
+1 & van der Loon (1966: 31–37) 仅据莱顿残本立论，后世多谓维也纳 Endlicher \texttt{CVI.} 本已佚 & 维也纳 ÖNB \texttt{Sin. 267-A}（\texttt{101F7281}, 677p）即 Endlicher \texttt{CVI.} 完本；\texttt{p.650→651} 同叶（\texttt{319r/v}）版心由「三百十一」跳刻「三百二十一」（+10），解开 316 叶与 326 叶之差 & ÖNB \texttt{Sin. 267-A} \texttt{p.671} 西文扉页；\texttt{p.650–651} 版心 \\
+2 & 1606《便覽》叶数录作 \texttt{2+4+121+131}（van der Loon）或 \texttt{272}（Retana）；通行 580p Google 本易使人误判 559p 官本残缺 & 查清原册三重装订异常（下卷 \texttt{p.187–198} 重装 3 叶、\texttt{p.238} 插增 \texttt{下廿二前b}、上卷实缺 \texttt{ff. 121–128} 8 叶）；21 页守恒方程证 Google 本独有正文为 0 且漏拍 \texttt{B380–B381} 两面 & ÖNB \texttt{Sin. 282-A} \texttt{p.282→283}、\texttt{p.380–381}（「葡萄多葩」） \\
+3 & Retana (1911: 181) 录 1606《便覽》Herrera 审批日期为 \texttt{12 junio 1606} & 原件高清图版 \texttt{p.13}（\texttt{2r}）明刻 \texttt{22. de Iunio. de 1606.}（非 \texttt{12} 日）；同册另三件许可署 1605 年 5 至 8 月，显示审批与付梓间相隔约十个月 & ÖNB \texttt{Sin. 282-A} \texttt{p.13–16} 四件西文许可原面 \\
+4 & Endlicher (1837: 132) 误识 1606《便覽》印工为 \texttt{Pedro de Cra}，Retana (1911) 据以沿录 & 1606 \texttt{p.11} 与 1607 \texttt{p.671} 两面西文扉页俱明刊 \texttt{Pedro de Vera}，肃清「幽灵印工」，并见其称谓由 1606 \texttt{sãgley Impresor} 变为 1607 \texttt{china Christiano} & ÖNB \texttt{Sin. 282-A} \texttt{p.11} 与 \texttt{Sin. 267-A} \texttt{p.671} \\
+5 & 部分译名对照表（如 Liu, 2024: 29 Tabla 1）将 1593《實錄》3 处「西士」计为 \textit{Jesús} 音译首见 & 1593《實錄》全部 3 处「西士」（\texttt{p.21–22}）均义为「西洋之士」，无一指涉耶稣；\texttt{西士 / 西士氏} 译 \textit{Jesús} 实始见于 1606《便覽》（330 例），1607《格物》续用（384 例），共 714 例 & BNE \texttt{R/33396} \texttt{p.21}「私譏議於西士聖道夫」；\texttt{p.22}「想彼西士之聖道」 \\
+6 & 局部摘录常以 \texttt{奇厘实道}、\texttt{山礁媽厘啞} 等少数规范形代表 1606–1607 音译 & 全库揭示极高雕版多形谱系：\textit{Cristo} 实有 11 式 448 例，以俗字 \texttt{奇兀实道}(217)、\texttt{奇乞实道}(81) 居首而非 \texttt{奇厘实道}(26)；圣奥古斯丁呈三书递变链 \texttt{亞遇是塵}(1593)→\texttt{山啞愚实珎}(1606)→\texttt{山唖余实珎}(1607) & ÖNB \texttt{Sin. 282-A} \texttt{p.444}；\texttt{Sin. 267-A} \texttt{p.476} \\
+7 & 学界习谓早期马尼拉道明会仅以闽南俗译「綿世」译 \textit{Misa}，「弥撒」系大陆耶稣会较晚传入 & 在 1606《便覽》\texttt{p.439}（\texttt{上五十}）查得确切孤证「看弥撒」，与全库 38 例闽南俗译（\texttt{綿世} 15、\texttt{綿卅} 9、\texttt{綿丗} 9、\texttt{綿卋} 4、\texttt{沙迷} 1）并存，证「弥撒」至迟 1606 年已入马尼拉雕版 & ÖNB \texttt{Sin. 282-A} \texttt{p.439}：「不敢作好事、念经、看弥撒」 \\
+8 & 术语史常作线性替代论：1593 借佛教词「和尚王」，1606–1607 全面改用音译「巴礼」 & 非线性替代：1593《實錄》计「和尚王」2 例（\texttt{p.16} 及二轮复原 \texttt{p.62}），1607《格物》在用 \texttt{巴礼}（20 例）同时，于卷三七圣事仍密集保留「和尚王」（9 例，专指主教 \textit{Obispo}）与「和尚」（神父） & BNE \texttt{R/33396} \texttt{p.16, 62}；ÖNB \texttt{Sin. 267-A} \texttt{p.549, 553} \\
+9 & 手工统计存偏差（如 Martínez Esquivel \& Rodríguez Durán, 2016 计《實錄》\texttt{無極} 62、\texttt{太極} 27），且常误以为 1606–1607 弃用「天主」「無極」 & 净正文精确计数：1593 \texttt{天主} 131、\texttt{無極} 78、\texttt{太極} 25；1606 \texttt{僚氏} 963、\texttt{天主} 91、\texttt{無極} 7、\texttt{太極} 0；1607 \texttt{僚氏} 791、\texttt{天主} 441、\texttt{無極} 96、\texttt{太極} 0。\texttt{太極} 退出后，\texttt{天主} 与 \texttt{無極} 于 1607 年强势回流 & ÖNB \texttt{Sin. 267-A} \texttt{p.16}「此一位無極天主之理」；\texttt{p.533}「無極僚氏娘父」 \\
+\end{longtable}
+}
+
+\section*{六、讨论与研究局限}
+
+\subsection*{6.1 东亚天主教印刷与译名网络中的马尼拉定位}
+
+表 10 第 7 至 9 项打破了以往将明末马尼拉多明我会翻译史简化为「从儒佛归化单向跃入闽南语纯音译」的线性叙事。若将马尼拉比农多印坊放回 1584–1614 年\textbf{澳门–福建–马尼拉–长崎东亚天主教印刷与译名网络}中观照，这一双轨策略的动因更为清晰。
+
+在书籍物质形态上，马尼拉比农多印坊与中国大陆耶稣会木刻坊及日本长崎、天草吉利支丹活字印坊（1590–1614）形成鲜明对照。吉利支丹印坊主要依托欧洲携入的金属活字印制罗马字与国字本（其辞书脉络更延伸至 1630 年马尼拉刊印的《日西辞典》\textit{Vocabulario de Iapon}；参见 Jurilla, 2023），而比农多印坊则在本地华人刻工主导下采用「欧式西文活字扉页与审批＋中式汉文木刻正文」的混合装帧，兼顾西班牙殖民书报审查制度与华社低成本雕版流通需求（定价恒限四里亚尔）。
+
+在神学术语选择上，1606 年《便覽》\texttt{p.439} 出现「看弥撒」孤证，1607 年《格物》又在坚持 \texttt{僚氏}（791 例）的同时大规模回用 \texttt{天主}（441 例）与 \texttt{無極}（96 例），却将 1593 年尚见 25 例的 \texttt{太極} 归零。罗明坚 1584 年《天主實錄》与利玛窦 1603 年《天主實義》均先于 1606–1607 年马尼拉两部便览刊行（Dudink \& Standaert, 2001）。随着闽南商船往来于福建月港、澳门与马尼拉之间，大陆耶稣会所造「天主」「弥撒」等译名极可能经由海商基督徒与修会通讯渠道传入马尼拉。多明我会士在马尼拉采取了高度务实的双语域分工：面对教区祈祷与圣事礼仪时，以 \texttt{僚氏}、\texttt{西士奇兀实道}、\texttt{沙膠覧民厨} 捍卫正统教义边界，防止异端混同；面对自然神学论辩与受过儒学熏陶的读者时，则审慎保留并回用与创世主契合的 \texttt{天主}、\texttt{無極}（同时剔除易与物化宇宙观混淆的 \texttt{太極}），并在主教神品处留存华社易于领会的旧译 \texttt{和尚王}。这一早在 1606–1607 年便已成型的译名张力，亦可看作后来明清礼仪之争在南洋华社的前奏。
+
+\subsection*{6.2 借词音系理论与跨扫本比对的方法论推广}
+
+就接触语言学而言，马尼拉三部曲以 1600 年的真实历史文献检验了当代借词音系学的核心命题：音节修复并非单一机制主导，而是感知线索（\texttt{-s} 词尾增音 \texttt{氏 sī} vs 塞音前 \texttt{-sC-} 入声替代 \texttt{实 si̍t}）、母语结构空缺（无 \texttt{*-en / *-on} 迫使 \texttt{/e/ → i}、\texttt{/o/ → u}，及 \texttt{b/m} 受鼻化韵互补制约）与书写介质中介（雕版俗字 \texttt{臘 → 膀/勝/𦛨}、\texttt{兒 → 兀/乞/乙}）三层叠合的产物。将作者、写样人与刻工三阶作坊模型引入历史对音分析，可有效分离口语感知变异与木刻写刻变异。
+
+就数字古籍书志学而言，§2.3–2.4 所建立的「特征匹配＋仿射估计＋单调动态规划守恒方程」与「外交原件零改动＋外部高清目视叠层」流程，并不仅限于解决 1606 年《便覽》个案。当前欧美及东亚各大图书馆普遍并存早期大规模商业扫本（如 Google Books、Internet Archive）与馆方近年重扫高清本，页面裁切、漏拍与回退重扫屡见不鲜。将该守恒方程与非破坏性补丁机制推广至同类双本并存珍本，可在人工零逐页翻检的前提下迅速锁定漏拍正文并建立可复现的校勘谱系。
+
+\subsection*{6.3 研究局限}
+
+本研究仍存在四项明确局限，须在后续工作中推进。第一，1593 年《實錄》与 1606 年《便覽》现存皆为孤本，无法通过同版异本互校排除个别墨迹磨损或装订缺叶（如 1606 年上卷所缺 \texttt{ff. 121–128} 8 叶）对全书词频的影响。第二，表 6 与表 7 的音节矩阵虽覆盖全部 290 词群及 78.4\% 的实证例次（且 §4.3 擦音统计已扩展至 100\% 全部 553 异形），但其余 239 个多属偏旁微异的低频异形尚未逐一补入音节总表，后续全量补齐将进一步完善边缘音节残余项统计。第三，两轮 144 条高清目视复核系针对高风险音译、栏数异常与存疑字位的定向核查，尚未在剩余 209,808 封存正文汉字中实施分层随机抽页的全字字符错误率（CER）评测；虽然高风险对音词已获定向清洗，普通汉文正文与极低频孤例的基线转录误差上界仍待抽样测定。第四，三部曲虽横跨 1593–1607 年，却分属三位不同西班牙方言区修士、不同华人协译者与三种截然不同的文类，故其词汇频谱差异受文类与译者个体风格高度混杂，任何历时语言演变推论均须结合约 1620 年《漳州话语法》与马尼拉西华辞典手稿作跨语料复证。
+
+\section*{七、结论}
+
+基于 1593 年《實錄》、1606 年《便覽》与维也纳完本 1607 年《格物》共 1,400 页、209,808 封存净正文汉字的全文本数字化与两轮高清目视复核，本文在古籍书志、雕版俗字与早期闽南语音韵三个层面确立了新的实证基线。书志方面，确证维也纳 ÖNB \texttt{Sin. 267-A} 即 Endlicher \texttt{CVI.} 完本，以 \texttt{p.650→p.651} 版心跳刻解开 316 叶与 326 叶悬案，并以守恒方程证明 1606 年《便覽》馆方 559 页高清本完备于 580 页 Google 扫本，找回漏拍圣体教理两面。语文学方面，穷举 290 词群、553 异形、6,009 例次并区分制度化借词与专名音译两层，破译 \texttt{膀/勝/𦛨＝臘 la̍h} 与 \texttt{兀/乞/乙＝兒 jî/lî} 两大比农多坊俗字假借律，释放完整九品天使与七件圣事谱系，补正前人书志与译名判断九项。历史音韵方面，借非对称三角互证框架与 1,076 组音节对齐，确认 1600 年漳州闽南语流音合流、\texttt{b/m} 鼻化韵互补、疑母 \texttt{g-}、无 \texttt{/f/} 代 \texttt{h-}、高元音化机制、三套鼻音尾、三套入声塞尾及 \texttt{-s} 与 \texttt{-sC-} 位置互补修复策略，并在全 553 异形口径下定量厘清西语 \texttt{/ʃ\textasciitilde{}ʒ/ → /x/} 的礼仪沉积层与新译专名双轨共存格局。后续将本矩阵与同期马尼拉西华辞典及《漳州话语法》手稿贯通对勘，有望更全面地重建十六至十七世纪闽南语语音史与语法史。
+
+\section*{八、数据可用性与人工智能辅助研究声明}
+
+\textbf{数据与代码可用性}：本研究依据西班牙国家图书馆（BNE \texttt{R/33396}）与奥地利国家图书馆（ÖNB \texttt{Sin. 282-A / 131DA152}、\texttt{Sin. 267-A / 101F7281}）公开高分辨率数字档案构建三部曲全本外交转写语料。全部非破坏性封存外交文本、两轮 144 条三部曲高清目视复核补丁记录、290 词群／553 异形音译词库、1,076 条音节对音矩阵、16 项龙彼得旧论逐字核验表，以及用于 1606 年《便覽》跨扫本比对的 SIFT+RANSAC+Needleman–Wunsch 对齐与统计脚本，均已归档于本研究项目配套数据仓储，供同行评议及学术复现查验。
+
+\textbf{人工智能辅助研究声明}：本研究在原始古籍图像初筛转写、全文本字符索引、自动化跨扫本几何匹配及候选音译词条初排环节使用了计算工具与大语言模型辅助脚本。为确保史料信度，项目严格执行「外交原件零改动＋独立视觉叠层复核」规程，所有关键音译读法、高风险存疑字位与版式异常均经原始高分辨率影像人工核验与独立盲审确认，全部语文学考证、历史音韵构拟与论文终稿均由作者独立审定并承担全部学术责任。
+
+% References managed via PAPER_01.bib (BibTeX)
+\nocite{*}
+\bibliographystyle{plainnat}
+\bibliography{PAPER_01}
+
+\end{document}

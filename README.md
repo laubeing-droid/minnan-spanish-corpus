@@ -136,6 +136,7 @@ python literature/tools/corpus_workbench_server.py
 # 一键重算 17c 西/拉→现代白话派生译注层（52,304 条）与 CLDF 1.2 + TEI P5 XML 国际数据包
 python literature/tools/build_derived_glosses.py
 python literature/tools/export_cldf_tei.py
+python literature/tools/export_papers_submission.py          # 一键导出 5 篇论文三线表 .docx + XeLaTeX (.tex/.bib) 投稿包
 ```
 
 ### 5.3 维护方门禁、单元测试与切片命令
@@ -148,6 +149,7 @@ python -m unittest -v tests/test_corpus_search.py           # 检索引擎 v2 + 
 python -m unittest -v tests/test_corpus_workbench.py        # 零 CDN 离线 Web 工作台 HTTP 路由单测（10/10）
 python -m unittest -v tests/test_derived_glosses.py         # 白话派生译注层单测（13/13）
 python -m unittest -v tests/test_cldf_tei_export.py         # CLDF 1.2 + TEI P5 + CFF/Zenodo 单测（7/7）
+python -m unittest -v tests/test_paper_exports.py           # 5 篇论文 .docx/.tex/.bib 投稿包单测（8/8）
 python literature/tools/zcode_m2_pipeline.py status         # 查看辞典线施工进度
 python literature/tools/zcode_m2_pipeline.py slice --start 845 --end 849   # 从原始 PDF 重建页面切片
 ```
@@ -159,7 +161,7 @@ python literature/tools/zcode_m2_pipeline.py slice --start 845 --end 849   # 从
 > **最新里程碑（2026-12-27 · Items 1–16 Grand Release 全量封存）**：
 > - **Wave 8A+8B 覆层扩展与架构归一**：高清视觉覆层扩至 **`339` 条**（`158 CORRECTED` / `126 VERIFIED_VARIANT` / `55 VERIFIED_ILLEGIBLE`，`QA_W10` 独立盲视 `12/12` PASS）；完成 **`268`→`8`** 规范栏目分类法、DHS v2 M4（`3,957` 匹配）与 `APPROVED_LOCKED` 声调解码（`20,373` 条）、**`52,304` 条**物理隔离白话中文派生译注层，以及扩展书目索引 **`REF-INDEX_08`**（`29` 本地 OA PDF + `30` 书目著录）。
 > - **实证审计与专题数据库闭环**：交付 **4 项计量语言学实证审计**（`AUDIT_01`–`04`，`QA_W11` `923/923` 原典引文核验、`50→0` 漂移清零）与 **4 大专题历史数据库**（`DB_01`–`04`，含 `17,896` 词头跨 8 书 `.xlsx` 辞典，`QA_W12` `62/62` 引文核验、`1→0` 漂移清零）。
-> - **研究软件、开放科学打包与学术论文**：交付 **检索引擎 v2**（`24/24` PASS）、**零 CDN 离线工作台**（`10/10` PASS）、自动同步全部 `339` 覆层的 **CLDF 1.2**（`90,408` 词形）+ **TEI P5 XML**（`19` 文件）+ `CITATION.cff` / `.zenodo.json`（`7/7` PASS），以及 **5 篇可投稿学术论文**（[`docs/papers/PAPER_01..05.md`](docs/papers/) + [`PEER_REVIEW_AUDIT_20261227.md`](docs/papers/PEER_REVIEW_AUDIT_20261227.md)）。全套哈希见 [总交付清单 2026-12-27](docs/DELIVERABLES_MASTER_CATALOG_20261227.md)，工程闭环见 [RSI-20261227-01](docs/rsi_records/RSI-20261227-01_ITEMS1_16_MEGA_ZERG_CLOSURE.md)。
+> - **研究软件、开放科学打包与学术论文**：交付 **检索引擎 v2**（`24/24` PASS）、**零 CDN 离线工作台**（`10/10` PASS）、自动同步全部 `339` 覆层的 **CLDF 1.2**（`90,408` 词形）+ **TEI P5 XML**（`19` 文件）+ `CITATION.cff` / `.zenodo.json`（`7/7` PASS），以及 **5 篇完成五审稿人+魔鬼代言人深度评审、去 AI 化精修与复审验收的可投稿论文**（[`docs/papers/PAPER_01..05.md`](docs/papers/)、[`docs/papers/reviews/`](docs/papers/reviews/)、[`REREVIEW_VERIFICATION_20261227.md`](docs/papers/reviews/REREVIEW_VERIFICATION_20261227.md) 及三线表 Word `.docx` + XeLaTeX `.tex`/`.bib` 投稿包 [`docs/papers/submission_packages/`](docs/papers/submission_packages/)，`8/8` 单测 PASS）。全套哈希见 [总交付清单 2026-12-27](docs/DELIVERABLES_MASTER_CATALOG_20261227.md)，工程闭环见 [RSI-20261227-01](docs/rsi_records/RSI-20261227-01_ITEMS1_16_MEGA_ZERG_CLOSURE.md)。
 
 > **阶段里程碑（2026-12-26 · 18 书全量封存 + 六环审计 + Wave 8A/9 交付）**：
 > - **全库封存**：18 部历史文献（1592–1838）全部封存验绿，共计 **5,691 物理页 / 106,756 条可检索记录**（全部独立盲抽 QA `QA_PASS`，主流字符差异率 `0–2%`）。详见 [底本总交付清单 2026-12-26](docs/DELIVERABLES_MASTER_CATALOG_20261226.md)。

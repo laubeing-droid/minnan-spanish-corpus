@@ -1,0 +1,698 @@
+% !TEX program = xelatex
+% PAPER_02: Compile-ready XeLaTeX submission manuscript
+% Build command: xelatex PAPER_02.tex && bibtex PAPER_02 && xelatex PAPER_02.tex && xelatex PAPER_02.tex
+% Recommended fonts on TeX Live / Overleaf for full CJK + IPA + CJK Ext-B coverage:
+%   Latin/IPA: Times New Roman / Charis SIL / Brill / Linux Libertine O
+%   CJK + Ext-B: SimSun / Songti SC / Noto Serif CJK SC (+ BabelStone Han / SimSun-ExtB)
+\documentclass[11pt,a4paper]{ctexart}
+\usepackage[a4paper,margin=2.54cm]{geometry}
+\usepackage{fontspec}
+\usepackage{xeCJK}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{ragged2e}
+\usepackage{fancyhdr}
+\usepackage{setspace}
+\usepackage{xcolor}
+\usepackage[round,authoryear]{natbib}
+\usepackage[hidelinks,unicode]{hyperref}
+
+% Uncomment below to pin explicit system/Overleaf fonts with CJK Ext-B & IPA fallback:
+% \setmainfont{Times New Roman}
+% \setCJKmainfont{SimSun}[AutoFakeBold=2.5]
+% \setCJKfallbackfamilyfont{\CJKrmdefault}{SimSun-ExtB}
+\onehalfspacing
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[R]{\footnotesize\color{gray} 迪亚斯（1643）《汉西辞典》双本全量对勘与道明会官闽音系考}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+\title{\textbf{迪亚斯（1643）《汉西辞典》双本全量对勘与道明会官闽双轨音系考：从写本谱系、葡式 \texttt{-m} 分流到「福建腔官话」再审}\\[0.5em]\large\textit{A Full-Text Collation of Francisco Díaz's (ca. 1643) \textit{Vocabulario de letra china} (Leiden \texttt{Acad. 229} × Berlin \texttt{Ms. sin. 13}): Dual-Witness Stemmatology, the Portuguese \texttt{-m} Orthographic Split, and the Mandarin–Hokkien Divide in Seventeenth-Century Dominican Sources}}
+\author{[Anonymized Author / Submission Manuscript]}
+\date{}
+
+\begin{document}
+\maketitle
+\thispagestyle{plain}
+
+\noindent\rule{\textwidth}{0.4pt}
+
+\subsection*{摘要（Abstract）}
+
+\textbf{中文摘要}：西班牙道明会士迪亚斯（Francisco Díaz, O.P., 1606–1646）约于 1640–1643 年偕华人合作者 Joachim Ko 编纂的《汉西辞典》（\textit{Vocabulario de letra china}），是明末马尼拉与福建道明会传教语言学传统中体量最大的官话辞书。本文围绕一个核心问题展开：十七世纪西班牙道明会在马尼拉与福建两地的写本传抄与辞书编纂，如何同时记述、区隔并在局部混渗晚明南京官话与早期马尼拉漳州闽南语两套语音系统？基于「原始外交转写只读底座加两轮高分辨率视觉墨迹覆核层」（累计 66 条迪亚斯专项校勘记录），本文首次对传世两大完整抄本，即莱顿大学藏 \texttt{Acad. 229}（251 对开页，正文 7,939 条、部首索引 6,635 条）与柏林国立图书馆藏 \texttt{Ms. sin. 13}（612 单页，正文 7,171 条），完成全文本字级对勘。首轮校勘确立双本共享 5,733 个唯一汉字（6,513 对词条实例）；次轮对全部 26 组残余形近候选逐一验墨（24 组实为同字，2 组为真迹异文）并核正柏林本 p.80 \texttt{掣} 脱笔作 \texttt{制} 后，实测终版共享唯一汉字为 5,755 字（莱顿独有 827 字、柏林独有 419 字，并集 7,001 字）。凭柏林本 p.499 \texttt{瀟/消} 与 p.597 \texttt{哂/審} 跳行错位及双向独有字层，本文证成两本互不可推导，并在兼顾未对勘欧陆诸抄本与 1712 年广州扩充层的前提下，提出双本相对谱系假说。在统一韵尾解析器下，双本核心对（\texttt{N = 2,387}）与全对勘集（\texttt{N = 6,513}）呈近乎完全互补的「西式 \texttt{-ng} vs 葡式 \texttt{-m}」分流（\texttt{435/0} vs \texttt{1/439}；全集 \texttt{998/0} vs \texttt{3/1,039}，双侧 Fisher 精确检验 $p < 10^{-250}$），且柏林本仅有的 3 例 \texttt{-ng} 尽出卷末 p.604「六部」补录页，实证呼应万济国（1703, f.7）论断。双本五声主调类一致率达 92.96\%（双标子集 93.20\%，Cohen's $\kappa = 0.9139$；全集双标对 95.10\%，$\kappa = 0.9383$），且迪亚斯全本具足尖团严分、疑母 \texttt{g-}、微母 \texttt{v-}、\texttt{n-/l-} 不混与独立喉塞入声五大晚明南京官话内证。进而，本文考辨辞典内嵌 13 组马尼拉、福建与京宁语音注记（结合莱顿 p.166 古去声 \texttt{poéy} 重审柏林 p.484 \texttt{北 Poéi kīm}），并将迪亚斯纳入 1593–1730 年官闽纯单字黄金对账集（\texttt{N = 2,598}；三轨集 \texttt{N = 1,405}）。通过清洗《西班牙–华语辞典》（\texttt{DHS}）闽南栏长 \texttt{ſ}/草书 \texttt{T} 误识为 \texttt{f} 的残差，并对 421 叶前官话 R 栏全部 39 个非组字作全量披露与分层剥离，本文指出其表面 35.9\%（14/39，反向 0/109）的 \texttt{f- → h-} 偏移实系双栏编抄期的闽官栏位渗漏与少量去塞尾福建腔官话底层叠加所致，从而以更审慎的实证尺度重评万济国（1703, f.8）的福建官话批评。
+
+\textbf{English Abstract}: Compiled ca. 1640–1643 by the Spanish Dominican Francisco Díaz (1606–1646) with his Chinese collaborator Joachim Ko, the \textit{Vocabulario de letra china} is the largest late-Ming Mandarin–Spanish manuscript lexicon from the Manila–Fujian missionary tradition. This study examines how seventeenth-century Dominican manuscript transmission across Manila and Fujian simultaneously encoded, separated, and occasionally cross-contaminated late-Ming Nanjing Guanhua and Early Manila Zhangzhou Hokkien. Pairing a read-only diplomatic transcription base with two rounds of high-resolution visual ink adjudication (66 Díaz-specific patches), we conduct the first full-text character-level collation of the two principal complete witnesses: Leiden University Library \texttt{Acad. 229} (251 spreads; 7,939 body entries and 6,635 radical-index entries) and Staatsbibliothek zu Berlin \texttt{Ms. sin. 13} (612 single pages; 7,171 body entries). Round 1 establishes 5,733 shared unique sinographs across 6,513 paired instances; Round 2 adjudicates all 26 residual graphic-slip candidates against manuscript ink (24 identical in ink, 2 genuine variants) and corrects Berlin p.80 \texttt{掣} to \texttt{制}, yielding a reconciled total of 5,755 shared sinographs (827 Leiden-only, 419 Berlin-only; union 7,001). Two scribal eye-skip transpositions in Berlin (\texttt{瀟/消} p.499, \texttt{哂/審} p.597) alongside bidirectional unique lexica confirm mutual non-derivability, supporting a provisional two-witness relative cladogram that accounts for uncollated European witnesses and Leiden's 1712 Canton expansion. Under a unified coda parser, the manuscripts exhibit near-complementary distribution between Spanish \texttt{-ng} and Portuguese \texttt{-m} (\texttt{435/0} vs. \texttt{1/439} in the \texttt{N = 2,387} dual-witness core; \texttt{998/0} vs. \texttt{3/1,039} across all 6,513 pairs; two-sided Fisher's exact $p < 10^{-250}$), with all three Berlin \texttt{-ng} forms confined to the p.604 Six Boards addendum, confirming Francisco Varo's (1703, f.7) observation. Five-tone agreement reaches 92.96\% (93.20\% among doubly marked core pairs, Cohen's $\kappa = 0.9139$; 95.10\% across 6,178 doubly marked collation pairs, $\kappa = 0.9383$), while Díaz satisfies five diagnostic features of late-Ming Nanjing Guanhua (sharp–rounded distinction, initial \texttt{g-}, initial \texttt{v-}, strict \texttt{n-/l-} separation, and a glottal entering tone). Analysis of 13 embedded Manila, Fujian, and Beijing–Nanjing notes (reassessing Berlin p.484 \texttt{北 Poéi kīm} against Leiden p.166 departing-tone \texttt{poéy}) and collation against the \textit{Dictionario Hispánico Sinicum} (\texttt{N = 2,598} golden set; \texttt{N = 1,405} three-track core) further expose uncleaned cursive \texttt{ſ/T → f} OCR errors in the Hokkien column and show, through full disclosure and stratification of all 39 Mandarin \texttt{f-} tokens in the pre-fol. 421 R-column, that its 35.9\% (\texttt{14/39} vs. \texttt{0/109}) \texttt{f- → h-} shift reflects a composite of inter-column Hokkien bleed-through and residual Fujian-accented Mandarin rather than an unmixed spoken vernacular.
+
+\noindent \textbf{关键词}：迪亚斯（Francisco Díaz）；《汉西辞典》；莱顿本 \texttt{Acad. 229}；柏林本 \texttt{Ms. sin. 13}；写本谱系；葡式 \texttt{-m} 正字法；南京官话；福建腔官话；早期马尼拉闽南语；万济国（Francisco Varo）
+
+\noindent \textbf{Keywords}: Francisco Díaz; \textit{Vocabulario de letra china}; Leiden \texttt{Acad. 229}; Berlin \texttt{Ms. sin. 13}; textual stemma; Portuguese \texttt{-m} orthography; Nanjing Guanhua; Fujian-accented Mandarin; Early Manila Hokkien; Francisco Varo
+
+\noindent\rule{\textwidth}{0.4pt}
+
+\section*{一、引言：明末马尼拉与福建道明会双轨传教及迪亚斯《汉西辞典》}
+
+十六世纪末至十七世纪中叶，随着西班牙殖民政权在马尼拉建立跨太平洋贸易据点，大批来自福建漳州、泉州的华商与工匠（西文作 \textit{Sangleyes}，抄本亦作 \textit{Sangleyos}，「生理人」）聚居于涧内（Parián）与岷伦洛（Binondo）。西班牙道明会（O.P.）一方面在马尼拉深耕早期马尼拉闽南语（Early Manila Hokkien，以漳州话为主干）的宣教与辞书编纂，另一方面自 1630 年代起渡海进入福建福安、寿宁、福州等内陆教区，由此在东亚传教语言学史上形成官话与闽南语并行的双轨传统。
+
+闽南语轨的代表文献包括：1604 年《华语–西班牙语辞典》（罗马安杰利卡图书馆 \texttt{Ang. lat. 60} 与巴黎法国国家图书馆 \texttt{Chinois 9276}；该书传统常归名耶稣会士奇里诺 Pedro Chirino, S.J.，但龙彼得 van der Loon 1967、高田時雄 2009 与韩可龍 Klöter 2011 均已指出其作者归属及修会集体编纂背景尚存争议，本文统称「1604 年安杰利卡本」）、约 1620–1621 年巴塞罗那《漳州话语法》（\texttt{UB Ms. 1027}，姐妹抄本藏大英图书馆 \texttt{Add. MS 25,317}）及约 1626–1642 年马尼拉《西班牙–华语辞典》（\textit{Dictionario Hispánico Sinicum}, \texttt{DHS}，藏马尼拉圣托马斯大学档案馆 \texttt{AUST Libros Tomo 215}）。须先交代 \texttt{DHS} 的版本页数口径：该手稿经李毓中等（2018）影印出版与 Gil（2020）考述，全本数字化索引共 1,103 页、21,235 条记录，其中最末一页（数字化 p.1140，原书印码叶 1102，计 46 条）录有高棉语双栏数词附录 \textit{Contar}；扣除该附录页后，全书有效西–闽–官辞典正文为 1,102 页、21,189 条。
+
+官话轨的奠基之作则是道明会士迪亚斯（Francisco Díaz, O.P., 1606–1646）的《汉西辞典》（\textit{Vocabulario de letra china con la explicacion castellana}）与万济国（Francisco Varo, O.P., 1627–1687）的《官话辞典》（1670 年代）及《官话语法》（1682 年完稿于福州，1703 年广州木刻刊印）。迪亚斯生于西班牙，1635 年入闽传教，辗转福安、寿宁与福州一带，1637–1642 年间因教案暂退菲律宾，在巴丹（Bataan）与马尼拉偕华人教徒助手 \textbf{Joachim Ko} 编纂此部官话辞典，后重返福建并于 1646 年卒于任所（van der Loon, 1967: 96; Zwartjes, 2014: 57–64）。华人合作者 Joachim Ko 虽在欧陆传教史料中仅留教名与姓氏拼写，但辞典正文大量嵌入的明清字书训释与闽东–马尼拉双地视野，显然离不开华人识字助手的直接参与。
+
+既有研究已为迪亚斯辞典奠定基本坐标。龙彼得（van der Loon, 1966, 1967）首先厘清迪亚斯官话辞典与 1604 年闽南语辞典的界限；兹瓦蒂耶斯（Zwartjes, 2011, 2014, 2024）系统梳理迪亚斯辞典的微观体例与欧陆诸抄本分布；韩可龍（Klöter, 2011）及 Klöter 与 Döhla（2023）将其置入马尼拉西班牙–汉语辞书生态，Bussotti 与 Lachaud（2023）进一步揭示早期现代亚洲双语辞书的抄写、增订与跨洋流通机制；在官话音韵学一侧，柯蔚南（Coblin, 2000, 2006, 2007）、Coblin 与 Levi（2000，含 Sandra Breitenbach 导言）及千葉謙悟（2019）确立了晚明江淮/南京官话的判定框架；大岩本幸次（Oiwamoto, 2026）则开启了对莱顿 \texttt{Acad. 229}（1712 年广州毕天祥 Luigi Antonio Appiani 抄藏扩充本）\texttt{Çào–Ç'iǒ} 音节的精校翻刻。
+
+尽管如此，现有文献仍留有三处明显空白。第一，学界迄未对迪亚斯传世两大完整善本开展全文本字级数字对勘，因而无法在全书尺度上判断两本的亲缘关系、区分光学识别噪声与手稿真迹异文，也未能解释莱顿本长达 64 页的部首索引与柏林本 2,551 条拉丁批注的层积来源。第二，明清官话与早期闽南语研究长期分途推进，缺乏以同一批汉字为锚点的严格单字跨轨量化对照，致使万济国（1703, ff. 7–8）关于耶稣会葡式 \texttt{-m} 与「福建腔官话 \texttt{f/h} 相混」两段名言一直停留在定性引述阶段。第三，既有讨论往往将 17 世纪辞典中的罗马字拼写径直视作自然口语的透明镜像，未能先行剥离抄手正字法转写层、双栏词典栏位渗漏层、中文传统字书抄录层与现代数字化残差层。
+
+据此，本文以一个统一问题贯通全篇：十七世纪西班牙道明会在马尼拉与福建两地的写本传抄与辞书编纂，如何同时记述、区隔并在局部混渗晚明南京官话与早期漳州闽南语两套语音体系？围绕该问题，本文首先对莱顿大学图书馆藏 \texttt{Acad. 229}（下称「莱顿本」，251 对开页，总索引 14,582 条，含正文 7,939 条、部首索引 6,635 条、附录 2 条及前页/封面 6 条）与柏林国立图书馆藏 \texttt{Ms. sin. 13}（数字化号 \texttt{PPN3358707539}，下称「柏林本」，612 单页，总索引 7,179 条，含正文 7,171 条、前页 6 条与卷末附录 2 条）进行全量字级对勘与物质写本剖析（第三节）；继而量化检验双本正字法分流、声调一致性与晚明南京官话五大音韵内证（第四节）；再剖析辞典内嵌的 13 组马尼拉、福建与京宁地域注记（第五节）；最后将迪亚斯嵌入 1593–1730 年官闽纯单字黄金对账集，在清洗 OCR 残差并剥离双栏渗漏的基础上，系统重审官闽声母、韵尾、声调及「福建腔官话」问题（第六节）。
+
+\section*{二、研究材料、数字对齐与墨迹覆核方法}
+
+为确保全篇统计口径闭合、可复核并消除多版本拼凑矛盾，本节集中说明语料架构、校勘基准、对齐与多音字消歧规则及统计检验方法。
+
+\subsection*{2.1 只读外交转写底座与两轮视觉墨迹覆核}
+
+手稿全文本数字化对勘的核心风险，在于把自动识别或转写误读生成的「技术伪异文」混同于历史抄本的「真实异文」。本研究采用非破坏式双层数据架构：两部迪亚斯手稿及同期对照文献的原始外交转写文件保持只读封存、零覆写，所有针对跨本分歧或古文字疑点的校订，均通过调取高分辨率原页局部影像独立目验后记入外挂覆核层，严守「以原手稿墨迹为唯一权威，不以甲本强改乙本」原则，逐条裁定为 \texttt{CORRECTED}（转写/OCR 误读）或 \texttt{VERIFIED\_VARIANT}（忠实于手稿原墨之真迹异文）。
+
+对迪亚斯双本共实施两轮视觉覆核，累计形成 \textbf{66} 条专项校勘记录（莱顿本 40 条，含 38 条更正与 2 条确认真迹；柏林本 26 条，含 21 条更正与 5 条确认真迹）。两轮覆核与字目基准的精确换算如下：
+
+\begin{enumerate}
+  \item \textbf{首轮覆核（24 条：莱顿 17 条、柏林 7 条）}：含 15 条汉字字头修复与 9 条西/拉语古文字释义校订，使双本共享唯一单字由覆写前的 5,719 字增至 \textbf{5,733} 字（构成 6,513 对词条实例，另有莱顿独有 849 字、柏林独有 442 字、并集 7,024 字）。下游全量成对词条库与官闽平行词表均构建于此首轮冻结底座之上。
+  \item \textbf{次轮终审（42 条：莱顿 23 条、柏林 19 条）}：对首轮对勘中跨独有字集筛出的全部 \textbf{26 组}高相似形近汉字候选（同规范基音且西语释义相似度 \texttt{≥ 0.72}）逐对验墨，结果 \textbf{24 组（92.3\%）} 实为双本墨迹全同之同一汉字（由 27 条更正补丁修复，涉及 23 个独立单字头，因 \texttt{蘝} 分见平、上两调出现两次），仅 \textbf{2 组（7.7\%）} 确为写本构形异文。同时，次轮在柏林本 p.80 发现原录 \texttt{掣} 字实系抄手漏写底旁 \texttt{手} 而直书 \texttt{制}（1 条更正），因柏林本全书仅此一处录 \texttt{掣}，该字随之转出共享集并归入莱顿独有层。据此，将两轮全部 66 条覆核合并结算后，双本终版共享唯一汉字实为 \textbf{\texttt{5,733 + 23 - 1 = 5,755}} 字，莱顿独有降至 \textbf{827} 字，柏林独有降至 \textbf{419} 字（若柏林 p.424 另一未覆核同形 \texttt{麽} 另计则为 420 字），双本并集为 \textbf{7,001} 字。
+\end{enumerate}
+
+本文正文与表 1 同步呈现首轮基准（5,733 字）与次轮终审净值（5,755 字），以便读者既掌握最新精确字目，又可无损对照下游 6,513 成对词条与官闽平行对账集的既定样本量。
+
+\subsection*{2.2 相似度算法、样本漏斗与多音字消歧规则}
+
+在莱顿本与柏林本的词条级自动配对中，拼音相似度（\texttt{rom\_similarity}）与释义相似度（\texttt{gloss\_similarity}）均采用 Python 标准库 \texttt{difflib.SequenceMatcher} 比率，计算前对拼音仅作去附标与小写归一化，\textbf{未预先将柏林本葡式 }\textbf{\texttt{-m}}\textbf{ 归一化为 }\textbf{\texttt{-ng}}。这一算法细节须予明示：例如 \texttt{丁} 字莱顿 \texttt{Tīng}（\texttt{ting}）与柏林 \texttt{Tīm}（\texttt{tim}）的原始 \texttt{rom\_similarity} 仅为 \texttt{0.5714}；在全部 991 对「莱顿 \texttt{-ng} ↔ 柏林 \texttt{-m}」词条中，共有 \textbf{126} 对因音节较短而被原始相似度压低至 \texttt{0.55} 以下。因此，表 1 所列 871 对「拼音显著分歧（\texttt{rom \textless{} 0.55}）」中，除 321 条莱顿本省略单条标音（承节首总音）与 126 条纯 \texttt{-ng/-m} 拼写分流外，实质语音分歧对实为 424 对。
+
+在跨文献官闽音系对比（第四、六节）中，为彻底隔绝复词拆配引入的音节对齐噪声，本研究构建严格嵌套的样本漏斗：
+
+\begin{itemize}
+  \item \textbf{双本正文全集}：莱顿 7,939 条（6,582 唯一单字头，剔除 12 条多字或占位项）与柏林 7,171 条（6,175 唯一单字头，剔除 8 条占位项），首轮对齐 6,513 对词条实例（覆盖 5,733 共享字）。
+  \item \textbf{跨轨平行总库}：汇集官话轨 5 部文献（迪亚斯莱顿、迪亚斯柏林、\texttt{DHS} 421 叶前官话 R 栏、巴耶尔 1730 卷二、万济国 1703）与闽南语轨 4 部文献（\texttt{DHS} M 栏、1604 安杰利卡本、约 1620 \texttt{UB Ms. 1027}、巴耶尔 1730 卷一）及戴尔 1838 历时对照，共计 3,436 个双轨共享汉字。
+  \item \textbf{官闽纯单字黄金对账集（}\textbf{\texttt{N = 2,598}}\textbf{）}：严格限定为迪亚斯（莱顿或柏林）与 \texttt{DHS} 闽南语 M 栏\textbf{皆属独立单字词条}，且双轨经正则解析均具非空有效声母与韵尾（从 2,712 个 \texttt{single\_hanzi} 单字对中剔除 105 条莱顿方括号推断音或空音及 11 条 \texttt{DHS} 汉字/非拉丁占位项，重叠 2 条，净余 2,598 字）。
+  \item \textbf{双本兼全纯单字核心对（}\textbf{\texttt{N = 2,387}}\textbf{）}：黄金集中同时在莱顿本与柏林本均具非空、非方括号单字标音的子集。
+  \item \textbf{三轨共现核心集（}\textbf{\texttt{N = 1,405}}\textbf{）}：黄金集中同时具 \texttt{DHS} 421 叶前官话 R 栏单字读音的子集。
+\end{itemize}
+
+当同一汉字在莱顿或柏林本中存在一字多音（例如 6,513 成对实例对应 5,733 字，约 780 字含多读）时，单字降维采用确定性索引规则：在单字层优先采纳与 \texttt{DHS} 对应单字词条配对的主读音，无专配时按语料加载次序选取末次建档单字项。该规则的潜在敏感性须坦承披露：例如「三」在迪亚斯两本均兼具阴平数词 \texttt{sān / Sān}（莱顿 p.170、柏林 p.492）与去声「三思」读音 \texttt{sán / Sán}（p.170、p.493），「中」兼具阴平「中央」\texttt{Chūng / Chūm}（p.40、p.122）与去声「命中」\texttt{Chúng / Chúm}（p.40、p.124），自动建档曾将「三」归为去声、将「中」错配为莱顿阴平对柏林去声。下文精选样本表（表 13）均已按同义项人工核正，而双本五声一致率则同时核验 \texttt{N = 2,387} 与未降维的 \texttt{6,178} 全部双标词条对，以排除选主偏差。
+
+\subsection*{2.3 截断偏差检定、假阴性风险与统计推断}
+
+由于 \texttt{DHS} 手稿抄手自原书第 421 叶下半页（数字化 p.455 pos.11 \textit{escriuir en abreviatura}，西语字母表 \texttt{A} 至 \texttt{E} 段）起结构性停写官话 R 栏（仅后文 4 页保留 13 条零星官话），\texttt{N = 1,405} 三轨集实质上是按西班牙语释义首字母 \texttt{A–E} 截断的子集。将 \texttt{N = 1,405} 与完整 \texttt{A–Z} 黄金集（\texttt{N = 2,598}）的汉语声母与声调比例逐项对比，结果高度稳健：声母 \texttt{f-}（2.83\% vs 3.10\%）、\texttt{h-}（8.07\% vs 7.85\%）、\texttt{ch-}（9.45\% vs 9.59\%）、\texttt{x-}（3.93\% vs 4.42\%）、\texttt{j-}（1.31\% vs 1.29\%）以及五个官话声调（阴平 18.83\% vs 19.51\%、阳平 19.24\% vs 18.10\%、上声 15.03\% vs 15.19\%、去声 28.41\% vs 26.77\%、入声 15.10\% vs 16.08\%）的偏差均控制在 ±1.6 个百分点以内，未见西语字母截断引发系统性汉语音系偏移。
+
+另一项须明确界定的误差边界在于独有字的残余假阴性率。次轮终审中，26 组高相似独有字候选有 24 组（92.3\%）实为 OCR 形近误判而非真迹异文。由此反推，在未满足 \texttt{gloss ≥ 0.72} 阈值（尤其是因莱顿详引中文古注而柏林缩作 \texttt{Idem.} 导致释义相似度偏低）的剩余 827 个莱顿独有字与 419 个柏林独有字中，仍可能潜藏一定比例的未检出 OCR 伪独有字。因此，本文所报 827 与 419 应理解为独有字规模的\textbf{上限估计}，双本真实字目重合度只会高于而不会低于当前测值。
+
+全文所有核心量化断言均配套报告推断统计量：二分列联表（\texttt{-ng/-m} 分流、\texttt{f-→h-} vs \texttt{h-→f-} 不对称性）采用精确双侧 Fisher 检验（对极小 $p$ 值以对数伽马函数精确求解）及优势比（OR）；小样本比例一律附报 Wilson 95\% 置信区间；双本五声一致性除原始一致率外，另报告 5×5 混淆矩阵及校正随机一致后的 Cohen's $\kappa$（含 95\% 置信区间）。
+
+\section*{三、迪亚斯双本全量对勘、写本物质层积与相对谱系假说}
+
+\subsection*{3.1 全文本对勘指标与两轮墨迹校勘实绩}
+
+将莱顿本与柏林本全量正文对齐，并依次叠加首轮与次轮视觉墨迹覆核层，核心字目格局如表 1 所示。
+
+\begin{center}\small\textbf{\textbf{表 1：迪亚斯（1643）莱顿本 }\textbf{\texttt{Acad. 229}}\textbf{ × 柏林本 }\textbf{\texttt{Ms. sin. 13}}\textbf{ 全文本对勘总表（含两轮覆核结算）}}\end{center}
+
+{
+\small
+\setlength{\tabcolsep}{5pt}
+\begin{longtable}{>{\RaggedRight\arraybackslash}p{2.48cm}>{\RaggedLeft\arraybackslash}p{1.24cm}>{\RaggedLeft\arraybackslash}p{1.24cm}>{\RaggedLeft\arraybackslash}p{1.24cm}>{\RaggedRight\arraybackslash}p{7.93cm}}
+\toprule
+\textbf{对勘维度} & \textbf{覆写前} & \textbf{首轮覆核基准} & \textbf{次轮终审净值} & \textbf{口径与说明} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{对勘维度} & \textbf{覆写前} & \textbf{首轮覆核基准} & \textbf{次轮终审净值} & \textbf{口径与说明} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{5}{r}{\footnotesize\itshape (Continued on next page)} \\
+\endfoot
+\bottomrule
+\endlastfoot
+莱顿本正文词条数 & 7,939 & 7,939 & 7,939 & 251 对开页；另含部首索引 6,635 条（全本总索引 14,582 条） \\
+柏林本正文词条数 & 7,171 & 7,171 & 7,171 & 612 单页；另含前页 6 条、附录 2 条（全本总索引 7,179 条） \\
+莱顿本唯一单字头总数 & 6,579 & 6,582 & 6,582 & 剔除 12 条多字或占位项 \\
+柏林本唯一单字头总数 & 6,175 & 6,175 & 6,174 & 剔除 8 条占位项；次轮 \texttt{掣→制} 合并致唯一字减 1（见注） \\
+\textbf{双本共享唯一汉字数} & \textbf{5,719} & \textbf{5,733} & \textbf{5,755} & 首轮 \texttt{+14} 对；次轮修复 24 组（\texttt{+23} 独立字）并减去 \texttt{掣}（\texttt{-1}） \\
+莱顿本独有唯一汉字数 & 860 & 849 & 827 & 上限估计；含僻字、异体字与传统字书补收字 \\
+柏林本独有唯一汉字数 & 456 & 442 & 419 & 上限估计；含 \texttt{倉、借、再、哉、在} 等常用字（见注） \\
+\textbf{双本唯一汉字并集总数} & \textbf{7,035} & \textbf{7,024} & \textbf{7,001} & 17 世纪传世中西双语辞典中字量居冠 \\
+双本成对词条实例总数 & – & 6,513 & – & 首轮冻结底座；高一致对（\texttt{rom≥0.75 \& gloss≥0.50}）2,246 对 \\
+拼音原始分歧对（\texttt{rom\textless{}0.55}） & – & 871 & – & 含 321 条莱顿省标音与 126 条纯 \texttt{-ng/-m} 拼写拉低项 \\
+释义分歧对（\texttt{rom≥0.80 \& gloss\textless{}0.25}） & – & 375 & – & 主因莱顿详引中文古注而柏林缩作单词释义或 \texttt{Idem.} \\
+累计视觉墨迹覆核补丁数 & 0 & 24 & 66 & 莱顿 40 条（38 更正 / 2 真迹）；柏林 26 条（21 更正 / 5 真迹） \\
+\end{longtable}
+}
+
+{\footnotesize\noindent \textit{注：次轮覆核中，柏林本 p.424 }\textit{\texttt{麽}}\textit{ 出现两次，其中一处经高倍验墨更正为 }\textit{\texttt{麼}}\textit{；若另一未抽检同形项另计，则柏林唯一字为 6,175、柏林独有为 420、并集为 7,002，共享唯一字仍稳恒为 5,755。}\par}
+
+按终审净值计算，5,755 个共享汉字覆盖莱顿本唯一单字的 \textbf{87.44\%} 与柏林本的 \textbf{93.21\%}，两本并集达 \textbf{7,001} 字。表 2 精选两轮覆核中十组最具古文字校勘与谱系诊断意义的典型案卷。
+
+\begin{center}\small\textbf{\textbf{表 2：两轮视觉墨迹覆核关键古文字与谱系诊断案例精选}}\end{center}
+
+{
+\footnotesize
+\setlength{\tabcolsep}{5pt}
+\begin{longtable}{>{\Centering\arraybackslash}p{0.97cm}>{\Centering\arraybackslash}p{0.97cm}>{\RaggedRight\arraybackslash}p{2.85cm}>{\RaggedRight\arraybackslash}p{1.38cm}>{\Centering\arraybackslash}p{1.88cm}>{\RaggedRight\arraybackslash}p{5.72cm}}
+\toprule
+\textbf{案号} & \textbf{覆核轮次} & \textbf{见证本与精确页位} & \textbf{原始转写 → 墨迹终审} & \textbf{裁决状态} & \textbf{古文字与谱系诊断价值} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{案号} & \textbf{覆核轮次} & \textbf{见证本与精确页位} & \textbf{原始转写 → 墨迹终审} & \textbf{裁决状态} & \textbf{古文字与谱系诊断价值} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{6}{r}{\footnotesize\itshape (Continued on next page)} \\
+\endfoot
+\bottomrule
+\endlastfoot
+\texttt{P01} & 第一轮 & 莱顿 p.33 (f.30v-31r R2) & \texttt{譖} → \texttt{讚} & \texttt{CORRECTED} & 原墨实书 \texttt{讚}（同柏林 p.104），原识别反因读懂释义「诬告」而过度规范化 \\
+\texttt{P02} & 第一轮 & 莱顿 p.96 (f.93v-94r L1) & \texttt{橰} → \texttt{槁} & \texttt{CORRECTED} & 释「撑船竹篙」\texttt{Tequin de caña}，原墨作 \texttt{槁}（木+高），与柏林 p.289 一致 \\
+\texttt{P03} & 第一轮 & 莱顿 p.97 (f.94v-95r L2) & \texttt{enclluase} → \texttt{exellente} & \texttt{CORRECTED} & \texttt{羹} 条释 \texttt{exellente viño}（美酒），纠正 17 世纪草书连笔误读 \\
+\texttt{P04} & 第二轮 & 莱顿 p.150 L2 / 柏林 p.440 & \texttt{陧} / \texttt{隉} → \texttt{臲} & \texttt{CORRECTED} & 双本 OCR 同步失误：两本原墨皆书 \texttt{臲}（U+81F2，臬+危，释 \texttt{peligro}） \\
+\texttt{P05} & 第二轮 & 莱顿 p.128 R2 / 柏林 p.379 & \texttt{𧱟} / \texttt{𧱈} → \texttt{䝏} & \texttt{CORRECTED} & 双本 OCR 同步失误：两本原墨皆书 \texttt{䝏}（豕+婁，释 \texttt{Berraco viejo}） \\
+\texttt{P06} & 第二轮 & 柏林 p.89 (85 c1r1) & \texttt{謉} → \texttt{謉} & \texttt{VERIFIED\_VARIANT} & 柏林确书 \texttt{謉}（言+鬼），莱顿 p.28 确书 \texttt{魗}（壽+鬼），确证写本真迹异文 \\
+\texttt{P07} & 第二轮 & 柏林 p.80 (76 c2r4) & \texttt{掣} → \texttt{制} & \texttt{CORRECTED} & 柏林抄手实漏写底旁 \texttt{手} 而书 \texttt{制}；莱顿 p.25 正作 \texttt{掣}（\texttt{抽取 yè}） \\
+\texttt{P08} & 第二轮 & 柏林 p.499 (493 c2r4) & \texttt{瀟} → \texttt{瀟} & \texttt{VERIFIED\_VARIANT} & \textbf{抄手跳行分离性错讹①}：柏林将邻条 \texttt{消} 释文错抄于 \texttt{瀟} 下；莱顿 p.173 不误 \\
+\texttt{P09} & 第二轮 & 柏林 p.597 (591 c1r3) & \texttt{哂} → \texttt{哂} & \texttt{VERIFIED\_VARIANT} & \textbf{抄手跳行分离性错讹②}：柏林将邻条 \texttt{審} 释文 \texttt{El Juizio final} 错抄于 \texttt{哂} 下；莱顿 p.210 不误 \\
+\texttt{P10} & 第二轮 & 莱顿 p.94 (f.91v-92r L1) & \texttt{Enlcuet} → \texttt{Enleuer} & \texttt{CORRECTED} & 确证莱顿本 \texttt{畀} 条载 17 世纪法语批注 \texttt{Enleuer}（与 p.204 \texttt{auec} 同属法语层） \\
+\end{longtable}
+}
+
+视觉覆核暴露出一个值得计算文献学界警觉的现象：两轮中竟出现 3 组生僻字被双本识别模型\textbf{同步误判}（\texttt{臲}、\texttt{獡}、\texttt{䝏}），另有 \texttt{P01} 那样因识别模型过度依赖西班牙语释义而违背墨迹「强行改字」的案例。可见在古籍手稿对勘中，高倍墨迹目验不可替代。
+
+\subsection*{3.2 写本物质结构与增补层积剖析}
+
+莱顿本与柏林本的差异远不止于词条增删，更深植于两本截然不同的物质形态与流转层积。
+
+第一，\textbf{莱顿本卷末 64 页部首检字系统之谜}。莱顿本在正文之后（数字化 pp. 218–250，共 33 对开页）附有完整的部首检字装置，分为 2 页部首总目（pp. 218–219，共 282 条、276 个独立部首，起于 \texttt{一、乙、丨、冫、人}，终于 \texttt{鼓、嬴、鼻、鼎、興、縣、豐、侖、龜} 及末行 \texttt{Varias 49 64}）与 31 页部首分字索引（pp. 220–250，共 6,353 条），合共 6,635 条。该部首表多达 276 部，明显宽于明末梅膺祚《字彙》（1615）的 214 部体制，而近于明代俗用字书或传教士扩编部首表。更关键的写本学发现在于字目交集核验：莱顿部首索引所收 \textbf{5,616} 个唯一单字中，4,864 字见于双本共享正文，185 字见于莱顿独有正文，另有 \textbf{189} 字不见于莱顿正文、却赫然见于\textbf{柏林本独有正文}（其余 378 字未见于两本正文）。这一交叉格局表明，莱顿本卷末的部首索引并非单纯据现存莱顿正文机械编制而成，它极可能承袭或参照了一部收字更广的早期底本或 1712 年广州毕天祥（Appiani）扩充期间引入的外部字表。
+
+第二，\textbf{莱顿本的中文古字书引注层与法语批注层}。检视莱顿本全书正文，共有 \textbf{359} 个词条附载传统中文小学字书训释及卷叶行次注（格式作 \texttt{c\# f\# l\#} 或 \texttt{k\# f\# l\#}，如 p.4 \texttt{賊} 条「\texttt{劫殺人曰\textasciicircum{} c1 f 59 l 5 劫也 盜也 k1 f 26 l 7}」、p.6 \texttt{奏} 条「\texttt{進 yè c2 f 9 l 4}」），显系华人助手或在华传教士对照《字彙》《韻會》一类明清刻本字书逐叶摘录而成。此外，莱顿本多处散见 17 世纪末至 18 世纪初法语批注（如 p.28 \texttt{州} 条 \texttt{d'une ville qui n'a q 200 demps}、p.94 \texttt{畀} 条 \texttt{Enleuer}、p.204 \texttt{商} 条 \texttt{toui auec Ko}），反映其在广州毕天祥（1712）及随后法籍/欧洲藏家手中的流转痕迹（Oiwamoto, 2026）。
+
+第三，\textbf{柏林本的工楷定本形态、拉丁行间批注层与 p.604 补录页}。柏林本全卷 612 单页，无部首索引，行格舒朗工整，绝大部分词头以大写首字母重标规范音节，且在 6,513 对勘词条中有 \textbf{2,551 条（39.2\%）} 附带工整的拉丁文行间批注。结合柏林选帝侯图书馆（Churfürstliche Bibliothek）17 世纪末的东方抄本入藏史，这类拉丁文批注层与安德烈亚斯·米勒（Andreas Müller）、克里斯蒂安·门采尔（Christian Mentzel）及随后巴耶尔（T. S. Bayer）所处的柏林–圣彼得堡早期汉学圈存在密切学术关联（Lundbæk, 1986; Zwartjes, 2014）。而在正文末尾 pp. 603–604，紧接 \texttt{旋 Xún} 条之后，抄手续录 \texttt{吏 Lí}、\texttt{戶 Hú}、\texttt{禮 Lì}（p.603）及 \texttt{兵 Pīng}、\texttt{刑 Hīng}、\texttt{工 Kūng}（p.604），组成明清中央官制「六部」（\textit{Seis Tribunales}）附录。正是这最后一页 p.604，暴露了全本最显著的正字法断裂（详见第四节）。
+
+\subsection*{3.3 双向互不可推导证明与相对谱系假说}
+
+在经典文献校勘学框架下，莱顿本与柏林本之间\textbf{绝不存在单向母子抄传关系}，证据呈严格双向闭合：
+
+一方面，\textbf{柏林本不可能抄自莱顿本}。柏林本保有至少 419 个莱顿正文未收之单字（含 \texttt{倉} p.8、\texttt{借} p.29、\texttt{再} p.6、\texttt{哉} p.5、\texttt{在} p.6 等常用字）；在莱顿本省去单条拼音、仅凭节首总音统摄的 321 条词条中，柏林本逐条补全音标（空标数为 0）；更重要的是，柏林本在 \texttt{漳}（p.68）、\texttt{爲}（p.158）、\texttt{票}（p.469）与 \texttt{北}（p.484）四条下保留了一手马尼拉、福建与京音实录，而莱顿本同字条下均被删略或简化，后世欧洲抄手无从凭空杜撰。
+
+另一方面，\textbf{莱顿本亦不可能抄自柏林本}。莱顿本不仅保有 827 个柏林未收之独有字、6,635 条部首索引与 359 条中文古字书引注，还在 375 对释义分歧条中保存详备西语例句（柏林本常压缩为单词或 \texttt{Idem.}）。最具决定性的分离性错讹（\textit{errores separativi}）来自次轮墨迹终审：柏林本 p.499 将 \texttt{消} 之释文错抄于邻条 \texttt{瀟} 下（\texttt{P08}），p.597 将 \texttt{審} 之释文（\texttt{El Juizio final jusgar.}）错抄于邻条 \texttt{哂} 下（\texttt{P09}），p.80 又漏写 \texttt{掣} 字底旁 \texttt{手} 而书 \texttt{制}（\texttt{P07}）；莱顿本 p.173（\texttt{瀟}/\texttt{消}）、p.210（\texttt{審}/\texttt{哂}）、p.25（\texttt{掣}）三处则各安其位、墨迹无误。这三处单向抄写败坏彻底排除了莱顿本源自柏林本的可能。
+
+然而，审慎的写本学分析必须止步于证据边界。正如 Zwartjes（2014, 2024）所著录，迪亚斯《汉西辞典》传世尚有\textbf{克拉科夫雅盖隆图书馆原柏林旧藏本、牛津博德利图书馆 }\textbf{\texttt{Marsh 696}}\textbf{、巴黎与梵蒂冈相关抄本}等数部重要见证尚未纳入本次全量对勘。更重要的是，17 世纪传教士辞典不同于封闭的古典文学抄传系统，它是在 1643 至 1712 年长达七十年的传教实践中持续增删、修订与混染的「活态工作工具书」（living lexicographical tradition）。在缺乏外群抄本（outgroups）参校之前，两本互不可推导仅能确证「非母子关系」，尚不足以排他地区分「柏林删略祖本旧文」与「莱顿在 1643–1712 年间后期增补（例如部分古字书引注、部首索引与法语批注）」，亦不能排他地区分「柏林抄手即时将祖本 \texttt{-ng} 改写为 \texttt{-m}」与「柏林直抄一部业已耶稣会化的中间修订底本（$\beta_0$）」。因此，本文将两本关系审慎界定为\textbf{双本相对谱系假说（Provisional Two-Witness Relative Cladogram）}，在祖本与现存写本之间以虚线标示未知中间修订节点：
+
+{\footnotesize
+\begin{verbatim}
+           [Ω] 迪亚斯原稿祖本 (Francisco Díaz, O.P. & Joachim Ko, ca. 1640–1643)
+                     （南京官话主体词汇 + 马尼拉/福建一手注记）
+                                      │
+                  ┌───────────────────┴───────────────────┐
+                  ┆ (未知中间传本/修订层 α1…αn)            ┆ (未知中间传本/修订层 β0…βn)
+                  ▼                                       ▼
+    [莱顿本 Acad. 229] (251 对开页；1712 广州        [柏林本 Ms. sin. 13] (612 单页)
+      Appiani 抄藏扩充；正文 7,939 + 索引 6,635)      • 正文 7,171 条（无部首索引；p.604 附六部）
+    • 西式 -ng (998/0)、词尾 -y、小写起始             • 葡式 -m (1,039/3)、词尾 -i、大写起始、后缀 ᶜ
+    • 保留详备例词与 359 条中文古注；独有 827 字       • 保留漳/爲/票/北完整一手注记；独有 419 字
+    • 附入法语批注层；部首索引含 189 枚柏林独有字      • 出现 瀟/消、哂/審 跳行错位；附拉丁批注 2,551 条
+\end{verbatim}
+}
+
+\textit{(注：传世未纳入本对勘之克拉科夫雅盖隆旧藏本、牛津博德利 }\textit{\texttt{Marsh 696}}\textit{ 及巴黎/梵蒂冈相关传本，待后续纳入外群校勘以定缺失方向。)}
+
+\section*{四、正字法分流、声调一致性与晚明南京官话内证}
+
+\subsection*{4.1 葡式 \texttt{-m = -ng} 正字法史与双本韵尾互补分布}
+
+在西方传教语言学史上，以词尾 \texttt{-m} 拼写汉语官话舌根鼻音 \texttt{-ng}，源于葡萄牙语鼻元音正字法的百年惯例。这一传统始于罗明坚（Michele Ruggieri, S.J.）与利玛窦（Matteo Ricci, S.J.）1583–1588 年编纂的《葡汉辞典》（Ruggieri \& Ricci, 2001），经郭居静（Lazzaro Cattaneo）1598–1599 年五声记音定型，并于 1626 年由金尼阁（Nicolas Trigault, S.J.）《西儒耳目資》系统刊布。与之相对，西班牙道明会士自 1640 年代起（见于迪亚斯莱顿支、万济国 1670 年代《官话辞典》及 1682/1703 年《官话语法》）普遍改用西班牙式 \texttt{-ng} 拼法，以防母语读音将 \texttt{-m} 误作闭口双唇音（Coblin, 2006; Coblin \& Levi, 2000; Zwartjes, 2011, 2024）。万济国《官话语法》（Varo, 1703, Cap. I Adv. 5, p.39 f.7）对此留有明确警示：
+
+\begin{quote}
+\textit{"En los vocabularios de los Padres de la Compª. se hallaran muchos vocablos qᵉ acaban en m; mas nosotros devemos escrivirlos, y hablarlos, como si acabasen en ng y la razon es, porqᵉ los PP.ˢ Portugueses pronunçian la m final abiertos los labios como ng."} （在耶稣会神父的辞典中，可见许多以 \texttt{m} 结尾的词；但我们书写与发音时，必须视同以 \texttt{ng} 结尾，因为葡萄牙神父发词尾 \texttt{m} 时双唇张开，音同 \texttt{ng}。）
+\end{quote}
+
+迪亚斯莱顿本与柏林本恰好在字面上呈现出剧烈的 \texttt{-ng} 与 \texttt{-m} 对立（如 \texttt{漳 chāng / Chām}、\texttt{汀 Tīng / Tīᶜm}、\texttt{風 fūng / Fūm}、\texttt{中 Chūng / Chūm}）。为彻底消除早期多脚本混算导致的「子集塞尾多于母集」口径冲突，本文采用\textbf{同一套统一韵尾解析器}（先剥离 \texttt{c/ / c\textasciicircum{} / c\textbackslash{}} 前置送气号、后缀上标 \texttt{ᶜ} 与校勘括号，再判定韵尾），同步重算双本兼全核心对（\texttt{N = 2,387}）与全对勘集（\texttt{N = 6,513}），并与 \texttt{DHS} 闽南语 M 栏并列对照（表 3）。
+
+\begin{center}\small\textbf{\textbf{表 3：统一解析口径下迪亚斯双本与 }\textbf{\texttt{DHS}}\textbf{ 漳州闽南语字面韵尾分布（}\textbf{\texttt{N = 2,387}}\textbf{ 核心对 × }\textbf{\texttt{N = 6,513}}\textbf{ 全对勘集）}}\end{center}
+
+{
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{longtable}{>{\RaggedRight\arraybackslash}p{4.46cm}>{\RaggedLeft\arraybackslash}p{1.36cm}>{\RaggedLeft\arraybackslash}p{1.15cm}>{\RaggedLeft\arraybackslash}p{0.92cm}>{\RaggedLeft\arraybackslash}p{0.92cm}>{\RaggedLeft\arraybackslash}p{0.92cm}>{\RaggedLeft\arraybackslash}p{0.92cm}>{\RaggedLeft\arraybackslash}p{0.92cm}>{\RaggedLeft\arraybackslash}p{0.92cm}>{\RaggedLeft\arraybackslash}p{1.26cm}}
+\toprule
+\textbf{文献见证与样本口径} & \textbf{\texttt{-V}（开/喉塞）} & \textbf{\texttt{-n}} & \textbf{\texttt{-ng}} & \textbf{\texttt{-m}} & \textbf{\texttt{-p/-t/-k}} & \textbf{\texttt{-l}（卷舌）} & \textbf{鼻化 \texttt{-Vⁿ}} & \textbf{其他 / 省略} & \textbf{合计} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{文献见证与样本口径} & \textbf{\texttt{-V}（开/喉塞）} & \textbf{\texttt{-n}} & \textbf{\texttt{-ng}} & \textbf{\texttt{-m}} & \textbf{\texttt{-p/-t/-k}} & \textbf{\texttt{-l}（卷舌）} & \textbf{鼻化 \texttt{-Vⁿ}} & \textbf{其他 / 省略} & \textbf{合计} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{10}{r}{\footnotesize\itshape (Continued on next page)} \\
+\endfoot
+\bottomrule
+\endlastfoot
+\textbf{莱顿本}（\texttt{N = 2,387}） & 1,417 & 531 & \textbf{435} & \textbf{0} & 0 & 4 & 0 & 0 & \textbf{2,387} \\
+\textbf{柏林本}（\texttt{N = 2,387}） & 1,420 & 523 & \textbf{1} & \textbf{439} & 0 & 4 & 0 & 0 & \textbf{2,387} \\
+\textbf{\texttt{DHS}}\textbf{ 闽南 M 栏}（\texttt{N = 2,387}） & 1,309 & 357 & \textbf{298} & \textbf{115} & \textbf{247} & 1 & 8 & 52 & \textbf{2,387} \\
+\textit{莱顿本全对勘集}（\texttt{N = 6,513}） & 3,796 & 1,384 & \textbf{998} & \textbf{0} & 2* & 12 & 0 & 321 & \textbf{6,513} \\
+\textit{柏林本全对勘集}（\texttt{N = 6,513}） & 4,032 & 1,427 & \textbf{3} & \textbf{1,039} & 0 & 12 & 0 & 0 & \textbf{6,513} \\
+\end{longtable}
+}
+
+{\footnotesize\noindent \textit{注：各行加总均 100\% 闭合于总样本量。}\textit{\texttt{*}}\textit{ 莱顿全对勘集 2 例字面 }\textit{\texttt{-t}}\textit{ 仅见 }\textit{\texttt{恤 Sǔt}}\textit{、}\textit{\texttt{戌 Sǔt}}\textit{（柏林作 }\textit{\texttt{f. Sŭ / Siŭ˙}}\textit{），系孤立拼写变体，在 }\textit{\texttt{N = 2,387}}\textit{ 子集中为 0（严格满足子集 ≤ 母集）。}\textit{\texttt{DHS}}\textit{ M 栏「其他」52 条含 1 条 }\textit{\texttt{-h}}\textit{ 与 51 条非标准字符/残缺/混合注记（如 }\textit{\texttt{chaj}}\textit{、}\textit{\texttt{cuᵛ·}}\textit{、汉字误入栏）；莱顿全对勘集「省略」321 条为承节首总音未单写拼音者。}\par}
+
+表 3 呈现出近乎完全的互补分布（near-complementary distribution）：在 \texttt{N = 2,387} 核心对中，莱顿本为 \texttt{435 -ng / 0 -m}，柏林本为 \texttt{1 -ng / 439 -m}（双侧 Fisher 精确检验 $p < 10^{-250}$，优势比 $\text{OR} = \infty$）；在 \texttt{N = 6,513} 全对勘集中，莱顿本为 \texttt{998 -ng / 0 -m}，柏林本为 \texttt{3 -ng / 1,039 -m}（双侧 Fisher 精确检验 $p < 10^{-600}$，$\text{OR} = \infty$），两本直接构成 \textbf{991} 对「莱顿 \texttt{-ng} ↔ 柏林 \texttt{-m}」对应。与之对照，同期漳州闽南语（\texttt{DHS} M 栏）在同批 2,387 字中清晰三分 \texttt{-ng}（298）、\texttt{-n}（357）与真正的双唇闭口韵 \texttt{-m}（115），另保有 247 个口腔塞尾 \texttt{-p/-t/-k} 字（\texttt{-p} 44、\texttt{-t} 75、\texttt{-k} 128）。这组数据直接证实柏林本（及后来 1730 年巴耶尔卷二沿用的 \texttt{fum}、\texttt{chum}、\texttt{xam}）的 \texttt{-m} 尾属于葡式正字法，绝非闭口韵语音。
+
+更耐人寻味的是柏林本正字法的「混血」特征与卷末断裂。一方面，柏林本在 600 页主辞典正文（pp. 5–602）通篇执行葡式 \texttt{-m}（1,039/1,039，纪律率 100\%），却同时大量使用道明会专属的后缀送气上标 \texttt{ᶜ}（全本 1,207 例）与万济国所谓 \texttt{puntillo} 上加点 \texttt{˙}（核心对 69 例），呈现「耶稣会葡式韵尾 + 道明会送气/元音附标」的跨修会混合面貌。另一方面，追查柏林本全书仅有的 \textbf{3 例 }\textbf{\texttt{-ng}}（\texttt{兵 Pīng}、\texttt{刑 Hīng}、\texttt{工 Kūng}），发现它们 100\% 集中于全书最后一页正文 p.604 的「六部」官制补录页（紧接 p.603 \texttt{吏/戶/禮}）。从写本生成机制看，这一层积断裂支持两种同样合理的解释：其一，柏林本（或其直接中间底本 $\beta_0$）是在澳门、广州或欧洲跨修会接触圈中经由熟悉耶稣会葡式拼法的抄手系统转写而成，唯独在卷末补添明清行政官制表时另据一份西班牙道明会来源的词汇单照录，故骤然露出 \texttt{-ng}；其二，该补录页系后手依西班牙系底本续添。无论哪种路径，p.604 的 3 例 \texttt{-ng} 都进一步证明柏林本的 \texttt{-m} 属于书写转写层而非方言音系层。
+
+\subsection*{4.2 声调附标、5×5 混淆矩阵与统一送气统计}
+
+除 \texttt{-ng/-m} 外，双本在书写习惯上还存在三项高度规则的单向分化：第一，在 6,513 对词条中，莱顿作词尾 \texttt{-y} 而柏林作 \texttt{-i} 者达 \textbf{798 例（12.3\%）}（如 \texttt{Kuéy / Kuéi}、\texttt{Lý / Lí}、\texttt{poéy / Poéi}），反向为 0 例；第二，全本正文首字母统计中，莱顿词首 \texttt{i-} 为 0 例、悉数归于 \texttt{y-}（769 例），柏林则析分为 \texttt{i-}（228 例）与 \texttt{y-}（470 例）；第三，莱顿小写起始而柏林大写起始者占 3,692 例（56.7\%），双本皆大写者 2,125 例（32.6\%），皆小写者仅 58 例（0.9\%）。
+
+关于声调附标与送气标号，既有草稿曾混用「附标出现次数」与「互斥主调类归属」，致使入声 \texttt{breve (114) + caron (289) = 403} 与合并入声字数 \texttt{397} 产生表面冲突，亦因左右两列送气正则不统一而出现核心对 \texttt{223} 大于全本 \texttt{220} 的违和。本文在此彻底分离两套口径并统一送气解析正则（\texttt{ᶜ / ʽ / ‘ / ' / c/ / c\textasciicircum{} / c\textbackslash{}}），重算结果列于表 4。
+
+\begin{center}\small\textbf{\textbf{表 4：迪亚斯双本互斥主调类归属、附标字形分布与统一送气标号统计（}\textbf{\texttt{N = 2,387}}\textbf{ × 全本正文）}}\end{center}
+
+{
+\footnotesize
+\setlength{\tabcolsep}{5pt}
+\begin{longtable}{>{\RaggedRight\arraybackslash}p{4.56cm}>{\RaggedLeft\arraybackslash}p{1.03cm}>{\RaggedLeft\arraybackslash}p{1.03cm}>{\Centering\arraybackslash}p{2.47cm}>{\Centering\arraybackslash}p{3.31cm}>{\RaggedLeft\arraybackslash}p{1.37cm}}
+\toprule
+\textbf{官话调类与附标形态（据 Varo 1703, ff. 9–12）} & \textbf{核心对互斥主调（莱顿）} & \textbf{核心对互斥主调（柏林）} & \textbf{核心对附标现次（莱顿 / 柏林）} & \textbf{全本正文附标现次（莱顿 / 柏林）} & \textbf{全本比值（柏林/莱顿）} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{官话调类与附标形态（据 Varo 1703, ff. 9–12）} & \textbf{核心对互斥主调（莱顿）} & \textbf{核心对互斥主调（柏林）} & \textbf{核心对附标现次（莱顿 / 柏林）} & \textbf{全本正文附标现次（莱顿 / 柏林）} & \textbf{全本比值（柏林/莱顿）} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{6}{r}{\footnotesize\itshape (Continued on next page)} \\
+\endfoot
+\bottomrule
+\endlastfoot
+第 1 调 \textbf{阴平}（平横 \texttt{¯}） & 481 & 486 & 484 / 486 & 1,513 / 1,484 & \texttt{0.98×} \\
+第 2 调 \textbf{阳平}（尖顶 \texttt{\textasciicircum{}}） & 453 & 447 & 455 / 448 & 1,539 / 1,552 & \texttt{1.01×} \\
+第 3 调 \textbf{上声}（降斜 \texttt{`}） & 382 & 375 & 382 / 377 & 1,342 / 1,313 & \texttt{0.98×} \\
+第 4 调 \textbf{去声}（升斜 \texttt{´}） & 668 & 682 & 668 / 690 & 1,873 / 1,857 & \texttt{0.99×} \\
+第 5 调 \textbf{入声}（合并 \texttt{˘ ∪ ˇ}） & \textbf{397} & \textbf{397} & ˘ 114, ˇ 289 / ˘ 319, ˇ 78 & ˘ 406, ˇ 933 / ˘ 1,029, ˇ 253 & \texttt{˘ 2.53× / ˇ 0.27×} \\
+无标调项 & 6 & 0 & – & – & – \\
+\textbf{互斥主调总计} & \textbf{2,387} & \textbf{2,387} & \textit{（见表注）} & \textit{（非互斥现次）} & – \\
+统一口径送气标号（\texttt{ᶜ/ʽ/'/c//c\textasciicircum{}/c\textbackslash{}}） & – & – & 223 / 483 & 373 / 1,207 & \texttt{3.24×} \\
+上加点 \texttt{˙}（\textit{puntillo}） & – & – & 0 / 69 & – & – \\
+波浪号 \texttt{\textasciitilde{}}（缩略/鼻化） & – & – & 0 / 2 & 0 / 7 & – \\
+\end{longtable}
+}
+
+{\footnotesize\noindent \textit{注：莱顿核心对 }\textit{\texttt{breve (114) + caron (289) = 403}}\textit{ 与互斥入声字数 }\textit{\texttt{397}}\textit{ 恰好相差 }\textbf{\textit{6}}\textit{ 条，全系同一词条同时加施短弧与折角所致（}\textit{\texttt{嚼/酌/雀/鵲 çĭǒ}}\textit{ 4 条、}\textit{\texttt{怯/慊 cŭ Kiě}}\textit{ 2 条，并集 }\textit{\texttt{114 + 289 - 6 = 397}}\textit{）；柏林无重叠（}\textit{\texttt{319 + 78 = 397}}\textit{）。另莱顿有 5 条同词双调符（}\textit{\texttt{全/泉 çīuên}}\textit{、}\textit{\texttt{切/妾/竊 çīĕ}}\textit{），柏林有 11 条 }\textit{\texttt{/}}\textit{ 隔开之又读双调项（如 }\textit{\texttt{偕 Kiāi / Cáy}}\textit{、}\textit{\texttt{債 Chài / Chái}}\textit{、}\textit{\texttt{甲 Kiă / Câ}}\textit{），故非互斥附标总现次略高于 2,387。表中所有调类均已依 Varo (1703, ff. 9–12) 与迪亚斯实词正本清源（修正早期自动化脚本按现代拼音反转 }\textit{\texttt{acute/grave}}\textit{ 之标签误标）。}\par}
+
+为进一步量化双本五声系统的一致程度并诊断分歧来源，表 5 列出 \texttt{N = 2,387} 核心对的完整 5×5 声调混淆矩阵。
+
+\begin{center}\small\textbf{\textbf{表 5：迪亚斯莱顿本（行）× 柏林本（列）五声主调类 5×5 混淆矩阵（}\textbf{\texttt{N = 2,387}}\textbf{）}}\end{center}
+
+{
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{longtable}{>{\RaggedRight\arraybackslash}p{1.97cm}>{\RaggedLeft\arraybackslash}p{1.74cm}>{\RaggedLeft\arraybackslash}p{1.74cm}>{\RaggedLeft\arraybackslash}p{1.74cm}>{\RaggedLeft\arraybackslash}p{1.74cm}>{\RaggedLeft\arraybackslash}p{1.74cm}>{\RaggedLeft\arraybackslash}p{1.74cm}>{\RaggedLeft\arraybackslash}p{1.74cm}}
+\toprule
+\textbf{莱顿 \textbackslash{} 柏林} & \textbf{1 阴平} & \textbf{2 阳平} & \textbf{3 上声} & \textbf{4 去声} & \textbf{5 入声} & \textbf{无标} & \textbf{合计} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{莱顿 \textbackslash{} 柏林} & \textbf{1 阴平} & \textbf{2 阳平} & \textbf{3 上声} & \textbf{4 去声} & \textbf{5 入声} & \textbf{无标} & \textbf{合计} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{8}{r}{\footnotesize\itshape (Continued on next page)} \\
+\endfoot
+\bottomrule
+\endlastfoot
+\textbf{1 阴平} & \textbf{454} & 7 & 3 & 16 & 1 & 0 & \textbf{481} \\
+\textbf{2 阳平} & 10 & \textbf{421} & 4 & 16 & 2 & 0 & \textbf{453} \\
+\textbf{3 上声} & 3 & 4 & \textbf{351} & 24 & 0 & 0 & \textbf{382} \\
+\textbf{4 去声} & 18 & 14 & 17 & \textbf{610} & 9 & 0 & \textbf{668} \\
+\textbf{5 入声} & 1 & 0 & 0 & 13 & \textbf{383} & 0 & \textbf{397} \\
+\textbf{无标} & 0 & 1 & 0 & 3 & 2 & 0 & \textbf{6} \\
+\textbf{合计} & \textbf{486} & \textbf{447} & \textbf{375} & \textbf{682} & \textbf{397} & \textbf{0} & \textbf{2,387} \\
+\end{longtable}
+}
+
+统计检定显示，双本在 \texttt{N = 2,387} 核心对中的五声精确一致率为 \textbf{92.96\%}（\texttt{2,219 / 2,387}）；剔除莱顿 6 条无标项后，双标子集一致率达 \textbf{93.20\%}（\texttt{2,219 / 2,381}），\textbf{Cohen's }$\kappa = 0.9139$\textbf{（95\% CI }\textbf{\texttt{[0.9011, 0.9267]}}\textbf{）}。若将视野放宽至全对勘集全部 \textbf{6,178} 条双本皆标声调的成对词条，一致率更高达 \textbf{95.10\%}（\texttt{5,875 / 6,178}），\textbf{Cohen's }$\kappa = 0.9383$\textbf{（95\% CI }\textbf{\texttt{[0.9316, 0.9451]}}\textbf{）}。混淆矩阵同时揭示，核心对中 162 条双标分歧并非随机散落，而是高度集中于手写草体最易混笔的三组邻近符号：降斜上声与升斜去声互混 41 例（24 + 17）、平横阴平与升斜去声互混 34 例（16 + 18）、尖顶阳平与升斜去声互混 30 例（16 + 14），三者合占全部双标分歧的 64.8\%。结合表 4 中入声 \texttt{breve / caron} 的完美互补（合并后同为 397 字）以及柏林本系统保留上加点 \texttt{˙}（69 例）与高频送气上标 \texttt{ᶜ}（\texttt{3.24×}），可以确认莱顿与柏林两本共享完全同一套明末南京官话五声音系底层。
+
+\subsection*{4.3 晚明南京官话五大音韵内证核验}
+
+按照柯蔚南（Coblin, 2000, 2006, 2007）与千葉謙悟（2019）界定晚明江淮/南京官话的音系标准，仅凭五声与微母尚不足以定性，还须检验尖团分合、疑母留存及 \texttt{n-/l-} 分混等核心内证。直接检索迪亚斯双本 6,513 对共享词条（覆盖 5,733 唯一字），五大诊断指标全数成立：
+
+\begin{enumerate}
+  \item \textbf{尖团严分（见晓组细音不腭化）}：共有 \textbf{716} 个唯一汉字在细音 \texttt{i / y} 前严格保留舌根/喉音 \texttt{ki- / hi- / ky- / hy-}（如 \texttt{京 Kīng}、\texttt{交 Kiāo}、\texttt{下 hiá}、\texttt{久 Kièu}、\texttt{乞 c/ Kĭ}、\texttt{享 hiàng}），与 \textbf{176} 个精组细音 \texttt{çi- / si-} 字（如 \texttt{仙 siēn}、\texttt{信 Sín}、\texttt{削 Siǒ}、\texttt{泉 çīuên}、\texttt{卸 sié}）泾渭分明，未见清中叶以后的腭化合流。
+  \item \textbf{疑母与影疑合口 }\textbf{\texttt{g-}}\textbf{ 留存}：共有 \textbf{175} 个唯一汉字保留舌根浊音记法 \texttt{g-}（如 \texttt{五 gù}、\texttt{傲 gáo}、\texttt{澳 gáo}、\texttt{俄 gô}、\texttt{仰 gâng}、\texttt{偶 gèu}、\texttt{危 goêy}、\texttt{卧 go}），与万济国《官话辞典》（Coblin, 2006）中的 \texttt{ng- / g-} 疑母格局高度契合。
+  \item \textbf{微母与合口零声母 }\textbf{\texttt{v-}}\textbf{ 独立成列}：共有 \textbf{110} 个唯一汉字以 \texttt{v-} 起始（如 \texttt{萬 Vuán}、\texttt{物 Vuě}、\texttt{文 Vuên}、\texttt{亡 Vuâng}、\texttt{務 Vú}）。
+  \item \textbf{\texttt{n-}}\textbf{ 与 }\textbf{\texttt{l-}}\textbf{ 严格分立}：共有 \textbf{144} 个唯一汉字作 \texttt{n-}、\textbf{384} 个作 \texttt{l-}，同字兼见 \texttt{n-} 与 \texttt{l-} 两读者全本仅 \textbf{1} 字，表明迪亚斯所记系不混 \texttt{n/l} 的标准下江/南京官话，迥异于西南官话或湖广腔。
+  \item \textbf{独立第 5 调喉塞入声}：共有 \textbf{1,018} 个唯一汉字标示短弧/折角第 5 调，且除孤立 2 例字面 \texttt{-t} 外全无口腔塞尾，体现晚明南京官话「塞尾合流为喉塞、仍独立成调」的典型阶段。
+\end{enumerate}
+
+至于外部独立校勘验证，大岩本幸次（Oiwamoto, 2026）近来发表了莱顿本 \texttt{Çào–Ç'iǒ} 音节区间（分布于莱顿本前 20 页 \texttt{ç-} 音节段）的精校翻刻。因目前尚未获取该文机读全表，本文暂不虚构逐条一致率，而将本数字化转写与大岩本翻刻的逐字对账列为后续独立外部验证的首要工作。
+
+\section*{五、官话辞典内嵌的马尼拉与福建微史层积及「北 \texttt{Poéi kīm}」再考}
+
+虽然迪亚斯辞典的标的语言是晚明南京官话，但迪亚斯 1635–1646 年间往返福建福安、寿宁、福州教区与菲律宾巴丹、马尼拉的传教经历，以及华人助手 Joachim Ko 的深度参与，在辞典释义中留下了清晰的地域与跨海社会层积。全量检索两本正文，共提取 \textbf{13 组}一手地域、方言与京宁语音注记（\texttt{DN-01} 至 \texttt{DN-13}，表 6）。
+
+\begin{center}\small\textbf{\textbf{表 6：迪亚斯（1643）双本内嵌闽南、福建、生理人与京宁语音注记全量清单}}\end{center}
+
+{
+\small
+\setlength{\tabcolsep}{5pt}
+\begin{longtable}{>{\Centering\arraybackslash}p{1.14cm}>{\RaggedRight\arraybackslash}p{1.14cm}>{\Centering\arraybackslash}p{1.14cm}>{\RaggedRight\arraybackslash}p{5.34cm}>{\RaggedRight\arraybackslash}p{5.34cm}}
+\toprule
+\textbf{编号} & \textbf{类别} & \textbf{汉字} & \textbf{莱顿本 (\texttt{Acad. 229}) 页位、音标与原文} & \textbf{柏林本 (\texttt{Ms. sin. 13}) 页位、音标与原文} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{编号} & \textbf{类别} & \textbf{汉字} & \textbf{莱顿本 (\texttt{Acad. 229}) 页位、音标与原文} & \textbf{柏林本 (\texttt{Ms. sin. 13}) 页位、音标与原文} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{5}{r}{\footnotesize\itshape (Continued on next page)} \\
+\endfoot
+\bottomrule
+\endlastfoot
+\texttt{DN-01} & 漳州与生理人 & \textbf{漳} & p.22 (f.19v-20r L2) \texttt{chāng}: \texttt{"\textasciicircum{} chēu vna ciudad en la proua de fǒ Kīen"} & p.68 (64. 3) \texttt{Chām}: \texttt{"Una çiudad que se llama Cham cheū, de donde son los Sangleyos de Manila."} \\
+\texttt{DN-02} & 福建地域词义 & \textbf{爲} & p.52 (f.49v-50r R2) \texttt{goéy}: \texttt{"Por amor \textasciicircum{} xîn mò por q. razon o Causa."} & p.158 (154 3) \texttt{Goéi}: \texttt{"Por amor, quare. preguntando. 1. xín mò = ayudar. para esta ultima signºn usan de el en la prou.ª de fŏ kiēn īn. 1. por causa respondiendo."} \\
+\texttt{DN-03} & 福建古称 & \textbf{閩} & p.143 (f.139v-140r R1) \texttt{Mîn}: \texttt{"Kiu \textasciitilde{} prou.a de fǒ Kién"} & p.423 (419 c1r4) \texttt{Mîn}: \texttt{"La Provinçia de Fŏ kién."} \\
+\texttt{DN-04} & 福建省城 & \textbf{州} & p.28 (f.25v-26r L2) \texttt{Cheū}: \texttt{"nombre de las ciudades de 2º grado vt fūcheū... nre de la metropoli de fō Kien fū \textasciitilde{}..."} & p.87 (83 1) \texttt{Chēu}: \texttt{"Metropoli de fǒ kién fǒ cheu."} \\
+\texttt{DN-05} & 福建州府 & \textbf{汀} & p.193 (189v-190r L1) \texttt{c/ Tīng}: \texttt{"Lugar arenoso Cerca del agua. \textasciicircum{} chēu vna Ciudad de fǒ Kién."} & p.553 (547 2) \texttt{Tīᶜm}: \texttt{"Lugar arenoso, sercado de agua isleta, y una çiudad de Fŏ kien."} \\
+\texttt{DN-06} & 闽东教区地名 & \textbf{澳} & p.50 (f.47v-48r L1) \texttt{gáo}: \texttt{"Tierra cuya tres partes cerca el Agua vt a Macào. \textasciitilde{} muên El puerto de macao. nân \textasciitilde{} pueblo en el partido de xēa nîng"} & p.150 (146 3) \texttt{Gaó}: \texttt{"Tierra cuyas tres partes çerca el agua ut amaçao. nân. 1. puebº. en el partido de xèu nîng."} \\
+\texttt{DN-07} & 马尼拉华商贸易 & \textbf{橘} & p.105 (102v-103r R2) \texttt{Kĭ}: \texttt{"naranjillas redondas de corteça delgada de las q̃ traen a Manilha. \textasciicircum{} çù id."} & p.318 (314 1) \texttt{Kiĕ̇ [later hand: kiŭ]}: \texttt{"Naranjillas redondetas de corteça, o cascara del gada, que llevan a manila muchas. [later hand: cortex, manile]"} \\
+\texttt{DN-08} & 马尼拉华商贸易 & \textbf{橘} & p.112 (109v-110r L2) \texttt{Kiŭ}: \texttt{"\textasciicircum{} çù naranjillas pequeñas q̃ llevan a manilla"} & p.337 (333 3) \texttt{Kiŭ̇}: \texttt{"Naranjillas pequeñas que traen a manila."} \\
+\texttt{DN-09} & 马尼拉殖民行政 & \textbf{票} & p.161 (157v-158r L1) \texttt{p'iáo}: \texttt{"pây \textasciitilde{} mandamto. o despacho de Mandn. ut licencia pa. algo. chū \textasciitilde{} sacar las tales licencias. chỳ \textasciitilde{} Cedulas"} & p.469 (463 c1r4) \texttt{Piáoᶜ}: \texttt{"Mandamiento, çedula del Juez : ut lizenzia a quien manila . Kāŷᶜ . \textasciicircum{} . Mandamientos de los Juezes . Chǐ . \textasciicircum{} . Çedulas = Chūᶜ . \textasciicircum{} . Sacar las como las licençias en Manila ."} \\
+\texttt{DN-10} & 方言元语言观 & \textbf{土} & p.195 (191v-192r R2) \texttt{c/ Tù}: \texttt{"Tierra. nŷ \textasciicircum{} barro. \textasciicircum{} īn tonillo de la T.a \textasciicircum{} fǒ costumbre de la T.a..."} & p.560 (554 3) \texttt{Tùᶜ}: \texttt{"Tierra. Nî. \textasciicircum{}. = Chàn. Lo que brota = \textasciicircum{}. Ŷn. Habla o lengua de la tierra. \textasciicircum{}. Jîn. Los naturales de ella..."} \\
+\texttt{DN-11} & 京宁语音与古训 & \textbf{北} & p.166 (162v-163r R2) \texttt{poéy}: \texttt{"diferenciarse ser diversos."} & p.484 (478 3) \texttt{Poéi}: \texttt{"1. Kīm. Assi se llama los de la corte assi mesmos; ya la mesmos, ya la mesma corte la llaman algunos ansi, lo ordinario es Pĕ kīm."} \\
+\texttt{DN-12} & 地理视角对照 & \textbf{泉} & p.14 (f.11v-12r L1) \texttt{çīuên}: \texttt{"yuên origen. principio. tēu id. \textasciicircum{} xùy agua de fuente manancial..."} & p.46 (42 1) \texttt{Çiuênᶜ}: \texttt{"Y uên. 1. Origen principio = fuente manantial de agua 1. xùi."} \\
+\texttt{DN-13} & 马尼拉海商词汇 & \textbf{艦} & p.61 (f.58v-59r V2) \texttt{hièn}: \texttt{"\textasciicircum{} chuên Champanes al modo de arca de noe Cubiertas con tablaçon donde de ord.io se viue."} & p.183 (179 3) \texttt{Hién}: \texttt{"1. Chuên. Champanes a modo de el arca donde viven como en casa."} \\
+\end{longtable}
+}
+
+表 6 勾勒出 1640 年代道明会辞书编纂的时空坐标。其一，地理视野呈「漳州、福州、福安–寿宁、汀州并重而略泉州」的鲜明格局：柏林本 p.68 \texttt{漳} 条直书「此城名为漳州（\texttt{Cham cheū}），马尼拉生理人即源于此地」，而双本 \texttt{泉} 条（\texttt{DN-12}）均仅释「源泉」本义而未提泉州；相对地，\texttt{澳} 条（\texttt{DN-06}，亦保留中古疑母 \texttt{gáo}）在澳门之外专门附记「寿宁县属南澳（\texttt{nân \textasciitilde{} pueblo en el partido de xèu nîng}）」，而明末寿宁县属建宁府东陲、紧邻福宁州福安县，正是道明会 1630–1640 年代避难与秘密牧灵的核心山地走廊。其二，柏林本 p.469 \texttt{票} 条（\texttt{DN-09}）出现一段极具古文字学价值的现场指纹：\texttt{ut lizenzia a quien manila}。按 17 世纪西班牙语手稿连写习惯，\texttt{a quien manila} 实系抄手将 \texttt{aquí en Manila}（「在此地马尼拉」）误连所致，这一第一人称空间指示词直接证实原稿确曾成书于马尼拉本地（呼应龙彼得对巴丹/马尼拉成书地的考证），并以当地总督府向华侨核发的居留票（\textit{licencias}）比附中国官府牌票。其三，柏林本 p.158 \texttt{爲} 条特记「帮助（\texttt{ayudar}）」一义「唯在福建省使用」，双本 \texttt{土} 条皆专收「土音」（莱顿释 \texttt{tonillo de la T.a}，柏林释 \texttt{Habla o lengua de la tierra}），反映编者对地域词义与方言差异的高度自觉。
+
+与此同时，全量检索双本西语释文中的大帆船–马尼拉接触借词（表 7），可见源于闽南语「三板」「竹篙」的 \texttt{champán}、\texttt{tequín}，源于菲律宾他加禄语的 \texttt{buyo}、\texttt{bonga}、\texttt{ganta}，以及经墨西哥大帆船传入的纳瓦特尔语 \texttt{petate}、\texttt{camote} 频频穿插于这部官话辞典之中。
+
+\begin{center}\small\textbf{\textbf{表 7：迪亚斯（1643）双本西语释文中的马尼拉–闽南–大帆船接触借词实测频次}}\end{center}
+
+{
+\small
+\setlength{\tabcolsep}{5pt}
+\begin{longtable}{>{\RaggedRight\arraybackslash}p{3.41cm}>{\RaggedLeft\arraybackslash}p{1.53cm}>{\RaggedLeft\arraybackslash}p{1.53cm}>{\RaggedRight\arraybackslash}p{8.01cm}}
+\toprule
+\textbf{接触借词} & \textbf{莱顿本频次} & \textbf{柏林本频次} & \textbf{词源与 17 世纪马尼拉社会语境} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{接触借词} & \textbf{莱顿本频次} & \textbf{柏林本频次} & \textbf{词源与 17 世纪马尼拉社会语境} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{4}{r}{\footnotesize\itshape (Continued on next page)} \\
+\endfoot
+\bottomrule
+\endlastfoot
+\texttt{champán}（舢板/三板船） & 7 & 11 & 源自闽南语「三板」，马尼拉对华商住家舱船通用西语借词 \\
+\texttt{petate}（草席） & 7 & 3 & 纳瓦特尔语经墨西哥大帆船传入马尼拉西语（如 \texttt{簀} 条） \\
+\texttt{buyo}（槟榔叶/荖叶） & 5 & 3 & 他加禄语借词，马尼拉日常嚼食习俗 \\
+\texttt{tequín}（竹篙） & 3 & 4 & 源自闽南语「竹篙/撑船篙」（见莱顿 p.96 \texttt{槁} 等词条） \\
+\texttt{bonga}（槟榔果） & 2 & 2 & 他加禄语借词（\textit{bunga}），常与 \texttt{buyo} 并举 \\
+\texttt{ganta}（干答/斗量） & 2 & 2 & 菲律宾谷物容量单位（\texttt{UB Ms. 1027} 与万济国 f.17 皆以「斗」对译） \\
+\texttt{tael}（银两） & 4 & 0 & 经马来语/葡西语流通的中国银两衡制单位 \\
+\texttt{camote}（番薯） & 1 & 1 & 纳瓦特尔语经大帆船传入菲律宾与闽南 \\
+\texttt{condorín}（银分） & 1 & 0 & 经马来语流通的中国衡制「分」单位 \\
+\texttt{martavana}（马打万大瓮） & 0 & 1 & 南洋航路常见大型中国陶瓮（柏林 p.101 \texttt{埕} 条作 \texttt{martava=na}） \\
+\end{longtable}
+}
+
+最后，\textbf{\texttt{DN-11}}\textbf{ 柏林本 p.484 }\textbf{\texttt{北 Poéi kīm}}\textbf{ 注记须作更审慎的音韵学再考}。柏林本在去声 \texttt{Poéi} 字头下录 \texttt{北} 字并注：「\texttt{1. Kīm. Assi se llama los de la corte assi mesmos; ya la mesmos, ya la mesma corte la llaman algunos ansi, lo ordinario es Pĕ kīm.}（北京 \texttt{Poéi kīm}：京师之人如此自称，亦有人以此称京师本身，然通行常音仍作 \texttt{Pĕ kīm}）」。若仅孤立阅读柏林本，易将此条径断为清初北京话德韵入声字「北」（中古 \textit{pək}）完成舒化为现代上声 \textit{běi} 的绝对时间锚点。然而，对照莱顿本与柏林本双处「北」字词条便会发现复杂纠葛：其一，两本均在入声条下录有常规方位义「北」（莱顿 p.157 \texttt{pě}「\texttt{\textasciitilde{} Kiě El polo de norte}」，柏林 p.456 \texttt{Pǎoᶜ / Pě}「\texttt{Norte}」）；其二，\textbf{莱顿本 p.166 在同一个去声 }\textbf{\texttt{poéy}}\textbf{ 字头下录有 }\textbf{\texttt{北}}\textbf{ 字，释作 }\textbf{\texttt{diferenciarse ser diversos}}\textbf{（即经典古训「北，乖也、违背也」，古去声 }\textbf{\textit{bèi}}\textbf{ 读音）}。
+
+在明清官话与戏曲北音史中，「北」字的德韵入声舒化复元音读法（\textit{pei}）与古去声「背离」读音（\textit{bèi}）同音节而异声调（Coblin, 2000, 2006）。柏林本之所以将京师自称 \texttt{Poéi kīm} 寄录于去声 \texttt{Poéi} 而非上声 \texttt{Poèi} 条下，存在两种非互斥的可能：一是 1643 年前后北方/京师口语已出现「北」字入声脱落塞尾、复元音化为 \textit{pei} 类的京音变体，编者顺手将其附注于既有同母同韵的去声 \texttt{Poéi} 条下（而柏林抄手删去了莱顿本保存的「违背」古训）；二是早期京音或传教士耳辨中，\texttt{Poéi} 的声调归类本就与去声相近。无论如何，柏林 p.484 确证了 1643 年通行南京官话仍稳守入声 \texttt{Pĕ kīm} 而京师已现复元音舒化读法 \texttt{Poéi kīm} 的共时差异，但对其声调归属必须结合莱顿 p.166 古去声 \texttt{poéy} 审慎解读，不可简化为单一声调演变断点。
+
+\section*{六、1593–1730 道明会官闽双轨音系对照与「福建腔官话」再审}
+
+将迪亚斯双本嵌入 1593–1730 年道明会官闽纯单字黄金对账集（\texttt{N = 2,598}）与三轨核心集（\texttt{N = 1,405}），可在统一单字尺度上检验晚明南京官话与同期漳州闽南语的系统边界，并对 \texttt{DHS} 官话 R 栏的「福建腔官话」假说进行严格去混杂重估。
+
+\subsection*{6.1 声母对应与 \texttt{DHS} 闽南栏 OCR 残差审计}
+
+表 8 呈现黄金集（\texttt{N = 2,598}）中五大核心官话声母在 17 世纪漳州话（\texttt{DHS} M 栏）中的对应分布。
+
+\begin{center}\small\textbf{\textbf{表 8：晚明南京官话（Díaz 1643）× 17 世纪漳州话（}\textbf{\texttt{DHS}}\textbf{ M 栏）五大核心声母定量对应（}\textbf{\texttt{N = 2,598}}\textbf{）}}\end{center}
+
+{
+\small
+\setlength{\tabcolsep}{5pt}
+\begin{longtable}{>{\RaggedRight\arraybackslash}p{1.92cm}>{\RaggedLeft\arraybackslash}p{1.52cm}>{\RaggedRight\arraybackslash}p{5.52cm}>{\RaggedRight\arraybackslash}p{5.52cm}}
+\toprule
+\textbf{官话声母类别（Díaz 1643）} & \textbf{样本数} & \textbf{\texttt{DHS} M 栏主要声母对应分布（含 OCR 残差标注）} & \textbf{历史音韵学释义与代表例字（官 / 闽）} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{官话声母类别（Díaz 1643）} & \textbf{样本数} & \textbf{\texttt{DHS} M 栏主要声母对应分布（含 OCR 残差标注）} & \textbf{历史音韵学释义与代表例字（官 / 闽）} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{4}{r}{\footnotesize\itshape (Continued on next page)} \\
+\endfoot
+\bottomrule
+\endlastfoot
+\textbf{官话 }\textbf{\texttt{f-}}（非敷奉） & 83 & \texttt{h-} 56 (67.5\%), \texttt{p-} 19 (22.9\%), \texttt{b-} 3 (3.6\%), \texttt{f-}* 2 (2.4\%), 余 3 (3.6\%) & 清晰呈现闽南语文白两层：白读留双唇塞音 \texttt{p-}（「古无轻唇音」），文读转喉擦音 \texttt{h-}（乏 \texttt{fǎ/hŭat}、付 \texttt{Fú/hū}、伏 \texttt{fó/hōg}、吠 \texttt{fý/pùi}、坂 \texttt{fàn/pan.}、坊 \texttt{fāng/pang}） \\
+\textbf{官话 }\textbf{\texttt{v-}}（微母/合口零声母） & 49 & \texttt{b-} 25 (51.0\%), \texttt{Ø-} 9 (18.4\%), \texttt{v-} 4 (8.2\%), \texttt{h-} 2 (4.1\%), \texttt{g-} 2 (4.1\%), 余 7 (14.3\%) & 官话 \texttt{v-} 在漳州话中逾半对应浊双唇塞音 \texttt{b-}（承中古微母 \texttt{*mj-} 塞化层），合口零声母对应 \texttt{u-}（亡 \texttt{Vuâng/bōng}、務 \texttt{Vú/bú.}、物 \texttt{Vuě/Buṽ}、味 \texttt{Vúy/bȳ}、文 \texttt{Vuên/bûn}、歪 \texttt{vāy/uǎy}） \\
+\textbf{官话 }\textbf{\texttt{ch-}}（知徹澄/照穿床） & 259 & \texttt{ch-} 136 (52.5\%), \texttt{t-} 62 (23.9\%), \texttt{f-}* 14 (5.4\%), \texttt{s-} 12 (4.6\%), \texttt{h-} 7 (2.7\%), 余 28 (10.8\%) & 官话翘舌 \texttt{ch-} 近四分之一在漳州话留舌尖塞音 \texttt{t-}（「古无舌上音」知组），其余归平舌 \texttt{ch-}（丈 \texttt{cháng/Tiang}、中 \texttt{Chūng/Tiǒng.}、丑 \texttt{chèu/Tiu}、之 \texttt{Chī/chý}） \\
+\textbf{官话 }\textbf{\texttt{x-}}（审禅书船 \texttt{sh-}） & 120 & \texttt{s-} 73 (60.8\%), \texttt{ch-} 24 (20.0\%), \texttt{f-}* 4 (3.3\%), \texttt{c-} 3 (2.5\%), \texttt{g-} 3 (2.5\%), 余 13 (10.8\%) & 官话翘舌擦音 \texttt{x-}（\texttt{[ʂ]}）在漳州话逾六成对应平舌 \texttt{s-}，两成对应 \texttt{ch-}（世 \texttt{xý/sey}、丞 \texttt{xîng/sīn}、上 \texttt{xáng/chió}、十 \texttt{xě/chap: ᴉ. sīp}） \\
+\textbf{官话 }\textbf{\texttt{j-}}（日母 \texttt{r-}） & 35 & \texttt{x-} 26 (74.3\%), \texttt{l-} 4 (11.4\%), \texttt{ch-} 1 (2.9\%), \texttt{n-} 1 (2.9\%), \texttt{b-} 1 (2.9\%), 余 2 (5.7\%) & 官话日母 \texttt{j-} 在 \texttt{DHS} 闽南栏近四分之三记作 \texttt{x-}（表漳州浊龈腭擦塞音 \texttt{[ʑ/dz]}，与官话 \texttt{x-=[ʂ]} 异值），白读对应 \texttt{l-}（仁 \texttt{Jîn/xin}、任 \texttt{Jín/xĭm.}、人 \texttt{Jîn/lang: xin}、乳 \texttt{Jù/leng: xú}） \\
+\end{longtable}
+}
+
+{\footnotesize\noindent \textit{注：各行「余」项涵盖其他低频或跨义异读声母，确保各行合计 100\% 闭合于样本数。}\textit{\texttt{*}}\textit{ 标示 }\textit{\texttt{DHS}}\textit{ M 栏字面 }\textit{\texttt{f-}}\textit{ 实属 17 世纪手稿 OCR 误识残差，详析如下。}\par}
+
+表 8 在复现传统音韵学定律并揭示 \texttt{x-} 在官话（\texttt{[ʂ]}）与漳州话（\texttt{[ʑ/dz]}）中的跨轨异值陷阱之余，更暴露出一个必须正面解剖的数据卫生问题：\textbf{17 世纪漳州闽南语本无唇齿音 }\textbf{\texttt{/f/}}\textbf{ 音位，但 }\textbf{\texttt{DHS}}\textbf{ M 栏在官话 }\textbf{\texttt{ch-}}\textbf{ 下竟出现 14 例 }\textbf{\texttt{f-}}\textbf{、在 }\textbf{\texttt{x-}}\textbf{ 下出现 4 例 }\textbf{\texttt{f-}}\textbf{、在 }\textbf{\texttt{f-}}\textbf{ 下出现 2 例 }\textbf{\texttt{f-}}\textbf{（若扩至官话 }\textbf{\texttt{t-}}\textbf{ 端透定组则另见 19 例）}。逐条抽查这 18+ 例外交转写记录（包括原始转写已加注的 \texttt{[疑:Fo/To]}、\texttt{[疑:fang/thang]}、\texttt{[疑:首字母f/ſ多处]}），可确凿识别出两类 17 世纪西班牙草书 OCR 混读机制：
+
+\begin{enumerate}
+  \item \textbf{长音 }\textbf{\texttt{ſ}}\textbf{（long-s）误识为 }\textbf{\texttt{f}}：见于官话 \texttt{x-} 下全部 4 例（\texttt{受 fiu}、\texttt{屬 fing}、\texttt{恕 fū}、\texttt{時 Fīn}，实为漳州 \texttt{siu / sing / su / sin}）及 \texttt{ch-} 下 \texttt{唇 Fūn}（实为 \texttt{sun}）。
+  \item \textbf{高耸草书大写 }\textbf{\texttt{T / Th}}\textbf{ 误识为 }\textbf{\texttt{F / f}}：高度集中于官话知组 \texttt{ch-} 下 13 例（\texttt{勅 fit}、\texttt{召 fiaū}、\texttt{哲 fiêr}、\texttt{展 fiên}、\texttt{徵 Feng}、\texttt{築 Fiōg}、\texttt{鎮 fin.}、\texttt{雉 fy}、\texttt{埕 Fiã}、\texttt{纏 fỹ}、\texttt{輟 Fuār}、\texttt{屯 fûn}、\texttt{窓 fang[疑:fang/thang]}）以及端透定组 \texttt{t-} 下 19 例（如 \texttt{亭 Fēng}、\texttt{堂 frâng}、\texttt{島 Fo[疑:Fo/To]}、\texttt{陶 Fō[疑:Fo/To]}、\texttt{通 Fong}、\texttt{東 fáng}）。这些知组与端组字在漳州话中本读 \texttt{t-/th-}，因草书顶横起笔形近 \texttt{F} 而被识别为 \texttt{f-}。若将其归回 \texttt{t-}，表 8 官话 \texttt{ch-} 对应漳州 \texttt{t-} 的真实比例将由 23.9\% 进一步升至约 28.9\%。
+\end{enumerate}
+
+这一审计结果具有双重启示：一方面警示研究者切忌将未经古文字清洗的早期手稿 OCR 字母 \texttt{f-} 当作音系实体；另一方面也直接提醒我们，在评估同一部手稿 \texttt{DHS} 第 421 叶前官话 R 栏的 \texttt{f- / h-} 分布时，必须保持最高程度的防混杂警觉。
+
+\subsection*{6.2 「福建腔官话」再审：\texttt{DHS} 421 叶前官话 R 栏全量 39 字披露与分层剥离}
+
+万济国《官话语法》（Varo, 1703, Cap. I Adv. 5, p.40 f.8）在主张以南京官话为宗时曾批评福建人的官话发音：「\texttt{porqᵉ ay algunas [provincias], como la de Fǒ kién, qᵉ pronunçian y hablan con muchas imperfecciones la h. con la f. la confunden}（有些省份如福建，说官话夹杂诸多讹误，将 \texttt{h} 与 \texttt{f} 相混）」。注意万济国写稿于福州（闽东福州话同样无 \texttt{/f/} 而与 \texttt{/h/} 相混），其原话 \texttt{la h. con la f. la confunden} 指向 \texttt{h} 与 \texttt{f} 的\textbf{双向混并}。
+
+在 \texttt{N = 1,405} 三轨共现核心集中，凡迪亚斯南京官话读 \texttt{f-} 且 \texttt{DHS} R 栏为单音节词条者共 \textbf{39} 字（另排除 2 条复音节条目：\texttt{腑 hǔ fǔ}、\texttt{髮 hēn fat}），而迪亚斯读 \texttt{h-} 且 \texttt{DHS} R 栏为单音节词条者共 \textbf{109} 字。过往粗略统计仅报告 \texttt{39} 字中 \texttt{16} 字保 \texttt{f-}、\texttt{14} 字作 \texttt{h-}（35.9\%），却遗漏了余下 \textbf{9 字（23.1\%）} 的去向，也未区分 R 栏中「直抄邻栏 M 栏漳州读音的栏位渗漏」与「真正去塞尾化的福建腔官话」。为彻底消除黑箱，表 9 完整披露全部 39 个 \texttt{f-} 字的逐条对照与分层归类。
+
+\begin{center}\small\textbf{\textbf{表 9：}\textbf{\texttt{N = 1,405}}\textbf{ 三轨核心集中全部 39 个官话 }\textbf{\texttt{f-}}\textbf{ 单字在 }\textbf{\texttt{DHS}}\textbf{ 421 叶前 R 栏与 M 栏全量对照表}}\end{center}
+
+{
+\small
+\setlength{\tabcolsep}{5pt}
+\begin{longtable}{>{\RaggedRight\arraybackslash}p{4.81cm}>{\Centering\arraybackslash}p{2.19cm}>{\RaggedRight\arraybackslash}p{7.84cm}}
+\toprule
+\textbf{分类层级} & \textbf{计数（占比）} & \textbf{逐字明细（汉字：Díaz 南京官话 → \texttt{DHS} R 栏 [页位] // 同页 \texttt{DHS} M 栏漳州音）} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{分类层级} & \textbf{计数（占比）} & \textbf{逐字明细（汉字：Díaz 南京官话 → \texttt{DHS} R 栏 [页位] // 同页 \texttt{DHS} M 栏漳州音）} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{3}{r}{\footnotesize\itshape (Continued on next page)} \\
+\endfoot
+\bottomrule
+\endlastfoot
+\textbf{一、保留 }\textbf{\texttt{f-}} & \textbf{16} (41.0\%) & 伏 \texttt{fó→fō} [p.451] // \texttt{hōg}；反 \texttt{fàn→fân} [p.179] // \texttt{huān.}；坊 \texttt{fāng→fâng} [p.443] // \texttt{pang}；房 \texttt{fâng→fâng} [p.116] // \texttt{Pāng}；放 \texttt{fáng→Fāng} [p.57] // \texttt{Pâng}；法 \texttt{fǎ→fa} [p.436] // \texttt{huat}；煩 \texttt{fân→fâng} [p.406] // \texttt{huān}；犯 \texttt{Fán→fāñ} [p.356] // \texttt{huāñ.}；發 \texttt{fǎ→fā} [p.188] // \texttt{hûat.}；福 \texttt{fǒ→fo} [p.173] // \texttt{hog}；粉 \texttt{fuèn→fûn} [p.74] // \texttt{hūn.}；罰 \texttt{fǎ→fā} [p.286] // \texttt{huat}；翻 \texttt{fān→fān} [p.179] // \texttt{huān.}；覆 \texttt{féu→fo} [p.160] // \texttt{paf}；鋒 \texttt{Fūm→fōng} [p.309] // \texttt{Hóng.}；防 \texttt{fâng→fâng.} [p.114] // \texttt{hōng.} \\
+\textbf{二 A、}\textbf{\texttt{h-}}\textbf{ 且与 M 栏同形/近同}（疑似 M→R 栏位渗漏） & \textbf{10} (25.6\%) & 付 \texttt{Fú→hū} [p.441] // \texttt{hū}；俯 \texttt{Fù→hû} [p.161] // \texttt{hû}；奮 \texttt{Fuén→hūn} [p.90] // \texttt{hûn}；孚 \texttt{Fū→hù} [p.316] // \texttt{hú}；符 \texttt{fû→hû} [p.181] // \texttt{hū.}；負 \texttt{fú→hū} [p.61] // \texttt{hũ}；附 \texttt{fú→hū.} [p.122] // \texttt{hū.}；鳳 \texttt{fúng→hōng} [p.147] // \texttt{hŏng}；輔 \texttt{Fù→hū} [p.45] // \texttt{huǔ.}；風 \texttt{fūng→Hòng} [p.153] // \texttt{Hoyg}（按 \texttt{Hoyg} 系 \texttt{Hong} 之 OCR \texttt{n→y} 误识，实与 R 栏同音） \\
+\textbf{二 B、}\textbf{\texttt{h-}}\textbf{ 且异于 M 栏 / 去塞尾}（较纯福建腔官话层） & \textbf{4} (10.3\%) & \textbf{腹} \texttt{fǒ→hō} [p.169] // \texttt{Pǎg.}（弃 M 栏白读 \texttt{p-} 与 \texttt{-k} 塞尾，仅存 \texttt{f→h}）；\textbf{伐} \texttt{fǎ→hua} [p.293] // \texttt{huay}（去塞尾开音节 \texttt{hua}）；\textbf{赴} \texttt{fú→hun.} [p.143] // \texttt{hù.}；\textbf{妃} \texttt{fȳ→hùi} [p.286] // \texttt{pîn húi.}（单字析出 \texttt{hùi}） \\
+\textbf{三、其余非 }\textbf{\texttt{f-/h-}}\textbf{ 项}（此前未披露之 9 字） & \textbf{9} (23.1\%) & \textbf{M→R 闽南双唇音直抄（3）}：分 \texttt{fuén→būn} [p.112] // \texttt{Bun.}；撫 \texttt{Fù→bū} [p.81] // \texttt{Bù}；縛 \texttt{fǒ→pâⁿg} [p.142] // \texttt{pẫg.}。\newline \textbf{跨词/栏位错位或异读（6）}：廢 \texttt{fý→chūⁿ.} [p.366] // \texttt{+ chù¹ fū̃}；父 \texttt{fú→chumpac)} [p.342] // \texttt{quian}；飯 \texttt{fán→chûn} [p.244] // \texttt{Pūy.}；縫 \texttt{fúng→liên.} [p.312] // \texttt{păng pāng.}；肥 \texttt{fŷ→ôy} [p.230] // \texttt{piey}；逢 \texttt{fûng→tòng} [p.422] // \texttt{hong} \\
+\end{longtable}
+}
+
+全量披露与分层检定瞬间改变了结论的解释力度：
+
+\begin{enumerate}
+  \item \textbf{原始全口径统计}：全部 \texttt{h-} 合并计为 \textbf{14 / 39}（\textbf{35.9\%}，Wilson 95\% 置信区间 \texttt{[22.7\%, 51.6\%]}），反观官话 \texttt{h-} 组（\texttt{N = 109}）在 \texttt{DHS} R 栏反向误作 \texttt{f-} 者为 \textbf{0 / 109}（Wilson 95\% CI \texttt{[0.0\%, 3.4\%]}），双侧 Fisher 精确检验 $p = 1.03 \times 10^{-9}$。
+  \item \textbf{栏位渗漏证据}：但表 9 清楚显示，14 例 \texttt{h-} 中有 \textbf{10 例}与同页紧邻的 M 栏漳州文读音完全同形或仅差声调符号（\texttt{付/俯/奮/孚/符/負/附/鳳/輔} 及还原 \texttt{Hoyg→Hong} 后的 \texttt{風}）；同时，此前未披露的 9 字中亦直接冒出 3 例 M 栏闽南语双唇音直抄（\texttt{分 būn}、\texttt{撫 bū}、\texttt{縛 pâⁿg}）。再联系同批 1,405 字中 \texttt{DHS} R 栏夹带逾百条纯正官话所无的闽南语塞尾与鼻化韵（\texttt{-m} 24 例、\texttt{-k/-c/-g} 19 例、\texttt{-t/-r} 16 例、\texttt{-p/-b} 4 例、\texttt{-Vⁿ} 37 例，如 \texttt{一 it}、\texttt{入 xīp}、\texttt{削 siōg}、\texttt{日 xīt}、\texttt{催 cūñ}），显然没有一种真实的自然口语福建官话会把「入」说成带双唇塞尾与闽南浊腭音的 \texttt{xīp}。这组证据共同指向\textbf{双栏词典编抄期的 M→R 栏位串行渗漏}（抄手在填写官话附栏时，遇生疏字头直接借录或微调紧邻 M 栏的漳州读音）。
+  \item \textbf{分层敏感性检验}：若将全部 10 例与 M 栏同形/近同项严格剔除，仅保留脱离 M 栏白读形态或已去塞尾的 \textbf{4 例}（\texttt{腹 hō}、\texttt{伐 hua}、\texttt{赴 hun.}、\texttt{妃 hùi}，占 \texttt{4/39 = 10.3\%}，Wilson 95\% CI \texttt{[4.1\%, 23.6\%]}），对比 \texttt{0 / 109}，双侧 Fisher 精确检验仍具统计显著性（$p = 4.29 \times 10^{-3}$）；即便再剔除 \texttt{妃} 仅取最严格的 \texttt{3/39}（\texttt{7.7\%}，95\% CI \texttt{[2.7\%, 20.3\%]}），$p = 0.017$；若仅计最无可争议的 \texttt{腹 hō} 与 \texttt{伐 hua}（\texttt{2/39 = 5.1\%}，95\% CI \texttt{[1.4\%, 16.9\%]}），则显著性衰减至临界之外（$p = 0.068$）。此外须声明两项局限：其一，$N = 39$ 样本偏小，置信区间宽逾 20 个百分点；其二，该 39 + 109 条 \texttt{DHS} 读音目前基于原始盲读外交转写与 29 条既有覆核补丁，尚未对全部 148 条逐一调取原页影像复核墨迹，尚无法完全排除个别 \texttt{ſ/f} 或栏位划界残余误差。
+\end{enumerate}
+
+由此，本文放弃将 \texttt{DHS}、\texttt{迪亚斯} 与 \texttt{万济国} 排成线性「三阶段历时进化阶梯」的简化叙事。\texttt{DHS}（约 1626–1642）与迪亚斯（约 1640–1643）在成书时间上高度重叠，二者体现的是\textbf{共时体裁与受众的分途}：\texttt{DHS} 是服务马尼拉华社的西班牙–漳州话大辞典，其 421 叶前的辅助官话 R 栏由熟悉闽南语的编抄者兼记，故混合了明显的 M→R 栏位渗漏与少量真实福建腔官话底层（如 \texttt{腹 hō}）；迪亚斯《汉西辞典》则是专面向中国内地宣教编纂的南京官话专书，故从体例上剥离了闽南语干扰；晚其数十年驻留福州的万济国（1682/1703），则从教学理论层面总结并警戒葡式 \texttt{-m} 与闽地（包括闽东福州与闽南）官话 \texttt{f/h} 相混的实践难题。
+
+\subsection*{6.3 韵尾演变、同形异调反转与多见证核心样本}
+
+依万济国 f.7 规则将柏林本与巴耶尔卷二葡式 \texttt{-m} 折归 \texttt{-ng} 后，黄金集（\texttt{N = 2,598}）全部 2,598 字按 \texttt{DHS} 闽南语 M 栏韵尾分类与迪亚斯南京官话的完整对应如表 10 所示（补齐开音节 \texttt{-V} 与其他类，确保总计 100\% 闭合）。
+
+\begin{center}\small\textbf{\textbf{表 10：17 世纪漳州话（}\textbf{\texttt{DHS}}\textbf{ M 栏）× 1643 南京官话（Díaz）全量韵尾对应（}\textbf{\texttt{N = 2,598}}\textbf{）}}\end{center}
+
+{
+\small
+\setlength{\tabcolsep}{5pt}
+\begin{longtable}{>{\RaggedRight\arraybackslash}p{1.52cm}>{\RaggedLeft\arraybackslash}p{1.52cm}>{\RaggedRight\arraybackslash}p{5.72cm}>{\RaggedRight\arraybackslash}p{5.72cm}}
+\toprule
+\textbf{17 世纪漳州话韵尾（\texttt{DHS} M 栏）} & \textbf{样本数} & \textbf{对应 1643 南京官话韵尾与入声调类分布} & \textbf{代表例字（闽 / 官）} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{17 世纪漳州话韵尾（\texttt{DHS} M 栏）} & \textbf{样本数} & \textbf{对应 1643 南京官话韵尾与入声调类分布} & \textbf{代表例字（闽 / 官）} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{4}{r}{\footnotesize\itshape (Continued on next page)} \\
+\endfoot
+\bottomrule
+\endlastfoot
+\textbf{开音节 }\textbf{\texttt{-V}} & 1,431 & \texttt{-V} 1,204 (84.1\%), \texttt{-n} 111 (7.8\%), \texttt{-ng} 110 (7.7\%), \texttt{-l} 4 (0.3\%), 残余 \texttt{c/} 标 2 (0.1\%) & 世 \texttt{sey/xý}、地 \texttt{tey/Tý}、火 \texttt{Hue/hò} \\
+\textbf{闭口鼻尾 }\textbf{\texttt{-m}} & 130 & \texttt{-n} 110 (84.6\%), \texttt{-V} 15 (11.5\%), \texttt{-ng} 5 (3.8\%) & 三 \texttt{sám/sān}、任 \texttt{xĭm./Jín}、侵 \texttt{chim./çīn}、兼 \texttt{quiám/Kiēn} \\
+\textbf{双唇塞尾 }\textbf{\texttt{-p/-b}} & 48 & \texttt{-V} 44 (91.7\%), \texttt{-n} 2 (4.2\%), \texttt{-ng} 2 (4.2\%)；标第 5 调 \texttt{43/48} (89.6\%) & 俠 \texttt{hiap./hiě}、劫 \texttt{guiap./Kiě}、及 \texttt{qŭip./Kĭ}、合 \texttt{hâp/hǒ} \\
+\textbf{舌尖塞尾 }\textbf{\texttt{-t/-r}} & 82 & \texttt{-V} 81 (98.8\%), \texttt{-ng} 1 (1.2\%)；标第 5 调 \texttt{74/82} (90.2\%) & 一 \texttt{it./yě}、七 \texttt{chit/çĭĕ}、乏 \texttt{hŭat/fǎ}、乞 \texttt{quît/c/ Kĭ} \\
+\textbf{舌根塞尾 }\textbf{\texttt{-k/-c/-g}} & 140 & \texttt{-V} 119 (85.0\%), \texttt{-ng} 14 (10.0\%), \texttt{-n} 6 (4.3\%), 残余 \texttt{c/} 标 1 (0.7\%)；标第 5 调 \texttt{107/140} (76.4\%) & 伏 \texttt{hōg/fó}、伯 \texttt{peg./pě}、促 \texttt{chioc:/çǒ}、削 \texttt{siág/Siǒ} \\
+\textbf{舌尖鼻尾 }\textbf{\texttt{-n}} & 376 & \texttt{-n} 305 (81.1\%), \texttt{-V} 42 (11.2\%), \texttt{-ng} 28 (7.4\%), 残余 \texttt{c/} 标 1 (0.3\%) & 仙 \texttt{sién/siēn}、丸 \texttt{van./vôn}、乾 \texttt{quien/c\textasciicircum{} Kiên}、仁 \texttt{xin/Jîn} \\
+\textbf{舌根鼻尾 }\textbf{\texttt{-ng}} & 327 & \texttt{-ng} 301 (92.0\%), \texttt{-n} 13 (4.0\%), \texttt{-V} 10 (3.1\%), 残余 \texttt{c/} 标 3 (0.9\%) & 丈 \texttt{Tiang/cháng}、中 \texttt{Tiǒng./Chūng}、井 \texttt{chèng./çìng}、亡 \texttt{bōng/Vuâng} \\
+\textbf{鼻化元音 }\textbf{\texttt{-Vⁿ}} & 9 & \texttt{-n} 5 (55.6\%), \texttt{-V} 4 (44.4\%) & 愿 \texttt{guañ./yuén}、晚 \texttt{buāñ,/Vuàn}、犯 \texttt{huāñ./Fán}、膽 \texttt{tāñ./Tàn} \\
+\textbf{其他 / }\textbf{\texttt{-h}}\textbf{ / }\textbf{\texttt{-l}} & 55 & \texttt{-V} 37 (67.3\%), \texttt{-n} 12 (21.8\%), \texttt{-ng} 6 (10.9\%)（含 1 例 \texttt{-h}、1 例 \texttt{-l} 与 53 例残缺/非标准记音） & \texttt{chaj}、\texttt{cuᵛ·} 等 \\
+\textbf{合计} & \textbf{2,598} & \textbf{全量闭合} & – \\
+\end{longtable}
+}
+
+表 10 量化了明末官闽韵尾演化的结构分叉：漳州话完好保留的 130 个中古闭口 \texttt{-m} 字，在 1643 南京官话中有 84.6\% 已规则并入 \texttt{-n}；漳州话 270 个 \texttt{-p/-t/-k} 塞尾字，在南京官话中逾九成（\texttt{-p} 91.7\%、\texttt{-t} 98.8\%、\texttt{-k} 85.0\%）失落口腔部位特征转为开音节，却仍高比例保持为独立喉塞第 5 调（\texttt{224 / 270}，83.0\%）。顺带一提，若纵向参证 1838 年戴尔（Samuel Dyer）马六甲《福建漳州方言词汇》全书 539 个唯一音节头，漳州话依然完整维持 \texttt{-m/-n/-ng} 与 \texttt{-p/-t/-k/-h} 格局，足见其韵尾体系跨越两百余年的稳固性。
+
+在声调层面上，道明会官话与闽南语两套文献共用同一组源自拉丁–西班牙语的五枚基础调符，但符号与调类的对应几乎完全反转（表 11）。
+
+\begin{center}\small\textbf{\textbf{表 11：道明会官话五声与闽南语七声调符「同形异调反转」对照表}}\end{center}
+
+{
+\small
+\setlength{\tabcolsep}{5pt}
+\begin{longtable}{>{\Centering\arraybackslash}p{1.59cm}>{\RaggedRight\arraybackslash}p{3.64cm}>{\RaggedRight\arraybackslash}p{3.73cm}>{\RaggedRight\arraybackslash}p{5.52cm}}
+\toprule
+\textbf{调符形态} & \textbf{Díaz 1643 / Varo 1703 官话五声} & \textbf{\texttt{UB Ms. 1027} / \texttt{DHS} M 栏闽南语七声} & \textbf{\texttt{DHS} 421 叶前官话 R 栏实测分布} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{调符形态} & \textbf{Díaz 1643 / Varo 1703 官话五声} & \textbf{\texttt{UB Ms. 1027} / \texttt{DHS} M 栏闽南语七声} & \textbf{\texttt{DHS} 421 叶前官话 R 栏实测分布} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{4}{r}{\footnotesize\itshape (Continued on next page)} \\
+\endfoot
+\bottomrule
+\endlastfoot
+\texttt{¯}（平横） & \textbf{第 1 调 阴平}（\textit{xáng pīng}） & \textbf{第 5 调 阳平}（如 \texttt{船 chūn}） & 主标去声/入声（全量 R 栏核图占 42.8\%；平行集 \texttt{N=2,389} 占 48.2\%） \\
+\texttt{\textasciicircum{}}（尖顶） & \textbf{第 2 调 阳平}（\textit{hiá pîng}） & \textbf{第 3 调 阴去}（如 \texttt{架 kê̈}） & 主标阳平（全量核图占 18.5\%；平行集占 23.5\%） \\
+\texttt{\textbackslash{}}（降斜） & \textbf{第 3 调 上声}（\textit{xáng xīng}） & \textbf{第 2 调 上声}（如 \texttt{准 chùn}） & 主标上声（全量核图占 18.2\%；平行集占 10.6\%） \\
+\texttt{/}（升斜） & \textbf{第 4 调 去声}（\textit{kiú xīng}） & \textbf{第 1 调 阴平}（如 \texttt{尊 chún}） & 全量核图基本不用（0\%；平行集偶见残余 2.6\%） \\
+\texttt{∪ / ∨}（凹角） & \textbf{第 5 调 入声}（\textit{jě xīng}） & \textbf{第 7 调 阳去}（如 \texttt{俊 chǔn}） & 主标阴平（全量核图占 19.7\%；平行集占 15.1\%） \\
+\texttt{│ / ×}（竖/交叉） & 官话不分阴阳入（均归 \texttt{∪}） & \textbf{阴入（第 4 调）vs 阳入（第 8 调，UB }\textbf{\texttt{│}}\textbf{ / DHS }\textbf{\texttt{×}}\textbf{）} & 极少出现（全量核图 0\%；平行集偶见 0.6\%，属 M→R 渗漏） \\
+\end{longtable}
+}
+
+{\footnotesize\noindent \textit{注：}\textit{\texttt{DHS}}\textit{ R 栏两套百分比分别源自全书 7,854 条已解码 R 栏记录之视觉抽核统计与本跨轨平行集 2,389 条已标调 R 栏记录（其余 80 条污损难辨）。}\par}
+
+解码上述同形异调反转后，表 12 给出 \texttt{N = 2,598} 黄金集官话五声与漳州闽南语七声的全量交叉矩阵，并顺带解开表 10 与表 12 之间曾被质疑的入声差额。
+
+\begin{center}\small\textbf{\textbf{表 12：}\textbf{\texttt{N = 2,598}}\textbf{ 黄金集晚明南京官话五声 × 17 世纪漳州闽南语七声交叉矩阵}}\end{center}
+
+{
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{longtable}{>{\RaggedRight\arraybackslash}p{2.54cm}>{\RaggedLeft\arraybackslash}p{1.10cm}>{\RaggedLeft\arraybackslash}p{1.10cm}>{\RaggedLeft\arraybackslash}p{1.10cm}>{\RaggedLeft\arraybackslash}p{1.10cm}>{\RaggedLeft\arraybackslash}p{1.10cm}>{\RaggedLeft\arraybackslash}p{1.10cm}>{\RaggedLeft\arraybackslash}p{1.10cm}>{\RaggedLeft\arraybackslash}p{1.10cm}>{\RaggedLeft\arraybackslash}p{1.10cm}>{\RaggedLeft\arraybackslash}p{1.10cm}}
+\toprule
+\textbf{Díaz 官话调类 \textbackslash{} \texttt{DHS} 闽南语调类} & \textbf{阴平 (1)} & \textbf{阳平 (5)} & \textbf{上声 (2)} & \textbf{阴去 (3)} & \textbf{阳去 (7)} & \textbf{阴入 (4)} & \textbf{阳入 (8)} & \textbf{入声 (合)} & \textbf{无标} & \textbf{合计} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Díaz 官话调类 \textbackslash{} \texttt{DHS} 闽南语调类} & \textbf{阴平 (1)} & \textbf{阳平 (5)} & \textbf{上声 (2)} & \textbf{阴去 (3)} & \textbf{阳去 (7)} & \textbf{阴入 (4)} & \textbf{阳入 (8)} & \textbf{入声 (合)} & \textbf{无标} & \textbf{合计} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{11}{r}{\footnotesize\itshape (Continued on next page)} \\
+\endfoot
+\bottomrule
+\endlastfoot
+\textbf{第 1 调 阴平} & \textbf{197} & 118 & 17 & 68 & 35 & 5 & 1 & 0 & 86 & \textbf{527} \\
+\textbf{第 2 调 阳平} & 18 & \textbf{349} & 10 & 57 & 19 & 1 & 1 & 1 & 35 & \textbf{491} \\
+\textbf{第 3 调 上声} & 42 & 59 & \textbf{126} & 70 & \textbf{47} & 8 & 0 & 2 & 55 & \textbf{409} \\
+\textbf{第 4 调 去声} & 27 & 163 & 56 & \textbf{215} & \textbf{152} & 9 & 5 & 8 & 90 & \textbf{725} \\
+\textbf{第 5 调 入声} & 42 & 51 & 25 & 46 & 29 & \textbf{83} & \textbf{98} & \textbf{20} & 39 & \textbf{433} \\
+\textbf{未标调} & 1 & 4 & 2 & 1 & 3 & 1 & 1 & 0 & 0 & \textbf{13} \\
+\textbf{总计} & \textbf{327} & \textbf{744} & \textbf{236} & \textbf{457} & \textbf{285} & \textbf{107} & \textbf{106} & \textbf{31} & \textbf{305} & \textbf{2,598} \\
+\end{longtable}
+}
+
+此处有必要对表 10（\texttt{DHS} M 栏 \texttt{-p/-t/-k} 塞尾合计 \textbf{270} 字，对应迪亚斯第 5 调 \textbf{224} 字）与表 12（\texttt{DHS} M 栏入声调类合计 \textbf{\texttt{107 + 106 + 31 = 244}} 字，对应迪亚斯第 5 调 \textbf{201} 字）之间的 \texttt{26} 字与 \texttt{23} 字差额作精确核账：直接交叉核验 270 个 \texttt{-p/-t/-k} 塞尾字可见，其中仅 213 字（阴入 107、阳入 106）在手稿调类解码中归入入声调类，余下 \textbf{57} 字在手稿中施有非入声舒声调符（阳平符 30、阴平符 18、上声符 9，其中 43 字对应迪亚斯第 5 调）；相反，表 12 的 244 个入声调类条目中，另包含 \textbf{31} 个非 \texttt{-p/-t/-k} 塞尾条目（主要为 26 个标注交叉入声符的喉塞开音节 \texttt{-V} 字，外加 5 条残缺/鼻尾项，其中 20 字对应迪亚斯第 5 调）。按算术核对：\texttt{270 - 57 + 31 = 244}，对应迪亚斯第 5 调者 \texttt{224 - 43 + 20 = 201}，两表数据完全闭合，并真实反映了 17 世纪 \texttt{DHS} 抄手对「塞尾字声调」与「喉塞促声字」的双重标注形态。
+
+表 12 的主体格局清晰呈现四项官闽声调对应规律：官话阴平（197 字）与阳平（349 字）高密度落位于闽南阴平（1）与阳平（5）；官话去声（725 字）在闽南语中劈分为阴去（215 字）与阳去（152 字）；官话第 5 调入声（433 字）集中对应闽南阴入（83 字）、阳入（98 字）及合标入声（20 字）；官话上声（409 字）除对应闽南上声（126 字）外，另析出 47 字归入阳去，折映古全浊上声在漳州话中并入阳去的经典演变。值得一提的是，道明会的双轨语法传统亦与辞书正字法同源互渗：约 1620 年马尼拉《漳州话语法》（\texttt{UB Ms. 1027}，其姐妹抄本藏大英图书馆 \texttt{Add. MS 25,317}，后由巴耶尔 1730 年卷一据以铅印传欧）与万济国《官话语法》（1682/1703）不仅共享内夫里哈（Nebrija）拉丁语法框架、送气上标 \texttt{ᶜ} 与五符标调体系，在结果补语（\texttt{着 tîo / Chŏ = açertar}）等教学例证上亦前后承袭（详析将另文专论，此不赘述）。
+
+表 13 精选 16 个核心汉字纵贯九部 1604–1838 年一手文献，集中展示经人工核正多音字与铜版错配后的双轨平行音系全景。
+
+\begin{center}\small\textbf{\textbf{表 13：1604–1838 传教士文献核心汉字双轨平行音系精选（已核正多音字与版刻错配）}}\end{center}
+
+{
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{longtable}{>{\Centering\arraybackslash}p{0.79cm}>{\RaggedRight\arraybackslash}p{0.84cm}>{\RaggedRight\arraybackslash}p{0.79cm}>{\RaggedRight\arraybackslash}p{0.79cm}>{\RaggedRight\arraybackslash}p{0.79cm}>{\RaggedRight\arraybackslash}p{0.79cm}>{\RaggedRight\arraybackslash}p{1.38cm}>{\RaggedRight\arraybackslash}p{0.88cm}>{\RaggedRight\arraybackslash}p{0.79cm}>{\RaggedRight\arraybackslash}p{0.79cm}>{\RaggedRight\arraybackslash}p{4.85cm}}
+\toprule
+\textbf{汉字} & \textbf{迪亚斯莱顿 (1643)} & \textbf{迪亚斯柏林 (1643)} & \textbf{\texttt{DHS} 官话 R 栏} & \textbf{巴耶尔卷二 (1730)} & \textbf{万济国 (1703)} & \textbf{\texttt{DHS} 闽南 M 栏} & \textbf{安杰利卡 (1604)} & \textbf{\texttt{UB Ms.1027} (1620)} & \textbf{巴耶尔卷一 / 戴尔 (1838)} & \textbf{核心音系诊断要点} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{汉字} & \textbf{迪亚斯莱顿 (1643)} & \textbf{迪亚斯柏林 (1643)} & \textbf{\texttt{DHS} 官话 R 栏} & \textbf{巴耶尔卷二 (1730)} & \textbf{万济国 (1703)} & \textbf{\texttt{DHS} 闽南 M 栏} & \textbf{安杰利卡 (1604)} & \textbf{\texttt{UB Ms.1027} (1620)} & \textbf{巴耶尔卷一 / 戴尔 (1838)} & \textbf{核心音系诊断要点} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{11}{r}{\footnotesize\itshape (Continued on next page)} \\
+\endfoot
+\bottomrule
+\endlastfoot
+\textbf{一} & \texttt{yě} & \texttt{Yĕ̇} & \texttt{it} & \texttt{ye} & \texttt{iě} & \texttt{it.} & \texttt{Chít / cheg.} & \texttt{chît} & B:\texttt{chit} & 闽 \texttt{-t} 塞尾 vs 官开尾入声；R 栏渗漏 \texttt{it} \\
+\textbf{三} & \texttt{sān}* & \texttt{Sān}* & \texttt{sǎn} & \texttt{san} & \texttt{sān} & \texttt{sám} & \texttt{Ça} & \texttt{sáⁿ} & B:\texttt{sa} & 闽文读 \texttt{-m}/白读鼻化 vs 官 \texttt{-m→-n} \\
+\textbf{六} & \texttt{Lǒ} & \texttt{Lö̆} & \texttt{loc} & \texttt{lo} & \texttt{lǒ} & \texttt{lăc : liŏc} & \texttt{Lac.} & \texttt{lâc} & – & 闽 \texttt{-k/-c} 塞尾 vs 官开尾入声；R 栏渗漏 \texttt{loc} \\
+\textbf{十} & \texttt{xě} & \texttt{Xĕ} & \texttt{sīi} & \texttt{xe} & \texttt{xě} & \texttt{chap: ᴉ. sīp} & \texttt{Chap.} & \texttt{châp} & B:\texttt{chap} & 官 \texttt{x-} vs 闽 \texttt{ch-/s-}；闽 \texttt{-p} 塞尾 \\
+\textbf{萬} & \texttt{Vuán} & \texttt{Ván} & \texttt{bān} & \texttt{van} & \texttt{ván} & \texttt{Bân.} & \texttt{ban} & \texttt{bǎn} & – & 官微母 \texttt{v-} vs 闽浊双唇塞 \texttt{b-} \\
+\textbf{人} & \texttt{Jîn} & \texttt{Jîn} & \texttt{zīn} & \texttt{gin} & \texttt{jîn} & \texttt{lang: xin} & \texttt{Lang.} & \texttt{lang} & – & 官日母 \texttt{j-} vs 闽白读 \texttt{l-}/文读 \texttt{x-} \\
+\textbf{天} & \texttt{c/ Tiēn} & \texttt{Tiēn‘} & \texttt{tiên} & \texttt{tien} & \texttt{tiēnᶜ} & \texttt{Ty: Tiēn.} & \texttt{Thĩ.} & \texttt{ty} & – & 闽白读鼻化开尾 vs 官 \texttt{-n} \\
+\textbf{母} & \texttt{Mù} & \texttt{Mù} & \texttt{mù} & – & – & \texttt{bò} & \texttt{Bo} & – & D:\texttt{bó}(T2) & 明母官 \texttt{m-} vs 闽非鼻化浊塞 \texttt{b-} \\
+\textbf{日} & \texttt{Jě} & \texttt{Jě} & \texttt{xīt} & \texttt{ge}* & – & \texttt{xit} & \texttt{Tzit.} & \texttt{xit} & – & 官日母入声 vs 闽 \texttt{x-}+\texttt{-t}（R 栏渗漏 \texttt{xīt}） \\
+\textbf{風} & \texttt{fūng} & \texttt{Fūm} & \texttt{Hòng} & \texttt{fum} & – & \texttt{Hoyg}* & \texttt{Hong.} & – & – & 葡式 \texttt{-m}（柏林/巴耶尔）+ R 栏 \texttt{Hòng}（M 栏 \texttt{Hoyg} 系 \texttt{Hong} 误识） \\
+\textbf{中} & \texttt{Chūng}* & \texttt{Chūm}* & \texttt{chǒng} & \texttt{chum} & – & \texttt{Tiǒng.} & \texttt{Tío} & \texttt{tiong} & – & 古无舌上音（官 \texttt{ch-} vs 闽 \texttt{t-}）+ 柏林葡式 \texttt{-m} \\
+\textbf{上} & \texttt{xáng} & \texttt{°Xám} & \texttt{siāng} & \texttt{xam} & – & \texttt{chió} & \texttt{Chió.} & – & – & 官翘舌 \texttt{x-} vs 闽 \texttt{ch-} + 柏林葡式 \texttt{-m} \\
+\textbf{入} & \texttt{Jě} & \texttt{Jě} & \texttt{xīp} & \texttt{ge} & – & \texttt{xip} & \texttt{Tźip.} & – & – & 官日母入声 vs 闽 \texttt{x-}+\texttt{-p}（R 栏渗漏 \texttt{xīp}） \\
+\textbf{漳} & \texttt{chāng} & \texttt{Chām} & \texttt{chiàng} & – & – & \texttt{chiang} & – & – & – & 柏林 \texttt{Chām} 葡式 \texttt{-m} + p.68 生理人祖籍注记 \\
+\textbf{福} & \texttt{fǒ} & \texttt{Fŏ} & \texttt{fo} & \texttt{fo} & – & \texttt{hog} & \texttt{hoc} & – & – & 官轻唇 \texttt{f-} 入声 vs 闽 \texttt{h-}+\texttt{-g/-c} \\
+\textbf{北} & \texttt{pě} / \texttt{poéy} & \texttt{Pě} / \texttt{Poéi} & \texttt{py} & \texttt{pi} & – & \texttt{pâg} & \texttt{Pac.} & – & – & 南京常音 \texttt{Pĕ} vs 柏林 p.484 京音 \texttt{Poéi}（参莱顿 p.166 古去声） \\
+\end{longtable}
+}
+
+{\footnotesize\noindent \textit{注：}\textit{\texttt{三}}\textit{ 取数词阴平主条 }\textit{\texttt{sān / Sān}}\textit{（莱顿 p.170、柏林 p.492；两本另收去声「三思」}\textit{\texttt{sán / Sán}}\textit{）；}\textit{\texttt{中}}\textit{ 取「中央」阴平主条 }\textit{\texttt{Chūng / Chūm}}\textit{（莱顿 p.40、柏林 p.122；两本另收去声「命中」}\textit{\texttt{Chúng / Chúm}}\textit{）；巴耶尔卷二 }\textit{\texttt{日}}\textit{ 据 p.146 编号 }\textit{\texttt{(198) sol, dies}}\textit{ 核正为 }\textit{\texttt{ge}}\textit{（早期自动索引误将铜版 }\textit{\texttt{III.282}}\textit{「}\textit{\texttt{曰 yve = dixit}}\textit{」混作 }\textit{\texttt{日}}\textit{）；}\textit{\texttt{DHS}}\textit{ M 栏 }\textit{\texttt{風 Hoyg}}\textit{ 实系 }\textit{\texttt{Hong}}\textit{ 的草书 }\textit{\texttt{n→y}}\textit{ OCR 误读。}\par}
+
+\section*{七、结论、研究局限与数据可用性声明}
+
+回到本文开篇的统一问题：十七世纪西班牙道明会在马尼拉与福建的写本传抄与辞书编纂，以高度分工而又局部交错的方式处理了晚明南京官话与早期漳州闽南语两套语音体系。通过迪亚斯《汉西辞典》莱顿本与柏林本的全文本对勘及其在 1593–1730 年官闽双轨矩阵中的重新定位，本文得出四项审慎结论：
+
+\begin{enumerate}
+  \item \textbf{双本字目结算与相对谱系}：整合两轮 66 条视觉墨迹覆核后，莱顿本与柏林本共享唯一汉字由首轮基准 5,733 字修订为终版 \textbf{5,755} 字（莱顿独有 827 字、柏林独有 419 字、并集 7,001 字）。柏林本两处抄手跳行错位（\texttt{瀟/消}、\texttt{哂/審}）与脱笔（\texttt{掣→制}）结合双向独有字层，确立两本互不可推导，但须在未纳入克拉科夫、牛津 \texttt{Marsh 696} 等传本及 1712 年广州扩充层的前提下，将其界定为双本相对谱系假说；莱顿部首索引（276 部、6,635 条）竟含 189 枚柏林独有字，提示其背后存在更复杂的修订底本层积。
+  \item \textbf{正字法分流与晚明南京官话内证}：在统一韵尾解析器下，双本呈近乎完全互补的「莱顿西式 \texttt{-ng} vs 柏林耶稣会葡式 \texttt{-m}」分布（\texttt{435/0} vs \texttt{1/439}；全集 \texttt{998/0} vs \texttt{3/1,039}，$p < 10^{-250}$），柏林仅有的 3 例 \texttt{-ng} 全出卷末 p.604「六部」补录页，实证验证万济国（1703, f.7）论断。双本五声一致率达 92.96\%（双标子集 93.20\%，$\kappa = 0.9139$；全集双标对 95.10\%，$\kappa = 0.9383$），且迪亚斯全本完备呈现尖团严分（716 vs 176）、疑母 \texttt{g-}（175）、微母 \texttt{v-}（110）、\texttt{n-/l-} 不混及独立喉塞入声（1,018）五大晚明南京官话内证。
+  \item \textbf{马尼拉与福建微史及「北 }\textbf{\texttt{Poéi kīm}}\textbf{」再评}：13 组一手注记（含柏林 p.469 \texttt{a quien manila} 即 \texttt{aquí en Manila} 现场指纹）与 10 类接触借词证实辞典植根于马尼拉漳州华社与闽东福安–寿宁–福州教区网络；柏林 p.484 \texttt{Poéi kīm} 与南京常音 \texttt{Pĕ kīm} 的对举确证 1643 年京音入声舒化之初现，但须结合莱顿 p.166 古去声 \texttt{poéy}（背离）审慎辨析其声调归属。
+  \item \textbf{官闽双轨音系边界与「福建腔官话」去混杂重估}：在 \texttt{N = 2,598} 黄金集与 \texttt{N = 1,405} 三轨集中，本文完整核清了官闽声母、韵尾与同形异调反转格局（并消除 \texttt{DHS} 270 塞尾与 244 入声调类之间的算术差额），同时查明 \texttt{DHS} 闽南栏 18+ 例伪 \texttt{f-} 源自长 \texttt{ſ} 与草书 \texttt{T} 的 OCR 误识。对 \texttt{DHS} 421 叶前官话 R 栏全部 39 个 \texttt{f-} 字的全量披露与分层检定表明，其表面 35.9\%（14/39 vs 0/109）的 \texttt{f- → h-} 偏移包含 10 例与 M 栏同形/近同的栏位渗漏，剥离后仅余 3–4 例较纯去塞尾福建腔官话底层（如 \texttt{腹 hō}、\texttt{伐 hua}），从而以共时体裁分途加双栏渗漏机制修正了以往的线性规范化叙事。
+\end{enumerate}
+
+\subsection*{7.1 研究局限与后续工作}
+
+本研究仍有四项明确边界留待后续攻关：第一，受限于馆藏数字化进度，克拉科夫雅盖隆旧藏本、牛津 \texttt{Marsh 696} 及巴黎、梵蒂冈迪亚斯传本尚未纳入同一对勘框架，故当前谱系尚无法裁定全欧亚传本的增删方向；第二，剩余 827 个莱顿独有字与 419 个柏林独有字尚未开展分层随机抽检（如抽查 100–200 字），其残余 OCR 假阴性率有待进一步定量测定；第三，\texttt{DHS} 官话 R 栏 39 + 109 条记录及闽南栏 18+ 例伪 \texttt{f-} 目前系基于盲读外交转写与既有覆核层分析，后续须对全部 148 条逐一调取原页高清影像实施墨迹终审；第四，待获取大岩本幸次（2026）\texttt{Çào–Ç'iǒ} 翻刻全表后，宜开展逐条外部一致性基准测试。
+
+\subsection*{7.2 数据可用性与人工智能辅助研究声明}
+
+\textbf{数据可用性声明（Data Availability）}：本研究涉及的莱顿本与柏林本双本对齐数据集、两轮 66 条视觉墨迹覆核记录表及 1593–1730 年官闽纯单字平行词表，均严格基于原始手稿公开数字化影像之只读外交转写构建，不含任何第三方受版权保护的现代释读文本。完整机读数据、附表与统计复现脚本拟随正式发表一并于公共学术数据仓储开放获取。
+
+\textbf{人工智能辅助研究声明（AI-Assisted Research Disclosure）}：在本文研究与撰稿过程中，大语言模型与自动化脚本曾辅助用于大规模外交转写数据清洗、跨本字符串对齐、统计检验脚本编写及学术文体润色。所有历史文献引文、手稿叶位、66 条高倍视觉墨迹裁决、音韵学阐释及全篇表格算术均经原始语料库逐项核验与人工学术审定，作者对全文学术观点与数据准确性承担全部责任。
+
+% References managed via PAPER_02.bib (BibTeX)
+\nocite{*}
+\bibliographystyle{plainnat}
+\bibliography{PAPER_02}
+
+\end{document}
