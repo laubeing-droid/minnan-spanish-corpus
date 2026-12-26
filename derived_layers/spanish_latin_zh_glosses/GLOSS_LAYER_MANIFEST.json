@@ -1,0 +1,334 @@
+{
+  "schema_version": "1.0.0",
+  "layer_name": "spanish_latin_zh_glosses",
+  "purpose": "Physically isolated 17th-18th c. Spanish/Latin -> modern plain-Chinese derived gloss layer for native Hokkien readers",
+  "read_only_sealed_sources": true,
+  "raw_ink_mutated": false,
+  "zero_visual_tokens": true,
+  "builder_script": "literature/tools/build_derived_glosses.py",
+  "lexicon_module": "literature/tools/western_zh_lexicon.py",
+  "expander_base": "literature/tools/spanish_17c_expander.py",
+  "lexicon_stats": {
+    "spanish_lemmas": 2463,
+    "latin_lemmas": 934,
+    "multiword_phrases": 150,
+    "unique_single_lemmas": 3334,
+    "total_curated_entries": 3484,
+    "manila_sangley_loanwords": 19,
+    "spanish_abbrev_rules": 128,
+    "latin_abbrev_rules": 38
+  },
+  "corpus_totals": {
+    "books_processed": 12,
+    "total_western_records": 52304,
+    "total_jsonl_bytes": 36958435,
+    "confidence_breakdown": {
+      "hanzi_anchored": 16919,
+      "lexicon_exact": 2738,
+      "token_gloss": 21515,
+      "structural": 11132
+    },
+    "semantic_gloss_coverage_pct": 78.72,
+    "total_plain_zh_coverage_pct": 100.0
+  },
+  "books": [
+    {
+      "book_id": "17_BNE_MSS6040",
+      "label": "Mingxin (Juan Cobo, c. 1592)",
+      "language_hint": "es",
+      "output_file": "derived_layers/spanish_latin_zh_glosses/gloss_17_BNE_MSS6040.jsonl",
+      "output_bytes": 2332938,
+      "output_sha256": "c2f095989042e0379e836d0c99ab3c1e86cd0b6354e5ea3712193ec1fc07032a",
+      "source_files": [
+        "literature/workspace_p2_cobo_mingxin/diplomatic_17_BNE_MSS6040.jsonl"
+      ],
+      "source_sha256": {
+        "literature/workspace_p2_cobo_mingxin/diplomatic_17_BNE_MSS6040.jsonl": "407614e3ef91236e4e7b91484c4dff23dc338d6e59e8dc8c0861ff189c25e522"
+      },
+      "total_western_records": 3226,
+      "abbreviations_expanded_total": 100,
+      "confidence_breakdown": {
+        "hanzi_anchored": 0,
+        "lexicon_exact": 144,
+        "token_gloss": 3025,
+        "structural": 57
+      },
+      "semantic_gloss_coverage_pct": 98.23,
+      "total_plain_zh_coverage_pct": 100.0
+    },
+    {
+      "book_id": "20_Angelica_Ms60",
+      "label": "Dictionarium Sino-Hispanicum (Angelica, 1604)",
+      "language_hint": "es",
+      "output_file": "derived_layers/spanish_latin_zh_glosses/gloss_20_Angelica_Ms60.jsonl",
+      "output_bytes": 563250,
+      "output_sha256": "0ad0c0636e6578e1020a14e4ac068769b9c0b67f7757598898e308f3ea905c1c",
+      "source_files": [
+        "literature/workspace_p2_angelica60/diplomatic_p0001_0060.jsonl",
+        "literature/workspace_p2_angelica60/diplomatic_p0061_0115.jsonl",
+        "literature/workspace_p2_angelica60/diplomatic_p0116_0169.jsonl"
+      ],
+      "source_sha256": {
+        "literature/workspace_p2_angelica60/diplomatic_p0001_0060.jsonl": "e18341648ca7291372e454e4565faa94374c7093f6cbb8bae5472b08f7b93043",
+        "literature/workspace_p2_angelica60/diplomatic_p0061_0115.jsonl": "192f9bbca9e0e8dfd55d39820fa8e198cc2512e8e360d8efbdce3035fd31a988",
+        "literature/workspace_p2_angelica60/diplomatic_p0116_0169.jsonl": "b059c94849a272735e6192c9d1c4aea17b8be06affdf89e773f2c48109e70a20"
+      },
+      "total_western_records": 940,
+      "abbreviations_expanded_total": 10,
+      "confidence_breakdown": {
+        "hanzi_anchored": 940,
+        "lexicon_exact": 0,
+        "token_gloss": 0,
+        "structural": 0
+      },
+      "semantic_gloss_coverage_pct": 100.0,
+      "total_plain_zh_coverage_pct": 100.0
+    },
+    {
+      "book_id": "19_BnF_Chinois9276",
+      "label": "Dictionarium Sino-Hispanicum (BnF Paris, 1604)",
+      "language_hint": "es",
+      "output_file": "derived_layers/spanish_latin_zh_glosses/gloss_19_BnF_Chinois9276.jsonl",
+      "output_bytes": 522007,
+      "output_sha256": "d1c9342e3bed9389410a98901d4d0fbd282d447e560d0fd1f559641e7d900535",
+      "source_files": [
+        "literature/workspace_p2_bnf9276/diplomatic_p0001_0089.jsonl",
+        "literature/workspace_p2_bnf9276/diplomatic_p0090_0178.jsonl"
+      ],
+      "source_sha256": {
+        "literature/workspace_p2_bnf9276/diplomatic_p0001_0089.jsonl": "30dbb522a87b07378f42c1e578f35ee9f23d1499dc22d7ea871f2d9a30773cbf",
+        "literature/workspace_p2_bnf9276/diplomatic_p0090_0178.jsonl": "e8415b837230683ce045d3c9ab0d1a004c1b15a36477011e7ee3bf525bbf1ff6"
+      },
+      "total_western_records": 940,
+      "abbreviations_expanded_total": 6,
+      "confidence_breakdown": {
+        "hanzi_anchored": 0,
+        "lexicon_exact": 715,
+        "token_gloss": 145,
+        "structural": 80
+      },
+      "semantic_gloss_coverage_pct": 91.49,
+      "total_plain_zh_coverage_pct": 100.0
+    },
+    {
+      "book_id": "02_UB_Ms1027",
+      "label": "Arte de la Lengua Chio Chiu (c. 1620)",
+      "language_hint": "es",
+      "output_file": "derived_layers/spanish_latin_zh_glosses/gloss_02_UB_Ms1027.jsonl",
+      "output_bytes": 832024,
+      "output_sha256": "126c79dfe34967b60363ce1df011ea5f6ef345b8b02ad3562eac8ab86d47456e",
+      "source_files": [
+        "literature/workspace_p2_ub1027/diplomatic_p0001_0041.jsonl",
+        "literature/workspace_p2_ub1027/diplomatic_p0042_0082.jsonl",
+        "literature/workspace_p2_ub1027/diplomatic_p0083_0122.jsonl"
+      ],
+      "source_sha256": {
+        "literature/workspace_p2_ub1027/diplomatic_p0001_0041.jsonl": "089f7cd4c1d1f745075a2fa275a340d6f3b4179580524c08ec572bee7edb28e4",
+        "literature/workspace_p2_ub1027/diplomatic_p0042_0082.jsonl": "a02b6ccd6849e68297fe5a554e63b31e10ef102546952be0054b9536826a0db6",
+        "literature/workspace_p2_ub1027/diplomatic_p0083_0122.jsonl": "5c9963bbdad26e029967a20818bd5294d09e1fc183464e527a618e7f07b7a814"
+      },
+      "total_western_records": 907,
+      "abbreviations_expanded_total": 35,
+      "confidence_breakdown": {
+        "hanzi_anchored": 884,
+        "lexicon_exact": 4,
+        "token_gloss": 16,
+        "structural": 3
+      },
+      "semantic_gloss_coverage_pct": 99.67,
+      "total_plain_zh_coverage_pct": 100.0
+    },
+    {
+      "book_id": "22_AUST_Tomo211",
+      "label": "AUST Tomo 211 Catechism & Grammar (c. 1716)",
+      "language_hint": "es_la",
+      "output_file": "derived_layers/spanish_latin_zh_glosses/gloss_22_AUST_Tomo211.jsonl",
+      "output_bytes": 228367,
+      "output_sha256": "b82df4b19fe8b09bb00c5be2f3a36563b1705cffc9117f78040899da3c6621c8",
+      "source_files": [
+        "literature/workspace_p2_aust211/diplomatic_p0001_0010.jsonl"
+      ],
+      "source_sha256": {
+        "literature/workspace_p2_aust211/diplomatic_p0001_0010.jsonl": "82e32df57491f87118be6755b143a3f40109a8cec668cdd864f4528ebad8b7f0"
+      },
+      "total_western_records": 294,
+      "abbreviations_expanded_total": 3,
+      "confidence_breakdown": {
+        "hanzi_anchored": 67,
+        "lexicon_exact": 41,
+        "token_gloss": 159,
+        "structural": 27
+      },
+      "semantic_gloss_coverage_pct": 90.82,
+      "total_plain_zh_coverage_pct": 100.0
+    },
+    {
+      "book_id": "B05_AUST_Tomo214Bis",
+      "label": "AUST Tomo 214 Bis Vocabulario Español-Chino",
+      "language_hint": "es",
+      "output_file": "derived_layers/spanish_latin_zh_glosses/gloss_B05_AUST_Tomo214Bis.jsonl",
+      "output_bytes": 301401,
+      "output_sha256": "6694e5cf24a6e95e3d9c1ed320ce52eb8b80d1981b10ce4dafab59a2603ba353",
+      "source_files": [
+        "literature/workspace_ext_b05_aust214bis/diplomatic_B05_AUST_Tomo214Bis_10p.jsonl"
+      ],
+      "source_sha256": {
+        "literature/workspace_ext_b05_aust214bis/diplomatic_B05_AUST_Tomo214Bis_10p.jsonl": "d218b7fb98de5f4cfd45ca1f3537eb050963e4b8dd7a6d2249a7a871b12c5d6d"
+      },
+      "total_western_records": 474,
+      "abbreviations_expanded_total": 18,
+      "confidence_breakdown": {
+        "hanzi_anchored": 0,
+        "lexicon_exact": 344,
+        "token_gloss": 123,
+        "structural": 7
+      },
+      "semantic_gloss_coverage_pct": 98.52,
+      "total_plain_zh_coverage_pct": 100.0
+    },
+    {
+      "book_id": "B06_AUST_Tomo216",
+      "label": "AUST Tomo 216 Vocabulario Chino-Español",
+      "language_hint": "es",
+      "output_file": "derived_layers/spanish_latin_zh_glosses/gloss_B06_AUST_Tomo216.jsonl",
+      "output_bytes": 632679,
+      "output_sha256": "5b7be9e8709dd9ffe0c02099152b679f53c39f0f5226bb908ba04123dd5fe444",
+      "source_files": [
+        "literature/workspace_ext_b06_aust216/diplomatic_B06_AUST_Tomo216_20p.jsonl"
+      ],
+      "source_sha256": {
+        "literature/workspace_ext_b06_aust216/diplomatic_B06_AUST_Tomo216_20p.jsonl": "b6102caa3d28bc4b69fbe0e47bd3ee73eb41ba0b8604ce4cd981d73d97de3456"
+      },
+      "total_western_records": 1018,
+      "abbreviations_expanded_total": 65,
+      "confidence_breakdown": {
+        "hanzi_anchored": 0,
+        "lexicon_exact": 622,
+        "token_gloss": 361,
+        "structural": 35
+      },
+      "semantic_gloss_coverage_pct": 96.56,
+      "total_plain_zh_coverage_pct": 100.0
+    },
+    {
+      "book_id": "B10_Varo_1703",
+      "label": "Arte de la Lengua Mandarina (Varo, 1703)",
+      "language_hint": "es",
+      "output_file": "derived_layers/spanish_latin_zh_glosses/gloss_B10_Varo_1703.jsonl",
+      "output_bytes": 4849650,
+      "output_sha256": "4eb3280627efdfc8c56fda654da19b2a1d411873b10f547bee018de684770022",
+      "source_files": [
+        "literature/workspace_ext_b10_varo1703/diplomatic_B10_Varo_1703_147p.jsonl"
+      ],
+      "source_sha256": {
+        "literature/workspace_ext_b10_varo1703/diplomatic_B10_Varo_1703_147p.jsonl": "6b3b276670a2902aee22fc04dd17a4d414d9a3780d93334020f258a1ee203729"
+      },
+      "total_western_records": 7019,
+      "abbreviations_expanded_total": 685,
+      "confidence_breakdown": {
+        "hanzi_anchored": 9,
+        "lexicon_exact": 119,
+        "token_gloss": 4014,
+        "structural": 2877
+      },
+      "semantic_gloss_coverage_pct": 59.01,
+      "total_plain_zh_coverage_pct": 100.0
+    },
+    {
+      "book_id": "B09_Diaz_1643_Leiden",
+      "label": "Vocabulario de Letra China (Díaz 1643, Leiden)",
+      "language_hint": "es_la",
+      "output_file": "derived_layers/spanish_latin_zh_glosses/gloss_B09_Diaz_1643_Leiden.jsonl",
+      "output_bytes": 6497725,
+      "output_sha256": "00641d804a7755241f1c165b092e1ba80ec34569fa9b2032d546009a99b85507",
+      "source_files": [
+        "literature/workspace_ext_b09_diaz_leiden/diplomatic_B09_Diaz_1643_Leiden_251p.jsonl"
+      ],
+      "source_sha256": {
+        "literature/workspace_ext_b09_diaz_leiden/diplomatic_B09_Diaz_1643_Leiden_251p.jsonl": "a92c443cb74a5a22beea9e7431d50dc878315465f65448aaca4087a3adba686b"
+      },
+      "total_western_records": 7891,
+      "abbreviations_expanded_total": 2503,
+      "confidence_breakdown": {
+        "hanzi_anchored": 7886,
+        "lexicon_exact": 1,
+        "token_gloss": 2,
+        "structural": 2
+      },
+      "semantic_gloss_coverage_pct": 99.97,
+      "total_plain_zh_coverage_pct": 100.0
+    },
+    {
+      "book_id": "B09_Diaz_1643_SBB",
+      "label": "Vocabulario de Letra China (Díaz 1643, SBB)",
+      "language_hint": "es_la",
+      "output_file": "derived_layers/spanish_latin_zh_glosses/gloss_B09_Diaz_1643_SBB.jsonl",
+      "output_bytes": 5487255,
+      "output_sha256": "fe1d531aa854e6c45632114b39c0884155a4859c539cb6c91079e6fcc687f3a2",
+      "source_files": [
+        "literature/workspace_ext_b09_diaz_sbb/diplomatic_B09_Diaz_1643_SBB_612p.jsonl"
+      ],
+      "source_sha256": {
+        "literature/workspace_ext_b09_diaz_sbb/diplomatic_B09_Diaz_1643_SBB_612p.jsonl": "b434429dfa5e7f8bf8cd2f77e34cfc2873f30dca49ca8c12b8b56f2292fb6c3a"
+      },
+      "total_western_records": 7092,
+      "abbreviations_expanded_total": 237,
+      "confidence_breakdown": {
+        "hanzi_anchored": 7086,
+        "lexicon_exact": 1,
+        "token_gloss": 4,
+        "structural": 1
+      },
+      "semantic_gloss_coverage_pct": 99.99,
+      "total_plain_zh_coverage_pct": 100.0
+    },
+    {
+      "book_id": "B08_Bayer_1730_v1",
+      "label": "Museum Sinicum Vol. 1 (Bayer, 1730)",
+      "language_hint": "la",
+      "output_file": "derived_layers/spanish_latin_zh_glosses/gloss_B08_Bayer_1730_v1.jsonl",
+      "output_bytes": 7617561,
+      "output_sha256": "724b8a3fd6552b6df1d6a13addbfb2e53421e44b52847095757e034a04eabee6",
+      "source_files": [
+        "literature/workspace_ext_b08_bayer1730/diplomatic_B08_Bayer_1730_v1_402p.jsonl"
+      ],
+      "source_sha256": {
+        "literature/workspace_ext_b08_bayer1730/diplomatic_B08_Bayer_1730_v1_402p.jsonl": "dcc2f9c0271caf5bd540d40badff8f1012ba606d685dbf55383431d002594ab5"
+      },
+      "total_western_records": 11343,
+      "abbreviations_expanded_total": 1739,
+      "confidence_breakdown": {
+        "hanzi_anchored": 40,
+        "lexicon_exact": 397,
+        "token_gloss": 8039,
+        "structural": 2867
+      },
+      "semantic_gloss_coverage_pct": 74.72,
+      "total_plain_zh_coverage_pct": 100.0
+    },
+    {
+      "book_id": "B08_Bayer_1730_v2",
+      "label": "Museum Sinicum Vol. 2 (Bayer, 1730)",
+      "language_hint": "la",
+      "output_file": "derived_layers/spanish_latin_zh_glosses/gloss_B08_Bayer_1730_v2.jsonl",
+      "output_bytes": 7093578,
+      "output_sha256": "4a8918a39ab86ef8ed10aafcefcfa9aab6d39eb20eb96ceb125e27c811707bce",
+      "source_files": [
+        "literature/workspace_ext_b08_bayer1730/diplomatic_B08_Bayer_1730_v2_410p.jsonl"
+      ],
+      "source_sha256": {
+        "literature/workspace_ext_b08_bayer1730/diplomatic_B08_Bayer_1730_v2_410p.jsonl": "5353e935ff184b739d74dfba59d80b98bde588a200c045f1c80361305f1c8e4c"
+      },
+      "total_western_records": 11160,
+      "abbreviations_expanded_total": 1764,
+      "confidence_breakdown": {
+        "hanzi_anchored": 7,
+        "lexicon_exact": 350,
+        "token_gloss": 5627,
+        "structural": 5176
+      },
+      "semantic_gloss_coverage_pct": 53.62,
+      "total_plain_zh_coverage_pct": 100.0
+    }
+  ]
+}

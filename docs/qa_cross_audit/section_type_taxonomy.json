@@ -1,0 +1,3351 @@
+{
+  "schema_version": "1.0.0",
+  "derived_layer_only": true,
+  "l12_copyright_compliant": true,
+  "raw_sealed_sources_modified": false,
+  "book_count": 18,
+  "total_pages_scanned": 5691,
+  "total_records_scanned": 106756,
+  "distinct_raw_section_types": 268,
+  "distinct_raw_section_types_with_records": 231,
+  "canonical_categories": [
+    {
+      "category": "FRONT_MATTER",
+      "description": "Title pages, half-titles, prefaces, dedications, approbations, licenses, tables of contents, introductions, epistolae, and provenance front matter.",
+      "raw_label_count": 34,
+      "pages": 284,
+      "records": 6526,
+      "record_share_pct": 6.11,
+      "raw_labels": [
+        "ARCHIVAL_COVER_AND_TITLE_LABEL",
+        "COVER_TITLE",
+        "FRONT_MATTER_TITLE_DEDICATION",
+        "PROVENANCE_NOTE",
+        "SHELFMARK_AND_PROVENANCE_NOTE",
+        "TITLE_AND_PROVENANCE",
+        "TITLE_COVER",
+        "ad_lectorem",
+        "dedication",
+        "dedication_spanish",
+        "epistola",
+        "epistola_body",
+        "epistola_title",
+        "front_matter_errata_and_plate_index",
+        "front_matter_note",
+        "half_title",
+        "introduction",
+        "introduction_and_treatise_start",
+        "manuscript_provenance_note",
+        "praefatio",
+        "preface",
+        "preface_hanzi",
+        "preface_spanish",
+        "propositio_clavis_sinicae",
+        "section_title",
+        "spanish_approbation",
+        "spanish_dedication",
+        "spanish_front_matter",
+        "spanish_license",
+        "spanish_license_and_approbation",
+        "spanish_title_page",
+        "table_of_contents",
+        "title_page",
+        "title_verso"
+      ]
+    },
+    {
+      "category": "BODY_LEXICON",
+      "description": "Dictionaries, vocabularies, bilingual glossaries, zazi lexicons, phrasebook glossaries, and lexical character plates.",
+      "raw_label_count": 35,
+      "pages": 2380,
+      "records": 52347,
+      "record_share_pct": 49.03,
+      "raw_labels": [
+        "4_COLUMN_STANDARD",
+        "BILINGUAL_GLOSSARY",
+        "DHS_2COL_SUPPLEMENT_NO_HANZI",
+        "DHS_4COL_BILINGUAL",
+        "GLOSSARY_AND_DIALOGUES",
+        "GLOSSARY_THEMATIC",
+        "HOKKIEN_SPANISH_GLOSSARY",
+        "HOKKIEN_SPANISH_PHRASEBOOK",
+        "MIXED_GLOSSARY_AND_NOTE",
+        "PHRASEBOOK_GLOSSARY",
+        "ZAZI_LEXICON_PRIMARY",
+        "character_plate",
+        "dictionary",
+        "dictionary_body",
+        "dictionary_body_with_section_header",
+        "dictionary_entries",
+        "dictionary_entries_and_insert",
+        "dictionary_entries_colophon",
+        "dictionary_entry",
+        "dictionary_spread",
+        "hanzi_plate",
+        "hanzi_vocabulary_and_illustration_plate",
+        "hanzi_vocabulary_plate",
+        "lexicon",
+        "lexicon_entries",
+        "lexicon_entry",
+        "lexicon_latin_explication",
+        "lexicon_sinicum_latine_explicatum",
+        "lexicon_sinicum_plate",
+        "lexicon_sinicum_text",
+        "plate",
+        "plate_hanzi_table",
+        "vocabulary",
+        "vocabulary_and_index",
+        "vocabulary_table"
+      ]
+    },
+    {
+      "category": "BODY_GRAMMAR",
+      "description": "Grammars (Arte de la Lengua Chio Chiu / Mandarina / Sangley, Bayer Grammatica), phonology and tone treatises, syllabaries, classifier and numeral paradigms.",
+      "raw_label_count": 42,
+      "pages": 276,
+      "records": 11820,
+      "record_share_pct": 11.07,
+      "raw_labels": [
+        "ARTE_SANGLEY_GRAMMAR",
+        "ARTE_SANGLEY_GRAMMAR_CONCLUSION",
+        "CLASSIFIER_TABLE",
+        "GRAMMAR_PROSE_AND_EXAMPLES",
+        "GRAMMAR_PROSE_AND_TABLE",
+        "GRAMMAR_TABLE",
+        "NUMERAL_TABLE",
+        "PROLOGUE_AND_GRAMMAR_TEXT",
+        "grammar_adverbs",
+        "grammar_body",
+        "grammar_body_manuscript",
+        "grammar_chapter_start",
+        "grammar_comparison",
+        "grammar_conjugations",
+        "grammar_conjunctions",
+        "grammar_nouns",
+        "grammar_numerals",
+        "grammar_paradigm",
+        "grammar_pronouns",
+        "grammar_text",
+        "grammar_text_duplicate_scan",
+        "grammar_wordlist",
+        "manuscript_replacement",
+        "manuscript_table",
+        "phonology_and_tones",
+        "phonology_loanwords",
+        "phonology_rules",
+        "syllabary",
+        "syllabary_and_grammar",
+        "tone_comparison_tables",
+        "tone_examples_and_treatise",
+        "tone_examples_tables",
+        "tone_table_and_examples",
+        "tone_treatise",
+        "tone_treatise_and_examples",
+        "tone_treatise_exceptions",
+        "tone_treatise_tables",
+        "tones",
+        "tones_and_minnan_note",
+        "tones_diagram",
+        "tones_introduction",
+        "tones_introduction_and_vocabulary"
+      ]
+    },
+    {
+      "category": "BODY_DOCTRINE_PROSE",
+      "description": "Doctrinal treatises, catechisms, confessionaries, theological/devotional prose, woodblock doctrinal texts, commentaries, and doctrinal diagrams.",
+      "raw_label_count": 46,
+      "pages": 1467,
+      "records": 18859,
+      "record_share_pct": 17.67,
+      "raw_labels": [
+        "BODY_TEXT",
+        "CATECHISM_DOCTRINAL_LISTS",
+        "CATECHISM_PRAYERS_REZO_VAGO",
+        "CATECHISM_QA_DIALOGUE",
+        "CHAPTER_START",
+        "CONFESIONARIO_INTERROGATION_V1",
+        "CONFESIONARIO_INTERROGATION_V2",
+        "FOLDOUT_DIAGRAM_PRIMARY",
+        "MAIN_TEXT",
+        "MAIN_TEXT_HANZI",
+        "TITLE_AND_MAIN_TEXT",
+        "WOODBLOCK_TEXT_PRIMARY",
+        "body",
+        "body_diagram",
+        "body_prose",
+        "body_text",
+        "body_text_with_heading",
+        "body_with_diagram",
+        "body_with_hanzi",
+        "body_with_item_heading",
+        "body_with_section_heading",
+        "chapter_heading",
+        "chapter_heading_and_body",
+        "chapter_opening",
+        "chapter_start",
+        "chapter_title",
+        "commentary",
+        "commentary_prose",
+        "confraternity_rules",
+        "creed",
+        "diagram",
+        "eucharist_communion_instruction",
+        "eucharist_communion_prayer",
+        "hanzi_body",
+        "hanzi_woodblock_body",
+        "illustrated_body",
+        "illustrated_text",
+        "illustration_diagram",
+        "indulgences_exposition",
+        "indulgences_intro",
+        "main_text",
+        "prayer_interlinear",
+        "rosary_instruction",
+        "rosary_mysteries",
+        "section_start",
+        "table_and_text"
+      ]
+    },
+    {
+      "category": "BODY_LITERARY_BILINGUAL",
+      "description": "Literary, classical, and bilingual parallel texts (Beng Sim Po Cam, Ta Hio, Vita Confucii, Xiaojing leaf), conversational dialogues, verse, and phonetic narratives.",
+      "raw_label_count": 14,
+      "pages": 392,
+      "records": 5718,
+      "record_share_pct": 5.36,
+      "raw_labels": [
+        "CONVERSATIONAL_PHRASES_PRIMARY",
+        "DIALOGUES",
+        "INSERTED_CHINESE_LEAF_XIAOJING",
+        "LOOSE_SLIP_VERSE",
+        "PARATEXT_SONNET_SPANISH",
+        "PHONETIC_TEXT",
+        "chapter_1_hanzi",
+        "chapter_1_spanish",
+        "hanzi_text",
+        "interlinear_gloss",
+        "parallel_text",
+        "spanish_translation",
+        "ta_hio_text",
+        "vita_confucii"
+      ]
+    },
+    {
+      "category": "BODY_COMMERCIAL_FOLKLIFE",
+      "description": "Account ledgers, correspondence/envelopes, medical texts and recipes, calendar, watches, currency, and measures tables.",
+      "raw_label_count": 12,
+      "pages": 99,
+      "records": 1778,
+      "record_share_pct": 1.67,
+      "raw_labels": [
+        "ACCOUNT_LEDGER",
+        "CALENDAR_TABLE",
+        "CLASSIFIER_AND_CALENDAR_TABLE",
+        "LETTER",
+        "LETTER_ENVELOPE",
+        "MEASURES_TABLE",
+        "MEDICAL_RECIPE",
+        "MEDICAL_RECIPES",
+        "MEDICAL_TEXT",
+        "MIXED_ACCOUNT_AND_GLOSSARY",
+        "TIME_AND_WATCHES_TABLE",
+        "WATCHES_AND_CURRENCY_MEASURES_TABLE"
+      ]
+    },
+    {
+      "category": "INDEX_APPENDIX",
+      "description": "Radical indexes and tables, back indexes, colophons, errata, bound-in reviews, manuscript notes, inserted slips, and paratextual appendices.",
+      "raw_label_count": 18,
+      "pages": 83,
+      "records": 9490,
+      "record_share_pct": 8.89,
+      "raw_labels": [
+        "BOUND_APPENDIX_LETTER",
+        "BOUND_APPENDIX_LETTER_ENVELOPE",
+        "EUROPEAN_NOTE",
+        "MISCELLANEOUS_NOTE",
+        "MISCELLANEOUS_NOTES",
+        "PARATEXT_NOTE_SPANISH",
+        "WOODBLOCK_COLOPHON_PRIMARY",
+        "bound_in_review",
+        "colophon",
+        "errata",
+        "hanzi_radical_plate",
+        "index",
+        "inserted_slip",
+        "manuscript_notes",
+        "marginalia_and_blank",
+        "radical_index",
+        "radical_index_spread",
+        "radical_table"
+      ]
+    },
+    {
+      "category": "BLANK_COVER_NONTEXT",
+      "description": "Blank leaves/versos, showthrough/bleedthrough pages, covers, bindings, spines, pastedowns, endpapers, flyleaves, color charts, digitization targets, and duplicate scans.",
+      "raw_label_count": 67,
+      "pages": 710,
+      "records": 218,
+      "record_share_pct": 0.2,
+      "raw_labels": [
+        "BACK_MATTER_BINDING_COVER",
+        "BACK_MATTER_PASTEDOWN",
+        "BINDING_COVER",
+        "BINDING_FRONT_COVER",
+        "BINDING_INSIDE_FRONT_COVER",
+        "BLANK",
+        "BLANK_ENDPAPER",
+        "BLANK_FLYLEAF",
+        "BLANK_GRID",
+        "BLANK_LEAF",
+        "BLANK_LEAF_WITH_TRANSFER",
+        "BLANK_NUMBERED_RECTO",
+        "BLANK_RULED_GRID",
+        "BLANK_VERSO",
+        "BLANK_VERSO_BLEEDTHROUGH",
+        "COVER_OR_BINDING",
+        "COVER_OR_BLANK",
+        "DUPLICATE_RESHOOT_WITH_COLOR_CHART",
+        "FLYLEAF_FRONT",
+        "FOLDOUT_VERSO_SHOWTHROUGH",
+        "HAB_BINDING_COVER",
+        "HAB_LICENSE",
+        "LIBRARY_STAMP_ENDPAPER",
+        "MODERN_BACK_COVER",
+        "MODERN_FLYLEAF",
+        "MODERN_FLYLEAF_BLANK",
+        "MODERN_PUBLISHER_COVER",
+        "PARATEXT_SHELFMARK_ENDPAPER",
+        "PARATEXT_VERSO_SHOWTHROUGH",
+        "SIGNATURE_ENDPAPER",
+        "TRANSLUCENT_SHOWTHROUGH_DUPLICATE",
+        "VERSO_SHOWTHROUGH",
+        "WOODBLOCK_VERSO_BLANK_SHOWTHROUGH",
+        "back_cover",
+        "back_endpaper",
+        "back_flyleaf",
+        "back_pastedown",
+        "binding_cover",
+        "binding_edge",
+        "binding_spine",
+        "blank",
+        "blank_cover",
+        "blank_flyleaf",
+        "blank_leaf",
+        "blank_page",
+        "blank_plate_verso",
+        "blank_ruled",
+        "blank_verso",
+        "blank_with_showthrough",
+        "blank_woodblock_grid",
+        "calibration_color_chart",
+        "color_chart",
+        "color_target",
+        "cover",
+        "digitization_target",
+        "duplicate_scan",
+        "endpaper",
+        "endpaper_note",
+        "endpaper_notes",
+        "flyleaf",
+        "front_cover",
+        "front_pastedown",
+        "library_flyleaf",
+        "manuscript_flyleaf",
+        "microfilm_title_card",
+        "rear_pastedown",
+        "spine"
+      ]
+    }
+  ],
+  "raw_to_canonical": {
+    "4_COLUMN_STANDARD": "BODY_LEXICON",
+    "ACCOUNT_LEDGER": "BODY_COMMERCIAL_FOLKLIFE",
+    "ARCHIVAL_COVER_AND_TITLE_LABEL": "FRONT_MATTER",
+    "ARTE_SANGLEY_GRAMMAR": "BODY_GRAMMAR",
+    "ARTE_SANGLEY_GRAMMAR_CONCLUSION": "BODY_GRAMMAR",
+    "BACK_MATTER_BINDING_COVER": "BLANK_COVER_NONTEXT",
+    "BACK_MATTER_PASTEDOWN": "BLANK_COVER_NONTEXT",
+    "BILINGUAL_GLOSSARY": "BODY_LEXICON",
+    "BINDING_COVER": "BLANK_COVER_NONTEXT",
+    "BINDING_FRONT_COVER": "BLANK_COVER_NONTEXT",
+    "BINDING_INSIDE_FRONT_COVER": "BLANK_COVER_NONTEXT",
+    "BLANK": "BLANK_COVER_NONTEXT",
+    "BLANK_ENDPAPER": "BLANK_COVER_NONTEXT",
+    "BLANK_FLYLEAF": "BLANK_COVER_NONTEXT",
+    "BLANK_GRID": "BLANK_COVER_NONTEXT",
+    "BLANK_LEAF": "BLANK_COVER_NONTEXT",
+    "BLANK_LEAF_WITH_TRANSFER": "BLANK_COVER_NONTEXT",
+    "BLANK_NUMBERED_RECTO": "BLANK_COVER_NONTEXT",
+    "BLANK_RULED_GRID": "BLANK_COVER_NONTEXT",
+    "BLANK_VERSO": "BLANK_COVER_NONTEXT",
+    "BLANK_VERSO_BLEEDTHROUGH": "BLANK_COVER_NONTEXT",
+    "BODY_TEXT": "BODY_DOCTRINE_PROSE",
+    "BOUND_APPENDIX_LETTER": "INDEX_APPENDIX",
+    "BOUND_APPENDIX_LETTER_ENVELOPE": "INDEX_APPENDIX",
+    "CALENDAR_TABLE": "BODY_COMMERCIAL_FOLKLIFE",
+    "CATECHISM_DOCTRINAL_LISTS": "BODY_DOCTRINE_PROSE",
+    "CATECHISM_PRAYERS_REZO_VAGO": "BODY_DOCTRINE_PROSE",
+    "CATECHISM_QA_DIALOGUE": "BODY_DOCTRINE_PROSE",
+    "CHAPTER_START": "BODY_DOCTRINE_PROSE",
+    "CLASSIFIER_AND_CALENDAR_TABLE": "BODY_COMMERCIAL_FOLKLIFE",
+    "CLASSIFIER_TABLE": "BODY_GRAMMAR",
+    "CONFESIONARIO_INTERROGATION_V1": "BODY_DOCTRINE_PROSE",
+    "CONFESIONARIO_INTERROGATION_V2": "BODY_DOCTRINE_PROSE",
+    "CONVERSATIONAL_PHRASES_PRIMARY": "BODY_LITERARY_BILINGUAL",
+    "COVER_OR_BINDING": "BLANK_COVER_NONTEXT",
+    "COVER_OR_BLANK": "BLANK_COVER_NONTEXT",
+    "COVER_TITLE": "FRONT_MATTER",
+    "DHS_2COL_SUPPLEMENT_NO_HANZI": "BODY_LEXICON",
+    "DHS_4COL_BILINGUAL": "BODY_LEXICON",
+    "DIALOGUES": "BODY_LITERARY_BILINGUAL",
+    "DUPLICATE_RESHOOT_WITH_COLOR_CHART": "BLANK_COVER_NONTEXT",
+    "EUROPEAN_NOTE": "INDEX_APPENDIX",
+    "FLYLEAF_FRONT": "BLANK_COVER_NONTEXT",
+    "FOLDOUT_DIAGRAM_PRIMARY": "BODY_DOCTRINE_PROSE",
+    "FOLDOUT_VERSO_SHOWTHROUGH": "BLANK_COVER_NONTEXT",
+    "FRONT_MATTER_TITLE_DEDICATION": "FRONT_MATTER",
+    "GLOSSARY_AND_DIALOGUES": "BODY_LEXICON",
+    "GLOSSARY_THEMATIC": "BODY_LEXICON",
+    "GRAMMAR_PROSE_AND_EXAMPLES": "BODY_GRAMMAR",
+    "GRAMMAR_PROSE_AND_TABLE": "BODY_GRAMMAR",
+    "GRAMMAR_TABLE": "BODY_GRAMMAR",
+    "HAB_BINDING_COVER": "BLANK_COVER_NONTEXT",
+    "HAB_LICENSE": "BLANK_COVER_NONTEXT",
+    "HOKKIEN_SPANISH_GLOSSARY": "BODY_LEXICON",
+    "HOKKIEN_SPANISH_PHRASEBOOK": "BODY_LEXICON",
+    "INSERTED_CHINESE_LEAF_XIAOJING": "BODY_LITERARY_BILINGUAL",
+    "LETTER": "BODY_COMMERCIAL_FOLKLIFE",
+    "LETTER_ENVELOPE": "BODY_COMMERCIAL_FOLKLIFE",
+    "LIBRARY_STAMP_ENDPAPER": "BLANK_COVER_NONTEXT",
+    "LOOSE_SLIP_VERSE": "BODY_LITERARY_BILINGUAL",
+    "MAIN_TEXT": "BODY_DOCTRINE_PROSE",
+    "MAIN_TEXT_HANZI": "BODY_DOCTRINE_PROSE",
+    "MEASURES_TABLE": "BODY_COMMERCIAL_FOLKLIFE",
+    "MEDICAL_RECIPE": "BODY_COMMERCIAL_FOLKLIFE",
+    "MEDICAL_RECIPES": "BODY_COMMERCIAL_FOLKLIFE",
+    "MEDICAL_TEXT": "BODY_COMMERCIAL_FOLKLIFE",
+    "MISCELLANEOUS_NOTE": "INDEX_APPENDIX",
+    "MISCELLANEOUS_NOTES": "INDEX_APPENDIX",
+    "MIXED_ACCOUNT_AND_GLOSSARY": "BODY_COMMERCIAL_FOLKLIFE",
+    "MIXED_GLOSSARY_AND_NOTE": "BODY_LEXICON",
+    "MODERN_BACK_COVER": "BLANK_COVER_NONTEXT",
+    "MODERN_FLYLEAF": "BLANK_COVER_NONTEXT",
+    "MODERN_FLYLEAF_BLANK": "BLANK_COVER_NONTEXT",
+    "MODERN_PUBLISHER_COVER": "BLANK_COVER_NONTEXT",
+    "NUMERAL_TABLE": "BODY_GRAMMAR",
+    "PARATEXT_NOTE_SPANISH": "INDEX_APPENDIX",
+    "PARATEXT_SHELFMARK_ENDPAPER": "BLANK_COVER_NONTEXT",
+    "PARATEXT_SONNET_SPANISH": "BODY_LITERARY_BILINGUAL",
+    "PARATEXT_VERSO_SHOWTHROUGH": "BLANK_COVER_NONTEXT",
+    "PHONETIC_TEXT": "BODY_LITERARY_BILINGUAL",
+    "PHRASEBOOK_GLOSSARY": "BODY_LEXICON",
+    "PROLOGUE_AND_GRAMMAR_TEXT": "BODY_GRAMMAR",
+    "PROVENANCE_NOTE": "FRONT_MATTER",
+    "SHELFMARK_AND_PROVENANCE_NOTE": "FRONT_MATTER",
+    "SIGNATURE_ENDPAPER": "BLANK_COVER_NONTEXT",
+    "TIME_AND_WATCHES_TABLE": "BODY_COMMERCIAL_FOLKLIFE",
+    "TITLE_AND_MAIN_TEXT": "BODY_DOCTRINE_PROSE",
+    "TITLE_AND_PROVENANCE": "FRONT_MATTER",
+    "TITLE_COVER": "FRONT_MATTER",
+    "TRANSLUCENT_SHOWTHROUGH_DUPLICATE": "BLANK_COVER_NONTEXT",
+    "VERSO_SHOWTHROUGH": "BLANK_COVER_NONTEXT",
+    "WATCHES_AND_CURRENCY_MEASURES_TABLE": "BODY_COMMERCIAL_FOLKLIFE",
+    "WOODBLOCK_COLOPHON_PRIMARY": "INDEX_APPENDIX",
+    "WOODBLOCK_TEXT_PRIMARY": "BODY_DOCTRINE_PROSE",
+    "WOODBLOCK_VERSO_BLANK_SHOWTHROUGH": "BLANK_COVER_NONTEXT",
+    "ZAZI_LEXICON_PRIMARY": "BODY_LEXICON",
+    "ad_lectorem": "FRONT_MATTER",
+    "back_cover": "BLANK_COVER_NONTEXT",
+    "back_endpaper": "BLANK_COVER_NONTEXT",
+    "back_flyleaf": "BLANK_COVER_NONTEXT",
+    "back_pastedown": "BLANK_COVER_NONTEXT",
+    "binding_cover": "BLANK_COVER_NONTEXT",
+    "binding_edge": "BLANK_COVER_NONTEXT",
+    "binding_spine": "BLANK_COVER_NONTEXT",
+    "blank": "BLANK_COVER_NONTEXT",
+    "blank_cover": "BLANK_COVER_NONTEXT",
+    "blank_flyleaf": "BLANK_COVER_NONTEXT",
+    "blank_leaf": "BLANK_COVER_NONTEXT",
+    "blank_page": "BLANK_COVER_NONTEXT",
+    "blank_plate_verso": "BLANK_COVER_NONTEXT",
+    "blank_ruled": "BLANK_COVER_NONTEXT",
+    "blank_verso": "BLANK_COVER_NONTEXT",
+    "blank_with_showthrough": "BLANK_COVER_NONTEXT",
+    "blank_woodblock_grid": "BLANK_COVER_NONTEXT",
+    "body": "BODY_DOCTRINE_PROSE",
+    "body_diagram": "BODY_DOCTRINE_PROSE",
+    "body_prose": "BODY_DOCTRINE_PROSE",
+    "body_text": "BODY_DOCTRINE_PROSE",
+    "body_text_with_heading": "BODY_DOCTRINE_PROSE",
+    "body_with_diagram": "BODY_DOCTRINE_PROSE",
+    "body_with_hanzi": "BODY_DOCTRINE_PROSE",
+    "body_with_item_heading": "BODY_DOCTRINE_PROSE",
+    "body_with_section_heading": "BODY_DOCTRINE_PROSE",
+    "bound_in_review": "INDEX_APPENDIX",
+    "calibration_color_chart": "BLANK_COVER_NONTEXT",
+    "chapter_1_hanzi": "BODY_LITERARY_BILINGUAL",
+    "chapter_1_spanish": "BODY_LITERARY_BILINGUAL",
+    "chapter_heading": "BODY_DOCTRINE_PROSE",
+    "chapter_heading_and_body": "BODY_DOCTRINE_PROSE",
+    "chapter_opening": "BODY_DOCTRINE_PROSE",
+    "chapter_start": "BODY_DOCTRINE_PROSE",
+    "chapter_title": "BODY_DOCTRINE_PROSE",
+    "character_plate": "BODY_LEXICON",
+    "colophon": "INDEX_APPENDIX",
+    "color_chart": "BLANK_COVER_NONTEXT",
+    "color_target": "BLANK_COVER_NONTEXT",
+    "commentary": "BODY_DOCTRINE_PROSE",
+    "commentary_prose": "BODY_DOCTRINE_PROSE",
+    "confraternity_rules": "BODY_DOCTRINE_PROSE",
+    "cover": "BLANK_COVER_NONTEXT",
+    "creed": "BODY_DOCTRINE_PROSE",
+    "dedication": "FRONT_MATTER",
+    "dedication_spanish": "FRONT_MATTER",
+    "diagram": "BODY_DOCTRINE_PROSE",
+    "dictionary": "BODY_LEXICON",
+    "dictionary_body": "BODY_LEXICON",
+    "dictionary_body_with_section_header": "BODY_LEXICON",
+    "dictionary_entries": "BODY_LEXICON",
+    "dictionary_entries_and_insert": "BODY_LEXICON",
+    "dictionary_entries_colophon": "BODY_LEXICON",
+    "dictionary_entry": "BODY_LEXICON",
+    "dictionary_spread": "BODY_LEXICON",
+    "digitization_target": "BLANK_COVER_NONTEXT",
+    "duplicate_scan": "BLANK_COVER_NONTEXT",
+    "endpaper": "BLANK_COVER_NONTEXT",
+    "endpaper_note": "BLANK_COVER_NONTEXT",
+    "endpaper_notes": "BLANK_COVER_NONTEXT",
+    "epistola": "FRONT_MATTER",
+    "epistola_body": "FRONT_MATTER",
+    "epistola_title": "FRONT_MATTER",
+    "errata": "INDEX_APPENDIX",
+    "eucharist_communion_instruction": "BODY_DOCTRINE_PROSE",
+    "eucharist_communion_prayer": "BODY_DOCTRINE_PROSE",
+    "flyleaf": "BLANK_COVER_NONTEXT",
+    "front_cover": "BLANK_COVER_NONTEXT",
+    "front_matter_errata_and_plate_index": "FRONT_MATTER",
+    "front_matter_note": "FRONT_MATTER",
+    "front_pastedown": "BLANK_COVER_NONTEXT",
+    "grammar_adverbs": "BODY_GRAMMAR",
+    "grammar_body": "BODY_GRAMMAR",
+    "grammar_body_manuscript": "BODY_GRAMMAR",
+    "grammar_chapter_start": "BODY_GRAMMAR",
+    "grammar_comparison": "BODY_GRAMMAR",
+    "grammar_conjugations": "BODY_GRAMMAR",
+    "grammar_conjunctions": "BODY_GRAMMAR",
+    "grammar_nouns": "BODY_GRAMMAR",
+    "grammar_numerals": "BODY_GRAMMAR",
+    "grammar_paradigm": "BODY_GRAMMAR",
+    "grammar_pronouns": "BODY_GRAMMAR",
+    "grammar_text": "BODY_GRAMMAR",
+    "grammar_text_duplicate_scan": "BODY_GRAMMAR",
+    "grammar_wordlist": "BODY_GRAMMAR",
+    "half_title": "FRONT_MATTER",
+    "hanzi_body": "BODY_DOCTRINE_PROSE",
+    "hanzi_plate": "BODY_LEXICON",
+    "hanzi_radical_plate": "INDEX_APPENDIX",
+    "hanzi_text": "BODY_LITERARY_BILINGUAL",
+    "hanzi_vocabulary_and_illustration_plate": "BODY_LEXICON",
+    "hanzi_vocabulary_plate": "BODY_LEXICON",
+    "hanzi_woodblock_body": "BODY_DOCTRINE_PROSE",
+    "illustrated_body": "BODY_DOCTRINE_PROSE",
+    "illustrated_text": "BODY_DOCTRINE_PROSE",
+    "illustration_diagram": "BODY_DOCTRINE_PROSE",
+    "index": "INDEX_APPENDIX",
+    "indulgences_exposition": "BODY_DOCTRINE_PROSE",
+    "indulgences_intro": "BODY_DOCTRINE_PROSE",
+    "inserted_slip": "INDEX_APPENDIX",
+    "interlinear_gloss": "BODY_LITERARY_BILINGUAL",
+    "introduction": "FRONT_MATTER",
+    "introduction_and_treatise_start": "FRONT_MATTER",
+    "lexicon": "BODY_LEXICON",
+    "lexicon_entries": "BODY_LEXICON",
+    "lexicon_entry": "BODY_LEXICON",
+    "lexicon_latin_explication": "BODY_LEXICON",
+    "lexicon_sinicum_latine_explicatum": "BODY_LEXICON",
+    "lexicon_sinicum_plate": "BODY_LEXICON",
+    "lexicon_sinicum_text": "BODY_LEXICON",
+    "library_flyleaf": "BLANK_COVER_NONTEXT",
+    "main_text": "BODY_DOCTRINE_PROSE",
+    "manuscript_flyleaf": "BLANK_COVER_NONTEXT",
+    "manuscript_notes": "INDEX_APPENDIX",
+    "manuscript_provenance_note": "FRONT_MATTER",
+    "manuscript_replacement": "BODY_GRAMMAR",
+    "manuscript_table": "BODY_GRAMMAR",
+    "marginalia_and_blank": "INDEX_APPENDIX",
+    "microfilm_title_card": "BLANK_COVER_NONTEXT",
+    "parallel_text": "BODY_LITERARY_BILINGUAL",
+    "phonology_and_tones": "BODY_GRAMMAR",
+    "phonology_loanwords": "BODY_GRAMMAR",
+    "phonology_rules": "BODY_GRAMMAR",
+    "plate": "BODY_LEXICON",
+    "plate_hanzi_table": "BODY_LEXICON",
+    "praefatio": "FRONT_MATTER",
+    "prayer_interlinear": "BODY_DOCTRINE_PROSE",
+    "preface": "FRONT_MATTER",
+    "preface_hanzi": "FRONT_MATTER",
+    "preface_spanish": "FRONT_MATTER",
+    "propositio_clavis_sinicae": "FRONT_MATTER",
+    "radical_index": "INDEX_APPENDIX",
+    "radical_index_spread": "INDEX_APPENDIX",
+    "radical_table": "INDEX_APPENDIX",
+    "rear_pastedown": "BLANK_COVER_NONTEXT",
+    "rosary_instruction": "BODY_DOCTRINE_PROSE",
+    "rosary_mysteries": "BODY_DOCTRINE_PROSE",
+    "section_start": "BODY_DOCTRINE_PROSE",
+    "section_title": "FRONT_MATTER",
+    "spanish_approbation": "FRONT_MATTER",
+    "spanish_dedication": "FRONT_MATTER",
+    "spanish_front_matter": "FRONT_MATTER",
+    "spanish_license": "FRONT_MATTER",
+    "spanish_license_and_approbation": "FRONT_MATTER",
+    "spanish_title_page": "FRONT_MATTER",
+    "spanish_translation": "BODY_LITERARY_BILINGUAL",
+    "spine": "BLANK_COVER_NONTEXT",
+    "syllabary": "BODY_GRAMMAR",
+    "syllabary_and_grammar": "BODY_GRAMMAR",
+    "ta_hio_text": "BODY_LITERARY_BILINGUAL",
+    "table_and_text": "BODY_DOCTRINE_PROSE",
+    "table_of_contents": "FRONT_MATTER",
+    "title_page": "FRONT_MATTER",
+    "title_verso": "FRONT_MATTER",
+    "tone_comparison_tables": "BODY_GRAMMAR",
+    "tone_examples_and_treatise": "BODY_GRAMMAR",
+    "tone_examples_tables": "BODY_GRAMMAR",
+    "tone_table_and_examples": "BODY_GRAMMAR",
+    "tone_treatise": "BODY_GRAMMAR",
+    "tone_treatise_and_examples": "BODY_GRAMMAR",
+    "tone_treatise_exceptions": "BODY_GRAMMAR",
+    "tone_treatise_tables": "BODY_GRAMMAR",
+    "tones": "BODY_GRAMMAR",
+    "tones_and_minnan_note": "BODY_GRAMMAR",
+    "tones_diagram": "BODY_GRAMMAR",
+    "tones_introduction": "BODY_GRAMMAR",
+    "tones_introduction_and_vocabulary": "BODY_GRAMMAR",
+    "vita_confucii": "BODY_LITERARY_BILINGUAL",
+    "vocabulary": "BODY_LEXICON",
+    "vocabulary_and_index": "BODY_LEXICON",
+    "vocabulary_table": "BODY_LEXICON"
+  },
+  "raw_label_stats": {
+    "4_COLUMN_STANDARD": {
+      "canonical_section": "BODY_LEXICON",
+      "pages": 10,
+      "records": 189,
+      "books": [
+        "01_DHS_Hispanico_Sinicum"
+      ]
+    },
+    "ACCOUNT_LEDGER": {
+      "canonical_section": "BODY_COMMERCIAL_FOLKLIFE",
+      "pages": 79,
+      "records": 1463,
+      "books": [
+        "HAB_14vols"
+      ]
+    },
+    "ARCHIVAL_COVER_AND_TITLE_LABEL": {
+      "canonical_section": "FRONT_MATTER",
+      "pages": 1,
+      "records": 3,
+      "books": [
+        "22_AUST_Tomo211"
+      ]
+    },
+    "ARTE_SANGLEY_GRAMMAR": {
+      "canonical_section": "BODY_GRAMMAR",
+      "pages": 3,
+      "records": 235,
+      "books": [
+        "22_AUST_Tomo211"
+      ]
+    },
+    "ARTE_SANGLEY_GRAMMAR_CONCLUSION": {
+      "canonical_section": "BODY_GRAMMAR",
+      "pages": 1,
+      "records": 74,
+      "books": [
+        "22_AUST_Tomo211"
+      ]
+    },
+    "BACK_MATTER_BINDING_COVER": {
+      "canonical_section": "BLANK_COVER_NONTEXT",
+      "pages": 1,
+      "records": 0,
+      "books": [
+        "19_BnF_Chinois9276"
+      ]
+    },
+    "BACK_MATTER_PASTEDOWN": {
+      "canonical_section": "BLANK_COVER_NONTEXT",
+      "pages": 1,
+      "records": 0,
+      "books": [
+        "19_BnF_Chinois9276"
+      ]
+    },
+    "BILINGUAL_GLOSSARY": {
+      "canonical_section": "BODY_LEXICON",
+      "pages": 64,
+      "records": 1596,
+      "books": [
+        "HAB_14vols"
+      ]
+    },
+    "BINDING_COVER": {
+      "canonical_section": "BLANK_COVER_NONTEXT",
+      "pages": 1,
+      "records": 1,
+      "books": [
+        "18_BNE_R33396"
+      ]
+    },
+    "BINDING_FRONT_COVER": {
+      "canonical_section": "BLANK_COVER_NONTEXT",
+      "pages": 1,
+      "records": 0,
+      "books": [
+        "19_BnF_Chinois9276"
+      ]
+    },
+    "BINDING_INSIDE_FRONT_COVER": {
+      "canonical_section": "BLANK_COVER_NONTEXT",
+      "pages": 1,
+      "records": 0,
+      "books": [
+        "19_BnF_Chinois9276"
+      ]
+    },
+    "BLANK": {
+      "canonical_section": "BLANK_COVER_NONTEXT",
+      "pages": 163,
+      "records": 1,
+      "books": [
+        "HAB_14vols"
+      ]
+    },
+    "BLANK_ENDPAPER": {
+      "canonical_section": "BLANK_COVER_NONTEXT",
+      "pages": 14,
+      "records": 7,
+      "books": [
+        "02_UB_Ms1027"
+      ]
+    },
+    "BLANK_FLYLEAF": {
+      "canonical_section": "BLANK_COVER_NONTEXT",
+      "pages": 14,
+      "records": 3,
+      "books": [
+        "02_UB_Ms1027",
+        "18_BNE_R33396"
+      ]
+    },
+    "BLANK_GRID": {
+      "canonical_section": "BLANK_COVER_NONTEXT",
+      "pages": 2,
+      "records": 2,
+      "books": [
+        "02_UB_Ms1027"
+      ]
+    },
+    "BLANK_LEAF": {
+      "canonical_section": "BLANK_COVER_NONTEXT",
+      "pages": 12,
+      "records": 0,
+      "books": [
+        "19_BnF_Chinois9276",
+        "HAB_14vols"
+      ]
+    },
+    "BLANK_LEAF_WITH_TRANSFER": {
+      "canonical_section": "BLANK_COVER_NONTEXT",
+      "pages": 1,
+      "records": 0,
+      "books": [
+        "19_BnF_Chinois9276"
+      ]
+    },
+    "BLANK_NUMBERED_RECTO": {
+      "canonical_section": "BLANK_COVER_NONTEXT",
+      "pages": 1,
+      "records": 0,
+      "books": [
+        "19_BnF_Chinois9276"
+      ]
+    },
+    "BLANK_RULED_GRID": {
+      "canonical_section": "BLANK_COVER_NONTEXT",
+      "pages": 7,
+      "records": 3,
+      "books": [
+        "02_UB_Ms1027"
+      ]
+    },
+    "BLANK_VERSO": {
+      "canonical_section": "BLANK_COVER_NONTEXT",
+      "pages": 3,
+      "records": 0,
+      "books": [
+        "19_BnF_Chinois9276"
+      ]
+    },
+    "BLANK_VERSO_BLEEDTHROUGH": {
+      "canonical_section": "BLANK_COVER_NONTEXT",
+      "pages": 83,
+      "records": 0,
+      "books": [
+        "19_BnF_Chinois9276"
+      ]
+    },
+    "BODY_TEXT": {
+      "canonical_section": "BODY_DOCTRINE_PROSE",
+      "pages": 20,
+      "records": 232,
+      "books": [
+        "18_BNE_R33396"
+      ]
+    },
+    "BOUND_APPENDIX_LETTER": {
+      "canonical_section": "INDEX_APPENDIX",
+      "pages": 2,
+      "records": 0,
+      "books": [
+        "20_Angelica_Ms60"
+      ]
+    },
+    "BOUND_APPENDIX_LETTER_ENVELOPE": {
+      "canonical_section": "INDEX_APPENDIX",
+      "pages": 1,
+      "records": 0,
+      "books": [
+        "20_Angelica_Ms60"
+      ]
+    },
+    "CALENDAR_TABLE": {
+      "canonical_section": "BODY_COMMERCIAL_FOLKLIFE",
+      "pages": 2,
+      "records": 46,
+      "books": [
+        "02_UB_Ms1027"
+      ]
+    },
+    "CATECHISM_DOCTRINAL_LISTS": {
+      "canonical_section": "BODY_DOCTRINE_PROSE",
+      "pages": 1,
+      "records": 55,
+      "books": [
+        "22_AUST_Tomo211"
+      ]
+    },
+    "CATECHISM_PRAYERS_REZO_VAGO": {
+      "canonical_section": "BODY_DOCTRINE_PROSE",
+      "pages": 1,
+      "records": 54,
+      "books": [
+        "22_AUST_Tomo211"
+      ]
+    },
+    "CATECHISM_QA_DIALOGUE": {
+      "canonical_section": "BODY_DOCTRINE_PROSE",
+      "pages": 1,
+      "records": 57,
+      "books": [
+        "22_AUST_Tomo211"
+      ]
+    },
+    "CHAPTER_START": {
+      "canonical_section": "BODY_DOCTRINE_PROSE",
+      "pages": 1,
+      "records": 11,
+      "books": [
+        "18_BNE_R33396"
+      ]
+    },
+    "CLASSIFIER_AND_CALENDAR_TABLE": {
+      "canonical_section": "BODY_COMMERCIAL_FOLKLIFE",
+      "pages": 1,
+      "records": 17,
+      "books": [
+        "02_UB_Ms1027"
+      ]
+    },
+    "CLASSIFIER_TABLE": {
+      "canonical_section": "BODY_GRAMMAR",
+      "pages": 14,
+      "records": 282,
+      "books": [
+        "02_UB_Ms1027"
+      ]
+    },
+    "CONFESIONARIO_INTERROGATION_V1": {
+      "canonical_section": "BODY_DOCTRINE_PROSE",
+      "pages": 1,
+      "records": 38,
+      "books": [
+        "22_AUST_Tomo211"
+      ]
+    },
+    "CONFESIONARIO_INTERROGATION_V2": {
+      "canonical_section": "BODY_DOCTRINE_PROSE",
+      "pages": 1,
+      "records": 39,
+      "books": [
+        "22_AUST_Tomo211"
+      ]
+    },
+    "CONVERSATIONAL_PHRASES_PRIMARY": {
+      "canonical_section": "BODY_LITERARY_BILINGUAL",
+      "pages": 58,
+      "records": 422,
+      "books": [
+        "19_BnF_Chinois9276",
+        "20_Angelica_Ms60"
+      ]
+    },
+    "COVER_OR_BINDING": {
+      "canonical_section": "BLANK_COVER_NONTEXT",
+      "pages": 3,
+      "records": 1,
+      "books": [
+        "02_UB_Ms1027"
+      ]
+    },
+    "COVER_OR_BLANK": {
+      "canonical_section": "BLANK_COVER_NONTEXT",
+      "pages": 23,
+      "records": 6,
+      "books": [
+        "02_UB_Ms1027"
+      ]
+    },
+    "COVER_TITLE": {
+      "canonical_section": "FRONT_MATTER",
+      "pages": 3,
+      "records": 5,
+      "books": [
+        "HAB_14vols"
+      ]
+    },
+    "DHS_2COL_SUPPLEMENT_NO_HANZI": {
+      "canonical_section": "BODY_LEXICON",
+      "pages": 11,
+      "records": 373,
+      "books": [
+        "01_DHS_Hispanico_Sinicum"
+      ]
+    },
+    "DHS_4COL_BILINGUAL": {
+      "canonical_section": "BODY_LEXICON",
+      "pages": 1082,
+      "records": 20673,
+      "books": [
+        "01_DHS_Hispanico_Sinicum"
+      ]
+    },
+    "DIALOGUES": {
+      "canonical_section": "BODY_LITERARY_BILINGUAL",
+      "pages": 2,
+      "records": 96,
+      "books": [
+        "HAB_14vols"
+      ]
+    },
+    "DUPLICATE_RESHOOT_WITH_COLOR_CHART": {
+      "canonical_section": "BLANK_COVER_NONTEXT",
+      "pages": 1,
+      "records": 1,
+      "books": [
+        "02_UB_Ms1027"
+      ]
+    },
+    "EUROPEAN_NOTE": {
+      "canonical_section": "INDEX_APPENDIX",
+      "pages": 1,
+      "records": 0,
+      "books": [
+        "HAB_14vols"
+      ]
+    },
+    "FLYLEAF_FRONT": {
+      "canonical_section": "BLANK_COVER_NONTEXT",
+      "pages": 1,
+      "records": 0,
+      "books": [
+        "19_BnF_Chinois9276"
+      ]
+    },
+    "FOLDOUT_DIAGRAM_PRIMARY": {
+      "canonical_section": "BODY_DOCTRINE_PROSE",
+      "pages": 4,
+      "records": 110,
+      "books": [
+        "18_BNE_R33396"
+      ]
+    },
+    "FOLDOUT_VERSO_SHOWTHROUGH": {
+      "canonical_section": "BLANK_COVER_NONTEXT",
+      "pages": 8,
+      "records": 8,
+      "books": [
+        "18_BNE_R33396"
+      ]
+    },
+    "FRONT_MATTER_TITLE_DEDICATION": {
+      "canonical_section": "FRONT_MATTER",
+      "pages": 2,
+      "records": 0,
+      "books": [
+        "19_BnF_Chinois9276",
+        "20_Angelica_Ms60"
+      ]
+    },
+    "GLOSSARY_AND_DIALOGUES": {
+      "canonical_section": "BODY_LEXICON",
+      "pages": 1,
+      "records": 96,
+      "books": [
+        "HAB_14vols"
+      ]
+    },
+    "GLOSSARY_THEMATIC": {
+      "canonical_section": "BODY_LEXICON",
+      "pages": 9,
+      "records": 928,
+      "books": [
+        "HAB_14vols"
+      ]
+    },
+    "GRAMMAR_PROSE_AND_EXAMPLES": {
+      "canonical_section": "BODY_GRAMMAR",
+      "pages": 16,
+      "records": 328,
+      "books": [
+        "02_UB_Ms1027"
+      ]
+    },
+    "GRAMMAR_PROSE_AND_TABLE": {
+      "canonical_section": "BODY_GRAMMAR",
+      "pages": 11,
+      "records": 190,
+      "books": [
+        "02_UB_Ms1027"
+      ]
+    },
+    "GRAMMAR_TABLE": {
+      "canonical_section": "BODY_GRAMMAR",
+      "pages": 1,
+      "records": 16,
+      "books": [
+        "02_UB_Ms1027"
+      ]
+    },
+    "HAB_BINDING_COVER": {
+      "canonical_section": "BLANK_COVER_NONTEXT",
+      "pages": 52,
+      "records": 0,
+      "books": [
+        "HAB_14vols"
+      ]
+    },
+    "HAB_LICENSE": {
+      "canonical_section": "BLANK_COVER_NONTEXT",
+      "pages": 28,
+      "records": 0,
+      "books": [
+        "HAB_14vols"
+      ]
+    },
+    "HOKKIEN_SPANISH_GLOSSARY": {
+      "canonical_section": "BODY_LEXICON",
+      "pages": 5,
+      "records": 92,
+      "books": [
+        "HAB_14vols"
+      ]
+    },
+    "HOKKIEN_SPANISH_PHRASEBOOK": {
+      "canonical_section": "BODY_LEXICON",
+      "pages": 6,
+      "records": 83,
+      "books": [
+        "HAB_14vols"
+      ]
+    },
+    "INSERTED_CHINESE_LEAF_XIAOJING": {
+      "canonical_section": "BODY_LITERARY_BILINGUAL",
+      "pages": 1,
+      "records": 0,
+      "books": [
+        "19_BnF_Chinois9276"
+      ]
+    },
+    "LETTER": {
+      "canonical_section": "BODY_COMMERCIAL_FOLKLIFE",
+      "pages": 5,
+      "records": 56,
+      "books": [
+        "HAB_14vols"
+      ]
+    },
+    "LETTER_ENVELOPE": {
+      "canonical_section": "BODY_COMMERCIAL_FOLKLIFE",
+      "pages": 2,
+      "records": 5,
+      "books": [
+        "HAB_14vols"
+      ]
+    },
+    "LIBRARY_STAMP_ENDPAPER": {
+      "canonical_section": "BLANK_COVER_NONTEXT",
+      "pages": 1,
+      "records": 1,
+      "books": [
+        "02_UB_Ms1027"
+      ]
+    },
+    "LOOSE_SLIP_VERSE": {
+      "canonical_section": "BODY_LITERARY_BILINGUAL",
+      "pages": 2,
+      "records": 13,
+      "books": [
+        "HAB_14vols"
+      ]
+    },
+    "MAIN_TEXT": {
+      "canonical_section": "BODY_DOCTRINE_PROSE",
+      "pages": 20,
+      "records": 248,
+      "books": [
+        "18_BNE_R33396"
+      ]
+    },
+    "MAIN_TEXT_HANZI": {
+      "canonical_section": "BODY_DOCTRINE_PROSE",
+      "pages": 20,
+      "records": 281,
+      "books": [
+        "18_BNE_R33396"
+      ]
+    },
+    "MEASURES_TABLE": {
+      "canonical_section": "BODY_COMMERCIAL_FOLKLIFE",
+      "pages": 1,
+      "records": 8,
+      "books": [
+        "02_UB_Ms1027"
+      ]
+    },
+    "MEDICAL_RECIPE": {
+      "canonical_section": "BODY_COMMERCIAL_FOLKLIFE",
+      "pages": 1,
+      "records": 10,
+      "books": [
+        "HAB_14vols"
+      ]
+    },
+    "MEDICAL_RECIPES": {
+      "canonical_section": "BODY_COMMERCIAL_FOLKLIFE",
+      "pages": 2,
+      "records": 23,
+      "books": [
+        "HAB_14vols"
+      ]
+    },
+    "MEDICAL_TEXT": {
+      "canonical_section": "BODY_COMMERCIAL_FOLKLIFE",
+      "pages": 2,
+      "records": 42,
+      "books": [
+        "HAB_14vols"
+      ]
+    },
+    "MISCELLANEOUS_NOTE": {
+      "canonical_section": "INDEX_APPENDIX",
+      "pages": 1,
+      "records": 1,
+      "books": [
+        "HAB_14vols"
+      ]
+    },
+    "MISCELLANEOUS_NOTES": {
+      "canonical_section": "INDEX_APPENDIX",
+      "pages": 1,
+      "records": 13,
+      "books": [
+        "HAB_14vols"
+      ]
+    },
+    "MIXED_ACCOUNT_AND_GLOSSARY": {
+      "canonical_section": "BODY_COMMERCIAL_FOLKLIFE",
+      "pages": 1,
+      "records": 39,
+      "books": [
+        "HAB_14vols"
+      ]
+    },
+    "MIXED_GLOSSARY_AND_NOTE": {
+      "canonical_section": "BODY_LEXICON",
+      "pages": 1,
+      "records": 5,
+      "books": [
+        "HAB_14vols"
+      ]
+    },
+    "MODERN_BACK_COVER": {
+      "canonical_section": "BLANK_COVER_NONTEXT",
+      "pages": 1,
+      "records": 0,
+      "books": [
+        "20_Angelica_Ms60"
+      ]
+    },
+    "MODERN_FLYLEAF": {
+      "canonical_section": "BLANK_COVER_NONTEXT",
+      "pages": 1,
+      "records": 4,
+      "books": [
+        "18_BNE_R33396"
+      ]
+    },
+    "MODERN_FLYLEAF_BLANK": {
+      "canonical_section": "BLANK_COVER_NONTEXT",
+      "pages": 2,
+      "records": 2,
+      "books": [
+        "18_BNE_R33396"
+      ]
+    },
+    "MODERN_PUBLISHER_COVER": {
+      "canonical_section": "BLANK_COVER_NONTEXT",
+      "pages": 1,
+      "records": 0,
+      "books": [
+        "20_Angelica_Ms60"
+      ]
+    },
+    "NUMERAL_TABLE": {
+      "canonical_section": "BODY_GRAMMAR",
+      "pages": 13,
+      "records": 387,
+      "books": [
+        "02_UB_Ms1027"
+      ]
+    },
+    "PARATEXT_NOTE_SPANISH": {
+      "canonical_section": "INDEX_APPENDIX",
+      "pages": 6,
+      "records": 6,
+      "books": [
+        "18_BNE_R33396"
+      ]
+    },
+    "PARATEXT_SHELFMARK_ENDPAPER": {
+      "canonical_section": "BLANK_COVER_NONTEXT",
+      "pages": 2,
+      "records": 2,
+      "books": [
+        "18_BNE_R33396"
+      ]
+    },
+    "PARATEXT_SONNET_SPANISH": {
+      "canonical_section": "BODY_LITERARY_BILINGUAL",
+      "pages": 1,
+      "records": 1,
+      "books": [
+        "18_BNE_R33396"
+      ]
+    },
+    "PARATEXT_VERSO_SHOWTHROUGH": {
+      "canonical_section": "BLANK_COVER_NONTEXT",
+      "pages": 2,
+      "records": 2,
+      "books": [
+        "18_BNE_R33396"
+      ]
+    },
+    "PHONETIC_TEXT": {
+      "canonical_section": "BODY_LITERARY_BILINGUAL",
+      "pages": 5,
+      "records": 40,
+      "books": [
+        "HAB_14vols"
+      ]
+    },
+    "PHRASEBOOK_GLOSSARY": {
+      "canonical_section": "BODY_LEXICON",
+      "pages": 14,
+      "records": 278,
+      "books": [
+        "HAB_14vols"
+      ]
+    },
+    "PROLOGUE_AND_GRAMMAR_TEXT": {
+      "canonical_section": "BODY_GRAMMAR",
+      "pages": 1,
+      "records": 4,
+      "books": [
+        "02_UB_Ms1027"
+      ]
+    },
+    "PROVENANCE_NOTE": {
+      "canonical_section": "FRONT_MATTER",
+      "pages": 2,
+      "records": 23,
+      "books": [
+        "18_BNE_R33396"
+      ]
+    },
+    "SHELFMARK_AND_PROVENANCE_NOTE": {
+      "canonical_section": "FRONT_MATTER",
+      "pages": 1,
+      "records": 0,
+      "books": [
+        "20_Angelica_Ms60"
+      ]
+    },
+    "SIGNATURE_ENDPAPER": {
+      "canonical_section": "BLANK_COVER_NONTEXT",
+      "pages": 1,
+      "records": 1,
+      "books": [
+        "02_UB_Ms1027"
+      ]
+    },
+    "TIME_AND_WATCHES_TABLE": {
+      "canonical_section": "BODY_COMMERCIAL_FOLKLIFE",
+      "pages": 2,
+      "records": 42,
+      "books": [
+        "02_UB_Ms1027"
+      ]
+    },
+    "TITLE_AND_MAIN_TEXT": {
+      "canonical_section": "BODY_DOCTRINE_PROSE",
+      "pages": 1,
+      "records": 23,
+      "books": [
+        "18_BNE_R33396"
+      ]
+    },
+    "TITLE_AND_PROVENANCE": {
+      "canonical_section": "FRONT_MATTER",
+      "pages": 1,
+      "records": 1,
+      "books": [
+        "02_UB_Ms1027"
+      ]
+    },
+    "TITLE_COVER": {
+      "canonical_section": "FRONT_MATTER",
+      "pages": 1,
+      "records": 8,
+      "books": [
+        "18_BNE_R33396"
+      ]
+    },
+    "TRANSLUCENT_SHOWTHROUGH_DUPLICATE": {
+      "canonical_section": "BLANK_COVER_NONTEXT",
+      "pages": 79,
+      "records": 0,
+      "books": [
+        "20_Angelica_Ms60"
+      ]
+    },
+    "VERSO_SHOWTHROUGH": {
+      "canonical_section": "BLANK_COVER_NONTEXT",
+      "pages": 2,
+      "records": 1,
+      "books": [
+        "18_BNE_R33396"
+      ]
+    },
+    "WATCHES_AND_CURRENCY_MEASURES_TABLE": {
+      "canonical_section": "BODY_COMMERCIAL_FOLKLIFE",
+      "pages": 1,
+      "records": 27,
+      "books": [
+        "02_UB_Ms1027"
+      ]
+    },
+    "WOODBLOCK_COLOPHON_PRIMARY": {
+      "canonical_section": "INDEX_APPENDIX",
+      "pages": 1,
+      "records": 14,
+      "books": [
+        "18_BNE_R33396"
+      ]
+    },
+    "WOODBLOCK_TEXT_PRIMARY": {
+      "canonical_section": "BODY_DOCTRINE_PROSE",
+      "pages": 60,
+      "records": 767,
+      "books": [
+        "18_BNE_R33396"
+      ]
+    },
+    "WOODBLOCK_VERSO_BLANK_SHOWTHROUGH": {
+      "canonical_section": "BLANK_COVER_NONTEXT",
+      "pages": 1,
+      "records": 1,
+      "books": [
+        "18_BNE_R33396"
+      ]
+    },
+    "ZAZI_LEXICON_PRIMARY": {
+      "canonical_section": "BODY_LEXICON",
+      "pages": 107,
+      "records": 1694,
+      "books": [
+        "19_BnF_Chinois9276",
+        "20_Angelica_Ms60"
+      ]
+    },
+    "ad_lectorem": {
+      "canonical_section": "FRONT_MATTER",
+      "pages": 1,
+      "records": 31,
+      "books": [
+        "B08_Bayer_1730_v1"
+      ]
+    },
+    "back_cover": {
+      "canonical_section": "BLANK_COVER_NONTEXT",
+      "pages": 1,
+      "records": 0,
+      "books": [
+        "21_ONB_Sin282A_131DA152"
+      ]
+    },
+    "back_endpaper": {
+      "canonical_section": "BLANK_COVER_NONTEXT",
+      "pages": 1,
+      "records": 3,
+      "books": [
+        "21_ONB_Sin282A_131DA152"
+      ]
+    },
+    "back_flyleaf": {
+      "canonical_section": "BLANK_COVER_NONTEXT",
+      "pages": 1,
+      "records": 2,
+      "books": [
+        "21_ONB_Sin282A_131DA152"
+      ]
+    },
+    "back_pastedown": {
+      "canonical_section": "BLANK_COVER_NONTEXT",
+      "pages": 1,
+      "records": 3,
+      "books": [
+        "21_ONB_Sin282A_131DA152"
+      ]
+    },
+    "binding_cover": {
+      "canonical_section": "BLANK_COVER_NONTEXT",
+      "pages": 4,
+      "records": 15,
+      "books": [
+        "17_BNE_MSS6040",
+        "B02_ONB_101F7281",
+        "B06_AUST_Tomo216"
+      ]
+    },
+    "binding_edge": {
+      "canonical_section": "BLANK_COVER_NONTEXT",
+      "pages": 5,
+      "records": 0,
+      "books": [
+        "B02_ONB_101F7281",
+        "B09_Diaz_1643_SBB"
+      ]
+    },
+    "binding_spine": {
+      "canonical_section": "BLANK_COVER_NONTEXT",
+      "pages": 1,
+      "records": 0,
+      "books": [
+        "B02_ONB_101F7281"
+      ]
+    },
+    "blank": {
+      "canonical_section": "BLANK_COVER_NONTEXT",
+      "pages": 49,
+      "records": 3,
+      "books": [
+        "17_BNE_MSS6040",
+        "B08_Bayer_1730_v1",
+        "B08_Bayer_1730_v2",
+        "B09_Diaz_1643_Leiden",
+        "B09_Diaz_1643_SBB",
+        "B10_Varo_1703"
+      ]
+    },
+    "blank_cover": {
+      "canonical_section": "BLANK_COVER_NONTEXT",
+      "pages": 1,
+      "records": 0,
+      "books": [
+        "B08_Bayer_1730_v2"
+      ]
+    },
+    "blank_flyleaf": {
+      "canonical_section": "BLANK_COVER_NONTEXT",
+      "pages": 6,
+      "records": 0,
+      "books": [
+        "17_BNE_MSS6040",
+        "21_ONB_Sin282A_131DA152"
+      ]
+    },
+    "blank_leaf": {
+      "canonical_section": "BLANK_COVER_NONTEXT",
+      "pages": 9,
+      "records": 0,
+      "books": [
+        "B10_Varo_1703"
+      ]
+    },
+    "blank_page": {
+      "canonical_section": "BLANK_COVER_NONTEXT",
+      "pages": 2,
+      "records": 0,
+      "books": [
+        "B08_Bayer_1730_v1",
+        "B08_Bayer_1730_v2"
+      ]
+    },
+    "blank_plate_verso": {
+      "canonical_section": "BLANK_COVER_NONTEXT",
+      "pages": 5,
+      "records": 0,
+      "books": [
+        "B08_Bayer_1730_v1",
+        "B08_Bayer_1730_v2"
+      ]
+    },
+    "blank_ruled": {
+      "canonical_section": "BLANK_COVER_NONTEXT",
+      "pages": 5,
+      "records": 0,
+      "books": [
+        "21_ONB_Sin282A_131DA152",
+        "B09_Diaz_1643_Leiden"
+      ]
+    },
+    "blank_verso": {
+      "canonical_section": "BLANK_COVER_NONTEXT",
+      "pages": 52,
+      "records": 1,
+      "books": [
+        "17_BNE_MSS6040",
+        "B02_ONB_101F7281",
+        "B08_Bayer_1730_v1",
+        "B08_Bayer_1730_v2",
+        "B10_Varo_1703"
+      ]
+    },
+    "blank_with_showthrough": {
+      "canonical_section": "BLANK_COVER_NONTEXT",
+      "pages": 1,
+      "records": 0,
+      "books": [
+        "B02_ONB_101F7281"
+      ]
+    },
+    "blank_woodblock_grid": {
+      "canonical_section": "BLANK_COVER_NONTEXT",
+      "pages": 1,
+      "records": 0,
+      "books": [
+        "21_ONB_Sin282A_131DA152"
+      ]
+    },
+    "body": {
+      "canonical_section": "BODY_DOCTRINE_PROSE",
+      "pages": 721,
+      "records": 7355,
+      "books": [
+        "21_ONB_Sin282A_131DA152",
+        "B02_ONB_101F7281",
+        "B08_Bayer_1730_v1"
+      ]
+    },
+    "body_diagram": {
+      "canonical_section": "BODY_DOCTRINE_PROSE",
+      "pages": 4,
+      "records": 46,
+      "books": [
+        "B02_ONB_101F7281"
+      ]
+    },
+    "body_prose": {
+      "canonical_section": "BODY_DOCTRINE_PROSE",
+      "pages": 25,
+      "records": 225,
+      "books": [
+        "B02_ONB_101F7281"
+      ]
+    },
+    "body_text": {
+      "canonical_section": "BODY_DOCTRINE_PROSE",
+      "pages": 193,
+      "records": 2705,
+      "books": [
+        "21_ONB_Sin282A_131DA152",
+        "B08_Bayer_1730_v1",
+        "B08_Bayer_1730_v2"
+      ]
+    },
+    "body_text_with_heading": {
+      "canonical_section": "BODY_DOCTRINE_PROSE",
+      "pages": 28,
+      "records": 280,
+      "books": [
+        "21_ONB_Sin282A_131DA152"
+      ]
+    },
+    "body_with_diagram": {
+      "canonical_section": "BODY_DOCTRINE_PROSE",
+      "pages": 2,
+      "records": 49,
+      "books": [
+        "B08_Bayer_1730_v1"
+      ]
+    },
+    "body_with_hanzi": {
+      "canonical_section": "BODY_DOCTRINE_PROSE",
+      "pages": 2,
+      "records": 50,
+      "books": [
+        "B08_Bayer_1730_v1"
+      ]
+    },
+    "body_with_item_heading": {
+      "canonical_section": "BODY_DOCTRINE_PROSE",
+      "pages": 7,
+      "records": 70,
+      "books": [
+        "21_ONB_Sin282A_131DA152"
+      ]
+    },
+    "body_with_section_heading": {
+      "canonical_section": "BODY_DOCTRINE_PROSE",
+      "pages": 1,
+      "records": 10,
+      "books": [
+        "B02_ONB_101F7281"
+      ]
+    },
+    "bound_in_review": {
+      "canonical_section": "INDEX_APPENDIX",
+      "pages": 12,
+      "records": 1032,
+      "books": [
+        "B10_Varo_1703"
+      ]
+    },
+    "calibration_color_chart": {
+      "canonical_section": "BLANK_COVER_NONTEXT",
+      "pages": 2,
+      "records": 12,
+      "books": [
+        "21_ONB_Sin282A_131DA152"
+      ]
+    },
+    "chapter_1_hanzi": {
+      "canonical_section": "BODY_LITERARY_BILINGUAL",
+      "pages": 2,
+      "records": 12,
+      "books": [
+        "17_BNE_MSS6040"
+      ]
+    },
+    "chapter_1_spanish": {
+      "canonical_section": "BODY_LITERARY_BILINGUAL",
+      "pages": 2,
+      "records": 37,
+      "books": [
+        "17_BNE_MSS6040"
+      ]
+    },
+    "chapter_heading": {
+      "canonical_section": "BODY_DOCTRINE_PROSE",
+      "pages": 1,
+      "records": 10,
+      "books": [
+        "21_ONB_Sin282A_131DA152"
+      ]
+    },
+    "chapter_heading_and_body": {
+      "canonical_section": "BODY_DOCTRINE_PROSE",
+      "pages": 5,
+      "records": 50,
+      "books": [
+        "21_ONB_Sin282A_131DA152",
+        "B02_ONB_101F7281"
+      ]
+    },
+    "chapter_opening": {
+      "canonical_section": "BODY_DOCTRINE_PROSE",
+      "pages": 7,
+      "records": 171,
+      "books": [
+        "21_ONB_Sin282A_131DA152",
+        "B08_Bayer_1730_v2"
+      ]
+    },
+    "chapter_start": {
+      "canonical_section": "BODY_DOCTRINE_PROSE",
+      "pages": 20,
+      "records": 702,
+      "books": [
+        "21_ONB_Sin282A_131DA152",
+        "B02_ONB_101F7281",
+        "B08_Bayer_1730_v1",
+        "B08_Bayer_1730_v2",
+        "B10_Varo_1703"
+      ]
+    },
+    "chapter_title": {
+      "canonical_section": "BODY_DOCTRINE_PROSE",
+      "pages": 2,
+      "records": 19,
+      "books": [
+        "B02_ONB_101F7281"
+      ]
+    },
+    "character_plate": {
+      "canonical_section": "BODY_LEXICON",
+      "pages": 13,
+      "records": 123,
+      "books": [
+        "B08_Bayer_1730_v2"
+      ]
+    },
+    "colophon": {
+      "canonical_section": "INDEX_APPENDIX",
+      "pages": 4,
+      "records": 45,
+      "books": [
+        "21_ONB_Sin282A_131DA152",
+        "B02_ONB_101F7281",
+        "B08_Bayer_1730_v1",
+        "B10_Varo_1703"
+      ]
+    },
+    "color_chart": {
+      "canonical_section": "BLANK_COVER_NONTEXT",
+      "pages": 1,
+      "records": 0,
+      "books": [
+        "B09_Diaz_1643_SBB"
+      ]
+    },
+    "color_target": {
+      "canonical_section": "BLANK_COVER_NONTEXT",
+      "pages": 1,
+      "records": 2,
+      "books": [
+        "B02_ONB_101F7281"
+      ]
+    },
+    "commentary": {
+      "canonical_section": "BODY_DOCTRINE_PROSE",
+      "pages": 51,
+      "records": 1657,
+      "books": [
+        "B08_Bayer_1730_v2"
+      ]
+    },
+    "commentary_prose": {
+      "canonical_section": "BODY_DOCTRINE_PROSE",
+      "pages": 25,
+      "records": 740,
+      "books": [
+        "B08_Bayer_1730_v2"
+      ]
+    },
+    "confraternity_rules": {
+      "canonical_section": "BODY_DOCTRINE_PROSE",
+      "pages": 4,
+      "records": 37,
+      "books": [
+        "21_ONB_Sin282A_131DA152"
+      ]
+    },
+    "cover": {
+      "canonical_section": "BLANK_COVER_NONTEXT",
+      "pages": 10,
+      "records": 23,
+      "books": [
+        "B05_AUST_Tomo214Bis",
+        "B08_Bayer_1730_v2",
+        "B09_Diaz_1643_Leiden",
+        "B09_Diaz_1643_SBB",
+        "B10_Varo_1703",
+        "B12_Dyer_1838"
+      ]
+    },
+    "creed": {
+      "canonical_section": "BODY_DOCTRINE_PROSE",
+      "pages": 1,
+      "records": 10,
+      "books": [
+        "B02_ONB_101F7281"
+      ]
+    },
+    "dedication": {
+      "canonical_section": "FRONT_MATTER",
+      "pages": 21,
+      "records": 423,
+      "books": [
+        "B08_Bayer_1730_v1",
+        "B08_Bayer_1730_v2"
+      ]
+    },
+    "dedication_spanish": {
+      "canonical_section": "FRONT_MATTER",
+      "pages": 4,
+      "records": 92,
+      "books": [
+        "17_BNE_MSS6040"
+      ]
+    },
+    "diagram": {
+      "canonical_section": "BODY_DOCTRINE_PROSE",
+      "pages": 2,
+      "records": 15,
+      "books": [
+        "B02_ONB_101F7281"
+      ]
+    },
+    "dictionary": {
+      "canonical_section": "BODY_LEXICON",
+      "pages": 275,
+      "records": 4620,
+      "books": [
+        "B09_Diaz_1643_Leiden",
+        "B09_Diaz_1643_SBB"
+      ]
+    },
+    "dictionary_body": {
+      "canonical_section": "BODY_LEXICON",
+      "pages": 115,
+      "records": 3633,
+      "books": [
+        "B06_AUST_Tomo216",
+        "B09_Diaz_1643_Leiden",
+        "B09_Diaz_1643_SBB"
+      ]
+    },
+    "dictionary_body_with_section_header": {
+      "canonical_section": "BODY_LEXICON",
+      "pages": 2,
+      "records": 244,
+      "books": [
+        "B06_AUST_Tomo216"
+      ]
+    },
+    "dictionary_entries": {
+      "canonical_section": "BODY_LEXICON",
+      "pages": 238,
+      "records": 5290,
+      "books": [
+        "B05_AUST_Tomo214Bis",
+        "B09_Diaz_1643_Leiden",
+        "B09_Diaz_1643_SBB"
+      ]
+    },
+    "dictionary_entries_and_insert": {
+      "canonical_section": "BODY_LEXICON",
+      "pages": 2,
+      "records": 36,
+      "books": [
+        "B09_Diaz_1643_Leiden"
+      ]
+    },
+    "dictionary_entries_colophon": {
+      "canonical_section": "BODY_LEXICON",
+      "pages": 1,
+      "records": 6,
+      "books": [
+        "B09_Diaz_1643_SBB"
+      ]
+    },
+    "dictionary_entry": {
+      "canonical_section": "BODY_LEXICON",
+      "pages": 150,
+      "records": 1800,
+      "books": [
+        "B09_Diaz_1643_SBB"
+      ]
+    },
+    "dictionary_spread": {
+      "canonical_section": "BODY_LEXICON",
+      "pages": 50,
+      "records": 1926,
+      "books": [
+        "B09_Diaz_1643_Leiden"
+      ]
+    },
+    "digitization_target": {
+      "canonical_section": "BLANK_COVER_NONTEXT",
+      "pages": 1,
+      "records": 0,
+      "books": [
+        "B10_Varo_1703"
+      ]
+    },
+    "duplicate_scan": {
+      "canonical_section": "BLANK_COVER_NONTEXT",
+      "pages": 3,
+      "records": 48,
+      "books": [
+        "B08_Bayer_1730_v1"
+      ]
+    },
+    "endpaper": {
+      "canonical_section": "BLANK_COVER_NONTEXT",
+      "pages": 10,
+      "records": 5,
+      "books": [
+        "B02_ONB_101F7281",
+        "B08_Bayer_1730_v1",
+        "B08_Bayer_1730_v2",
+        "B10_Varo_1703"
+      ]
+    },
+    "endpaper_note": {
+      "canonical_section": "BLANK_COVER_NONTEXT",
+      "pages": 2,
+      "records": 0,
+      "books": [
+        "B09_Diaz_1643_SBB"
+      ]
+    },
+    "endpaper_notes": {
+      "canonical_section": "BLANK_COVER_NONTEXT",
+      "pages": 1,
+      "records": 3,
+      "books": [
+        "B09_Diaz_1643_Leiden"
+      ]
+    },
+    "epistola": {
+      "canonical_section": "FRONT_MATTER",
+      "pages": 12,
+      "records": 305,
+      "books": [
+        "B08_Bayer_1730_v1"
+      ]
+    },
+    "epistola_body": {
+      "canonical_section": "FRONT_MATTER",
+      "pages": 1,
+      "records": 28,
+      "books": [
+        "B08_Bayer_1730_v1"
+      ]
+    },
+    "epistola_title": {
+      "canonical_section": "FRONT_MATTER",
+      "pages": 1,
+      "records": 22,
+      "books": [
+        "B08_Bayer_1730_v1"
+      ]
+    },
+    "errata": {
+      "canonical_section": "INDEX_APPENDIX",
+      "pages": 1,
+      "records": 43,
+      "books": [
+        "B08_Bayer_1730_v2"
+      ]
+    },
+    "eucharist_communion_instruction": {
+      "canonical_section": "BODY_DOCTRINE_PROSE",
+      "pages": 18,
+      "records": 165,
+      "books": [
+        "21_ONB_Sin282A_131DA152"
+      ]
+    },
+    "eucharist_communion_prayer": {
+      "canonical_section": "BODY_DOCTRINE_PROSE",
+      "pages": 7,
+      "records": 63,
+      "books": [
+        "21_ONB_Sin282A_131DA152"
+      ]
+    },
+    "flyleaf": {
+      "canonical_section": "BLANK_COVER_NONTEXT",
+      "pages": 10,
+      "records": 7,
+      "books": [
+        "21_ONB_Sin282A_131DA152",
+        "B02_ONB_101F7281"
+      ]
+    },
+    "front_cover": {
+      "canonical_section": "BLANK_COVER_NONTEXT",
+      "pages": 1,
+      "records": 7,
+      "books": [
+        "21_ONB_Sin282A_131DA152"
+      ]
+    },
+    "front_matter_errata_and_plate_index": {
+      "canonical_section": "FRONT_MATTER",
+      "pages": 2,
+      "records": 32,
+      "books": [
+        "B08_Bayer_1730_v1"
+      ]
+    },
+    "front_matter_note": {
+      "canonical_section": "FRONT_MATTER",
+      "pages": 1,
+      "records": 6,
+      "books": [
+        "B09_Diaz_1643_SBB"
+      ]
+    },
+    "front_pastedown": {
+      "canonical_section": "BLANK_COVER_NONTEXT",
+      "pages": 1,
+      "records": 1,
+      "books": [
+        "21_ONB_Sin282A_131DA152"
+      ]
+    },
+    "grammar_adverbs": {
+      "canonical_section": "BODY_GRAMMAR",
+      "pages": 5,
+      "records": 206,
+      "books": [
+        "B08_Bayer_1730_v1"
+      ]
+    },
+    "grammar_body": {
+      "canonical_section": "BODY_GRAMMAR",
+      "pages": 45,
+      "records": 2591,
+      "books": [
+        "B08_Bayer_1730_v1",
+        "B10_Varo_1703"
+      ]
+    },
+    "grammar_body_manuscript": {
+      "canonical_section": "BODY_GRAMMAR",
+      "pages": 4,
+      "records": 204,
+      "books": [
+        "B10_Varo_1703"
+      ]
+    },
+    "grammar_chapter_start": {
+      "canonical_section": "BODY_GRAMMAR",
+      "pages": 6,
+      "records": 215,
+      "books": [
+        "B08_Bayer_1730_v1"
+      ]
+    },
+    "grammar_comparison": {
+      "canonical_section": "BODY_GRAMMAR",
+      "pages": 1,
+      "records": 40,
+      "books": [
+        "B08_Bayer_1730_v1"
+      ]
+    },
+    "grammar_conjugations": {
+      "canonical_section": "BODY_GRAMMAR",
+      "pages": 5,
+      "records": 206,
+      "books": [
+        "B08_Bayer_1730_v1"
+      ]
+    },
+    "grammar_conjunctions": {
+      "canonical_section": "BODY_GRAMMAR",
+      "pages": 1,
+      "records": 36,
+      "books": [
+        "B08_Bayer_1730_v1"
+      ]
+    },
+    "grammar_nouns": {
+      "canonical_section": "BODY_GRAMMAR",
+      "pages": 3,
+      "records": 107,
+      "books": [
+        "B08_Bayer_1730_v1"
+      ]
+    },
+    "grammar_numerals": {
+      "canonical_section": "BODY_GRAMMAR",
+      "pages": 1,
+      "records": 51,
+      "books": [
+        "B08_Bayer_1730_v1"
+      ]
+    },
+    "grammar_paradigm": {
+      "canonical_section": "BODY_GRAMMAR",
+      "pages": 6,
+      "records": 234,
+      "books": [
+        "B08_Bayer_1730_v1"
+      ]
+    },
+    "grammar_pronouns": {
+      "canonical_section": "BODY_GRAMMAR",
+      "pages": 4,
+      "records": 183,
+      "books": [
+        "B08_Bayer_1730_v1"
+      ]
+    },
+    "grammar_text": {
+      "canonical_section": "BODY_GRAMMAR",
+      "pages": 94,
+      "records": 4281,
+      "books": [
+        "B08_Bayer_1730_v1",
+        "B10_Varo_1703"
+      ]
+    },
+    "grammar_text_duplicate_scan": {
+      "canonical_section": "BODY_GRAMMAR",
+      "pages": 2,
+      "records": 76,
+      "books": [
+        "B08_Bayer_1730_v1"
+      ]
+    },
+    "grammar_wordlist": {
+      "canonical_section": "BODY_GRAMMAR",
+      "pages": 7,
+      "records": 344,
+      "books": [
+        "B08_Bayer_1730_v1"
+      ]
+    },
+    "half_title": {
+      "canonical_section": "FRONT_MATTER",
+      "pages": 3,
+      "records": 24,
+      "books": [
+        "B08_Bayer_1730_v1",
+        "B08_Bayer_1730_v2"
+      ]
+    },
+    "hanzi_body": {
+      "canonical_section": "BODY_DOCTRINE_PROSE",
+      "pages": 11,
+      "records": 99,
+      "books": [
+        "B02_ONB_101F7281"
+      ]
+    },
+    "hanzi_plate": {
+      "canonical_section": "BODY_LEXICON",
+      "pages": 21,
+      "records": 418,
+      "books": [
+        "B08_Bayer_1730_v1",
+        "B08_Bayer_1730_v2"
+      ]
+    },
+    "hanzi_radical_plate": {
+      "canonical_section": "INDEX_APPENDIX",
+      "pages": 5,
+      "records": 61,
+      "books": [
+        "B08_Bayer_1730_v2"
+      ]
+    },
+    "hanzi_text": {
+      "canonical_section": "BODY_LITERARY_BILINGUAL",
+      "pages": 144,
+      "records": 863,
+      "books": [
+        "17_BNE_MSS6040"
+      ]
+    },
+    "hanzi_vocabulary_and_illustration_plate": {
+      "canonical_section": "BODY_LEXICON",
+      "pages": 1,
+      "records": 4,
+      "books": [
+        "B08_Bayer_1730_v2"
+      ]
+    },
+    "hanzi_vocabulary_plate": {
+      "canonical_section": "BODY_LEXICON",
+      "pages": 2,
+      "records": 17,
+      "books": [
+        "B08_Bayer_1730_v2"
+      ]
+    },
+    "hanzi_woodblock_body": {
+      "canonical_section": "BODY_DOCTRINE_PROSE",
+      "pages": 81,
+      "records": 804,
+      "books": [
+        "21_ONB_Sin282A_131DA152"
+      ]
+    },
+    "illustrated_body": {
+      "canonical_section": "BODY_DOCTRINE_PROSE",
+      "pages": 1,
+      "records": 10,
+      "books": [
+        "B02_ONB_101F7281"
+      ]
+    },
+    "illustrated_text": {
+      "canonical_section": "BODY_DOCTRINE_PROSE",
+      "pages": 2,
+      "records": 20,
+      "books": [
+        "B02_ONB_101F7281"
+      ]
+    },
+    "illustration_diagram": {
+      "canonical_section": "BODY_DOCTRINE_PROSE",
+      "pages": 1,
+      "records": 11,
+      "books": [
+        "B02_ONB_101F7281"
+      ]
+    },
+    "index": {
+      "canonical_section": "INDEX_APPENDIX",
+      "pages": 10,
+      "records": 1403,
+      "books": [
+        "B12_Dyer_1838"
+      ]
+    },
+    "indulgences_exposition": {
+      "canonical_section": "BODY_DOCTRINE_PROSE",
+      "pages": 7,
+      "records": 64,
+      "books": [
+        "21_ONB_Sin282A_131DA152"
+      ]
+    },
+    "indulgences_intro": {
+      "canonical_section": "BODY_DOCTRINE_PROSE",
+      "pages": 2,
+      "records": 18,
+      "books": [
+        "21_ONB_Sin282A_131DA152"
+      ]
+    },
+    "inserted_slip": {
+      "canonical_section": "INDEX_APPENDIX",
+      "pages": 1,
+      "records": 2,
+      "books": [
+        "B09_Diaz_1643_SBB"
+      ]
+    },
+    "interlinear_gloss": {
+      "canonical_section": "BODY_LITERARY_BILINGUAL",
+      "pages": 5,
+      "records": 255,
+      "books": [
+        "B08_Bayer_1730_v2"
+      ]
+    },
+    "introduction": {
+      "canonical_section": "FRONT_MATTER",
+      "pages": 2,
+      "records": 29,
+      "books": [
+        "B12_Dyer_1838"
+      ]
+    },
+    "introduction_and_treatise_start": {
+      "canonical_section": "FRONT_MATTER",
+      "pages": 1,
+      "records": 10,
+      "books": [
+        "B12_Dyer_1838"
+      ]
+    },
+    "lexicon": {
+      "canonical_section": "BODY_LEXICON",
+      "pages": 25,
+      "records": 1172,
+      "books": [
+        "B08_Bayer_1730_v2"
+      ]
+    },
+    "lexicon_entries": {
+      "canonical_section": "BODY_LEXICON",
+      "pages": 25,
+      "records": 1222,
+      "books": [
+        "B08_Bayer_1730_v2"
+      ]
+    },
+    "lexicon_entry": {
+      "canonical_section": "BODY_LEXICON",
+      "pages": 11,
+      "records": 307,
+      "books": [
+        "B08_Bayer_1730_v2"
+      ]
+    },
+    "lexicon_latin_explication": {
+      "canonical_section": "BODY_LEXICON",
+      "pages": 25,
+      "records": 1192,
+      "books": [
+        "B08_Bayer_1730_v2"
+      ]
+    },
+    "lexicon_sinicum_latine_explicatum": {
+      "canonical_section": "BODY_LEXICON",
+      "pages": 25,
+      "records": 1202,
+      "books": [
+        "B08_Bayer_1730_v2"
+      ]
+    },
+    "lexicon_sinicum_plate": {
+      "canonical_section": "BODY_LEXICON",
+      "pages": 11,
+      "records": 115,
+      "books": [
+        "B08_Bayer_1730_v2"
+      ]
+    },
+    "lexicon_sinicum_text": {
+      "canonical_section": "BODY_LEXICON",
+      "pages": 8,
+      "records": 352,
+      "books": [
+        "B08_Bayer_1730_v2"
+      ]
+    },
+    "library_flyleaf": {
+      "canonical_section": "BLANK_COVER_NONTEXT",
+      "pages": 3,
+      "records": 24,
+      "books": [
+        "17_BNE_MSS6040"
+      ]
+    },
+    "main_text": {
+      "canonical_section": "BODY_DOCTRINE_PROSE",
+      "pages": 69,
+      "records": 806,
+      "books": [
+        "21_ONB_Sin282A_131DA152",
+        "B02_ONB_101F7281",
+        "B08_Bayer_1730_v2"
+      ]
+    },
+    "manuscript_flyleaf": {
+      "canonical_section": "BLANK_COVER_NONTEXT",
+      "pages": 1,
+      "records": 7,
+      "books": [
+        "B10_Varo_1703"
+      ]
+    },
+    "manuscript_notes": {
+      "canonical_section": "INDEX_APPENDIX",
+      "pages": 3,
+      "records": 233,
+      "books": [
+        "B10_Varo_1703"
+      ]
+    },
+    "manuscript_provenance_note": {
+      "canonical_section": "FRONT_MATTER",
+      "pages": 2,
+      "records": 42,
+      "books": [
+        "B10_Varo_1703"
+      ]
+    },
+    "manuscript_replacement": {
+      "canonical_section": "BODY_GRAMMAR",
+      "pages": 2,
+      "records": 81,
+      "books": [
+        "B10_Varo_1703"
+      ]
+    },
+    "manuscript_table": {
+      "canonical_section": "BODY_GRAMMAR",
+      "pages": 1,
+      "records": 93,
+      "books": [
+        "B10_Varo_1703"
+      ]
+    },
+    "marginalia_and_blank": {
+      "canonical_section": "INDEX_APPENDIX",
+      "pages": 1,
+      "records": 2,
+      "books": [
+        "B09_Diaz_1643_Leiden"
+      ]
+    },
+    "microfilm_title_card": {
+      "canonical_section": "BLANK_COVER_NONTEXT",
+      "pages": 1,
+      "records": 5,
+      "books": [
+        "B06_AUST_Tomo216"
+      ]
+    },
+    "parallel_text": {
+      "canonical_section": "BODY_LITERARY_BILINGUAL",
+      "pages": 9,
+      "records": 423,
+      "books": [
+        "B08_Bayer_1730_v2"
+      ]
+    },
+    "phonology_and_tones": {
+      "canonical_section": "BODY_GRAMMAR",
+      "pages": 1,
+      "records": 51,
+      "books": [
+        "B08_Bayer_1730_v1"
+      ]
+    },
+    "phonology_loanwords": {
+      "canonical_section": "BODY_GRAMMAR",
+      "pages": 2,
+      "records": 67,
+      "books": [
+        "B08_Bayer_1730_v1"
+      ]
+    },
+    "phonology_rules": {
+      "canonical_section": "BODY_GRAMMAR",
+      "pages": 1,
+      "records": 44,
+      "books": [
+        "B08_Bayer_1730_v1"
+      ]
+    },
+    "plate": {
+      "canonical_section": "BODY_LEXICON",
+      "pages": 18,
+      "records": 158,
+      "books": [
+        "B08_Bayer_1730_v1",
+        "B08_Bayer_1730_v2"
+      ]
+    },
+    "plate_hanzi_table": {
+      "canonical_section": "BODY_LEXICON",
+      "pages": 4,
+      "records": 38,
+      "books": [
+        "B08_Bayer_1730_v2"
+      ]
+    },
+    "praefatio": {
+      "canonical_section": "FRONT_MATTER",
+      "pages": 2,
+      "records": 40,
+      "books": [
+        "B08_Bayer_1730_v1"
+      ]
+    },
+    "prayer_interlinear": {
+      "canonical_section": "BODY_DOCTRINE_PROSE",
+      "pages": 7,
+      "records": 199,
+      "books": [
+        "B08_Bayer_1730_v1"
+      ]
+    },
+    "preface": {
+      "canonical_section": "FRONT_MATTER",
+      "pages": 167,
+      "records": 4578,
+      "books": [
+        "21_ONB_Sin282A_131DA152",
+        "B02_ONB_101F7281",
+        "B08_Bayer_1730_v1"
+      ]
+    },
+    "preface_hanzi": {
+      "canonical_section": "FRONT_MATTER",
+      "pages": 3,
+      "records": 18,
+      "books": [
+        "17_BNE_MSS6040"
+      ]
+    },
+    "preface_spanish": {
+      "canonical_section": "FRONT_MATTER",
+      "pages": 3,
+      "records": 47,
+      "books": [
+        "17_BNE_MSS6040"
+      ]
+    },
+    "propositio_clavis_sinicae": {
+      "canonical_section": "FRONT_MATTER",
+      "pages": 2,
+      "records": 48,
+      "books": [
+        "B08_Bayer_1730_v1"
+      ]
+    },
+    "radical_index": {
+      "canonical_section": "INDEX_APPENDIX",
+      "pages": 16,
+      "records": 3066,
+      "books": [
+        "B09_Diaz_1643_Leiden"
+      ]
+    },
+    "radical_index_spread": {
+      "canonical_section": "INDEX_APPENDIX",
+      "pages": 15,
+      "records": 3287,
+      "books": [
+        "B09_Diaz_1643_Leiden"
+      ]
+    },
+    "radical_table": {
+      "canonical_section": "INDEX_APPENDIX",
+      "pages": 2,
+      "records": 282,
+      "books": [
+        "B09_Diaz_1643_Leiden"
+      ]
+    },
+    "rear_pastedown": {
+      "canonical_section": "BLANK_COVER_NONTEXT",
+      "pages": 1,
+      "records": 0,
+      "books": [
+        "17_BNE_MSS6040"
+      ]
+    },
+    "rosary_instruction": {
+      "canonical_section": "BODY_DOCTRINE_PROSE",
+      "pages": 1,
+      "records": 10,
+      "books": [
+        "21_ONB_Sin282A_131DA152"
+      ]
+    },
+    "rosary_mysteries": {
+      "canonical_section": "BODY_DOCTRINE_PROSE",
+      "pages": 11,
+      "records": 101,
+      "books": [
+        "21_ONB_Sin282A_131DA152"
+      ]
+    },
+    "section_start": {
+      "canonical_section": "BODY_DOCTRINE_PROSE",
+      "pages": 7,
+      "records": 70,
+      "books": [
+        "B02_ONB_101F7281"
+      ]
+    },
+    "section_title": {
+      "canonical_section": "FRONT_MATTER",
+      "pages": 2,
+      "records": 32,
+      "books": [
+        "B08_Bayer_1730_v1"
+      ]
+    },
+    "spanish_approbation": {
+      "canonical_section": "FRONT_MATTER",
+      "pages": 3,
+      "records": 82,
+      "books": [
+        "B02_ONB_101F7281"
+      ]
+    },
+    "spanish_dedication": {
+      "canonical_section": "FRONT_MATTER",
+      "pages": 3,
+      "records": 77,
+      "books": [
+        "B02_ONB_101F7281"
+      ]
+    },
+    "spanish_front_matter": {
+      "canonical_section": "FRONT_MATTER",
+      "pages": 7,
+      "records": 136,
+      "books": [
+        "21_ONB_Sin282A_131DA152"
+      ]
+    },
+    "spanish_license": {
+      "canonical_section": "FRONT_MATTER",
+      "pages": 1,
+      "records": 25,
+      "books": [
+        "B02_ONB_101F7281"
+      ]
+    },
+    "spanish_license_and_approbation": {
+      "canonical_section": "FRONT_MATTER",
+      "pages": 1,
+      "records": 31,
+      "books": [
+        "B02_ONB_101F7281"
+      ]
+    },
+    "spanish_title_page": {
+      "canonical_section": "FRONT_MATTER",
+      "pages": 2,
+      "records": 19,
+      "books": [
+        "21_ONB_Sin282A_131DA152",
+        "B02_ONB_101F7281"
+      ]
+    },
+    "spanish_translation": {
+      "canonical_section": "BODY_LITERARY_BILINGUAL",
+      "pages": 144,
+      "records": 3013,
+      "books": [
+        "17_BNE_MSS6040"
+      ]
+    },
+    "spine": {
+      "canonical_section": "BLANK_COVER_NONTEXT",
+      "pages": 2,
+      "records": 0,
+      "books": [
+        "21_ONB_Sin282A_131DA152",
+        "B09_Diaz_1643_SBB"
+      ]
+    },
+    "syllabary": {
+      "canonical_section": "BODY_GRAMMAR",
+      "pages": 2,
+      "records": 300,
+      "books": [
+        "B08_Bayer_1730_v1"
+      ]
+    },
+    "syllabary_and_grammar": {
+      "canonical_section": "BODY_GRAMMAR",
+      "pages": 1,
+      "records": 135,
+      "books": [
+        "B08_Bayer_1730_v1"
+      ]
+    },
+    "ta_hio_text": {
+      "canonical_section": "BODY_LITERARY_BILINGUAL",
+      "pages": 4,
+      "records": 177,
+      "books": [
+        "B08_Bayer_1730_v2"
+      ]
+    },
+    "table_and_text": {
+      "canonical_section": "BODY_DOCTRINE_PROSE",
+      "pages": 10,
+      "records": 303,
+      "books": [
+        "B08_Bayer_1730_v2"
+      ]
+    },
+    "table_of_contents": {
+      "canonical_section": "FRONT_MATTER",
+      "pages": 12,
+      "records": 109,
+      "books": [
+        "21_ONB_Sin282A_131DA152"
+      ]
+    },
+    "title_page": {
+      "canonical_section": "FRONT_MATTER",
+      "pages": 12,
+      "records": 195,
+      "books": [
+        "17_BNE_MSS6040",
+        "B02_ONB_101F7281",
+        "B05_AUST_Tomo214Bis",
+        "B06_AUST_Tomo216",
+        "B08_Bayer_1730_v1",
+        "B08_Bayer_1730_v2",
+        "B10_Varo_1703",
+        "B12_Dyer_1838"
+      ]
+    },
+    "title_verso": {
+      "canonical_section": "FRONT_MATTER",
+      "pages": 2,
+      "records": 5,
+      "books": [
+        "B08_Bayer_1730_v1",
+        "B10_Varo_1703"
+      ]
+    },
+    "tone_comparison_tables": {
+      "canonical_section": "BODY_GRAMMAR",
+      "pages": 1,
+      "records": 30,
+      "books": [
+        "B12_Dyer_1838"
+      ]
+    },
+    "tone_examples_and_treatise": {
+      "canonical_section": "BODY_GRAMMAR",
+      "pages": 3,
+      "records": 144,
+      "books": [
+        "B12_Dyer_1838"
+      ]
+    },
+    "tone_examples_tables": {
+      "canonical_section": "BODY_GRAMMAR",
+      "pages": 1,
+      "records": 63,
+      "books": [
+        "B12_Dyer_1838"
+      ]
+    },
+    "tone_table_and_examples": {
+      "canonical_section": "BODY_GRAMMAR",
+      "pages": 1,
+      "records": 59,
+      "books": [
+        "B12_Dyer_1838"
+      ]
+    },
+    "tone_treatise": {
+      "canonical_section": "BODY_GRAMMAR",
+      "pages": 5,
+      "records": 95,
+      "books": [
+        "B12_Dyer_1838"
+      ]
+    },
+    "tone_treatise_and_examples": {
+      "canonical_section": "BODY_GRAMMAR",
+      "pages": 3,
+      "records": 150,
+      "books": [
+        "B12_Dyer_1838"
+      ]
+    },
+    "tone_treatise_exceptions": {
+      "canonical_section": "BODY_GRAMMAR",
+      "pages": 1,
+      "records": 30,
+      "books": [
+        "B12_Dyer_1838"
+      ]
+    },
+    "tone_treatise_tables": {
+      "canonical_section": "BODY_GRAMMAR",
+      "pages": 1,
+      "records": 28,
+      "books": [
+        "B12_Dyer_1838"
+      ]
+    },
+    "tones": {
+      "canonical_section": "BODY_GRAMMAR",
+      "pages": 2,
+      "records": 64,
+      "books": [
+        "B08_Bayer_1730_v1"
+      ]
+    },
+    "tones_and_minnan_note": {
+      "canonical_section": "BODY_GRAMMAR",
+      "pages": 1,
+      "records": 29,
+      "books": [
+        "B08_Bayer_1730_v1"
+      ]
+    },
+    "tones_diagram": {
+      "canonical_section": "BODY_GRAMMAR",
+      "pages": 1,
+      "records": 29,
+      "books": [
+        "B08_Bayer_1730_v1"
+      ]
+    },
+    "tones_introduction": {
+      "canonical_section": "BODY_GRAMMAR",
+      "pages": 1,
+      "records": 19,
+      "books": [
+        "B12_Dyer_1838"
+      ]
+    },
+    "tones_introduction_and_vocabulary": {
+      "canonical_section": "BODY_GRAMMAR",
+      "pages": 1,
+      "records": 19,
+      "books": [
+        "B12_Dyer_1838"
+      ]
+    },
+    "vita_confucii": {
+      "canonical_section": "BODY_LITERARY_BILINGUAL",
+      "pages": 13,
+      "records": 366,
+      "books": [
+        "B08_Bayer_1730_v2"
+      ]
+    },
+    "vocabulary": {
+      "canonical_section": "BODY_LEXICON",
+      "pages": 26,
+      "records": 1318,
+      "books": [
+        "B12_Dyer_1838"
+      ]
+    },
+    "vocabulary_and_index": {
+      "canonical_section": "BODY_LEXICON",
+      "pages": 1,
+      "records": 77,
+      "books": [
+        "B12_Dyer_1838"
+      ]
+    },
+    "vocabulary_table": {
+      "canonical_section": "BODY_LEXICON",
+      "pages": 21,
+      "records": 1070,
+      "books": [
+        "B12_Dyer_1838"
+      ]
+    }
+  },
+  "per_book_summary": [
+    {
+      "book_id": "01_DHS_Hispanico_Sinicum",
+      "title": "《西班牙—华语辞典》 Dictionario Hispánico Sinicum (UST Manila)",
+      "year": 1626,
+      "pages": 1103,
+      "records": 21235,
+      "distinct_raw_labels": 3,
+      "canonical_record_counts": {
+        "FRONT_MATTER": 0,
+        "BODY_LEXICON": 21235,
+        "BODY_GRAMMAR": 0,
+        "BODY_DOCTRINE_PROSE": 0,
+        "BODY_LITERARY_BILINGUAL": 0,
+        "BODY_COMMERCIAL_FOLKLIFE": 0,
+        "INDEX_APPENDIX": 0,
+        "BLANK_COVER_NONTEXT": 0
+      },
+      "canonical_page_counts": {
+        "FRONT_MATTER": 0,
+        "BODY_LEXICON": 1103,
+        "BODY_GRAMMAR": 0,
+        "BODY_DOCTRINE_PROSE": 0,
+        "BODY_LITERARY_BILINGUAL": 0,
+        "BODY_COMMERCIAL_FOLKLIFE": 0,
+        "INDEX_APPENDIX": 0,
+        "BLANK_COVER_NONTEXT": 0
+      }
+    },
+    {
+      "book_id": "02_UB_Ms1027",
+      "title": "《漳州话语法》 Arte de la Lengua Chio Chiu (UB Ms. 1027)",
+      "year": 1620,
+      "pages": 122,
+      "records": 1370,
+      "distinct_raw_labels": 21,
+      "canonical_record_counts": {
+        "FRONT_MATTER": 1,
+        "BODY_LEXICON": 0,
+        "BODY_GRAMMAR": 1207,
+        "BODY_DOCTRINE_PROSE": 0,
+        "BODY_LITERARY_BILINGUAL": 0,
+        "BODY_COMMERCIAL_FOLKLIFE": 140,
+        "INDEX_APPENDIX": 0,
+        "BLANK_COVER_NONTEXT": 22
+      },
+      "canonical_page_counts": {
+        "FRONT_MATTER": 1,
+        "BODY_LEXICON": 0,
+        "BODY_GRAMMAR": 56,
+        "BODY_DOCTRINE_PROSE": 0,
+        "BODY_LITERARY_BILINGUAL": 0,
+        "BODY_COMMERCIAL_FOLKLIFE": 7,
+        "INDEX_APPENDIX": 0,
+        "BLANK_COVER_NONTEXT": 58
+      }
+    },
+    {
+      "book_id": "22_AUST_Tomo211",
+      "title": "《漳州话天主教教理问答 / 生理人语法》残页 (AUST Folletos Tomo 211)",
+      "year": 1716,
+      "pages": 10,
+      "records": 555,
+      "distinct_raw_labels": 8,
+      "canonical_record_counts": {
+        "FRONT_MATTER": 3,
+        "BODY_LEXICON": 0,
+        "BODY_GRAMMAR": 309,
+        "BODY_DOCTRINE_PROSE": 243,
+        "BODY_LITERARY_BILINGUAL": 0,
+        "BODY_COMMERCIAL_FOLKLIFE": 0,
+        "INDEX_APPENDIX": 0,
+        "BLANK_COVER_NONTEXT": 0
+      },
+      "canonical_page_counts": {
+        "FRONT_MATTER": 1,
+        "BODY_LEXICON": 0,
+        "BODY_GRAMMAR": 4,
+        "BODY_DOCTRINE_PROSE": 5,
+        "BODY_LITERARY_BILINGUAL": 0,
+        "BODY_COMMERCIAL_FOLKLIFE": 0,
+        "INDEX_APPENDIX": 0,
+        "BLANK_COVER_NONTEXT": 0
+      }
+    },
+    {
+      "book_id": "20_Angelica_Ms60",
+      "title": "《华语—西班牙语辞典》罗马本 Dictionarium Sino-Hispanicum (Angelica Ms. 60)",
+      "year": 1604,
+      "pages": 169,
+      "records": 1077,
+      "distinct_raw_labels": 9,
+      "canonical_record_counts": {
+        "FRONT_MATTER": 0,
+        "BODY_LEXICON": 810,
+        "BODY_GRAMMAR": 0,
+        "BODY_DOCTRINE_PROSE": 0,
+        "BODY_LITERARY_BILINGUAL": 267,
+        "BODY_COMMERCIAL_FOLKLIFE": 0,
+        "INDEX_APPENDIX": 0,
+        "BLANK_COVER_NONTEXT": 0
+      },
+      "canonical_page_counts": {
+        "FRONT_MATTER": 2,
+        "BODY_LEXICON": 49,
+        "BODY_GRAMMAR": 0,
+        "BODY_DOCTRINE_PROSE": 0,
+        "BODY_LITERARY_BILINGUAL": 34,
+        "BODY_COMMERCIAL_FOLKLIFE": 0,
+        "INDEX_APPENDIX": 3,
+        "BLANK_COVER_NONTEXT": 81
+      }
+    },
+    {
+      "book_id": "19_BnF_Chinois9276",
+      "title": "《华语—西班牙语辞典》巴黎平行本 Dictionarium Sino-Hispanicum (BnF Chinois 9276)",
+      "year": 1604,
+      "pages": 178,
+      "records": 1039,
+      "distinct_raw_labels": 14,
+      "canonical_record_counts": {
+        "FRONT_MATTER": 0,
+        "BODY_LEXICON": 884,
+        "BODY_GRAMMAR": 0,
+        "BODY_DOCTRINE_PROSE": 0,
+        "BODY_LITERARY_BILINGUAL": 155,
+        "BODY_COMMERCIAL_FOLKLIFE": 0,
+        "INDEX_APPENDIX": 0,
+        "BLANK_COVER_NONTEXT": 0
+      },
+      "canonical_page_counts": {
+        "FRONT_MATTER": 1,
+        "BODY_LEXICON": 58,
+        "BODY_GRAMMAR": 0,
+        "BODY_DOCTRINE_PROSE": 0,
+        "BODY_LITERARY_BILINGUAL": 25,
+        "BODY_COMMERCIAL_FOLKLIFE": 0,
+        "INDEX_APPENDIX": 0,
+        "BLANK_COVER_NONTEXT": 94
+      }
+    },
+    {
+      "book_id": "HAB_14vols",
+      "title": "《奥古斯特公爵图书馆菲律宾唐人手稿》14册 (HAB Cod. Guelf. 91.2 Extrav. 01-14)",
+      "year": 1600,
+      "pages": 461,
+      "records": 4885,
+      "distinct_raw_labels": 25,
+      "canonical_record_counts": {
+        "FRONT_MATTER": 5,
+        "BODY_LEXICON": 3078,
+        "BODY_GRAMMAR": 0,
+        "BODY_DOCTRINE_PROSE": 0,
+        "BODY_LITERARY_BILINGUAL": 149,
+        "BODY_COMMERCIAL_FOLKLIFE": 1638,
+        "INDEX_APPENDIX": 14,
+        "BLANK_COVER_NONTEXT": 1
+      },
+      "canonical_page_counts": {
+        "FRONT_MATTER": 3,
+        "BODY_LEXICON": 100,
+        "BODY_GRAMMAR": 0,
+        "BODY_DOCTRINE_PROSE": 0,
+        "BODY_LITERARY_BILINGUAL": 9,
+        "BODY_COMMERCIAL_FOLKLIFE": 92,
+        "INDEX_APPENDIX": 3,
+        "BLANK_COVER_NONTEXT": 254
+      }
+    },
+    {
+      "book_id": "18_BNE_R33396",
+      "title": "《无极天主正教真传实录》 Bian zhengjiao zhenchuan shilu (Juan Cobo, BNE R/33396)",
+      "year": 1593,
+      "pages": 164,
+      "records": 1748,
+      "distinct_raw_labels": 21,
+      "canonical_record_counts": {
+        "FRONT_MATTER": 31,
+        "BODY_LEXICON": 0,
+        "BODY_GRAMMAR": 0,
+        "BODY_DOCTRINE_PROSE": 1672,
+        "BODY_LITERARY_BILINGUAL": 1,
+        "BODY_COMMERCIAL_FOLKLIFE": 0,
+        "INDEX_APPENDIX": 20,
+        "BLANK_COVER_NONTEXT": 24
+      },
+      "canonical_page_counts": {
+        "FRONT_MATTER": 3,
+        "BODY_LEXICON": 0,
+        "BODY_GRAMMAR": 0,
+        "BODY_DOCTRINE_PROSE": 126,
+        "BODY_LITERARY_BILINGUAL": 1,
+        "BODY_COMMERCIAL_FOLKLIFE": 0,
+        "INDEX_APPENDIX": 7,
+        "BLANK_COVER_NONTEXT": 27
+      }
+    },
+    {
+      "book_id": "17_BNE_MSS6040",
+      "title": "《明心宝鉴》汉西对译 Beng Sim Po Cam (Juan Cobo, BNE MSS/6040)",
+      "year": 1592,
+      "pages": 315,
+      "records": 4122,
+      "distinct_raw_labels": 14,
+      "canonical_record_counts": {
+        "FRONT_MATTER": 169,
+        "BODY_LEXICON": 0,
+        "BODY_GRAMMAR": 0,
+        "BODY_DOCTRINE_PROSE": 0,
+        "BODY_LITERARY_BILINGUAL": 3925,
+        "BODY_COMMERCIAL_FOLKLIFE": 0,
+        "INDEX_APPENDIX": 0,
+        "BLANK_COVER_NONTEXT": 28
+      },
+      "canonical_page_counts": {
+        "FRONT_MATTER": 11,
+        "BODY_LEXICON": 0,
+        "BODY_GRAMMAR": 0,
+        "BODY_DOCTRINE_PROSE": 0,
+        "BODY_LITERARY_BILINGUAL": 292,
+        "BODY_COMMERCIAL_FOLKLIFE": 0,
+        "INDEX_APPENDIX": 0,
+        "BLANK_COVER_NONTEXT": 12
+      }
+    },
+    {
+      "book_id": "21_ONB_Sin282A_131DA152",
+      "title": "《新刊僚氏正教便览》 Memorial de la vida christiana en lengua china (Domingo de Nieva, ONB Sin 282-A)",
+      "year": 1606,
+      "pages": 559,
+      "records": 5201,
+      "distinct_raw_labels": 34,
+      "canonical_record_counts": {
+        "FRONT_MATTER": 305,
+        "BODY_LEXICON": 0,
+        "BODY_GRAMMAR": 0,
+        "BODY_DOCTRINE_PROSE": 4857,
+        "BODY_LITERARY_BILINGUAL": 0,
+        "BODY_COMMERCIAL_FOLKLIFE": 0,
+        "INDEX_APPENDIX": 7,
+        "BLANK_COVER_NONTEXT": 32
+      },
+      "canonical_page_counts": {
+        "FRONT_MATTER": 25,
+        "BODY_LEXICON": 0,
+        "BODY_GRAMMAR": 0,
+        "BODY_DOCTRINE_PROSE": 516,
+        "BODY_LITERARY_BILINGUAL": 0,
+        "BODY_COMMERCIAL_FOLKLIFE": 0,
+        "INDEX_APPENDIX": 1,
+        "BLANK_COVER_NONTEXT": 17
+      }
+    },
+    {
+      "book_id": "B02_ONB_101F7281",
+      "title": "《新刊格物穷理便览》 Símbolo de la fe en lengua y letra china (Tomás Mayor, ONB 101.F.7281)",
+      "year": 1607,
+      "pages": 677,
+      "records": 6273,
+      "distinct_raw_labels": 31,
+      "canonical_record_counts": {
+        "FRONT_MATTER": 384,
+        "BODY_LEXICON": 0,
+        "BODY_GRAMMAR": 0,
+        "BODY_DOCTRINE_PROSE": 5870,
+        "BODY_LITERARY_BILINGUAL": 0,
+        "BODY_COMMERCIAL_FOLKLIFE": 0,
+        "INDEX_APPENDIX": 2,
+        "BLANK_COVER_NONTEXT": 17
+      },
+      "canonical_page_counts": {
+        "FRONT_MATTER": 26,
+        "BODY_LEXICON": 0,
+        "BODY_GRAMMAR": 0,
+        "BODY_DOCTRINE_PROSE": 631,
+        "BODY_LITERARY_BILINGUAL": 0,
+        "BODY_COMMERCIAL_FOLKLIFE": 0,
+        "INDEX_APPENDIX": 1,
+        "BLANK_COVER_NONTEXT": 19
+      }
+    },
+    {
+      "book_id": "B05_AUST_Tomo214Bis",
+      "title": "Vocabulario Español-Chino del dialecto de Emuy con letras romanas (AUST Tomo 214 Bis)",
+      "year": 1650,
+      "pages": 10,
+      "records": 476,
+      "distinct_raw_labels": 3,
+      "canonical_record_counts": {
+        "FRONT_MATTER": 6,
+        "BODY_LEXICON": 464,
+        "BODY_GRAMMAR": 0,
+        "BODY_DOCTRINE_PROSE": 0,
+        "BODY_LITERARY_BILINGUAL": 0,
+        "BODY_COMMERCIAL_FOLKLIFE": 0,
+        "INDEX_APPENDIX": 0,
+        "BLANK_COVER_NONTEXT": 6
+      },
+      "canonical_page_counts": {
+        "FRONT_MATTER": 1,
+        "BODY_LEXICON": 8,
+        "BODY_GRAMMAR": 0,
+        "BODY_DOCTRINE_PROSE": 0,
+        "BODY_LITERARY_BILINGUAL": 0,
+        "BODY_COMMERCIAL_FOLKLIFE": 0,
+        "INDEX_APPENDIX": 0,
+        "BLANK_COVER_NONTEXT": 1
+      }
+    },
+    {
+      "book_id": "B06_AUST_Tomo216",
+      "title": "Vocabulario Chino-Español del dialecto de Emuy (AUST Tomo 216)",
+      "year": 1650,
+      "pages": 20,
+      "records": 2006,
+      "distinct_raw_labels": 5,
+      "canonical_record_counts": {
+        "FRONT_MATTER": 16,
+        "BODY_LEXICON": 1981,
+        "BODY_GRAMMAR": 0,
+        "BODY_DOCTRINE_PROSE": 0,
+        "BODY_LITERARY_BILINGUAL": 0,
+        "BODY_COMMERCIAL_FOLKLIFE": 0,
+        "INDEX_APPENDIX": 0,
+        "BLANK_COVER_NONTEXT": 9
+      },
+      "canonical_page_counts": {
+        "FRONT_MATTER": 1,
+        "BODY_LEXICON": 17,
+        "BODY_GRAMMAR": 0,
+        "BODY_DOCTRINE_PROSE": 0,
+        "BODY_LITERARY_BILINGUAL": 0,
+        "BODY_COMMERCIAL_FOLKLIFE": 0,
+        "INDEX_APPENDIX": 0,
+        "BLANK_COVER_NONTEXT": 2
+      }
+    },
+    {
+      "book_id": "B08_Bayer_1730_v1",
+      "title": "Museum Sinicum, Vol. 1 (T. S. Bayer, St. Petersburg)",
+      "year": 1730,
+      "pages": 402,
+      "records": 11729,
+      "distinct_raw_labels": 49,
+      "canonical_record_counts": {
+        "FRONT_MATTER": 5367,
+        "BODY_LEXICON": 377,
+        "BODY_GRAMMAR": 4482,
+        "BODY_DOCTRINE_PROSE": 1438,
+        "BODY_LITERARY_BILINGUAL": 0,
+        "BODY_COMMERCIAL_FOLKLIFE": 0,
+        "INDEX_APPENDIX": 16,
+        "BLANK_COVER_NONTEXT": 49
+      },
+      "canonical_page_counts": {
+        "FRONT_MATTER": 194,
+        "BODY_LEXICON": 18,
+        "BODY_GRAMMAR": 109,
+        "BODY_DOCTRINE_PROSE": 50,
+        "BODY_LITERARY_BILINGUAL": 0,
+        "BODY_COMMERCIAL_FOLKLIFE": 0,
+        "INDEX_APPENDIX": 1,
+        "BLANK_COVER_NONTEXT": 30
+      }
+    },
+    {
+      "book_id": "B08_Bayer_1730_v2",
+      "title": "Museum Sinicum, Vol. 2 (T. S. Bayer, St. Petersburg)",
+      "year": 1730,
+      "pages": 410,
+      "records": 11602,
+      "distinct_raw_labels": 36,
+      "canonical_record_counts": {
+        "FRONT_MATTER": 120,
+        "BODY_LEXICON": 5943,
+        "BODY_GRAMMAR": 0,
+        "BODY_DOCTRINE_PROSE": 4214,
+        "BODY_LITERARY_BILINGUAL": 1221,
+        "BODY_COMMERCIAL_FOLKLIFE": 0,
+        "INDEX_APPENDIX": 104,
+        "BLANK_COVER_NONTEXT": 0
+      },
+      "canonical_page_counts": {
+        "FRONT_MATTER": 6,
+        "BODY_LEXICON": 171,
+        "BODY_GRAMMAR": 0,
+        "BODY_DOCTRINE_PROSE": 129,
+        "BODY_LITERARY_BILINGUAL": 31,
+        "BODY_COMMERCIAL_FOLKLIFE": 0,
+        "INDEX_APPENDIX": 6,
+        "BLANK_COVER_NONTEXT": 67
+      }
+    },
+    {
+      "book_id": "B09_Diaz_1643_Leiden",
+      "title": "Vocabulario de letra China con la explicacion Castellana (Francisco Díaz, Leiden Ms.)",
+      "year": 1643,
+      "pages": 251,
+      "records": 14582,
+      "distinct_raw_labels": 13,
+      "canonical_record_counts": {
+        "FRONT_MATTER": 0,
+        "BODY_LEXICON": 7939,
+        "BODY_GRAMMAR": 0,
+        "BODY_DOCTRINE_PROSE": 0,
+        "BODY_LITERARY_BILINGUAL": 0,
+        "BODY_COMMERCIAL_FOLKLIFE": 0,
+        "INDEX_APPENDIX": 6637,
+        "BLANK_COVER_NONTEXT": 6
+      },
+      "canonical_page_counts": {
+        "FRONT_MATTER": 0,
+        "BODY_LEXICON": 210,
+        "BODY_GRAMMAR": 0,
+        "BODY_DOCTRINE_PROSE": 0,
+        "BODY_LITERARY_BILINGUAL": 0,
+        "BODY_COMMERCIAL_FOLKLIFE": 0,
+        "INDEX_APPENDIX": 34,
+        "BLANK_COVER_NONTEXT": 7
+      }
+    },
+    {
+      "book_id": "B09_Diaz_1643_SBB",
+      "title": "Vocabulario de letra China con la explicacion Castellana (Francisco Díaz, SBB Berlin Ms.)",
+      "year": 1643,
+      "pages": 612,
+      "records": 7179,
+      "distinct_raw_labels": 13,
+      "canonical_record_counts": {
+        "FRONT_MATTER": 6,
+        "BODY_LEXICON": 7171,
+        "BODY_GRAMMAR": 0,
+        "BODY_DOCTRINE_PROSE": 0,
+        "BODY_LITERARY_BILINGUAL": 0,
+        "BODY_COMMERCIAL_FOLKLIFE": 0,
+        "INDEX_APPENDIX": 2,
+        "BLANK_COVER_NONTEXT": 0
+      },
+      "canonical_page_counts": {
+        "FRONT_MATTER": 1,
+        "BODY_LEXICON": 598,
+        "BODY_GRAMMAR": 0,
+        "BODY_DOCTRINE_PROSE": 0,
+        "BODY_LITERARY_BILINGUAL": 0,
+        "BODY_COMMERCIAL_FOLKLIFE": 0,
+        "INDEX_APPENDIX": 1,
+        "BLANK_COVER_NONTEXT": 12
+      }
+    },
+    {
+      "book_id": "B10_Varo_1703",
+      "title": "Arte de la lengua Mandarina (Francisco Varo, Canton)",
+      "year": 1703,
+      "pages": 147,
+      "records": 7110,
+      "distinct_raw_labels": 19,
+      "canonical_record_counts": {
+        "FRONT_MATTER": 63,
+        "BODY_LEXICON": 0,
+        "BODY_GRAMMAR": 5185,
+        "BODY_DOCTRINE_PROSE": 565,
+        "BODY_LITERARY_BILINGUAL": 0,
+        "BODY_COMMERCIAL_FOLKLIFE": 0,
+        "INDEX_APPENDIX": 1285,
+        "BLANK_COVER_NONTEXT": 12
+      },
+      "canonical_page_counts": {
+        "FRONT_MATTER": 4,
+        "BODY_LEXICON": 0,
+        "BODY_GRAMMAR": 89,
+        "BODY_DOCTRINE_PROSE": 10,
+        "BODY_LITERARY_BILINGUAL": 0,
+        "BODY_COMMERCIAL_FOLKLIFE": 0,
+        "INDEX_APPENDIX": 16,
+        "BLANK_COVER_NONTEXT": 28
+      }
+    },
+    {
+      "book_id": "B12_Dyer_1838",
+      "title": "A Vocabulary of the Hok-këèn Dialect & Treatise on the Hok-këèn Tones (Samuel Dyer, Malacca)",
+      "year": 1838,
+      "pages": 81,
+      "records": 4567,
+      "distinct_raw_labels": 18,
+      "canonical_record_counts": {
+        "FRONT_MATTER": 50,
+        "BODY_LEXICON": 2465,
+        "BODY_GRAMMAR": 637,
+        "BODY_DOCTRINE_PROSE": 0,
+        "BODY_LITERARY_BILINGUAL": 0,
+        "BODY_COMMERCIAL_FOLKLIFE": 0,
+        "INDEX_APPENDIX": 1403,
+        "BLANK_COVER_NONTEXT": 12
+      },
+      "canonical_page_counts": {
+        "FRONT_MATTER": 4,
+        "BODY_LEXICON": 48,
+        "BODY_GRAMMAR": 18,
+        "BODY_DOCTRINE_PROSE": 0,
+        "BODY_LITERARY_BILINGUAL": 0,
+        "BODY_COMMERCIAL_FOLKLIFE": 0,
+        "INDEX_APPENDIX": 10,
+        "BLANK_COVER_NONTEXT": 1
+      }
+    }
+  ]
+}
