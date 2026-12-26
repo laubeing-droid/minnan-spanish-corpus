@@ -1,0 +1,1077 @@
+cluster_id,category,canonical_etymon,etymon_lang,attested_form,form_occurrences,syllable_index,source_syllable,source_onset_ipa,source_nucleus_ipa,source_coda_ipa,attested_hanzi,paleographic_underlying_hanzi,hokkien_1600_onset,hokkien_1600_nucleus,hokkien_1600_coda,hokkien_1600_syllable,adaptation_mechanism,campbell_tailo_ref,first_citation,phonological_note
+DIOS,theology_trinity_christology,Dios,Spanish,僚氏,1756,1,Dio-,d,io,Ø,僚,僚,l,iau,Ø,liâu,liquid_merger_d_l_r,Liau5,1606_Bianlan p.1,Spanish d- -> Hokkien l-; -io- -> -iau
+DIOS,theology_trinity_christology,Dios,Spanish,僚氏,1756,2,-s,coda_epenthesis,Ø_epenthetic,s,氏,氏,s,i,Ø,sī,coda_s_to_si_epenthesis,Si7,1606_Bianlan p.1,Final -s -> epenthetic sī
+DIOS,theology_trinity_christology,Dios,Spanish,寮氏,2,1,Dio-,d,io,Ø,寮,寮,l,iau,Ø,liâu,liquid_merger_d_l_r,Liau5/tiau5,1593_Shilu p.58,1593 Shilu earliest variant of Dios
+DIOS,theology_trinity_christology,Dios,Spanish,寮氏,2,2,-s,coda_epenthesis,Ø_epenthetic,s,氏,氏,s,i,Ø,sī,coda_s_to_si_epenthesis,Si7,1593_Shilu p.58,Final -s -> sī
+DIOS,theology_trinity_christology,Dios,Spanish,礼音氏,1,1,De-,d,e,Ø,礼,礼,l,e,Ø,lé,liquid_merger_d_l_r,Le2/lue2,1593_Shilu p.58,1593 Shilu Latin Deus reading
+DIOS,theology_trinity_christology,Dios,Spanish,礼音氏,1,2,-u-,Ø,u,Ø,音,音,Ø,i,-m,im,vowel_glide_adaptation,Im1,1593_Shilu p.58,Latin -us vowel glide (possible woodblock variant for 烏/于)
+DIOS,theology_trinity_christology,Dios,Spanish,礼音氏,1,3,-s,coda_epenthesis,Ø_epenthetic,s,氏,氏,s,i,Ø,sī,coda_s_to_si_epenthesis,Si7,1593_Shilu p.58,Final -s -> sī
+JESUS,theology_trinity_christology,Jesús / Jesú,Spanish,西士氏,210,1,Je-,ʃ~ʒ→x,e,Ø,西,西,s,e,Ø,se,sibilant_shift_palatal_s,sai1/Se1/si1,1606_Bianlan p.20,Conservative ~1600 Spanish palatal /ʃ~ʒ/ -> Hokkien s-
+JESUS,theology_trinity_christology,Jesús / Jesú,Spanish,西士氏,210,2,-sú-,s,u,Ø,士,士,s,u,Ø,sū,direct_match,Su7,1606_Bianlan p.20,Spanish su -> Hokkien sū
+JESUS,theology_trinity_christology,Jesús / Jesú,Spanish,西士氏,210,3,-s,coda_epenthesis,Ø_epenthetic,s,氏,氏,s,i,Ø,sī,coda_s_to_si_epenthesis,Si7,1606_Bianlan p.20,Final -s -> sī
+JESUS,theology_trinity_christology,Jesús / Jesú,Spanish,西士,504,1,Je-,ʃ~ʒ→x,e,Ø,西,西,s,e,Ø,se,sibilant_shift_palatal_s,sai1/Se1/si1,1606_Bianlan p.1,Pre-Cristo compound Jesú-
+JESUS,theology_trinity_christology,Jesús / Jesú,Spanish,西士,504,2,-sú,s,u,Ø,士,士,s,u,Ø,sū,direct_match,Su7,1606_Bianlan p.1,Vocative/compound Jesú
+CRISTO,theology_trinity_christology,Cristo,Spanish,奇兀实道,217,1,C(ri)-,kɾ,Ø_epenthetic,Ø,奇,奇,k,i,Ø,kî,cluster_epenthesis,Ki1/Ki5/khia1,1606_Bianlan p.1,Cr- cluster split: k- -> kî
+CRISTO,theology_trinity_christology,Cristo,Spanish,奇兀实道,217,2,-(C)ri-,ɾ,i,Ø,兀,兒,l,i,Ø,lî/jî,graphic_shorthand_er_for_ri,glyph 兀: Gut4/Gut8 || underlying 兒: Ji5,1606_Bianlan p.1,"Woodblock 3-stroke vulgar 兒 (jî/lî), alternating with 厘/尼"
+CRISTO,theology_trinity_christology,Cristo,Spanish,奇兀实道,217,3,-s-,coda_epenthesis,Ø_epenthetic,s,实,實,s,i,-t,si̍t,coda_sC_to_checked_t,glyph 实: Sit8/tsat8 [var. of 實] || underlying 實: Sit8/tsat8,1606_Bianlan p.1,Pre-consonantal -s- before t -> checked si̍t
+CRISTO,theology_trinity_christology,Cristo,Spanish,奇兀实道,217,4,-to,t,o,Ø,道,道,t,o,Ø,tō,direct_match,To7/thau5/tso7,1606_Bianlan p.1,Spanish to -> Hokkien tō
+CRISTO,theology_trinity_christology,Cristo,Spanish,奇厘实道,26,1,C(ri)-,kɾ,Ø_epenthetic,Ø,奇,奇,k,i,Ø,kî,cluster_epenthesis,Ki1/Ki5/khia1,1606_Bianlan p.55,Cr- cluster split
+CRISTO,theology_trinity_christology,Cristo,Spanish,奇厘实道,26,2,-(C)ri-,ɾ,i,Ø,厘,厘,l,i,Ø,lî,liquid_merger_d_l_r,Li5/Tian5,1606_Bianlan p.55,Explicit lî proving phonetic value of 兀
+CRISTO,theology_trinity_christology,Cristo,Spanish,奇厘实道,26,3,-s-,coda_epenthesis,Ø_epenthetic,s,实,實,s,i,-t,si̍t,coda_sC_to_checked_t,glyph 实: Sit8/tsat8 [var. of 實] || underlying 實: Sit8/tsat8,1606_Bianlan p.55,-s- before t -> si̍t
+CRISTO,theology_trinity_christology,Cristo,Spanish,奇厘实道,26,4,-to,t,o,Ø,道,道,t,o,Ø,tō,direct_match,To7/thau5/tso7,1606_Bianlan p.55,to -> tō
+CRISTO,theology_trinity_christology,Cristo,Spanish,奇尼实道,22,1,C(ri)-,kɾ,Ø_epenthetic,Ø,奇,奇,k,i,Ø,kî,cluster_epenthesis,Ki1/Ki5/khia1,1606_Bianlan p.276,Cr- cluster split
+CRISTO,theology_trinity_christology,Cristo,Spanish,奇尼实道,22,2,-(C)ri-,ɾ,i,Ø,尼,尼,n,i,Ø,nî,liquid_merger_d_l_r,Le7/Lik4/li5/Ni5,1606_Bianlan p.276,Hokkien n-/l- alternation for -ri-
+CRISTO,theology_trinity_christology,Cristo,Spanish,奇尼实道,22,3,-s-,coda_epenthesis,Ø_epenthetic,s,实,實,s,i,-t,si̍t,coda_sC_to_checked_t,glyph 实: Sit8/tsat8 [var. of 實] || underlying 實: Sit8/tsat8,1606_Bianlan p.276,-s- before t -> si̍t
+CRISTO,theology_trinity_christology,Cristo,Spanish,奇尼实道,22,4,-to,t,o,Ø,道,道,t,o,Ø,tō,direct_match,To7/thau5/tso7,1606_Bianlan p.276,to -> tō
+CRISTIANO,theology_trinity_christology,Cristiano,Spanish,奇兀实典儒,9,1,C(ri)-,kɾ,Ø_epenthetic,Ø,奇,奇,k,i,Ø,kî,cluster_epenthesis,Ki1/Ki5/khia1,1606_Bianlan p.115,Cr- split
+CRISTIANO,theology_trinity_christology,Cristiano,Spanish,奇兀实典儒,9,2,-(C)ri-,ɾ,i,Ø,兀,兒,l,i,Ø,lî/jî,graphic_shorthand_er_for_ri,glyph 兀: Gut4/Gut8 || underlying 兒: Ji5,1606_Bianlan p.115,Vulgar 兒 for -ri-
+CRISTIANO,theology_trinity_christology,Cristiano,Spanish,奇兀实典儒,9,3,-s-,coda_epenthesis,Ø_epenthetic,s,实,實,s,i,-t,si̍t,coda_sC_to_checked_t,glyph 实: Sit8/tsat8 [var. of 實] || underlying 實: Sit8/tsat8,1606_Bianlan p.115,-s- before t -> si̍t
+CRISTIANO,theology_trinity_christology,Cristiano,Spanish,奇兀实典儒,9,4,-tia-,t,ia,n,典,典,t,ia,-n,tián,direct_match,Tian2,1606_Bianlan p.115,Spanish -tian- -> Hokkien tián
+CRISTIANO,theology_trinity_christology,Cristiano,Spanish,奇兀实典儒,9,5,-no,n,o,Ø,儒,儒,j,u,Ø,jû/nō,liquid_merger_d_l_r,Ju5,1606_Bianlan p.115,懦/儒 nō/jû for -no
+ANTICRISTO,theology_trinity_christology,Anticristo,Spanish,安治奇兀实道,1,1,An-,Ø,a,n,安,安,Ø,a,-n,an,coda_nasal_retention,An1/an3/uann1,1607_Gewu p.519,An- -> an
+ANTICRISTO,theology_trinity_christology,Anticristo,Spanish,安治奇兀实道,1,2,-ti-,t,i,Ø,治,治,t,i,Ø,tī,direct_match,I5/Ti5/Ti7/Thai1,1607_Gewu p.519,-ti- -> tī
+ANTICRISTO,theology_trinity_christology,Anticristo,Spanish,安治奇兀实道,1,3,-c(ri)-,kɾ,Ø_epenthetic,Ø,奇,奇,k,i,Ø,kî,cluster_epenthesis,Ki1/Ki5/khia1,1607_Gewu p.519,Cr- split
+ANTICRISTO,theology_trinity_christology,Anticristo,Spanish,安治奇兀实道,1,4,-(c)ri-,ɾ,i,Ø,兀,兒,l,i,Ø,lî/jî,graphic_shorthand_er_for_ri,glyph 兀: Gut4/Gut8 || underlying 兒: Ji5,1607_Gewu p.519,Vulgar 兒
+ANTICRISTO,theology_trinity_christology,Anticristo,Spanish,安治奇兀实道,1,5,-s-,coda_epenthesis,Ø_epenthetic,s,实,實,s,i,-t,si̍t,coda_sC_to_checked_t,glyph 实: Sit8/tsat8 [var. of 實] || underlying 實: Sit8/tsat8,1607_Gewu p.519,-s- -> si̍t
+ANTICRISTO,theology_trinity_christology,Anticristo,Spanish,安治奇兀实道,1,6,-to,t,o,Ø,道,道,t,o,Ø,tō,direct_match,To7/thau5/tso7,1607_Gewu p.519,-to -> tō
+ESPIRITU_SANTO,theology_trinity_christology,Espíritu Santo / Espíritu,Spanish,挨氏卑兀厨山道,15,1,E-,Ø,e,Ø,挨,挨,Ø,ai,Ø,ai/e,vowel_glide_adaptation,Ai1/uainn1/ue1,1607_Gewu p.176,Initial e- -> ai/ue
+ESPIRITU_SANTO,theology_trinity_christology,Espíritu Santo / Espíritu,Spanish,挨氏卑兀厨山道,15,2,-s-,coda_epenthesis,Ø_epenthetic,s,氏,氏,s,i,Ø,sī,coda_s_to_si_epenthesis,Si7,1607_Gewu p.176,Pre-consonantal -s- -> sī
+ESPIRITU_SANTO,theology_trinity_christology,Espíritu Santo / Espíritu,Spanish,挨氏卑兀厨山道,15,3,-pí-,p,i,Ø,卑,卑,p,i,Ø,pi,direct_match,Pi1/Pi7,1607_Gewu p.176,pi -> pi
+ESPIRITU_SANTO,theology_trinity_christology,Espíritu Santo / Espíritu,Spanish,挨氏卑兀厨山道,15,4,-ri-,ɾ,i,Ø,兀,兒,l,i,Ø,lî/jî,graphic_shorthand_er_for_ri,glyph 兀: Gut4/Gut8 || underlying 兒: Ji5,1607_Gewu p.176,Vulgar 兒 for -ri-
+ESPIRITU_SANTO,theology_trinity_christology,Espíritu Santo / Espíritu,Spanish,挨氏卑兀厨山道,15,5,-tu,t,u,Ø,厨,廚,t,u,Ø,tû,direct_match,glyph 厨: Tu5 || underlying 廚: too5/Tu5,1607_Gewu p.176,tu -> tû
+ESPIRITU_SANTO,theology_trinity_christology,Espíritu Santo / Espíritu,Spanish,挨氏卑兀厨山道,15,6,San-,s,a,n,山,山,s,a,-n,san,coda_nasal_retention,sam1/San1/sian1/suann1,1607_Gewu p.176,San -> san
+ESPIRITU_SANTO,theology_trinity_christology,Espíritu Santo / Espíritu,Spanish,挨氏卑兀厨山道,15,7,-to,t,o,Ø,道,道,t,o,Ø,tō,direct_match,To7/thau5/tso7,1607_Gewu p.176,to -> tō
+ESPIRITU_SANTO,theology_trinity_christology,Espíritu Santo / Espíritu,Spanish,一氏卑尼厨山道,2,1,E-,Ø,e,Ø,一,一,Ø,i,-t,it,vowel_glide_adaptation,tsit8/It4,1607_Gewu p.615,W8-048 verified 一 for Es-
+ESPIRITU_SANTO,theology_trinity_christology,Espíritu Santo / Espíritu,Spanish,一氏卑尼厨山道,2,2,-s-,coda_epenthesis,Ø_epenthetic,s,氏,氏,s,i,Ø,sī,coda_s_to_si_epenthesis,Si7,1607_Gewu p.615,-s- -> sī
+ESPIRITU_SANTO,theology_trinity_christology,Espíritu Santo / Espíritu,Spanish,一氏卑尼厨山道,2,3,-pí-,p,i,Ø,卑,卑,p,i,Ø,pi,direct_match,Pi1/Pi7,1607_Gewu p.615,pi -> pi
+ESPIRITU_SANTO,theology_trinity_christology,Espíritu Santo / Espíritu,Spanish,一氏卑尼厨山道,2,4,-ri-,ɾ,i,Ø,尼,尼,n,i,Ø,nî,liquid_merger_d_l_r,Le7/Lik4/li5/Ni5,1607_Gewu p.615,Explicit nî for -ri-
+ESPIRITU_SANTO,theology_trinity_christology,Espíritu Santo / Espíritu,Spanish,一氏卑尼厨山道,2,5,-tu,t,u,Ø,厨,廚,t,u,Ø,tû,direct_match,glyph 厨: Tu5 || underlying 廚: too5/Tu5,1607_Gewu p.615,tu -> tû
+ESPIRITU_SANTO,theology_trinity_christology,Espíritu Santo / Espíritu,Spanish,一氏卑尼厨山道,2,6,San-,s,a,n,山,山,s,a,-n,san,coda_nasal_retention,sam1/San1/sian1/suann1,1607_Gewu p.615,San -> san
+ESPIRITU_SANTO,theology_trinity_christology,Espíritu Santo / Espíritu,Spanish,一氏卑尼厨山道,2,7,-to,t,o,Ø,道,道,t,o,Ø,tō,direct_match,To7/thau5/tso7,1607_Gewu p.615,to -> tō
+SANTISIMA_TRINIDAD,theology_trinity_christology,Santísima Trinidad,Spanish,山知氏瑪低黎力,2,1,San-,s,a,n,山,山,s,a,-n,san,coda_nasal_retention,sam1/San1/sian1/suann1,1606_Bianlan p.123,San- -> san
+SANTISIMA_TRINIDAD,theology_trinity_christology,Santísima Trinidad,Spanish,山知氏瑪低黎力,2,2,-tí-,t,i,Ø,知,知,t,i,Ø,ti,direct_match,Ti1/Ti3/tsai1,1606_Bianlan p.123,-tí- -> ti
+SANTISIMA_TRINIDAD,theology_trinity_christology,Santísima Trinidad,Spanish,山知氏瑪低黎力,2,3,-si-,s,i,Ø,氏,氏,s,i,Ø,sī,direct_match,Si7,1606_Bianlan p.123,-si- -> sī
+SANTISIMA_TRINIDAD,theology_trinity_christology,Santísima Trinidad,Spanish,山知氏瑪低黎力,2,4,-ma,m,a,Ø,瑪,瑪,m,a,Ø,má,direct_match,be2/Ma2,1606_Bianlan p.123,-ma -> má
+SANTISIMA_TRINIDAD,theology_trinity_christology,Santísima Trinidad,Spanish,山知氏瑪低黎力,2,5,T(ri)-,tɾ,Ø_epenthetic,Ø,低,低,t,e,Ø,te,cluster_epenthesis,ke7/Te1,1606_Bianlan p.123,Tr- split -> te
+SANTISIMA_TRINIDAD,theology_trinity_christology,Santísima Trinidad,Spanish,山知氏瑪低黎力,2,6,-(T)ri-ni-,ɾ,i,Ø,黎,黎,l,e,Ø,lê,liquid_merger_d_l_r,Le5,1606_Bianlan p.123,Compressed -ri-ni- -> lê
+SANTISIMA_TRINIDAD,theology_trinity_christology,Santísima Trinidad,Spanish,山知氏瑪低黎力,2,7,-dad,d,a,d,力,力,l,i,-k,li̍k/la̍t,coda_liquid_stop_to_checked_ptk,lat8/Lik8,1606_Bianlan p.123,"d- -> l-, final -d -> checked -k/-t"
+PERSONA,theology_trinity_christology,Persona,Spanish,別孫那,1,1,Per-,p,e,ɾ,別,別,p,ia,-t,pia̍t,coda_liquid_stop_to_checked_ptk,pat8/Piat4/Piat8,1607_Gewu p.618,Spanish -er -> Hokkien checked -iat
+PERSONA,theology_trinity_christology,Persona,Spanish,別孫那,1,2,-so-,s,o,n,孫,孫,s,u,-n,sun,direct_match,sng1/Sun1/Sun3,1607_Gewu p.618,so(n) -> sun
+PERSONA,theology_trinity_christology,Persona,Spanish,別孫那,1,3,-na,n,a,Ø,那,那,n,a,Ø,ná,direct_match,Lo5/Na2/ta2/to2,1607_Gewu p.618,na -> ná
+PERSONA,theology_trinity_christology,Persona,Spanish,别孫耶,105,1,Per-,p,e,ɾ,别,別,p,ia,-t,pia̍t,coda_liquid_stop_to_checked_ptk,glyph 别: pat8/Piat4/Piat8 [var. of 別] || underlying 別: pat8/Piat4/Piat8,1606_Bianlan p.123,Per- -> pia̍t
+PERSONA,theology_trinity_christology,Persona,Spanish,别孫耶,105,2,-so-,s,o,n,孫,孫,s,u,-n,sun,direct_match,sng1/Sun1/Sun3,1606_Bianlan p.123,so(n) -> sun
+PERSONA,theology_trinity_christology,Persona,Spanish,别孫耶,105,3,-na,n,a,Ø,耶,耶,Ø,ia,Ø,iâ,vowel_glide_adaptation,Ia5,1606_Bianlan p.123,Final -a/na lenited to Hokkien -iâ/-á
+AVE_MARIA,theology_trinity_christology,Ave María,Latin/Spanish,啞迷媽尼啞,18,1,A-,Ø,a,Ø,啞,啞,Ø,a,Ø,a,direct_match,A1/A3/Ik4/Ok4,1606_Bianlan p.26,Initial a -> a
+AVE_MARIA,theology_trinity_christology,Ave María,Latin/Spanish,啞迷媽尼啞,18,2,-ve,b~β,e,Ø,迷,迷,b,e,Ø,bê/bî,bilabial_voiced_b,be2/Be5/bi1,1606_Bianlan p.26,Spanish v (/β/) -> Hokkien voiced b-
+AVE_MARIA,theology_trinity_christology,Ave María,Latin/Spanish,啞迷媽尼啞,18,3,Ma-,m,a,Ø,媽,媽,m,a,Ø,má,direct_match,Ma2,1606_Bianlan p.26,Ma -> má
+AVE_MARIA,theology_trinity_christology,Ave María,Latin/Spanish,啞迷媽尼啞,18,4,-rí-,ɾ,i,Ø,尼,尼,n,i,Ø,nî,liquid_merger_d_l_r,Le7/Lik4/li5/Ni5,1606_Bianlan p.26,Intervocalic -r- -> Hokkien n-/l-
+AVE_MARIA,theology_trinity_christology,Ave María,Latin/Spanish,啞迷媽尼啞,18,5,-a,Ø,a,Ø,啞,啞,Ø,a,Ø,a,direct_match,A1/A3/Ik4/Ok4,1606_Bianlan p.26,Final -a -> a
+SANTA_MARIA,theology_trinity_christology,Santa María / María,Spanish,山礁媽厘啞,40,1,San-,s,a,n,山,山,s,a,-n,san,coda_nasal_retention,sam1/San1/sian1/suann1,1606_Bianlan p.35,San -> san
+SANTA_MARIA,theology_trinity_christology,Santa María / María,Spanish,山礁媽厘啞,40,2,-ta,t,a,Ø,礁,礁,t,a,Ø,ta,direct_match,Tsiau1/Tsiau5/Ta1,1606_Bianlan p.35,Colloquial Hokkien 礁 ta1 for -ta
+SANTA_MARIA,theology_trinity_christology,Santa María / María,Spanish,山礁媽厘啞,40,3,Ma-,m,a,Ø,媽,媽,m,a,Ø,má,direct_match,Ma2,1606_Bianlan p.35,Ma -> má
+SANTA_MARIA,theology_trinity_christology,Santa María / María,Spanish,山礁媽厘啞,40,4,-rí-,ɾ,i,Ø,厘,厘,l,i,Ø,lî,liquid_merger_d_l_r,Li5/Tian5,1606_Bianlan p.35,Spanish tap -r- -> Hokkien l-
+SANTA_MARIA,theology_trinity_christology,Santa María / María,Spanish,山礁媽厘啞,40,5,-a,Ø,a,Ø,啞,啞,Ø,a,Ø,a,direct_match,A1/A3/Ik4/Ok4,1606_Bianlan p.35,Final -a -> a
+SANTA_MARIA,theology_trinity_christology,Santa María / María,Spanish,山礁媽兀啞,1,1,San-,s,a,n,山,山,s,a,-n,san,coda_nasal_retention,sam1/San1/sian1/suann1,1606_Bianlan p.540,San -> san
+SANTA_MARIA,theology_trinity_christology,Santa María / María,Spanish,山礁媽兀啞,1,2,-ta,t,a,Ø,礁,礁,t,a,Ø,ta,direct_match,Tsiau1/Tsiau5/Ta1,1606_Bianlan p.540,ta -> ta
+SANTA_MARIA,theology_trinity_christology,Santa María / María,Spanish,山礁媽兀啞,1,3,Ma-,m,a,Ø,媽,媽,m,a,Ø,má,direct_match,Ma2,1606_Bianlan p.540,Ma -> má
+SANTA_MARIA,theology_trinity_christology,Santa María / María,Spanish,山礁媽兀啞,1,4,-rí-,ɾ,i,Ø,兀,兒,l,i,Ø,lî/jî,graphic_shorthand_er_for_ri,glyph 兀: Gut4/Gut8 || underlying 兒: Ji5,1606_Bianlan p.540,W8-034 verified 3-stroke vulgar 兒
+SANTA_MARIA,theology_trinity_christology,Santa María / María,Spanish,山礁媽兀啞,1,5,-a,Ø,a,Ø,啞,啞,Ø,a,Ø,a,direct_match,A1/A3/Ik4/Ok4,1606_Bianlan p.540,Final -a -> a
+VIRGEN,theology_trinity_christology,Virgen,Spanish,微里矧,31,1,Vi(r)-,b~β,i,Ø,微,微,b,i,Ø,bî,bilabial_voiced_b,bi1/Bi5/bui1,1606_Bianlan p.25,Spanish v- -> Hokkien voiced b-
+VIRGEN,theology_trinity_christology,Virgen,Spanish,微里矧,31,2,-(Vi)r-,coda_epenthesis,Ø_epenthetic,ɾ,里,里,l,i,Ø,lí,liquid_merger_d_l_r,Li2,1606_Bianlan p.25,Coda -r- -> epenthetic lí
+VIRGEN,theology_trinity_christology,Virgen,Spanish,微里矧,31,3,-gen,ʃ~ʒ→x,e,n,矧,矧,s,i,-n,sín,sibilant_shift_palatal_s,Sin2,1606_Bianlan p.25,Conservative ~1600 Spanish g(e) (/ʒ~ʃ/) -> Hokkien s-
+SANTO_SANTA,theology_trinity_christology,Santo / Santos / Santa,Spanish,山厨氏,69,1,San-,s,a,n,山,山,s,a,-n,san,coda_nasal_retention,sam1/San1/sian1/suann1,1606_Bianlan p.20,San -> san
+SANTO_SANTA,theology_trinity_christology,Santo / Santos / Santa,Spanish,山厨氏,69,2,-to-,t,o,Ø,厨,廚,t,u,Ø,tû,direct_match,glyph 厨: Tu5 || underlying 廚: too5/Tu5,1606_Bianlan p.20,Spanish -to -> Hokkien tû
+SANTO_SANTA,theology_trinity_christology,Santo / Santos / Santa,Spanish,山厨氏,69,3,-s,coda_epenthesis,Ø_epenthetic,s,氏,氏,s,i,Ø,sī,coda_s_to_si_epenthesis,Si7,1606_Bianlan p.20,Plural -s -> sī
+SANTO_SANTA,theology_trinity_christology,Santo / Santos / Santa,Spanish,山礁,187,1,San-,s,a,n,山,山,s,a,-n,san,coda_nasal_retention,sam1/San1/sian1/suann1,1606_Bianlan p.26,San -> san
+SANTO_SANTA,theology_trinity_christology,Santo / Santos / Santa,Spanish,山礁,187,2,-ta,t,a,Ø,礁,礁,t,a,Ø,ta,direct_match,Tsiau1/Tsiau5/Ta1,1606_Bianlan p.26,Colloquial ta1
+GRACIA,theology_trinity_christology,Gracia,Spanish,呀膀舍,109,1,G(ra)-,ɡɾ,Ø_epenthetic,Ø,呀,呀,g,a,Ø,gâ,velar_voiced_g,Ga5/gia5,1606_Bianlan p.20,Gr- split: voiced velar g- -> gâ
+GRACIA,theology_trinity_christology,Gracia,Spanish,呀膀舍,109,2,-(G)ra-,ɾ,a,Ø,膀,臘,l,a,-h,la̍h,graphic_shorthand_lah_for_la_ra_da,glyph 膀: Pong5 || underlying 臘: lah8/Lap8/Liap8,1606_Bianlan p.20,Vulgar woodblock 臘/臈 (la̍h) carved 膀/勝; corrects COMP_03 'póng/sìng'
+GRACIA,theology_trinity_christology,Gracia,Spanish,呀膀舍,109,3,-cia,ts~s̪,ia,Ø,舍,舍,s,ia,Ø,sià,direct_match,Sia2/Sia3,1606_Bianlan p.20,Spanish -cia -> Hokkien sià
+GRACIA,theology_trinity_christology,Gracia,Spanish,呀勝舍,11,1,G(ra)-,ɡɾ,Ø_epenthetic,Ø,呀,呀,g,a,Ø,gâ,velar_voiced_g,Ga5/gia5,1606_Bianlan p.227,Gr- split
+GRACIA,theology_trinity_christology,Gracia,Spanish,呀勝舍,11,2,-(G)ra-,ɾ,a,Ø,勝,臘,l,a,-h,la̍h,graphic_shorthand_lah_for_la_ra_da,glyph 勝: Sing1/Sing3 || underlying 臘: lah8/Lap8/Liap8,1606_Bianlan p.227,Graphic alternate of 臘/臈 la̍h
+GRACIA,theology_trinity_christology,Gracia,Spanish,呀勝舍,11,3,-cia,ts~s̪,ia,Ø,舍,舍,s,ia,Ø,sià,direct_match,Sia2/Sia3,1606_Bianlan p.227,-cia -> sià
+GLORIA,theology_trinity_christology,Gloria,Spanish/Latin,敖罗里耶,3,1,G(lo)-,ɡl,Ø_epenthetic,Ø,敖,敖,g,o,Ø,gô,velar_voiced_g,Go5/Go7/Ngoo5/Ngoo7,1606_Bianlan p.53,Gl- split: g- -> gô
+GLORIA,theology_trinity_christology,Gloria,Spanish/Latin,敖罗里耶,3,2,-(G)lo-,l,o,Ø,罗,羅,l,o,Ø,lô,direct_match,glyph 罗: Lo5 [var. of 羅] || underlying 羅: Lo5,1606_Bianlan p.53,lo -> lô
+GLORIA,theology_trinity_christology,Gloria,Spanish/Latin,敖罗里耶,3,3,-ri-,ɾ,i,Ø,里,里,l,i,Ø,lí,liquid_merger_d_l_r,Li2,1606_Bianlan p.53,ri -> lí
+GLORIA,theology_trinity_christology,Gloria,Spanish/Latin,敖罗里耶,3,4,-a,Ø,a,Ø,耶,耶,Ø,ia,Ø,iâ,vowel_glide_adaptation,Ia5,1606_Bianlan p.53,Hiatus -ia -> iâ
+AMEN,theology_trinity_christology,Amén,Spanish/Latin,啞民,17,1,A-,Ø,a,Ø,啞,啞,Ø,a,Ø,a,direct_match,A1/A3/Ik4/Ok4,1606_Bianlan p.20,A- -> a
+AMEN,theology_trinity_christology,Amén,Spanish/Latin,啞民,17,2,-mén,m,e,n,民,民,b,i,-n,bîn,denasalization_m_to_b,Bin5,1606_Bianlan p.20,Spanish m- -> Hokkien denasalized b- in 民 bîn
+ANGELES,theology_trinity_christology,Ángeles,Spanish,延奚黎氏,1,1,Án-,Ø,a,n,延,延,Ø,ia,-n,ian,coda_nasal_retention,Tsing1/tshian5/i5/Ian5,1607_Gewu p.265,Án- -> ian
+ANGELES,theology_trinity_christology,Ángeles,Spanish,延奚黎氏,1,2,-ge-,ʃ~ʒ→x,e,Ø,奚,奚,h,e,Ø,he,sibilant_shift_velar_h,He5,1607_Gewu p.265,Innovative ~1600 Spanish g(e) (/x/) -> Hokkien h-
+ANGELES,theology_trinity_christology,Ángeles,Spanish,延奚黎氏,1,3,-le-,l,e,Ø,黎,黎,l,e,Ø,lê,direct_match,Le5,1607_Gewu p.265,-le- -> lê
+ANGELES,theology_trinity_christology,Ángeles,Spanish,延奚黎氏,1,4,-s,coda_epenthesis,Ø_epenthetic,s,氏,氏,s,i,Ø,sī,coda_s_to_si_epenthesis,Si7,1607_Gewu p.265,-s -> sī
+ARCANGELES,theology_trinity_christology,Arcángeles,Spanish,亞奚江奚黎氏,1,1,A(r)-,Ø,a,Ø,亞,亞,Ø,a,Ø,a,direct_match,A1/A3,1607_Gewu p.265,A- -> a
+ARCANGELES,theology_trinity_christology,Arcángeles,Spanish,亞奚江奚黎氏,1,2,-(A)r-,coda_epenthesis,Ø_epenthetic,ɾ,奚,奚,h,e,Ø,he,cluster_epenthesis,He5,1607_Gewu p.265,Coda -r- epenthetic
+ARCANGELES,theology_trinity_christology,Arcángeles,Spanish,亞奚江奚黎氏,1,3,-cán-,k,a,n,江,江,k,a,-ng,kang,coda_nasal_retention,ka1/Kang1,1607_Gewu p.265,cán -> kang
+ARCANGELES,theology_trinity_christology,Arcángeles,Spanish,亞奚江奚黎氏,1,4,-ge-,ʃ~ʒ→x,e,Ø,奚,奚,h,e,Ø,he,sibilant_shift_velar_h,He5,1607_Gewu p.265,g(e) (/x/) -> he
+ARCANGELES,theology_trinity_christology,Arcángeles,Spanish,亞奚江奚黎氏,1,5,-le-,l,e,Ø,黎,黎,l,e,Ø,lê,direct_match,Le5,1607_Gewu p.265,le -> lê
+ARCANGELES,theology_trinity_christology,Arcángeles,Spanish,亞奚江奚黎氏,1,6,-s,coda_epenthesis,Ø_epenthetic,s,氏,氏,s,i,Ø,sī,coda_s_to_si_epenthesis,Si7,1607_Gewu p.265,-s -> sī
+VIRTUDES,theology_trinity_christology,Virtudes,Spanish,微尔誅奚黎氏,1,1,Vi(r)-,b~β,i,Ø,微,微,b,i,Ø,bî,bilabial_voiced_b,bi1/Bi5/bui1,1607_Gewu p.265,v- -> b-
+VIRTUDES,theology_trinity_christology,Virtudes,Spanish,微尔誅奚黎氏,1,2,-(Vi)r-,coda_epenthesis,Ø_epenthetic,ɾ,尔,爾,j,i,Ø,jí/lí,liquid_merger_d_l_r,glyph 尔: Jinn2/Ju2/li2/lin2 || underlying 爾: Jinn2/Ju2/li2/lin2,1607_Gewu p.265,Coda -r- -> jí/lí
+VIRTUDES,theology_trinity_christology,Virtudes,Spanish,微尔誅奚黎氏,1,3,-tu-,t,u,Ø,誅,誅,t,u,Ø,tu,direct_match,Tu1,1607_Gewu p.265,tu -> tu
+VIRTUDES,theology_trinity_christology,Virtudes,Spanish,微尔誅奚黎氏,1,4,-de-,d,e,Ø,黎,黎,l,e,Ø,lê,liquid_merger_d_l_r,Le5,1607_Gewu p.265,d -> l (奚 epenthetic/graphic dittograph)
+VIRTUDES,theology_trinity_christology,Virtudes,Spanish,微尔誅奚黎氏,1,5,-s,coda_epenthesis,Ø_epenthetic,s,氏,氏,s,i,Ø,sī,coda_s_to_si_epenthesis,Si7,1607_Gewu p.265,-s -> sī
+POTESTADES,theology_trinity_christology,Potestades,Spanish,保茶礁低氏,1,1,Po-,p,o,Ø,保,保,p,o,Ø,pó,direct_match,Po2,1607_Gewu p.265,Po -> pó
+POTESTADES,theology_trinity_christology,Potestades,Spanish,保茶礁低氏,1,2,-tes-,t,e,s,茶,茶,t,e,Ø,tê,direct_match,Tsha5/Too5,1607_Gewu p.265,Colloquial Hokkien 茶 tê proving Minnan substrate
+POTESTADES,theology_trinity_christology,Potestades,Spanish,保茶礁低氏,1,3,-ta-,t,a,Ø,礁,礁,t,a,Ø,ta,direct_match,Tsiau1/Tsiau5/Ta1,1607_Gewu p.265,Colloquial 礁 ta
+POTESTADES,theology_trinity_christology,Potestades,Spanish,保茶礁低氏,1,4,-de-,d,e,Ø,低,低,t,e,Ø,te,direct_match,ke7/Te1,1607_Gewu p.265,d -> t (de -> te)
+POTESTADES,theology_trinity_christology,Potestades,Spanish,保茶礁低氏,1,5,-s,coda_epenthesis,Ø_epenthetic,s,氏,氏,s,i,Ø,sī,coda_s_to_si_epenthesis,Si7,1607_Gewu p.265,-s -> sī
+PRINCIPADOS,theology_trinity_christology,Principados,Spanish,賓氏巴勝氏,1,1,Prin-,pɾ,i,n,賓,賓,p,i,-n,pin,cluster_epenthesis,Pin1,1607_Gewu p.265,Pr- reduced to p- + in
+PRINCIPADOS,theology_trinity_christology,Principados,Spanish,賓氏巴勝氏,1,2,-ci-,ts~s̪,i,Ø,氏,氏,s,i,Ø,sī,direct_match,Si7,1607_Gewu p.265,ci -> sī
+PRINCIPADOS,theology_trinity_christology,Principados,Spanish,賓氏巴勝氏,1,3,-pa-,p,a,Ø,巴,巴,p,a,Ø,pa,direct_match,Pa1/pa3,1607_Gewu p.265,pa -> pa
+PRINCIPADOS,theology_trinity_christology,Principados,Spanish,賓氏巴勝氏,1,4,-do-,d,o,Ø,勝,臘,l,a,-h,la̍h,graphic_shorthand_lah_for_la_ra_da,glyph 勝: Sing1/Sing3 || underlying 臘: lah8/Lap8/Liap8,1607_Gewu p.265,Vulgar 臘/臈 for -do-/-da-
+PRINCIPADOS,theology_trinity_christology,Principados,Spanish,賓氏巴勝氏,1,5,-s,coda_epenthesis,Ø_epenthetic,s,氏,氏,s,i,Ø,sī,coda_s_to_si_epenthesis,Si7,1607_Gewu p.265,-s -> sī
+DOMINACIONES,theology_trinity_christology,Dominaciones,Spanish,罗民勝訟挨氏,1,1,Do-,d,o,Ø,罗,羅,l,o,Ø,lô,liquid_merger_d_l_r,glyph 罗: Lo5 [var. of 羅] || underlying 羅: Lo5,1607_Gewu p.265,Do- -> lô
+DOMINACIONES,theology_trinity_christology,Dominaciones,Spanish,罗民勝訟挨氏,1,2,-mi-,m,i,Ø,民,民,b,i,-n,bîn,denasalization_m_to_b,Bin5,1607_Gewu p.265,mi -> bîn
+DOMINACIONES,theology_trinity_christology,Dominaciones,Spanish,罗民勝訟挨氏,1,3,-na-,n,a,Ø,勝,臘,l,a,-h,la̍h,graphic_shorthand_lah_for_la_ra_da,glyph 勝: Sing1/Sing3 || underlying 臘: lah8/Lap8/Liap8,1607_Gewu p.265,n-/l- alternation via vulgar 臘
+DOMINACIONES,theology_trinity_christology,Dominaciones,Spanish,罗民勝訟挨氏,1,4,-cio-,ts~s̪,io,n,訟,訟,s,io,-ng,siōng,direct_match,Siong7,1607_Gewu p.265,-ción -> siōng
+DOMINACIONES,theology_trinity_christology,Dominaciones,Spanish,罗民勝訟挨氏,1,5,-ne-,n,e,Ø,挨,挨,Ø,ai,Ø,ai/e,vowel_glide_adaptation,Ai1/uainn1/ue1,1607_Gewu p.265,Plural -es/-nes vowel
+DOMINACIONES,theology_trinity_christology,Dominaciones,Spanish,罗民勝訟挨氏,1,6,-s,coda_epenthesis,Ø_epenthetic,s,氏,氏,s,i,Ø,sī,coda_s_to_si_epenthesis,Si7,1607_Gewu p.265,-s -> sī
+TRONOS,theology_trinity_christology,Tronos,Spanish,陀罗儒士,1,1,T(ro)-,tɾ,Ø_epenthetic,Ø,陀,陀,t,o,Ø,tô,cluster_epenthesis,To5/tho5,1607_Gewu p.265,Tr- split: t- -> tô
+TRONOS,theology_trinity_christology,Tronos,Spanish,陀罗儒士,1,2,-(T)ro-,ɾ,o,Ø,罗,羅,l,o,Ø,lô,liquid_merger_d_l_r,glyph 罗: Lo5 [var. of 羅] || underlying 羅: Lo5,1607_Gewu p.265,ro -> lô
+TRONOS,theology_trinity_christology,Tronos,Spanish,陀罗儒士,1,3,-no-,n,o,Ø,儒,儒,j,u,Ø,jû/nō,liquid_merger_d_l_r,Ju5,1607_Gewu p.265,-no -> jû/nō
+TRONOS,theology_trinity_christology,Tronos,Spanish,陀罗儒士,1,4,-s,coda_epenthesis,Ø_epenthetic,s,士,士,s,u,Ø,sū,coda_s_to_si_epenthesis,Su7,1607_Gewu p.265,-s -> sū
+QUERUBINES,theology_trinity_christology,Querubines / Querubín,Spanish,佳庐民挨氏,1,1,Que-,k,e,Ø,佳,佳,k,a,Ø,ka,direct_match,Ka1,1607_Gewu p.265,Que- -> ka
+QUERUBINES,theology_trinity_christology,Querubines / Querubín,Spanish,佳庐民挨氏,1,2,-ru-,ɾ,u,Ø,庐,廬,l,o,Ø,lô,liquid_merger_d_l_r,glyph 庐: Lu5 [var. of 廬] || underlying 廬: Lu5,1607_Gewu p.265,ru -> lô
+QUERUBINES,theology_trinity_christology,Querubines / Querubín,Spanish,佳庐民挨氏,1,3,-bi-,b~β,i,n,民,民,b,i,-n,bîn,bilabial_voiced_b,Bin5,1607_Gewu p.265,bin -> bîn
+QUERUBINES,theology_trinity_christology,Querubines / Querubín,Spanish,佳庐民挨氏,1,4,-ne-,n,e,Ø,挨,挨,Ø,ai,Ø,ai/e,vowel_glide_adaptation,Ai1/uainn1/ue1,1607_Gewu p.265,Plural -es
+QUERUBINES,theology_trinity_christology,Querubines / Querubín,Spanish,佳庐民挨氏,1,5,-s,coda_epenthesis,Ø_epenthetic,s,氏,氏,s,i,Ø,sī,coda_s_to_si_epenthesis,Si7,1607_Gewu p.265,-s -> sī
+SERAFINES,theology_trinity_christology,Serafines / Serafín,Spanish,西勝品挨氏,1,1,Se-,s,e,Ø,西,西,s,e,Ø,se,direct_match,sai1/Se1/si1,1607_Gewu p.265-266,Se- -> se
+SERAFINES,theology_trinity_christology,Serafines / Serafín,Spanish,西勝品挨氏,1,2,-ra-,ɾ,a,Ø,勝,臘,l,a,-h,la̍h,graphic_shorthand_lah_for_la_ra_da,glyph 勝: Sing1/Sing3 || underlying 臘: lah8/Lap8/Liap8,1607_Gewu p.265-266,Vulgar 臘/臈 for -ra-
+SERAFINES,theology_trinity_christology,Serafines / Serafín,Spanish,西勝品挨氏,1,3,-fín,f,i,n,品,品,ph,i,-n,phín,f_to_h_substitution,Phin2,1607_Gewu p.265-266,f- -> bilabial ph- (rare labial rendering of f)
+SERAFINES,theology_trinity_christology,Serafines / Serafín,Spanish,西勝品挨氏,1,4,-e-,Ø,e,Ø,挨,挨,Ø,ai,Ø,ai/e,vowel_glide_adaptation,Ai1/uainn1/ue1,1607_Gewu p.265-266,Plural -es
+SERAFINES,theology_trinity_christology,Serafines / Serafín,Spanish,西勝品挨氏,1,5,-s,coda_epenthesis,Ø_epenthetic,s,氏,氏,s,i,Ø,sī,coda_s_to_si_epenthesis,Si7,1607_Gewu p.265-266,-s -> sī
+DEMONIO_DIABLO,theology_trinity_christology,Demonio / Diablo,Spanish,黎冽娘,1,1,De-,d,e,Ø,黎,黎,l,e,Ø,lê,liquid_merger_d_l_r,Le5,1607_Gewu p.268,De- -> lê
+DEMONIO_DIABLO,theology_trinity_christology,Demonio / Diablo,Spanish,黎冽娘,1,2,-mo-,m,o,Ø,冽,冽,l,ia,-t,lia̍t,liquid_merger_d_l_r,Liat8,1607_Gewu p.268,Medial syllable (or Dia-blo)
+DEMONIO_DIABLO,theology_trinity_christology,Demonio / Diablo,Spanish,黎冽娘,1,3,-nio,n,io,Ø,娘,娘,n,iu,Ø,niû/liông,direct_match,Liong5/nia5/niu5,1607_Gewu p.268,-nio -> niû
+INFIERNO,theology_trinity_christology,Infierno,Spanish,陰別懦,3,1,In-,Ø,i,n,陰,陰,Ø,i,-m,im,coda_nasal_retention,iam1/Im1,1607_Gewu p.213,In- assimilated before labial f -> im
+INFIERNO,theology_trinity_christology,Infierno,Spanish,陰別懦,3,2,-fier-,f,ie,ɾ,別,別,p,ia,-t,pia̍t,coda_liquid_stop_to_checked_ptk,pat8/Piat4/Piat8,1607_Gewu p.213,f->p/b labial; -ier -> checked -iat
+INFIERNO,theology_trinity_christology,Infierno,Spanish,陰別懦,3,3,-no,n,o,Ø,懦,懦,n,o,Ø,nō/jû,direct_match,Ju5/Lo7/Noo7,1607_Gewu p.213,-no -> nō
+PURGATORIO,theology_trinity_christology,Purgatorio,Spanish,匏呂交刀寮,14,1,Pu(r)-,p,u,Ø,匏,匏,p,au,Ø,pâu/pû,direct_match,Pau5/pu5,1606_Bianlan p.39,Pu- -> pâu/pû
+PURGATORIO,theology_trinity_christology,Purgatorio,Spanish,匏呂交刀寮,14,2,-(Pu)r-,coda_epenthesis,Ø_epenthetic,ɾ,呂,呂,l,u,Ø,lū,liquid_merger_d_l_r,Lu7,1606_Bianlan p.39,Coda -r- -> epenthetic lū
+PURGATORIO,theology_trinity_christology,Purgatorio,Spanish,匏呂交刀寮,14,3,-ga-,ɡ,a,Ø,交,交,k,a,Ø,ka,direct_match,ka1/Kau1,1606_Bianlan p.39,g -> k (colloquial 交 ka)
+PURGATORIO,theology_trinity_christology,Purgatorio,Spanish,匏呂交刀寮,14,4,-to-,t,o,Ø,刀,刀,t,o,Ø,to,direct_match,To1,1606_Bianlan p.39,to -> to
+PURGATORIO,theology_trinity_christology,Purgatorio,Spanish,匏呂交刀寮,14,5,-rio,ɾ,io,Ø,寮,寮,l,iau,Ø,liâu,liquid_merger_d_l_r,Liau5/tiau5,1606_Bianlan p.39,-rio -> liâu
+LIMBO,theology_trinity_christology,Limbo,Spanish,臨暮,21,1,Lim-,l,i,m,臨,臨,l,i,-m,lîm,coda_nasal_retention,liam5/Lim5,1607_Gewu p.216,Lim- -> lîm
+LIMBO,theology_trinity_christology,Limbo,Spanish,臨暮,21,2,-bo,b~β,o,Ø,暮,暮,b,ɔ,Ø,bō͘,bilabial_voiced_b,Boo7,1607_Gewu p.216,bo -> bō͘
+SACRAMENTO,sacraments_liturgy_virtues,Sacramento,Spanish,沙膠覽民厨,8,1,Sa-,s,a,Ø,沙,沙,s,a,Ø,sa,direct_match,Sa1/sua1,1607_Gewu p.499,Sa- -> sa
+SACRAMENTO,sacraments_liturgy_virtues,Sacramento,Spanish,沙膠覽民厨,8,2,-c(ra)-,kɾ,Ø_epenthetic,Ø,膠,膠,k,a,Ø,ka,cluster_epenthesis,ka1/Kau1,1607_Gewu p.499,Colloquial 膠 ka for c(ra)
+SACRAMENTO,sacraments_liturgy_virtues,Sacramento,Spanish,沙膠覽民厨,8,3,-(c)ra-,ɾ,a,Ø,覽,覽,l,a,-m,lám,liquid_merger_d_l_r,Lam2,1607_Gewu p.499,Anticipatory labial nasal -m before m-
+SACRAMENTO,sacraments_liturgy_virtues,Sacramento,Spanish,沙膠覽民厨,8,4,-men-,m,e,n,民,民,b,i,-n,bîn,denasalization_m_to_b,Bin5,1607_Gewu p.499,-men- -> bîn
+SACRAMENTO,sacraments_liturgy_virtues,Sacramento,Spanish,沙膠覽民厨,8,5,-to,t,o,Ø,厨,廚,t,u,Ø,tû,direct_match,glyph 厨: Tu5 || underlying 廚: too5/Tu5,1607_Gewu p.499,-to -> tû
+BAUTISMO,sacraments_liturgy_virtues,Bautismo,Spanish,茅知氏冒,2,1,Bau-,b~β,au,Ø,茅,茅,m,au,Ø,mâu/bâu,bilabial_voiced_b,hm5/Mau5,1606_Bianlan p.426,Bau- -> bâu/mâu
+BAUTISMO,sacraments_liturgy_virtues,Bautismo,Spanish,茅知氏冒,2,2,-ti-,t,i,Ø,知,知,t,i,Ø,ti,direct_match,Ti1/Ti3/tsai1,1606_Bianlan p.426,-ti- -> ti
+BAUTISMO,sacraments_liturgy_virtues,Bautismo,Spanish,茅知氏冒,2,3,-s-,coda_epenthesis,Ø_epenthetic,s,氏,氏,s,i,Ø,sī,coda_s_to_si_epenthesis,Si7,1606_Bianlan p.426,-s- before m -> sī
+BAUTISMO,sacraments_liturgy_virtues,Bautismo,Spanish,茅知氏冒,2,4,-mo,m,o,Ø,冒,冒,m,ɔ,Ø,mō͘/bō,direct_match,mau7/Moo7,1606_Bianlan p.426,-mo -> mō͘
+BAUTISMO,sacraments_liturgy_virtues,Bautismo,Spanish,孛知氏冒,2,1,Bau-,b~β,au,Ø,孛,孛,p,u,-t,po̍t/puē,direct_match,Pue7/Put8,1607_Gewu p.547,1607 Gewu variant 孛
+BAUTISMO,sacraments_liturgy_virtues,Bautismo,Spanish,孛知氏冒,2,2,-ti-,t,i,Ø,知,知,t,i,Ø,ti,direct_match,Ti1/Ti3/tsai1,1607_Gewu p.547,ti -> ti
+BAUTISMO,sacraments_liturgy_virtues,Bautismo,Spanish,孛知氏冒,2,3,-s-,coda_epenthesis,Ø_epenthetic,s,氏,氏,s,i,Ø,sī,coda_s_to_si_epenthesis,Si7,1607_Gewu p.547,-s- -> sī
+BAUTISMO,sacraments_liturgy_virtues,Bautismo,Spanish,孛知氏冒,2,4,-mo,m,o,Ø,冒,冒,m,ɔ,Ø,mō͘/bō,direct_match,mau7/Moo7,1607_Gewu p.547,mo -> mō͘
+CONFIRMACION,sacraments_liturgy_virtues,Confirmación,Spanish,光丕馬松,2,1,Con-,k,o,n,光,光,k,o,-ng,kong,coda_nasal_retention,kng1/Kong1,1607_Gewu p.549,Con- -> kong
+CONFIRMACION,sacraments_liturgy_virtues,Confirmación,Spanish,光丕馬松,2,2,-fir-,f,i,ɾ,丕,丕,ph,i,Ø,phi,f_to_h_substitution,Phi1,1607_Gewu p.549,f- -> labial ph-
+CONFIRMACION,sacraments_liturgy_virtues,Confirmación,Spanish,光丕馬松,2,3,-ma-,m,a,Ø,馬,馬,m,a,Ø,má,direct_match,be2/Ma2,1607_Gewu p.549,-ma- -> má
+CONFIRMACION,sacraments_liturgy_virtues,Confirmación,Spanish,光丕馬松,2,4,-ción,ts~s̪,io,n,松,松,s,io,-ng,siông,coda_nasal_retention,tshing5/Siong5/song5,1607_Gewu p.549,-ción -> siông
+EUCARISTIA,sacraments_liturgy_virtues,Eucaristía,Spanish,腰巧乞实爹,2,1,Eu-,Ø,eu,Ø,腰,腰,Ø,iau,Ø,iau,vowel_glide_adaptation,Iau1/io1,1607_Gewu p.550,Eu- -> iau
+EUCARISTIA,sacraments_liturgy_virtues,Eucaristía,Spanish,腰巧乞实爹,2,2,-ca-,k,a,Ø,巧,巧,kh,au,Ø,kháu,direct_match,kha2/kham2/Khau2/khiau2,1607_Gewu p.550,ca -> kháu
+EUCARISTIA,sacraments_liturgy_virtues,Eucaristía,Spanish,腰巧乞实爹,2,3,-ri-,ɾ,i,Ø,乞,兒,l,i,Ø,lî/jî,graphic_shorthand_er_for_ri,glyph 乞: At4/Khit4 || underlying 兒: Ji5,1607_Gewu p.550,Woodblock vulgar 兒 (cf. 奇乞实道)
+EUCARISTIA,sacraments_liturgy_virtues,Eucaristía,Spanish,腰巧乞实爹,2,4,-s-,coda_epenthesis,Ø_epenthetic,s,实,實,s,i,-t,si̍t,coda_sC_to_checked_t,glyph 实: Sit8/tsat8 [var. of 實] || underlying 實: Sit8/tsat8,1607_Gewu p.550,-s- before t -> si̍t
+EUCARISTIA,sacraments_liturgy_virtues,Eucaristía,Spanish,腰巧乞实爹,2,5,-tía,t,ia,Ø,爹,爹,t,ia,Ø,tia,direct_match,Tia1,1607_Gewu p.550,-tía -> tia
+PENITENCIA,sacraments_liturgy_virtues,Penitencia,Spanish,平厄定舍,1,1,Pe-,p,e,Ø,平,平,p,i,-ng,pîng,direct_match,bin5/Ping5/pinn5/piann5,1606_Bianlan p.324,Pe(n) -> pîng
+PENITENCIA,sacraments_liturgy_virtues,Penitencia,Spanish,平厄定舍,1,2,-ni-,n,i,Ø,厄,兒,l,i,Ø,lî/nî,graphic_shorthand_er_for_ri,glyph 厄: e7/Ik4/Go2/Go5 || underlying 兒: Ji5,1606_Bianlan p.324,Woodblock graphic variant of 尼/兒
+PENITENCIA,sacraments_liturgy_virtues,Penitencia,Spanish,平厄定舍,1,3,-ten-,t,e,n,定,定,t,i,-ng,tīng,coda_nasal_retention,Ting7/tiann7,1606_Bianlan p.324,-ten- -> tīng
+PENITENCIA,sacraments_liturgy_virtues,Penitencia,Spanish,平厄定舍,1,4,-cia,ts~s̪,ia,Ø,舍,舍,s,ia,Ø,sià,direct_match,Sia2/Sia3,1606_Bianlan p.324,-cia -> sià
+EXTREMAUNCION,sacraments_liturgy_virtues,Extremaunción,Spanish,挨氏馬温松,1,1,E-,Ø,e,Ø,挨,挨,Ø,ai,Ø,ai/e,vowel_glide_adaptation,Ai1/uainn1/ue1,1607_Gewu p.552,Ex- initial e-
+EXTREMAUNCION,sacraments_liturgy_virtues,Extremaunción,Spanish,挨氏馬温松,1,2,-x(tre)-,coda_epenthesis,Ø_epenthetic,s,氏,氏,s,i,Ø,sī,coda_s_to_si_epenthesis,Si7,1607_Gewu p.552,17c Spanish x before C = /s/ -> sī
+EXTREMAUNCION,sacraments_liturgy_virtues,Extremaunción,Spanish,挨氏馬温松,1,3,-ma-,m,a,Ø,馬,馬,m,a,Ø,má,direct_match,be2/Ma2,1607_Gewu p.552,-ma- -> má
+EXTREMAUNCION,sacraments_liturgy_virtues,Extremaunción,Spanish,挨氏馬温松,1,4,-un-,Ø,u,n,温,溫,Ø,u,-n,un,coda_nasal_retention,glyph 温: Un1/Un3 || underlying 溫: Un1/Un3,1607_Gewu p.552,-un- -> un
+EXTREMAUNCION,sacraments_liturgy_virtues,Extremaunción,Spanish,挨氏馬温松,1,5,-ción,ts~s̪,io,n,松,松,s,io,-ng,siông,coda_nasal_retention,tshing5/Siong5/song5,1607_Gewu p.552,-ción -> siông
+ORDEN,sacraments_liturgy_virtues,Orden,Spanish,阿陵,1,1,Or-,Ø,o,ɾ,阿,阿,Ø,o,Ø,o,direct_match,A1/A2/an2/O1,1607_Gewu p.553,Or- -> o
+ORDEN,sacraments_liturgy_virtues,Orden,Spanish,阿陵,1,2,-den,d,e,n,陵,陵,l,i,-ng,lîng,liquid_merger_d_l_r,Ling5/nia7,1607_Gewu p.553,"d- -> l-, -en -> -ing"
+IGLESIA,sacraments_liturgy_virtues,Iglesia,Spanish,益礼社,46,1,Ig-,Ø,i,ɡ,益,益,Ø,i,-k,ik,coda_liquid_stop_to_checked_ptk,ah4/Ik4/iah4/it4,1606_Bianlan p.43,Medial -g- captured as checked -k in ik
+IGLESIA,sacraments_liturgy_virtues,Iglesia,Spanish,益礼社,46,2,-le-,l,e,Ø,礼,禮,l,e,Ø,lé,direct_match,glyph 礼: Le2/lue2 || underlying 禮: Le2/lue2,1606_Bianlan p.43,-le- -> lé
+IGLESIA,sacraments_liturgy_virtues,Iglesia,Spanish,益礼社,46,3,-sia,s,ia,Ø,社,社,s,ia,Ø,siā,direct_match,Sia7,1606_Bianlan p.43,-sia -> siā
+COMULGAR,sacraments_liturgy_virtues,Comulgar,Spanish,高冒呀,74,1,Co-,k,o,Ø,高,高,k,o,Ø,ko,direct_match,kau1/Ko1/koo1/kuainn5,1606_Bianlan p.347,Co- -> ko
+COMULGAR,sacraments_liturgy_virtues,Comulgar,Spanish,高冒呀,74,2,-mul-,m,u,l,冒,冒,m,ɔ,Ø,mō͘,direct_match,mau7/Moo7,1606_Bianlan p.347,-mul- -> mō͘
+COMULGAR,sacraments_liturgy_virtues,Comulgar,Spanish,高冒呀,74,3,-gar,ɡ,a,ɾ,呀,呀,g,a,Ø,gâ,velar_voiced_g,Ga5/gia5,1606_Bianlan p.347,-gar -> voiced velar gâ
+MISA,sacraments_liturgy_virtues,Misa,Spanish,綿世,15,1,Mi-,m,i,Ø,綿,綿,m,i,Ø,mî/biân,direct_match,Bian5/mi5,1606_Bianlan p.42,Colloquial Hokkien 綿 mî5 for Mi-
+MISA,sacraments_liturgy_virtues,Misa,Spanish,綿世,15,2,-sa,s,a,Ø,世,世,s,e,Ø,sè,vowel_glide_adaptation,Se3/si3,1606_Bianlan p.42,1606/1607 standard Manila rendering 綿世
+MISA,sacraments_liturgy_virtues,Misa,Spanish,弥撒,1,1,Mi-,m,i,Ø,弥,彌,b,i,Ø,bî/mî,denasalization_m_to_b,glyph 弥: Bi2/Bi5/mi5/ni5 [var. of 彌] || underlying 彌: Bi2/Bi5/mi5/ni5,1606_Bianlan p.439,Standard Jesuit-influenced variant in Bianlan p.439
+MISA,sacraments_liturgy_virtues,Misa,Spanish,弥撒,1,2,-sa,s,a,Ø,撒,撒,s,a,-t,sat,direct_match,sai7/Sat4/se3/suah4,1606_Bianlan p.439,-sa -> sat
+HOSTIA,sacraments_liturgy_virtues,Hostia,Spanish/Latin,阿实爹,25,1,Ho-,Ø,o,Ø,阿,阿,Ø,o,Ø,o,direct_match,A1/A2/an2/O1,1606_Bianlan p.101,Silent Spanish h-; o -> o
+HOSTIA,sacraments_liturgy_virtues,Hostia,Spanish/Latin,阿实爹,25,2,-s-,coda_epenthesis,Ø_epenthetic,s,实,實,s,i,-t,si̍t,coda_sC_to_checked_t,glyph 实: Sit8/tsat8 [var. of 實] || underlying 實: Sit8/tsat8,1606_Bianlan p.101,-s- before t -> si̍t
+HOSTIA,sacraments_liturgy_virtues,Hostia,Spanish/Latin,阿实爹,25,3,-tia,t,ia,Ø,爹,爹,t,ia,Ø,tia,direct_match,Tia1,1606_Bianlan p.101,-tia -> tia
+CRUZ,sacraments_liturgy_virtues,Cruz,Spanish,居律氏,43,1,C(ru)-,kɾ,Ø_epenthetic,Ø,居,居,k,u,Ø,ku/ki,cluster_epenthesis,Ku1/u1,1606_Bianlan p.28,Cr- split: k- -> ku
+CRUZ,sacraments_liturgy_virtues,Cruz,Spanish,居律氏,43,2,-(C)ru-,ɾ,u,Ø,律,律,l,u,-t,lu̍t,liquid_merger_d_l_r,Lut8,1606_Bianlan p.28,ru -> lu̍t
+CRUZ,sacraments_liturgy_virtues,Cruz,Spanish,居律氏,43,3,-z,coda_epenthesis,Ø_epenthetic,s̪~z,氏,氏,s,i,Ø,sī,coda_s_to_si_epenthesis,Si7,1606_Bianlan p.28,Final -z -> epenthetic sī
+ROSARIO,sacraments_liturgy_virtues,Rosario,Spanish,閤沙寮,2,1,Ro-,r,o,Ø,閤,閤,h,a,-p,hap/lo,direct_match,Hap8/Khap4,1606_Bianlan p.45,Possible graphic variant for 羅/洛
+ROSARIO,sacraments_liturgy_virtues,Rosario,Spanish,閤沙寮,2,2,-sa-,s,a,Ø,沙,沙,s,a,Ø,sa,direct_match,Sa1/sua1,1606_Bianlan p.45,-sa- -> sa
+ROSARIO,sacraments_liturgy_virtues,Rosario,Spanish,閤沙寮,2,3,-rio,ɾ,io,Ø,寮,寮,l,iau,Ø,liâu,liquid_merger_d_l_r,Liau5/tiau5,1606_Bianlan p.45,-rio -> liâu
+INDULGENCIA,sacraments_liturgy_virtues,Indulgencia,Spanish,因間生舍,5,1,In-,Ø,i,n,因,因,Ø,i,-n,in,coda_nasal_retention,In1,1606_Bianlan p.38,In- -> in
+INDULGENCIA,sacraments_liturgy_virtues,Indulgencia,Spanish,因間生舍,5,2,-dul-,d,u,l,間,間,k,a,-n,kan,direct_match,ing5/Han5/Kan1/Kan3,1606_Bianlan p.38,Graphic/phonetic variant alongside 呂 lū
+INDULGENCIA,sacraments_liturgy_virtues,Indulgencia,Spanish,因間生舍,5,3,-gen-,ʃ~ʒ→x,e,n,生,生,s,i,-ng,sing,sibilant_shift_palatal_s,tshinn1/Sing1/sinn1,1606_Bianlan p.38,Conservative ~1600 g(e) (/ʒ~ʃ/) -> Hokkien s-
+INDULGENCIA,sacraments_liturgy_virtues,Indulgencia,Spanish,因間生舍,5,4,-cia,ts~s̪,ia,Ø,舍,舍,s,ia,Ø,sià,direct_match,Sia2/Sia3,1606_Bianlan p.38,-cia -> sià
+PLENARIA,sacraments_liturgy_virtues,Plenaria,Spanish,弼陵那里,1,1,P(le)-,pl,Ø_epenthetic,Ø,弼,弼,p,i,-t,pi̍t,cluster_epenthesis,pih4/Pit8,1606_Bianlan p.44,Pl- split: p- -> pi̍t
+PLENARIA,sacraments_liturgy_virtues,Plenaria,Spanish,弼陵那里,1,2,-(P)le-,l,e,Ø,陵,陵,l,i,-ng,lîng,direct_match,Ling5/nia7,1606_Bianlan p.44,-le- -> lîng
+PLENARIA,sacraments_liturgy_virtues,Plenaria,Spanish,弼陵那里,1,3,-na-,n,a,Ø,那,那,n,a,Ø,ná,direct_match,Lo5/Na2/ta2/to2,1606_Bianlan p.44,-na- -> ná
+PLENARIA,sacraments_liturgy_virtues,Plenaria,Spanish,弼陵那里,1,4,-ria,ɾ,ia,Ø,里,里,l,i,Ø,lí,liquid_merger_d_l_r,Li2,1606_Bianlan p.44,-ria -> lí
+COFRADIA,sacraments_liturgy_virtues,Cofradía,Spanish,高弗膀黎,21,1,Co-,k,o,Ø,高,高,k,o,Ø,ko,direct_match,kau1/Ko1/koo1/kuainn5,1606_Bianlan p.40,Co- -> ko
+COFRADIA,sacraments_liturgy_virtues,Cofradía,Spanish,高弗膀黎,21,2,-f(ra)-,fɾ,Ø_epenthetic,Ø,弗,弗,h,u,-t,hut,f_to_h_substitution,Hut4,1606_Bianlan p.40,Fr- split: f- -> hut
+COFRADIA,sacraments_liturgy_virtues,Cofradía,Spanish,高弗膀黎,21,3,-(f)ra-,ɾ,a,Ø,膀,臘,l,a,-h,la̍h,graphic_shorthand_lah_for_la_ra_da,glyph 膀: Pong5 || underlying 臘: lah8/Lap8/Liap8,1606_Bianlan p.40,Vulgar 臘/臈 for -ra-
+COFRADIA,sacraments_liturgy_virtues,Cofradía,Spanish,高弗膀黎,21,4,-día,d,ia,Ø,黎,黎,l,e,Ø,lê,liquid_merger_d_l_r,Le5,1606_Bianlan p.40,-día -> lê
+BENDITO,sacraments_liturgy_virtues,Bendito,Spanish,民石路,1,1,Ben-,b~β,e,n,民,民,b,i,-n,bîn,bilabial_voiced_b,Bin5,1606_Bianlan p.446,Ben- -> bîn
+BENDITO,sacraments_liturgy_virtues,Bendito,Spanish,民石路,1,2,-di-,d,i,Ø,石,尼,n,i,Ø,nî/lî,graphic_shorthand_er_for_ri,glyph 石: tsioh8/Sik8/siah8/sip8 || underlying 尼: Le7/Lik4/li5/Ni5,1606_Bianlan p.446,Woodblock 石 for 尼 (cf. W8-036)
+BENDITO,sacraments_liturgy_virtues,Bendito,Spanish,民石路,1,3,-to,t,o,Ø,路,路,l,ɔ,Ø,lō͘,liquid_merger_d_l_r,Loo7,1606_Bianlan p.446,Lenited -to -> lō͘
+MILAGRO,sacraments_liturgy_virtues,Milagro,Spanish,綿膀敖羅,1,1,Mi-,m,i,Ø,綿,綿,m,i,Ø,mî,direct_match,Bian5/mi5,1607_Gewu p.601,Mi- -> colloquial mî
+MILAGRO,sacraments_liturgy_virtues,Milagro,Spanish,綿膀敖羅,1,2,-la-,l,a,Ø,膀,臘,l,a,-h,la̍h,graphic_shorthand_lah_for_la_ra_da,glyph 膀: Pong5 || underlying 臘: lah8/Lap8/Liap8,1607_Gewu p.601,Direct proof that 膀 = la̍h!
+MILAGRO,sacraments_liturgy_virtues,Milagro,Spanish,綿膀敖羅,1,3,-g(ro),ɡɾ,Ø_epenthetic,Ø,敖,敖,g,o,Ø,gô,velar_voiced_g,Go5/Go7/Ngoo5/Ngoo7,1607_Gewu p.601,Gr- split: g- -> gô
+MILAGRO,sacraments_liturgy_virtues,Milagro,Spanish,綿膀敖羅,1,4,-(g)ro,ɾ,o,Ø,羅,羅,l,o,Ø,lô,liquid_merger_d_l_r,Lo5,1607_Gewu p.601,-ro -> lô
+FE,sacraments_liturgy_virtues,Fe,Spanish,灰,3,1,Fe,f,e,Ø,灰,灰,h,ue,Ø,hue/he,f_to_h_substitution,he1/hua1/Hue1/hu1,1606_Bianlan p.251,Hokkien lacks /f/ -> h- (hue/he)
+ESPERANZA,sacraments_liturgy_virtues,Esperanza,Spanish,挨氏卑闌舍,1,1,E-,Ø,e,Ø,挨,挨,Ø,ai,Ø,ai/e,vowel_glide_adaptation,Ai1/uainn1/ue1,1606_Bianlan p.290,E- -> ai/e
+ESPERANZA,sacraments_liturgy_virtues,Esperanza,Spanish,挨氏卑闌舍,1,2,-s-,coda_epenthesis,Ø_epenthetic,s,氏,氏,s,i,Ø,sī,coda_s_to_si_epenthesis,Si7,1606_Bianlan p.290,-s- before p -> sī
+ESPERANZA,sacraments_liturgy_virtues,Esperanza,Spanish,挨氏卑闌舍,1,3,-pe-,p,e,Ø,卑,卑,p,i,Ø,pi,direct_match,Pi1/Pi7,1606_Bianlan p.290,pe -> pi
+ESPERANZA,sacraments_liturgy_virtues,Esperanza,Spanish,挨氏卑闌舍,1,4,-ran-,ɾ,a,n,闌,闌,l,a,-n,lân,liquid_merger_d_l_r,Lan5,1606_Bianlan p.290,-ran- -> lân
+ESPERANZA,sacraments_liturgy_virtues,Esperanza,Spanish,挨氏卑闌舍,1,5,-za,ts~s̪,a,Ø,舍,舍,s,ia,Ø,sià,direct_match,Sia2/Sia3,1606_Bianlan p.290,-za -> sià
+CARIDAD,sacraments_liturgy_virtues,Caridad,Spanish,交兀力,14,1,Ca-,k,a,Ø,交,交,k,a,Ø,ka,direct_match,ka1/Kau1,1606_Bianlan p.286,Colloquial 交 ka
+CARIDAD,sacraments_liturgy_virtues,Caridad,Spanish,交兀力,14,2,-ri-,ɾ,i,Ø,兀,兒,l,i,Ø,lî/jî,graphic_shorthand_er_for_ri,glyph 兀: Gut4/Gut8 || underlying 兒: Ji5,1606_Bianlan p.286,Vulgar 兒 for -ri-
+CARIDAD,sacraments_liturgy_virtues,Caridad,Spanish,交兀力,14,3,-dad,d,a,d,力,力,l,i,-k,li̍k/la̍t,coda_liquid_stop_to_checked_ptk,lat8/Lik8,1606_Bianlan p.286,"d- -> l-, final -d -> checked -k/-t"
+HUMILDAD,sacraments_liturgy_virtues,Humildad,Spanish,于民力,2,1,Hu-,Ø,u,Ø,于,于,Ø,u,Ø,û,direct_match,U1/U5,1606_Bianlan p.245,Silent h- (分 hun reflects conservative aspirated h-!)
+HUMILDAD,sacraments_liturgy_virtues,Humildad,Spanish,于民力,2,2,-mil-,m,i,l,民,民,b,i,-n,bîn,denasalization_m_to_b,Bin5,1606_Bianlan p.245,-mil- -> bîn
+HUMILDAD,sacraments_liturgy_virtues,Humildad,Spanish,于民力,2,3,-dad,d,a,d,力,力,l,i,-k,li̍k/la̍t,coda_liquid_stop_to_checked_ptk,lat8/Lik8,1606_Bianlan p.245,-dad -> li̍k/la̍t
+CASTIDAD,sacraments_liturgy_virtues,Castidad,Spanish,葛施知力,4,1,Ca-,k,a,Ø,葛,葛,k,a,-t,kat,direct_match,Kat4/kuah4,1606_Bianlan p.245,Ca- -> kat
+CASTIDAD,sacraments_liturgy_virtues,Castidad,Spanish,葛施知力,4,2,-s-,coda_epenthesis,Ø_epenthetic,s,施,施,s,i,Ø,si,coda_s_to_si_epenthesis,I5/Inn7/Si1/Si3,1606_Bianlan p.245,-s- before t -> si
+CASTIDAD,sacraments_liturgy_virtues,Castidad,Spanish,葛施知力,4,3,-ti-,t,i,Ø,知,知,t,i,Ø,ti,direct_match,Ti1/Ti3/tsai1,1606_Bianlan p.245,-ti- -> ti
+CASTIDAD,sacraments_liturgy_virtues,Castidad,Spanish,葛施知力,4,4,-dad,d,a,d,力,力,l,i,-k,li̍k/la̍t,coda_liquid_stop_to_checked_ptk,lat8/Lik8,1606_Bianlan p.245,-dad -> li̍k/la̍t
+TEMPERANCIA,sacraments_liturgy_virtues,Temperancia,Spanish,丁巴闌舍,2,1,Tem-,t,e,m,丁,丁,t,i,-ng,ting,coda_nasal_retention,Ting1,1606_Bianlan p.285,Tem- -> ting
+TEMPERANCIA,sacraments_liturgy_virtues,Temperancia,Spanish,丁巴闌舍,2,2,-pe-,p,e,Ø,巴,巴,p,a,Ø,pa,direct_match,Pa1/pa3,1606_Bianlan p.285,-pe- -> pa
+TEMPERANCIA,sacraments_liturgy_virtues,Temperancia,Spanish,丁巴闌舍,2,3,-ran-,ɾ,a,n,闌,闌,l,a,-n,lân,liquid_merger_d_l_r,Lan5,1606_Bianlan p.285,-ran- -> lân
+TEMPERANCIA,sacraments_liturgy_virtues,Temperancia,Spanish,丁巴闌舍,2,4,-cia,ts~s̪,ia,Ø,舍,舍,s,ia,Ø,sià,direct_match,Sia2/Sia3,1606_Bianlan p.285,-cia -> sià
+OBEDIENCIA,sacraments_liturgy_virtues,Obediencia,Spanish,阿微能舍,1,1,O-,Ø,o,Ø,阿,阿,Ø,o,Ø,o,direct_match,A1/A2/an2/O1,1606_Bianlan p.245,O- -> o
+OBEDIENCIA,sacraments_liturgy_virtues,Obediencia,Spanish,阿微能舍,1,2,-be-,b~β,e,Ø,微,微,b,i,Ø,bî,bilabial_voiced_b,bi1/Bi5/bui1,1606_Bianlan p.245,-be- -> bî
+OBEDIENCIA,sacraments_liturgy_virtues,Obediencia,Spanish,阿微能舍,1,3,-dien-,d,ie,n,能,能,l,i,-ng,lîng,liquid_merger_d_l_r,Ling5,1606_Bianlan p.245,-dien- -> lîng
+OBEDIENCIA,sacraments_liturgy_virtues,Obediencia,Spanish,阿微能舍,1,4,-cia,ts~s̪,ia,Ø,舍,舍,s,ia,Ø,sià,direct_match,Sia2/Sia3,1606_Bianlan p.245,-cia -> sià
+PACIENCIA,sacraments_liturgy_virtues,Paciencia,Spanish,拔辛舍,1,1,Pa-,p,a,Ø,拔,拔,p,ua,-t,pua̍t/puah,direct_match,puah8/Puat8/puih8/phuah8,1606_Bianlan p.245,Pa- -> pua̍t/pa
+PACIENCIA,sacraments_liturgy_virtues,Paciencia,Spanish,拔辛舍,1,2,-cien-,ts~s̪,ie,n,辛,辛,s,i,-n,sin,coda_nasal_retention,sing1/Sin1,1606_Bianlan p.245,-cien- -> sin
+PACIENCIA,sacraments_liturgy_virtues,Paciencia,Spanish,拔辛舍,1,3,-cia,ts~s̪,ia,Ø,舍,舍,s,ia,Ø,sià,direct_match,Sia2/Sia3,1606_Bianlan p.245,-cia -> sià
+DEVOCION,sacraments_liturgy_virtues,Devoción,Spanish,黎摩誦,7,1,De-,d,e,Ø,黎,黎,l,e,Ø,lê,liquid_merger_d_l_r,Le5,1606_Bianlan p.264,De- -> lê
+DEVOCION,sacraments_liturgy_virtues,Devoción,Spanish,黎摩誦,7,2,-vo-,b~β,o,Ø,摩,摩,m,ɔ,Ø,mô͘/bô,bilabial_voiced_b,Moo5/moo7,1606_Bianlan p.264,-vo- -> mô͘/bô
+DEVOCION,sacraments_liturgy_virtues,Devoción,Spanish,黎摩誦,7,3,-ción,ts~s̪,io,n,誦,誦,s,io,-ng,siōng,coda_nasal_retention,Siong7,1606_Bianlan p.264,-ción -> siōng
+ATENCION,sacraments_liturgy_virtues,Atención,Spanish,啞丁訟,1,1,A-,Ø,a,Ø,啞,啞,Ø,a,Ø,a,direct_match,A1/A3/Ik4/Ok4,1606_Bianlan p.256,A- -> a
+ATENCION,sacraments_liturgy_virtues,Atención,Spanish,啞丁訟,1,2,-ten-,t,e,n,丁,丁,t,i,-ng,ting,coda_nasal_retention,Ting1,1606_Bianlan p.256,-ten- -> ting
+ATENCION,sacraments_liturgy_virtues,Atención,Spanish,啞丁訟,1,3,-ción,ts~s̪,io,n,訟,訟,s,io,-ng,siōng,coda_nasal_retention,Siong7,1606_Bianlan p.256,-ción -> siōng
+SILENCIO,sacraments_liturgy_virtues,Silencio,Spanish,施能鞘,2,1,Si-,s,i,Ø,施,施,s,i,Ø,si,direct_match,I5/Inn7/Si1/Si3,1606_Bianlan p.284,Si- -> si
+SILENCIO,sacraments_liturgy_virtues,Silencio,Spanish,施能鞘,2,2,-len-,l,e,n,能,能,l,i,-ng,lîng,coda_nasal_retention,Ling5,1606_Bianlan p.284,-len- -> lîng
+SILENCIO,sacraments_liturgy_virtues,Silencio,Spanish,施能鞘,2,3,-cio,ts~s̪,io,Ø,鞘,鞘,s,iau,Ø,siàu,direct_match,Sau1/Siau3/siu3,1606_Bianlan p.284,-cio -> siàu
+PADRE,ecclesiastical_offices_titles,Padre,Spanish,巴礼,114,1,Pa-,p,a,Ø,巴,巴,p,a,Ø,pa,direct_match,Pa1/pa3,1606_Bianlan p.42,Pa- -> pa
+PADRE,ecclesiastical_offices_titles,Padre,Spanish,巴礼,114,2,-dre,dɾ,e,Ø,礼,禮,l,e,Ø,lé,liquid_merger_d_l_r,glyph 礼: Le2/lue2 || underlying 禮: Le2/lue2,1606_Bianlan p.42,Spanish -dr- merged into Hokkien l-
+PAPA,ecclesiastical_offices_titles,Papa / Santo Papa,Spanish,巴罷,6,1,Pa-,p,a,Ø,巴,巴,p,a,Ø,pa,direct_match,Pa1/pa3,1606_Bianlan p.44,Pa- -> pa
+PAPA,ecclesiastical_offices_titles,Papa / Santo Papa,Spanish,巴罷,6,2,-pa,p,a,Ø,罷,罷,p,a,Ø,pā,direct_match,Pa7,1606_Bianlan p.44,-pa -> pā
+OBISPO,ecclesiastical_offices_titles,Obispo,Spanish,阿微釋彞,1,1,O-,Ø,o,Ø,阿,阿,Ø,o,Ø,o,direct_match,A1/A2/an2/O1,1607_Gewu p.456,O- -> o
+OBISPO,ecclesiastical_offices_titles,Obispo,Spanish,阿微釋彞,1,2,-bi-,b~β,i,Ø,微,微,b,i,Ø,bî,bilabial_voiced_b,bi1/Bi5/bui1,1607_Gewu p.456,-bi- -> bî
+OBISPO,ecclesiastical_offices_titles,Obispo,Spanish,阿微釋彞,1,3,-s-,coda_epenthesis,Ø_epenthetic,s,釋,釋,s,i,-k,sik,coda_sC_to_checked_t,Sik4,1607_Gewu p.456,-s- before p -> checked sik
+OBISPO,ecclesiastical_offices_titles,Obispo,Spanish,阿微釋彞,1,4,-po,p,o,Ø,彞,褒,p,o,Ø,po,direct_match,glyph 彞: I5 [var. of 彝] || underlying 褒: Po1,1607_Gewu p.456,Woodblock 彞 for 褒/婆 (cf. 唖彞士多黎氏)
+APOSTOLES,ecclesiastical_offices_titles,Apóstoles,Spanish,啞褒士多黎氏,10,1,A-,Ø,a,Ø,啞,啞,Ø,a,Ø,a,direct_match,A1/A3/Ik4/Ok4,1606_Bianlan p.22,A- -> a
+APOSTOLES,ecclesiastical_offices_titles,Apóstoles,Spanish,啞褒士多黎氏,10,2,-pó-,p,o,Ø,褒,褒,p,o,Ø,po,direct_match,Po1,1606_Bianlan p.22,pó -> po
+APOSTOLES,ecclesiastical_offices_titles,Apóstoles,Spanish,啞褒士多黎氏,10,3,-s-,coda_epenthesis,Ø_epenthetic,s,士,士,s,u,Ø,sū,coda_s_to_si_epenthesis,Su7,1606_Bianlan p.22,-s- before t -> sū
+APOSTOLES,ecclesiastical_offices_titles,Apóstoles,Spanish,啞褒士多黎氏,10,4,-to-,t,o,Ø,多,多,t,o,Ø,to,direct_match,To1/tsue7,1606_Bianlan p.22,to -> to
+APOSTOLES,ecclesiastical_offices_titles,Apóstoles,Spanish,啞褒士多黎氏,10,5,-le-,l,e,Ø,黎,黎,l,e,Ø,lê,direct_match,Le5,1606_Bianlan p.22,le -> lê
+APOSTOLES,ecclesiastical_offices_titles,Apóstoles,Spanish,啞褒士多黎氏,10,6,-s,coda_epenthesis,Ø_epenthetic,s,氏,氏,s,i,Ø,sī,coda_s_to_si_epenthesis,Si7,1606_Bianlan p.22,-s -> sī
+MARTIRES,ecclesiastical_offices_titles,Mártires,Spanish,馬低氏,2,1,Már-,m,a,ɾ,馬,馬,m,a,Ø,má,direct_match,be2/Ma2,1607_Gewu p.556,Már- -> má
+MARTIRES,ecclesiastical_offices_titles,Mártires,Spanish,馬低氏,2,2,-ti(re)-,t,i,Ø,低,低,t,e,Ø,te,direct_match,ke7/Te1,1607_Gewu p.556,Syncopated -ti(re)- -> te
+MARTIRES,ecclesiastical_offices_titles,Mártires,Spanish,馬低氏,2,3,-s,coda_epenthesis,Ø_epenthetic,s,氏,氏,s,i,Ø,sī,coda_s_to_si_epenthesis,Si7,1607_Gewu p.556,-s -> sī
+EMPERADOR,ecclesiastical_offices_titles,Emperador,Spanish,陁丕勝律,1,1,Em-,Ø,e,m,陁,陰,Ø,i,-m,im/to,coda_nasal_retention,glyph 陁: To5/Thi2 || underlying 陰: iam1/Im1,1607_Gewu p.563,Graphic variant of 陰/因 for Em-
+EMPERADOR,ecclesiastical_offices_titles,Emperador,Spanish,陁丕勝律,1,2,-pe-,p,e,Ø,丕,丕,ph,i,Ø,phi,direct_match,Phi1,1607_Gewu p.563,pe -> phi
+EMPERADOR,ecclesiastical_offices_titles,Emperador,Spanish,陁丕勝律,1,3,-ra-,ɾ,a,Ø,勝,臘,l,a,-h,la̍h,graphic_shorthand_lah_for_la_ra_da,glyph 勝: Sing1/Sing3 || underlying 臘: lah8/Lap8/Liap8,1607_Gewu p.563,Vulgar 臘/臈 for -ra-
+EMPERADOR,ecclesiastical_offices_titles,Emperador,Spanish,陁丕勝律,1,4,-dor,d,o,ɾ,律,律,l,u,-t,lu̍t,coda_liquid_stop_to_checked_ptk,Lut8,1607_Gewu p.563,"d- -> l-, final -r -> checked -t"
+FARISEO,ecclesiastical_offices_titles,Fariseo,Spanish,華黎西由,11,1,Fa-,f,a,Ø,華,華,h,ua,Ø,hua,f_to_h_substitution,Hua1/Hua3/Hua5,1607_Gewu p.446,Spanish f- -> Hokkien hu-
+FARISEO,ecclesiastical_offices_titles,Fariseo,Spanish,華黎西由,11,2,-ri-,ɾ,i,Ø,黎,黎,l,e,Ø,lê,liquid_merger_d_l_r,Le5,1607_Gewu p.446,-ri- -> lê
+FARISEO,ecclesiastical_offices_titles,Fariseo,Spanish,華黎西由,11,3,-se-,s,e,Ø,西,西,s,e,Ø,se,direct_match,sai1/Se1/si1,1607_Gewu p.446,-se- -> se
+FARISEO,ecclesiastical_offices_titles,Fariseo,Spanish,華黎西由,11,4,-o,Ø,o,Ø,由,由,Ø,iu,Ø,iû,vowel_glide_adaptation,Iu5,1607_Gewu p.446,-o -> iû
+PUBLICANO,ecclesiastical_offices_titles,Publicano,Spanish,卜厘交懦,1,1,Pub-,p,u,b,卜,卜,p,o,-k,pok,coda_liquid_stop_to_checked_ptk,poh4/Pok4,1606_Bianlan p.402,Pub- -> checked pok
+PUBLICANO,ecclesiastical_offices_titles,Publicano,Spanish,卜厘交懦,1,2,-li-,l,i,Ø,厘,厘,l,i,Ø,lî,direct_match,Li5/Tian5,1606_Bianlan p.402,-li- -> lî
+PUBLICANO,ecclesiastical_offices_titles,Publicano,Spanish,卜厘交懦,1,3,-ca-,k,a,Ø,交,交,k,a,Ø,ka,direct_match,ka1/Kau1,1606_Bianlan p.402,Colloquial 交 ka
+PUBLICANO,ecclesiastical_offices_titles,Publicano,Spanish,卜厘交懦,1,4,-no,n,o,Ø,懦,懦,n,o,Ø,nō,direct_match,Ju5/Lo7/Noo7,1606_Bianlan p.402,-no -> nō
+MIERCOLES,calendar_time_liturgical,Miércoles,Spanish,綿高黎氏,1,1,Miér-,m,ie,ɾ,綿,綿,m,i,Ø,mî,direct_match,Bian5/mi5,1606_Bianlan p.41,Miér- -> mî
+MIERCOLES,calendar_time_liturgical,Miércoles,Spanish,綿高黎氏,1,2,-co-,k,o,Ø,高,高,k,o,Ø,ko,direct_match,kau1/Ko1/koo1/kuainn5,1606_Bianlan p.41,-co- -> ko
+MIERCOLES,calendar_time_liturgical,Miércoles,Spanish,綿高黎氏,1,3,-le-,l,e,Ø,黎,黎,l,e,Ø,lê,direct_match,Le5,1606_Bianlan p.41,-le- -> lê
+MIERCOLES,calendar_time_liturgical,Miércoles,Spanish,綿高黎氏,1,4,-s,coda_epenthesis,Ø_epenthetic,s,氏,氏,s,i,Ø,sī,coda_s_to_si_epenthesis,Si7,1606_Bianlan p.41,-s -> sī
+JUEVES,calendar_time_liturgical,Jueves,Spanish,衰微日,1,1,Jue-,ʃ~ʒ→x,ue,Ø,衰,衰,s,ue,Ø,sue,sibilant_shift_palatal_s,Sue1/Sui1,1606_Bianlan p.218,Conservative ~1600 Spanish J- (/ʃ~ʒ/) -> Hokkien s- + ue
+JUEVES,calendar_time_liturgical,Jueves,Spanish,衰微日,1,2,-ves,b~β,e,s,微,微,b,i,Ø,bî,bilabial_voiced_b,bi1/Bi5/bui1,1606_Bianlan p.218,v -> b (日 = Chinese 'day')
+VIERNES,calendar_time_liturgical,Viernes,Spanish,綿挨氏,7,1,Vier-,b~β,ie,ɾ,綿,綿,b,ia,-n,biân,bilabial_voiced_b,Bian5/mi5,1606_Bianlan p.27,Spanish v- -> Hokkien b- (literary biân)
+VIERNES,calendar_time_liturgical,Viernes,Spanish,綿挨氏,7,2,-ne-,n,e,Ø,挨,挨,Ø,ai,Ø,ai/e,vowel_glide_adaptation,Ai1/uainn1/ue1,1606_Bianlan p.27,-ne- vowel
+VIERNES,calendar_time_liturgical,Viernes,Spanish,綿挨氏,7,3,-s,coda_epenthesis,Ø_epenthetic,s,氏,氏,s,i,Ø,sī,coda_s_to_si_epenthesis,Si7,1606_Bianlan p.27,-s -> sī
+SABADO,calendar_time_liturgical,Sábado,Spanish,沙無呂,2,1,Sá-,s,a,Ø,沙,沙,s,a,Ø,sa,direct_match,Sa1/sua1,1606_Bianlan p.40,Sá- -> sa
+SABADO,calendar_time_liturgical,Sábado,Spanish,沙無呂,2,2,-ba-,b~β,a,Ø,無,無,b,o,Ø,bô/bû,bilabial_voiced_b,bo5/Bu5/Ki3/moo5,1606_Bianlan p.40,-ba- -> bô
+SABADO,calendar_time_liturgical,Sábado,Spanish,沙無呂,2,3,-do,d,o,Ø,呂,呂,l,u,Ø,lū,liquid_merger_d_l_r,Lu7,1606_Bianlan p.40,-do -> lū
+CUARESMA,calendar_time_liturgical,Cuaresma,Spanish,高黎氏馬,1,1,Cua-,k,ua,Ø,高,高,k,o,Ø,ko,direct_match,kau1/Ko1/koo1/kuainn5,1606_Bianlan p.443,Cua- -> ko
+CUARESMA,calendar_time_liturgical,Cuaresma,Spanish,高黎氏馬,1,2,-re-,ɾ,e,Ø,黎,黎,l,e,Ø,lê,liquid_merger_d_l_r,Le5,1606_Bianlan p.443,-re- -> lê
+CUARESMA,calendar_time_liturgical,Cuaresma,Spanish,高黎氏馬,1,3,-s-,coda_epenthesis,Ø_epenthetic,s,氏,氏,s,i,Ø,sī,coda_s_to_si_epenthesis,Si7,1606_Bianlan p.443,-s- before m -> sī
+CUARESMA,calendar_time_liturgical,Cuaresma,Spanish,高黎氏馬,1,4,-ma,m,a,Ø,馬,馬,m,a,Ø,má,direct_match,be2/Ma2,1606_Bianlan p.443,-ma -> má
+VIGILIA,calendar_time_liturgical,Vigilia,Spanish,微希里啞,2,1,Vi-,b~β,i,Ø,微,微,b,i,Ø,bî,bilabial_voiced_b,bi1/Bi5/bui1,1606_Bianlan p.443,Vi- -> bî
+VIGILIA,calendar_time_liturgical,Vigilia,Spanish,微希里啞,2,2,-gi-,ʃ~ʒ→x,i,Ø,希,希,h,i,Ø,hi,sibilant_shift_velar_h,Hi1,1606_Bianlan p.443,Innovative ~1600 Spanish g(i) (/x/) -> Hokkien h-
+VIGILIA,calendar_time_liturgical,Vigilia,Spanish,微希里啞,2,3,-li-,l,i,Ø,里,里,l,i,Ø,lí,direct_match,Li2,1606_Bianlan p.443,-li- -> lí
+VIGILIA,calendar_time_liturgical,Vigilia,Spanish,微希里啞,2,4,-a,Ø,a,Ø,啞,啞,Ø,a,Ø,a,direct_match,A1/A3/Ik4/Ok4,1606_Bianlan p.443,-a -> a
+JUAN_COBO,saints_authors_martyrs,Cobo Juan (高母羨),Spanish,嗃呣𠵸,1,1,Co-,k,o,Ø,嗃,高,k,o,Ø,ko,direct_match,glyph 嗃: Hok4 || underlying 高: kau1/Ko1/koo1/kuainn5,1593_Shilu p.16,Mouth-radical 高 ko for Co-
+JUAN_COBO,saints_authors_martyrs,Cobo Juan (高母羨),Spanish,嗃呣𠵸,1,2,-bo,b~β,o,Ø,呣,母,b,o,Ø,bó/bú,bilabial_voiced_b,glyph 呣: Boo2/bu2/m2 [var. of 母] || underlying 母: Boo2/bu2/m2,1593_Shilu p.16,Mouth-radical 母 bó for -bo
+JUAN_COBO,saints_authors_martyrs,Cobo Juan (高母羨),Spanish,嗃呣𠵸,1,3,Juan,ʃ~ʒ→x,ua,n,𠵸,羨,s,ia,-n,siān,sibilant_shift_palatal_s,glyph 𠵸: Ian7/Sian7 [var. of 羨] || underlying 羨: Ian7/Sian7,1593_Shilu p.16,Mouth-radical 羨 siān for Juan (cf. 山羨 = San Juan!)
+DOMINGO_DE_NIEVA,saints_authors_martyrs,Domingo de Nieva,Spanish,罗明敖黎石媽,1,1,Do-,d,o,Ø,罗,羅,l,o,Ø,lô,liquid_merger_d_l_r,glyph 罗: Lo5 [var. of 羅] || underlying 羅: Lo5,1606_Bianlan p.554,Do- -> lô
+DOMINGO_DE_NIEVA,saints_authors_martyrs,Domingo de Nieva,Spanish,罗明敖黎石媽,1,2,-min-,m,i,n,明,明,b,i,-ng,bîng,denasalization_m_to_b,Bing5/bin5/ling5/mia5,1606_Bianlan p.554,-min- -> bîng
+DOMINGO_DE_NIEVA,saints_authors_martyrs,Domingo de Nieva,Spanish,罗明敖黎石媽,1,3,-go,ɡ,o,Ø,敖,敖,g,o,Ø,gô,velar_voiced_g,Go5/Go7/Ngoo5/Ngoo7,1606_Bianlan p.554,-go -> gô
+DOMINGO_DE_NIEVA,saints_authors_martyrs,Domingo de Nieva,Spanish,罗明敖黎石媽,1,4,de,d,e,Ø,黎,黎,l,e,Ø,lê,liquid_merger_d_l_r,Le5,1606_Bianlan p.554,de -> lê
+DOMINGO_DE_NIEVA,saints_authors_martyrs,Domingo de Nieva,Spanish,罗明敖黎石媽,1,5,Nie-,n,ie,Ø,石,尼,n,i,Ø,nî,graphic_shorthand_er_for_ri,glyph 石: tsioh8/Sik8/siah8/sip8 || underlying 尼: Le7/Lik4/li5/Ni5,1606_Bianlan p.554,Woodblock 石 for 尼 (cf. W8-036)
+DOMINGO_DE_NIEVA,saints_authors_martyrs,Domingo de Nieva,Spanish,罗明敖黎石媽,1,6,-va,b~β,a,Ø,媽,媽,m,a,Ø,má/bá,bilabial_voiced_b,Ma2,1606_Bianlan p.554,-va -> má
+TOMAS,saints_authors_martyrs,Tomás (Mayor / Apóstol),Spanish,多媽氏,4,1,To-,t,o,Ø,多,多,t,o,Ø,to,direct_match,To1/tsue7,1607_Gewu p.498,To- -> to
+TOMAS,saints_authors_martyrs,Tomás (Mayor / Apóstol),Spanish,多媽氏,4,2,-má-,m,a,Ø,媽,媽,m,a,Ø,má,direct_match,Ma2,1607_Gewu p.498,-má- -> má
+TOMAS,saints_authors_martyrs,Tomás (Mayor / Apóstol),Spanish,多媽氏,4,3,-s,coda_epenthesis,Ø_epenthetic,s,氏,氏,s,i,Ø,sī,coda_s_to_si_epenthesis,Si7,1607_Gewu p.498,-s -> sī
+SANTO_DOMINGO,saints_authors_martyrs,Santo Domingo,Spanish,山厨罗明敖,7,1,San-,s,a,n,山,山,s,a,-n,san,coda_nasal_retention,sam1/San1/sian1/suann1,1606_Bianlan p.40,San -> san
+SANTO_DOMINGO,saints_authors_martyrs,Santo Domingo,Spanish,山厨罗明敖,7,2,-to,t,o,Ø,厨,廚,t,u,Ø,tû,direct_match,glyph 厨: Tu5 || underlying 廚: too5/Tu5,1606_Bianlan p.40,-to -> tû
+SANTO_DOMINGO,saints_authors_martyrs,Santo Domingo,Spanish,山厨罗明敖,7,3,Do-,d,o,Ø,罗,羅,l,o,Ø,lô,liquid_merger_d_l_r,glyph 罗: Lo5 [var. of 羅] || underlying 羅: Lo5,1606_Bianlan p.40,Do- -> lô
+SANTO_DOMINGO,saints_authors_martyrs,Santo Domingo,Spanish,山厨罗明敖,7,4,-min-,m,i,n,明,明,b,i,-ng,bîng,denasalization_m_to_b,Bing5/bin5/ling5/mia5,1606_Bianlan p.40,-min- -> bîng
+SANTO_DOMINGO,saints_authors_martyrs,Santo Domingo,Spanish,山厨罗明敖,7,5,-go,ɡ,o,Ø,敖,敖,g,o,Ø,gô,velar_voiced_g,Go5/Go7/Ngoo5/Ngoo7,1606_Bianlan p.40,-go -> gô
+SAN_PEDRO,saints_authors_martyrs,San Pedro / Pedro,Spanish,山敝罗,20,1,San,s,a,n,山,山,s,a,-n,san,coda_nasal_retention,sam1/San1/sian1/suann1,1606_Bianlan p.247,San -> san
+SAN_PEDRO,saints_authors_martyrs,San Pedro / Pedro,Spanish,山敝罗,20,2,Pe-,p,e,Ø,敝,敝,p,e,Ø,pè,direct_match,Pe3,1606_Bianlan p.247,Pe- -> pè (散 is woodblock graphic slip for 敝)
+SAN_PEDRO,saints_authors_martyrs,San Pedro / Pedro,Spanish,山敝罗,20,3,-dro,dɾ,o,Ø,罗,羅,l,o,Ø,lô,liquid_merger_d_l_r,glyph 罗: Lo5 [var. of 羅] || underlying 羅: Lo5,1606_Bianlan p.247,-dro -> lô
+SAN_PABLO,saints_authors_martyrs,San Pablo,Spanish,山峇罗,8,1,San,s,a,n,山,山,s,a,-n,san,coda_nasal_retention,sam1/San1/sian1/suann1,1606_Bianlan p.154,San -> san
+SAN_PABLO,saints_authors_martyrs,San Pablo,Spanish,山峇罗,8,2,Pa-,p,a,Ø,峇,峇,b,a,Ø,bā/pa,direct_match,Ba7/Khap4,1606_Bianlan p.154,峇 bā/pa (alternating with 巴 pa; 荅/苔 graphic variants)
+SAN_PABLO,saints_authors_martyrs,San Pablo,Spanish,山峇罗,8,3,-blo,bɾ,o,Ø,罗,羅,l,o,Ø,lô,direct_match,glyph 罗: Lo5 [var. of 羅] || underlying 羅: Lo5,1606_Bianlan p.154,-blo reduced to lô
+SAN_JUAN,saints_authors_martyrs,San Juan,Spanish,山羨,15,1,San,s,a,n,山,山,s,a,-n,san,coda_nasal_retention,sam1/San1/sian1/suann1,1606_Bianlan p.35,San -> san
+SAN_JUAN,saints_authors_martyrs,San Juan,Spanish,山羨,15,2,Juan,ʃ~ʒ→x,ua,n,羨,羨,s,ia,-n,siān,sibilant_shift_palatal_s,Ian7/Sian7,1606_Bianlan p.35,Conservative ~1600 J- -> s- in 羨 siān
+SAN_JUAN,saints_authors_martyrs,San Juan,Spanish,山湏暗,1,1,San,s,a,n,山,山,s,a,-n,san,coda_nasal_retention,sam1/San1/sian1/suann1,1606_Bianlan p.185,San -> san
+SAN_JUAN,saints_authors_martyrs,San Juan,Spanish,山湏暗,1,2,Ju-,ʃ~ʒ→x,u,Ø,湏,須,s,u,Ø,su,sibilant_shift_palatal_s,glyph 湏: Hue1/Su1 || underlying 須: Hue1/Su1,1606_Bianlan p.185,Disyllabic rendering Ju-an -> su-àm
+SAN_JUAN,saints_authors_martyrs,San Juan,Spanish,山湏暗,1,3,-an,Ø,a,n,暗,暗,Ø,a,-m,àm,coda_nasal_retention,Am3,1606_Bianlan p.185,-an -> àm
+SAN_JUAN_BAUTISTA,saints_authors_martyrs,San Juan Bautista,Spanish,山羨茅知实踏,2,1,San,s,a,n,山,山,s,a,-n,san,coda_nasal_retention,sam1/San1/sian1/suann1,1606_Bianlan p.35,San -> san
+SAN_JUAN_BAUTISTA,saints_authors_martyrs,San Juan Bautista,Spanish,山羨茅知实踏,2,2,Juan,ʃ~ʒ→x,ua,n,羨,羨,s,ia,-n,siān,sibilant_shift_palatal_s,Ian7/Sian7,1606_Bianlan p.35,Juan -> siān
+SAN_JUAN_BAUTISTA,saints_authors_martyrs,San Juan Bautista,Spanish,山羨茅知实踏,2,3,Bau-,b~β,au,Ø,茅,茅,m,au,Ø,mâu/bâu,bilabial_voiced_b,hm5/Mau5,1606_Bianlan p.35,Bau- -> bâu
+SAN_JUAN_BAUTISTA,saints_authors_martyrs,San Juan Bautista,Spanish,山羨茅知实踏,2,4,-ti-,t,i,Ø,知,知,t,i,Ø,ti,direct_match,Ti1/Ti3/tsai1,1606_Bianlan p.35,ti -> ti
+SAN_JUAN_BAUTISTA,saints_authors_martyrs,San Juan Bautista,Spanish,山羨茅知实踏,2,5,-s-,coda_epenthesis,Ø_epenthetic,s,实,實,s,i,-t,si̍t,coda_sC_to_checked_t,glyph 实: Sit8/tsat8 [var. of 實] || underlying 實: Sit8/tsat8,1606_Bianlan p.35,-s- before t -> si̍t
+SAN_JUAN_BAUTISTA,saints_authors_martyrs,San Juan Bautista,Spanish,山羨茅知实踏,2,6,-ta,t,a,Ø,踏,踏,t,a,-h,ta̍h/ta̍p,direct_match,tah8/Tap8,1606_Bianlan p.35,ta -> ta̍h
+SAN_JUAN_CLIMACO,saints_authors_martyrs,San Juan Clímaco,Spanish,山羨哥兀媽高,2,1,San,s,a,n,山,山,s,a,-n,san,coda_nasal_retention,sam1/San1/sian1/suann1,1606_Bianlan p.411,San -> san
+SAN_JUAN_CLIMACO,saints_authors_martyrs,San Juan Clímaco,Spanish,山羨哥兀媽高,2,2,Juan,ʃ~ʒ→x,ua,n,羨,羨,s,ia,-n,siān,sibilant_shift_palatal_s,Ian7/Sian7,1606_Bianlan p.411,Juan -> siān
+SAN_JUAN_CLIMACO,saints_authors_martyrs,San Juan Clímaco,Spanish,山羨哥兀媽高,2,3,C(lí)-,kl,Ø_epenthetic,Ø,哥,哥,k,o,Ø,ko,cluster_epenthesis,Ko1,1606_Bianlan p.411,Cl- split: k- -> ko
+SAN_JUAN_CLIMACO,saints_authors_martyrs,San Juan Clímaco,Spanish,山羨哥兀媽高,2,4,-(C)lí-,l,i,Ø,兀,兒,l,i,Ø,lî,graphic_shorthand_er_for_ri,glyph 兀: Gut4/Gut8 || underlying 兒: Ji5,1606_Bianlan p.411,Vulgar 兒 for -li-
+SAN_JUAN_CLIMACO,saints_authors_martyrs,San Juan Clímaco,Spanish,山羨哥兀媽高,2,5,-ma-,m,a,Ø,媽,媽,m,a,Ø,má,direct_match,Ma2,1606_Bianlan p.411,-ma- -> má
+SAN_JUAN_CLIMACO,saints_authors_martyrs,San Juan Clímaco,Spanish,山羨哥兀媽高,2,6,-co,k,o,Ø,高,高,k,o,Ø,ko,direct_match,kau1/Ko1/koo1/kuainn5,1606_Bianlan p.411,-co -> ko
+SAN_ANDRES,saints_authors_martyrs,Andrés,Spanish,安直黎氏,1,1,An-,Ø,a,n,安,安,Ø,a,-n,an,coda_nasal_retention,An1/an3/uann1,1607_Gewu p.444,An- -> an
+SAN_ANDRES,saints_authors_martyrs,Andrés,Spanish,安直黎氏,1,2,-d(ré)-,dɾ,Ø_epenthetic,Ø,直,直,t,i,-t,ti̍t,cluster_epenthesis,Tit8,1607_Gewu p.444,dr- split: d- -> ti̍t
+SAN_ANDRES,saints_authors_martyrs,Andrés,Spanish,安直黎氏,1,3,-(d)ré-,ɾ,e,Ø,黎,黎,l,e,Ø,lê,liquid_merger_d_l_r,Le5,1607_Gewu p.444,-ré- -> lê
+SAN_ANDRES,saints_authors_martyrs,Andrés,Spanish,安直黎氏,1,4,-s,coda_epenthesis,Ø_epenthetic,s,氏,氏,s,i,Ø,sī,coda_s_to_si_epenthesis,Si7,1607_Gewu p.444,-s -> sī
+FELIPE,saints_authors_martyrs,Felipe,Spanish,卑里敝,2,1,Fe-,f,e,Ø,卑,卑,p,i,Ø,pi,f_to_h_substitution,Pi1/Pi7,1607_Gewu p.444,f- -> labial p- (variant of h-)
+FELIPE,saints_authors_martyrs,Felipe,Spanish,卑里敝,2,2,-li-,l,i,Ø,里,里,l,i,Ø,lí,direct_match,Li2,1607_Gewu p.444,-li- -> lí
+FELIPE,saints_authors_martyrs,Felipe,Spanish,卑里敝,2,3,-pe,p,e,Ø,敝,敝,p,e,Ø,pè,direct_match,Pe3,1607_Gewu p.444,-pe -> pè
+SAN_JOSE,saints_authors_martyrs,San José / José,Spanish,山須習,5,1,San,s,a,n,山,山,s,a,-n,san,coda_nasal_retention,sam1/San1/sian1/suann1,1606_Bianlan p.32,San -> san
+SAN_JOSE,saints_authors_martyrs,San José / José,Spanish,山須習,5,2,Jo-,ʃ~ʒ→x,o,Ø,須,須,s,u,Ø,su,sibilant_shift_palatal_s,Hue1/Su1,1606_Bianlan p.32,Conservative ~1600 J- (/ʃ~ʒ/) -> s-
+SAN_JOSE,saints_authors_martyrs,San José / José,Spanish,山須習,5,3,-sé,s,e,Ø,習,習,s,i,-p,si̍p,direct_match,Sip8,1606_Bianlan p.32,Spanish Josef (17c final -f -> checked -p in 習 si̍p!!)
+SAN_JOSE,saints_authors_martyrs,San José / José,Spanish,山唆習,5,1,San,s,a,n,山,山,s,a,-n,san,coda_nasal_retention,sam1/San1/sian1/suann1,1607_Gewu p.427,San -> san
+SAN_JOSE,saints_authors_martyrs,San José / José,Spanish,山唆習,5,2,Jo-,ʃ~ʒ→x,o,Ø,唆,唆,s,o,Ø,so,sibilant_shift_palatal_s,So1/so7,1607_Gewu p.427,Jo- -> so
+SAN_JOSE,saints_authors_martyrs,San José / José,Spanish,山唆習,5,3,-sef,s,e,p,習,習,s,i,-p,si̍p,coda_liquid_stop_to_checked_ptk,Sip8,1607_Gewu p.427,17c Spanish spelling Joseph/Josef -> checked -p
+SAN_GABRIEL,saints_authors_martyrs,San Gabriel,Spanish,山呀膀滅,2,1,San,s,a,n,山,山,s,a,-n,san,coda_nasal_retention,sam1/San1/sian1/suann1,1606_Bianlan p.54,San -> san
+SAN_GABRIEL,saints_authors_martyrs,San Gabriel,Spanish,山呀膀滅,2,2,Ga-,ɡ,a,Ø,呀,呀,g,a,Ø,gâ,velar_voiced_g,Ga5/gia5,1606_Bianlan p.54,Ga- -> gâ
+SAN_GABRIEL,saints_authors_martyrs,San Gabriel,Spanish,山呀膀滅,2,3,-b(ri)-,bɾ,i,Ø,膀,臘,l,a,-h,la̍h,graphic_shorthand_lah_for_la_ra_da,glyph 膀: Pong5 || underlying 臘: lah8/Lap8/Liap8,1606_Bianlan p.54,Metathesized/compressed -ri-/-la- via vulgar 臘
+SAN_GABRIEL,saints_authors_martyrs,San Gabriel,Spanish,山呀膀滅,2,4,-briel,b~β,ie,l,滅,滅,b,ia,-t,bia̍t,coda_liquid_stop_to_checked_ptk,Biat8,1606_Bianlan p.54,b- + -el -> bia̍t (final -l -> checked -t)
+SAN_AGUSTIN,saints_authors_martyrs,San Agustín,Spanish,亞遇是塵,1,1,A-,Ø,a,Ø,亞,亞,Ø,a,Ø,a,direct_match,A1/A3,1593_Shilu p.62,1593 Shilu earliest form
+SAN_AGUSTIN,saints_authors_martyrs,San Agustín,Spanish,亞遇是塵,1,2,-gu-,ɡ,u,Ø,遇,遇,g,u,Ø,gū,velar_voiced_g,Gu7,1593_Shilu p.62,-gu- -> voiced velar gū
+SAN_AGUSTIN,saints_authors_martyrs,San Agustín,Spanish,亞遇是塵,1,3,-s-,coda_epenthesis,Ø_epenthetic,s,是,是,s,i,Ø,sī,coda_s_to_si_epenthesis,tsi7/Si7/ti7,1593_Shilu p.62,-s- before t -> sī
+SAN_AGUSTIN,saints_authors_martyrs,San Agustín,Spanish,亞遇是塵,1,4,-tín,t,i,n,塵,塵,t,i,-n,tîn,coda_nasal_retention,Tin5,1593_Shilu p.62,-tín -> tîn
+SAN_AGUSTIN,saints_authors_martyrs,San Agustín,Spanish,山啞愚实珎,1,1,San,s,a,n,山,山,s,a,-n,san,coda_nasal_retention,sam1/San1/sian1/suann1,1606_Bianlan p.280,San -> san
+SAN_AGUSTIN,saints_authors_martyrs,San Agustín,Spanish,山啞愚实珎,1,2,A-,Ø,a,Ø,啞,啞,Ø,a,Ø,a,direct_match,A1/A3/Ik4/Ok4,1606_Bianlan p.280,A- -> a
+SAN_AGUSTIN,saints_authors_martyrs,San Agustín,Spanish,山啞愚实珎,1,3,-gu-,ɡ,u,Ø,愚,愚,g,u,Ø,gû,velar_voiced_g,Gu5,1606_Bianlan p.280,-gu- -> gû
+SAN_AGUSTIN,saints_authors_martyrs,San Agustín,Spanish,山啞愚实珎,1,4,-s-,coda_epenthesis,Ø_epenthetic,s,实,實,s,i,-t,si̍t,coda_sC_to_checked_t,glyph 实: Sit8/tsat8 [var. of 實] || underlying 實: Sit8/tsat8,1606_Bianlan p.280,-s- before t -> checked si̍t
+SAN_AGUSTIN,saints_authors_martyrs,San Agustín,Spanish,山啞愚实珎,1,5,-tín,t,i,n,珎,珍,t,i,-n,tin,coda_nasal_retention,glyph 珎: Tin1 || underlying 珍: tsin1/Tin1,1606_Bianlan p.280,-tín -> tin
+SAN_JERONIMO,saints_authors_martyrs,San Jerónimo,Spanish,山奚倫里冒,1,1,San,s,a,n,山,山,s,a,-n,san,coda_nasal_retention,sam1/San1/sian1/suann1,1607_Gewu p.529,San -> san
+SAN_JERONIMO,saints_authors_martyrs,San Jerónimo,Spanish,山奚倫里冒,1,2,Je-,ʃ~ʒ→x,e,Ø,奚,奚,h,e,Ø,he,sibilant_shift_velar_h,He5,1607_Gewu p.529,Innovative ~1600 Spanish J- (/x/) -> Hokkien h- (1607 Gewu)
+SAN_JERONIMO,saints_authors_martyrs,San Jerónimo,Spanish,山奚倫里冒,1,3,-ró-,ɾ,o,Ø,倫,倫,l,u,-n,lûn,liquid_merger_d_l_r,Lun5,1607_Gewu p.529,-ró(n)- -> lûn
+SAN_JERONIMO,saints_authors_martyrs,San Jerónimo,Spanish,山奚倫里冒,1,4,-ni-,n,i,Ø,里,里,l,i,Ø,lí,liquid_merger_d_l_r,Li2,1607_Gewu p.529,-ni- -> lí
+SAN_JERONIMO,saints_authors_martyrs,San Jerónimo,Spanish,山奚倫里冒,1,5,-mo,m,o,Ø,冒,冒,m,ɔ,Ø,mō͘/bō,direct_match,mau7/Moo7,1607_Gewu p.529,-mo -> mō͘
+SAN_JERONIMO,saints_authors_martyrs,San Jerónimo,Spanish,山西論里胃,1,1,San,s,a,n,山,山,s,a,-n,san,coda_nasal_retention,sam1/San1/sian1/suann1,1606_Bianlan p.316,San -> san
+SAN_JERONIMO,saints_authors_martyrs,San Jerónimo,Spanish,山西論里胃,1,2,Je-,ʃ~ʒ→x,e,Ø,西,西,s,e,Ø,se,sibilant_shift_palatal_s,sai1/Se1/si1,1606_Bianlan p.316,Conservative ~1600 Spanish J- (/ʃ~ʒ/) -> Hokkien s- (1606 Bianlan)
+SAN_JERONIMO,saints_authors_martyrs,San Jerónimo,Spanish,山西論里胃,1,3,-ró-,ɾ,o,Ø,論,論,l,u,-n,lūn,liquid_merger_d_l_r,Lun5/Lun7,1606_Bianlan p.316,-ró(n)- -> lūn
+SAN_JERONIMO,saints_authors_martyrs,San Jerónimo,Spanish,山西論里胃,1,4,-ni-,n,i,Ø,里,里,l,i,Ø,lí,liquid_merger_d_l_r,Li2,1606_Bianlan p.316,-ni- -> lí
+SAN_JERONIMO,saints_authors_martyrs,San Jerónimo,Spanish,山西論里胃,1,5,-mo,m,o,Ø,胃,冒,m,ɔ,Ø,mō͘,direct_match,glyph 胃: Ui7 || underlying 冒: mau7/Moo7,1606_Bianlan p.316,Woodblock graphic slip 胃 for 冒
+SAN_GREGORIO,saints_authors_martyrs,San Gregorio / Gregorio XIII,Spanish,山倪黎敖僚,1,1,San,s,a,n,山,山,s,a,-n,san,coda_nasal_retention,sam1/San1/sian1/suann1,1606_Bianlan p.238,San -> san
+SAN_GREGORIO,saints_authors_martyrs,San Gregorio / Gregorio XIII,Spanish,山倪黎敖僚,1,2,G(re)-,ɡɾ,Ø_epenthetic,Ø,倪,倪,g,e,Ø,gê,velar_voiced_g,Ge5/gue5,1606_Bianlan p.238,Gr- split: voiced velar g- -> gê
+SAN_GREGORIO,saints_authors_martyrs,San Gregorio / Gregorio XIII,Spanish,山倪黎敖僚,1,3,-(G)re-,ɾ,e,Ø,黎,黎,l,e,Ø,lê,liquid_merger_d_l_r,Le5,1606_Bianlan p.238,-re- -> lê
+SAN_GREGORIO,saints_authors_martyrs,San Gregorio / Gregorio XIII,Spanish,山倪黎敖僚,1,4,-go-,ɡ,o,Ø,敖,敖,g,o,Ø,gô,velar_voiced_g,Go5/Go7/Ngoo5/Ngoo7,1606_Bianlan p.238,-go- -> gô
+SAN_GREGORIO,saints_authors_martyrs,San Gregorio / Gregorio XIII,Spanish,山倪黎敖僚,1,5,-rio,ɾ,io,Ø,僚,僚,l,iau,Ø,liâu,liquid_merger_d_l_r,Liau5,1606_Bianlan p.238,-rio -> liâu
+CLEMENTE,saints_authors_martyrs,Clemente (Papa Clemente VIII),Spanish,奇兀民治,2,1,C(le)-,kl,Ø_epenthetic,Ø,奇,奇,k,i,Ø,kî,cluster_epenthesis,Ki1/Ki5/khia1,1607_Gewu p.512,Cl- split: k- -> kî
+CLEMENTE,saints_authors_martyrs,Clemente (Papa Clemente VIII),Spanish,奇兀民治,2,2,-(C)le-,l,e,Ø,兀,兒,l,i,Ø,lî,graphic_shorthand_er_for_ri,glyph 兀: Gut4/Gut8 || underlying 兒: Ji5,1607_Gewu p.512,Vulgar 兒 for -le-
+CLEMENTE,saints_authors_martyrs,Clemente (Papa Clemente VIII),Spanish,奇兀民治,2,3,-men-,m,e,n,民,民,b,i,-n,bîn,denasalization_m_to_b,Bin5,1607_Gewu p.512,-men- -> bîn
+CLEMENTE,saints_authors_martyrs,Clemente (Papa Clemente VIII),Spanish,奇兀民治,2,4,-te,t,e,Ø,治,治,t,i,Ø,tī,direct_match,I5/Ti5/Ti7/Thai1,1607_Gewu p.512,-te -> tī
+SAN_BASILIO,saints_authors_martyrs,San Basilio,Spanish,山猶施僚,2,1,San,s,a,n,山,山,s,a,-n,san,coda_nasal_retention,sam1/San1/sian1/suann1,1606_Bianlan p.240,San -> san
+SAN_BASILIO,saints_authors_martyrs,San Basilio,Spanish,山猶施僚,2,2,Ba-,b~β,a,Ø,猶,猫,b,a,Ø,bâ,bilabial_voiced_b,glyph 猶: Iu5 || underlying 猫: ba5/Biau5/niau1,1606_Bianlan p.240,Woodblock 猶 graphic confusion for 猫 bâ
+SAN_BASILIO,saints_authors_martyrs,San Basilio,Spanish,山猶施僚,2,3,-si-,s,i,Ø,施,施,s,i,Ø,si,direct_match,I5/Inn7/Si1/Si3,1606_Bianlan p.240,-si- -> si
+SAN_BASILIO,saints_authors_martyrs,San Basilio,Spanish,山猶施僚,2,4,-lio,l,io,Ø,僚,僚,l,iau,Ø,liâu,direct_match,Liau5,1606_Bianlan p.240,-lio -> liâu
+SAN_BERNARDO,saints_authors_martyrs,San Bernardo,Spanish,山默黎那落,1,1,San,s,a,n,山,山,s,a,-n,san,coda_nasal_retention,sam1/San1/sian1/suann1,1606_Bianlan p.378,San -> san
+SAN_BERNARDO,saints_authors_martyrs,San Bernardo,Spanish,山默黎那落,1,2,Be(r)-,b~β,e,Ø,默,默,b,i,-k,bi̍k,bilabial_voiced_b,Bik8,1606_Bianlan p.378,Be- -> bi̍k
+SAN_BERNARDO,saints_authors_martyrs,San Bernardo,Spanish,山默黎那落,1,3,-(Be)r-,coda_epenthesis,Ø_epenthetic,ɾ,黎,黎,l,e,Ø,lê,liquid_merger_d_l_r,Le5,1606_Bianlan p.378,Coda -r- -> lê
+SAN_BERNARDO,saints_authors_martyrs,San Bernardo,Spanish,山默黎那落,1,4,-na(r)-,n,a,ɾ,那,那,n,a,Ø,ná,direct_match,Lo5/Na2/ta2/to2,1606_Bianlan p.378,-nar- -> ná
+SAN_BERNARDO,saints_authors_martyrs,San Bernardo,Spanish,山默黎那落,1,5,-do,d,o,Ø,落,落,l,o,-k,lo̍k,liquid_merger_d_l_r,lak4/lauh8/loh8/Lok8,1606_Bianlan p.378,-do -> lo̍k
+SAN_BUENAVENTURA,saints_authors_martyrs,San Buenaventura,Spanish,山梅膀文株膀,1,1,San,s,a,n,山,山,s,a,-n,san,coda_nasal_retention,sam1/San1/sian1/suann1,1606_Bianlan p.373,San -> san
+SAN_BUENAVENTURA,saints_authors_martyrs,San Buenaventura,Spanish,山梅膀文株膀,1,2,Bue-,b~β,ue,Ø,梅,梅,b,ue,Ø,buê,bilabial_voiced_b,bue5/m5/Mui5,1606_Bianlan p.373,Colloquial 梅 buê for Bue-!
+SAN_BUENAVENTURA,saints_authors_martyrs,San Buenaventura,Spanish,山梅膀文株膀,1,3,-na-,n,a,Ø,膀,臘,l,a,-h,la̍h,graphic_shorthand_lah_for_la_ra_da,glyph 膀: Pong5 || underlying 臘: lah8/Lap8/Liap8,1606_Bianlan p.373,n-/l- alternation via vulgar 臘
+SAN_BUENAVENTURA,saints_authors_martyrs,San Buenaventura,Spanish,山梅膀文株膀,1,4,-ven-,b~β,e,n,文,文,b,u,-n,bûn,bilabial_voiced_b,Bun5/Bun7,1606_Bianlan p.373,-ven- -> bûn
+SAN_BUENAVENTURA,saints_authors_martyrs,San Buenaventura,Spanish,山梅膀文株膀,1,5,-tu-,t,u,Ø,株,株,t,u,Ø,tu,direct_match,Tu1/Tsu1,1606_Bianlan p.373,-tu- -> tu
+SAN_BUENAVENTURA,saints_authors_martyrs,San Buenaventura,Spanish,山梅膀文株膀,1,6,-ra,ɾ,a,Ø,膀,臘,l,a,-h,la̍h,graphic_shorthand_lah_for_la_ra_da,glyph 膀: Pong5 || underlying 臘: lah8/Lap8/Liap8,1606_Bianlan p.373,Vulgar 臘 for -ra
+SAN_FRANCISCO,saints_authors_martyrs,San Francisco,Spanish,山弗难系釋果,1,1,San,s,a,n,山,山,s,a,-n,san,coda_nasal_retention,sam1/San1/sian1/suann1,1606_Bianlan p.324,San -> san
+SAN_FRANCISCO,saints_authors_martyrs,San Francisco,Spanish,山弗难系釋果,1,2,F(ran)-,fɾ,Ø_epenthetic,Ø,弗,弗,h,u,-t,hut,f_to_h_substitution,Hut4,1606_Bianlan p.324,Fr- split: f- -> hut
+SAN_FRANCISCO,saints_authors_martyrs,San Francisco,Spanish,山弗难系釋果,1,3,-(F)ran-,ɾ,a,n,难,難,l,a,-n,lân,liquid_merger_d_l_r,glyph 难: Lan5/Lan7/lian5/oh4 || underlying 難: Lan5/Lan7/lian5/oh4,1606_Bianlan p.324,-ran- -> lân
+SAN_FRANCISCO,saints_authors_martyrs,San Francisco,Spanish,山弗难系釋果,1,4,-ci-,ts~s̪,i,Ø,系,系,h,e,Ø,he/si,direct_match,He7,1606_Bianlan p.324,系/絲 variant (cf. 干系蠟)
+SAN_FRANCISCO,saints_authors_martyrs,San Francisco,Spanish,山弗难系釋果,1,5,-s-,coda_epenthesis,Ø_epenthetic,s,釋,釋,s,i,-k,sik,coda_sC_to_checked_t,Sik4,1606_Bianlan p.324,-s- before c -> sik
+SAN_FRANCISCO,saints_authors_martyrs,San Francisco,Spanish,山弗难系釋果,1,6,-co,k,o,Ø,果,果,k,o,Ø,kó,direct_match,Ko2/khoo2/Lo7/O2,1606_Bianlan p.324,-co -> kó
+SAN_ANTONIO,saints_authors_martyrs,San Antonio,Spanish,山安敦牛,1,1,San,s,a,n,山,山,s,a,-n,san,coda_nasal_retention,sam1/San1/sian1/suann1,1606_Bianlan p.406,San -> san
+SAN_ANTONIO,saints_authors_martyrs,San Antonio,Spanish,山安敦牛,1,2,An-,Ø,a,n,安,安,Ø,a,-n,an,coda_nasal_retention,An1/an3/uann1,1606_Bianlan p.406,An- -> an
+SAN_ANTONIO,saints_authors_martyrs,San Antonio,Spanish,山安敦牛,1,3,-to-,t,o,Ø,敦,敦,t,u,-n,tun,direct_match,Tiau1/Tui1/Tui3/Tun1,1606_Bianlan p.406,-to(n)- -> tun
+SAN_ANTONIO,saints_authors_martyrs,San Antonio,Spanish,山安敦牛,1,4,-nio,n,io,Ø,牛,牛,g,u,Ø,gû/giû,velar_voiced_g,Giu5/gu5,1606_Bianlan p.406,Palatal/velar nasal glide -nio -> giû/gû
+SAN_ESTEBAN,saints_authors_martyrs,San Esteban,Spanish,山挨实低万,1,1,San,s,a,n,山,山,s,a,-n,san,coda_nasal_retention,sam1/San1/sian1/suann1,1606_Bianlan p.263,San -> san
+SAN_ESTEBAN,saints_authors_martyrs,San Esteban,Spanish,山挨实低万,1,2,E-,Ø,e,Ø,挨,挨,Ø,ai,Ø,ai/e,vowel_glide_adaptation,Ai1/uainn1/ue1,1606_Bianlan p.263,E- -> ai
+SAN_ESTEBAN,saints_authors_martyrs,San Esteban,Spanish,山挨实低万,1,3,-s-,coda_epenthesis,Ø_epenthetic,s,实,實,s,i,-t,si̍t,coda_sC_to_checked_t,glyph 实: Sit8/tsat8 [var. of 實] || underlying 實: Sit8/tsat8,1606_Bianlan p.263,-s- before t -> si̍t
+SAN_ESTEBAN,saints_authors_martyrs,San Esteban,Spanish,山挨实低万,1,4,-te-,t,e,Ø,低,低,t,e,Ø,te,direct_match,ke7/Te1,1606_Bianlan p.263,-te- -> te
+SAN_ESTEBAN,saints_authors_martyrs,San Esteban,Spanish,山挨实低万,1,5,-ban,b~β,a,n,万,萬,b,a,-n,bān,bilabial_voiced_b,glyph 万: Ban7 || underlying 萬: Ban7,1606_Bianlan p.263,-ban -> bān
+SAN_LORENZO,saints_authors_martyrs,San Lorenzo / Lorenzo,Spanish,山罗連掃,1,1,San,s,a,n,山,山,s,a,-n,san,coda_nasal_retention,sam1/San1/sian1/suann1,1606_Bianlan p.263,San -> san
+SAN_LORENZO,saints_authors_martyrs,San Lorenzo / Lorenzo,Spanish,山罗連掃,1,2,Lo-,l,o,Ø,罗,羅,l,o,Ø,lô,direct_match,glyph 罗: Lo5 [var. of 羅] || underlying 羅: Lo5,1606_Bianlan p.263,Lo- -> lô
+SAN_LORENZO,saints_authors_martyrs,San Lorenzo / Lorenzo,Spanish,山罗連掃,1,3,-ren-,ɾ,e,n,連,連,l,ia,-n,liân,liquid_merger_d_l_r,liam5/Lian2/Lian5/ni5,1606_Bianlan p.263,-ren- -> liân
+SAN_LORENZO,saints_authors_martyrs,San Lorenzo / Lorenzo,Spanish,山罗連掃,1,4,-zo,ts~s̪,o,Ø,掃,掃,s,o,Ø,sò,direct_match,sau3/So3,1606_Bianlan p.263,-zo -> sò
+SAN_LORENZO,saints_authors_martyrs,San Lorenzo / Lorenzo,Spanish,罗嗹鞘,4,1,Lo-,l,o,Ø,罗,羅,l,o,Ø,lô,direct_match,glyph 罗: Lo5 [var. of 羅] || underlying 羅: Lo5,1607_Gewu p.592,Lo- -> lô
+SAN_LORENZO,saints_authors_martyrs,San Lorenzo / Lorenzo,Spanish,罗嗹鞘,4,2,-ren-,ɾ,e,n,嗹,連,l,ia,-n,liân,liquid_merger_d_l_r,glyph 嗹: lian1/Lian5 || underlying 連: liam5/Lian2/Lian5/ni5,1607_Gewu p.592,Mouth-radical 嗹 for -ren-
+SAN_LORENZO,saints_authors_martyrs,San Lorenzo / Lorenzo,Spanish,罗嗹鞘,4,3,-zo,ts~s̪,o,Ø,鞘,鞘,s,iau,Ø,siàu/sau,direct_match,Sau1/Siau3/siu3,1607_Gewu p.592,-zo -> siàu
+SAN_IGNACIO,saints_authors_martyrs,San Ignacio,Spanish,山噍啞宜膀,1,1,San,s,a,n,山,山,s,a,-n,san,coda_nasal_retention,sam1/San1/sian1/suann1,1606_Bianlan p.263,San -> san
+SAN_IGNACIO,saints_authors_martyrs,San Ignacio,Spanish,山噍啞宜膀,1,2,Ig-,Ø,i,ɡ,噍,噍,ts,iau,Ø,tsiàu,direct_match,[Tsiau3|Tsiau5]/Tsiau7,1606_Bianlan p.263,Possibly Santiago/Ignacio variant
+SAN_IGNACIO,saints_authors_martyrs,San Ignacio,Spanish,山噍啞宜膀,1,3,-na-,n,a,Ø,啞,啞,Ø,a,Ø,a,vowel_glide_adaptation,A1/A3/Ik4/Ok4,1606_Bianlan p.263,medial vowel
+SAN_IGNACIO,saints_authors_martyrs,San Ignacio,Spanish,山噍啞宜膀,1,4,-ci-,ts~s̪,i,Ø,宜,宜,g,i,Ø,gî,velar_voiced_g,Gi5,1606_Bianlan p.263,gî
+SAN_IGNACIO,saints_authors_martyrs,San Ignacio,Spanish,山噍啞宜膀,1,5,-o,Ø,o,Ø,膀,臘,l,a,-h,la̍h,graphic_shorthand_lah_for_la_ra_da,glyph 膀: Pong5 || underlying 臘: lah8/Lap8/Liap8,1606_Bianlan p.263,ending
+SAN_MARTIN,saints_authors_martyrs,San Martín,Spanish,山麻勝定,1,1,San,s,a,n,山,山,s,a,-n,san,coda_nasal_retention,sam1/San1/sian1/suann1,1606_Bianlan p.96,San -> san
+SAN_MARTIN,saints_authors_martyrs,San Martín,Spanish,山麻勝定,1,2,Ma(r)-,m,a,Ø,麻,麻,m,a,Ø,mâ,direct_match,Ba5/Ma5/Moo5/mua5,1606_Bianlan p.96,Ma- -> mâ
+SAN_MARTIN,saints_authors_martyrs,San Martín,Spanish,山麻勝定,1,3,-(Ma)r-,coda_epenthesis,Ø_epenthetic,ɾ,勝,臘,l,a,-h,la̍h,graphic_shorthand_lah_for_la_ra_da,glyph 勝: Sing1/Sing3 || underlying 臘: lah8/Lap8/Liap8,1606_Bianlan p.96,Coda -r- -> epenthetic la̍h
+SAN_MARTIN,saints_authors_martyrs,San Martín,Spanish,山麻勝定,1,4,-tín,t,i,n,定,定,t,i,-ng,tīng,coda_nasal_retention,Ting7/tiann7,1606_Bianlan p.96,-tín -> tīng
+SAN_LUIS,saints_authors_martyrs,San Luis,Spanish,山雷氏,1,1,San,s,a,n,山,山,s,a,-n,san,coda_nasal_retention,sam1/San1/sian1/suann1,1606_Bianlan p.96,San -> san
+SAN_LUIS,saints_authors_martyrs,San Luis,Spanish,山雷氏,1,2,Lui-,l,ui,Ø,雷,雷,l,ui,Ø,luî,direct_match,Lui5,1606_Bianlan p.96,Lui- -> luî
+SAN_LUIS,saints_authors_martyrs,San Luis,Spanish,山雷氏,1,3,-s,coda_epenthesis,Ø_epenthetic,s,氏,氏,s,i,Ø,sī,coda_s_to_si_epenthesis,Si7,1606_Bianlan p.96,-s -> sī
+SAN_ARSENIO,saints_authors_martyrs,Arsenio,Spanish,掲西娘,1,1,Ar-,Ø,a,ɾ,掲,揭,k,ia,-t,kiat,direct_match,glyph 掲: Kiat4/Kiat8/Khe3/Khiat4 [var. of 揭] || underlying 揭: Kiat4/Kiat8/Khe3/Khiat4,1606_Bianlan p.308,Graphic/phonetic onset for Ar-
+SAN_ARSENIO,saints_authors_martyrs,Arsenio,Spanish,掲西娘,1,2,-se-,s,e,Ø,西,西,s,e,Ø,se,direct_match,sai1/Se1/si1,1606_Bianlan p.308,-se- -> se
+SAN_ARSENIO,saints_authors_martyrs,Arsenio,Spanish,掲西娘,1,3,-nio,n,io,Ø,娘,娘,n,iu,Ø,niû,direct_match,Liong5/nia5/niu5,1606_Bianlan p.308,-nio -> niû
+SANTA_ISABEL,saints_authors_martyrs,Santa Isabel,Spanish,山礁依沙迷,2,1,San-,s,a,n,山,山,s,a,-n,san,coda_nasal_retention,sam1/San1/sian1/suann1,1606_Bianlan p.35,San -> san
+SANTA_ISABEL,saints_authors_martyrs,Santa Isabel,Spanish,山礁依沙迷,2,2,-ta,t,a,Ø,礁,礁,t,a,Ø,ta,direct_match,Tsiau1/Tsiau5/Ta1,1606_Bianlan p.35,-ta -> ta
+SANTA_ISABEL,saints_authors_martyrs,Santa Isabel,Spanish,山礁依沙迷,2,3,I-,Ø,i,Ø,依,依,Ø,i,Ø,i,direct_match,I1,1606_Bianlan p.35,I- -> i
+SANTA_ISABEL,saints_authors_martyrs,Santa Isabel,Spanish,山礁依沙迷,2,4,-sa-,s,a,Ø,沙,沙,s,a,Ø,sa,direct_match,Sa1/sua1,1606_Bianlan p.35,-sa- -> sa
+SANTA_ISABEL,saints_authors_martyrs,Santa Isabel,Spanish,山礁依沙迷,2,5,-bel,b~β,e,l,迷,迷,b,e,Ø,bê/bî,bilabial_voiced_b,be2/Be5/bi1,1606_Bianlan p.35,-bel -> bê/bî (final -l dropped)
+MARIA_MAGDALENA,saints_authors_martyrs,Magdalena,Spanish,麻交漣那,1,1,Ma(g)-,m,a,Ø,麻,麻,m,a,Ø,mâ,direct_match,Ba5/Ma5/Moo5/mua5,1606_Bianlan p.430,Ma- -> mâ
+MARIA_MAGDALENA,saints_authors_martyrs,Magdalena,Spanish,麻交漣那,1,2,-(Ma)gda-,ɡ,a,Ø,交,交,k,a,Ø,ka,direct_match,ka1/Kau1,1606_Bianlan p.430,-gda- -> colloquial ka
+MARIA_MAGDALENA,saints_authors_martyrs,Magdalena,Spanish,麻交漣那,1,3,-le-,l,e,Ø,漣,漣,l,ia,-n,liân,direct_match,Lian5,1606_Bianlan p.430,-le- -> liân
+MARIA_MAGDALENA,saints_authors_martyrs,Magdalena,Spanish,麻交漣那,1,4,-na,n,a,Ø,那,那,n,a,Ø,ná,direct_match,Lo5/Na2/ta2/to2,1606_Bianlan p.430,-na -> ná
+SANTA_CATALINA_DE_SIENA,saints_authors_martyrs,Santa Catalina de Siena,Spanish,山礁交礁連那尼申那,1,1,San-,s,a,n,山,山,s,a,-n,san,coda_nasal_retention,sam1/San1/sian1/suann1,1606_Bianlan p.406,San -> san
+SANTA_CATALINA_DE_SIENA,saints_authors_martyrs,Santa Catalina de Siena,Spanish,山礁交礁連那尼申那,1,2,-ta,t,a,Ø,礁,礁,t,a,Ø,ta,direct_match,Tsiau1/Tsiau5/Ta1,1606_Bianlan p.406,ta -> ta
+SANTA_CATALINA_DE_SIENA,saints_authors_martyrs,Santa Catalina de Siena,Spanish,山礁交礁連那尼申那,1,3,Ca-,k,a,Ø,交,交,k,a,Ø,ka,direct_match,ka1/Kau1,1606_Bianlan p.406,Colloquial 交 ka
+SANTA_CATALINA_DE_SIENA,saints_authors_martyrs,Santa Catalina de Siena,Spanish,山礁交礁連那尼申那,1,4,-ta-,t,a,Ø,礁,礁,t,a,Ø,ta,direct_match,Tsiau1/Tsiau5/Ta1,1606_Bianlan p.406,Colloquial 礁 ta
+SANTA_CATALINA_DE_SIENA,saints_authors_martyrs,Santa Catalina de Siena,Spanish,山礁交礁連那尼申那,1,5,-li-,l,i,Ø,連,連,l,ia,-n,liân,direct_match,liam5/Lian2/Lian5/ni5,1606_Bianlan p.406,-li- -> liân
+SANTA_CATALINA_DE_SIENA,saints_authors_martyrs,Santa Catalina de Siena,Spanish,山礁交礁連那尼申那,1,6,-na,n,a,Ø,那,那,n,a,Ø,ná,direct_match,Lo5/Na2/ta2/to2,1606_Bianlan p.406,-na -> ná
+SANTA_CATALINA_DE_SIENA,saints_authors_martyrs,Santa Catalina de Siena,Spanish,山礁交礁連那尼申那,1,7,de,d,e,Ø,尼,尼,n,i,Ø,nî/lî,liquid_merger_d_l_r,Le7/Lik4/li5/Ni5,1606_Bianlan p.406,de -> nî/lî
+SANTA_CATALINA_DE_SIENA,saints_authors_martyrs,Santa Catalina de Siena,Spanish,山礁交礁連那尼申那,1,8,Sie-,s,ie,Ø,申,申,s,i,-n,sin,direct_match,Sin1,1606_Bianlan p.406,Sie(n)- -> sin
+SANTA_CATALINA_DE_SIENA,saints_authors_martyrs,Santa Catalina de Siena,Spanish,山礁交礁連那尼申那,1,9,-na,n,a,Ø,那,那,n,a,Ø,ná,direct_match,Lo5/Na2/ta2/to2,1606_Bianlan p.406,-na -> ná
+SANTA_SUSANA,saints_authors_martyrs,Santa Susana,Spanish,山礁士山耶,1,1,San-,s,a,n,山,山,s,a,-n,san,coda_nasal_retention,sam1/San1/sian1/suann1,1606_Bianlan p.243,San -> san
+SANTA_SUSANA,saints_authors_martyrs,Santa Susana,Spanish,山礁士山耶,1,2,-ta,t,a,Ø,礁,礁,t,a,Ø,ta,direct_match,Tsiau1/Tsiau5/Ta1,1606_Bianlan p.243,ta -> ta
+SANTA_SUSANA,saints_authors_martyrs,Santa Susana,Spanish,山礁士山耶,1,3,Su-,s,u,Ø,士,士,s,u,Ø,sū,direct_match,Su7,1606_Bianlan p.243,Su- -> sū
+SANTA_SUSANA,saints_authors_martyrs,Santa Susana,Spanish,山礁士山耶,1,4,-sa-,s,a,n,山,山,s,a,-n,san,direct_match,sam1/San1/sian1/suann1,1606_Bianlan p.243,-san- -> san
+SANTA_SUSANA,saints_authors_martyrs,Santa Susana,Spanish,山礁士山耶,1,5,-na,n,a,Ø,耶,耶,Ø,ia,Ø,iâ,vowel_glide_adaptation,Ia5,1606_Bianlan p.243,Final -a -> iâ
+EULALIA,saints_authors_martyrs,Eulalia (Santa Eulalia de Mérida),Spanish,阿来耶,3,1,Eu-,Ø,eu,Ø,阿,阿,Ø,o,Ø,o/a,vowel_glide_adaptation,A1/A2/an2/O1,1607_Gewu p.567,Eu-/Au- -> o/a
+EULALIA,saints_authors_martyrs,Eulalia (Santa Eulalia de Mérida),Spanish,阿来耶,3,2,-la-,l,a,Ø,来,來,l,ai,Ø,lâi,direct_match,glyph 来: Lai5/Lai7 || underlying 來: Lai5/Lai7,1607_Gewu p.567,-la- -> lâi
+EULALIA,saints_authors_martyrs,Eulalia (Santa Eulalia de Mérida),Spanish,阿来耶,3,3,-lia,l,ia,Ø,耶,耶,Ø,ia,Ø,iâ,vowel_glide_adaptation,Ia5,1607_Gewu p.567,-lia -> iâ
+JULIA,saints_authors_martyrs,Julia,Spanish,孚里耶,1,1,Ju-,ʃ~ʒ→x,u,Ø,孚,孚,h,u,Ø,hû,sibilant_shift_velar_h,Hu1,1607_Gewu p.568,Innovative ~1600 Spanish J- (/x/) -> Hokkien h-
+JULIA,saints_authors_martyrs,Julia,Spanish,孚里耶,1,2,-li-,l,i,Ø,里,里,l,i,Ø,lí,direct_match,Li2,1607_Gewu p.568,-li- -> lí
+JULIA,saints_authors_martyrs,Julia,Spanish,孚里耶,1,3,-a,Ø,a,Ø,耶,耶,Ø,ia,Ø,iâ,vowel_glide_adaptation,Ia5,1607_Gewu p.568,-a -> iâ
+MARTINA,saints_authors_martyrs,Martina,Spanish,馬膀珍耶,2,1,Ma(r)-,m,a,Ø,馬,馬,m,a,Ø,má,direct_match,be2/Ma2,1607_Gewu p.579,Ma- -> má
+MARTINA,saints_authors_martyrs,Martina,Spanish,馬膀珍耶,2,2,-(Ma)r-,coda_epenthesis,Ø_epenthetic,ɾ,膀,臘,l,a,-h,la̍h,graphic_shorthand_lah_for_la_ra_da,glyph 膀: Pong5 || underlying 臘: lah8/Lap8/Liap8,1607_Gewu p.579,Coda -r- -> epenthetic la̍h
+MARTINA,saints_authors_martyrs,Martina,Spanish,馬膀珍耶,2,3,-ti-,t,i,n,珍,珍,t,i,-n,tin,direct_match,tsin1/Tin1,1607_Gewu p.579,-ti(n)- -> tin
+MARTINA,saints_authors_martyrs,Martina,Spanish,馬膀珍耶,2,4,-na,n,a,Ø,耶,耶,Ø,ia,Ø,iâ,vowel_glide_adaptation,Ia5,1607_Gewu p.579,-na -> iâ
+URSULA,saints_authors_martyrs,Úrsula,Spanish,預須膀,5,1,Úr-,Ø,u,ɾ,預,預,Ø,u,Ø,ū,direct_match,U7,1607_Gewu p.597,Úr- -> ū
+URSULA,saints_authors_martyrs,Úrsula,Spanish,預須膀,5,2,-su-,s,u,Ø,須,須,s,u,Ø,su,direct_match,Hue1/Su1,1607_Gewu p.597,-su- -> su
+URSULA,saints_authors_martyrs,Úrsula,Spanish,預須膀,5,3,-la,l,a,Ø,膀,臘,l,a,-h,la̍h,graphic_shorthand_lah_for_la_ra_da,glyph 膀: Pong5 || underlying 臘: lah8/Lap8/Liap8,1607_Gewu p.597,Direct proof 膀 = la̍h for -la!
+ROMAN,saints_authors_martyrs,Román / Romanus,Spanish/Latin,罗老蛮,4,1,Ro-,r,o,Ø,罗,羅,l,o,Ø,lô,liquid_merger_d_l_r,glyph 罗: Lo5 [var. of 羅] || underlying 羅: Lo5,1607_Gewu p.592,Ro- -> lô
+ROMAN,saints_authors_martyrs,Román / Romanus,Spanish/Latin,罗老蛮,4,2,-má-,m,a,Ø,老,老,l,o,Ø,ló,direct_match,lau2/lau3/lau7/Lo2,1607_Gewu p.592,Epenthetic/variant syllable
+ROMAN,saints_authors_martyrs,Román / Romanus,Spanish/Latin,罗老蛮,4,3,-n,m,a,n,蛮,蠻,b,a,-n,bân,denasalization_m_to_b,glyph 蛮: Ban5 || underlying 蠻: Ban5,1607_Gewu p.592,-man -> bân
+HIPOLITO,saints_authors_martyrs,Hipólito,Spanish,依褒里除,1,1,Hi-,Ø,i,Ø,依,依,Ø,i,Ø,i,direct_match,I1,1607_Gewu p.593,Silent Spanish h-; i -> i
+HIPOLITO,saints_authors_martyrs,Hipólito,Spanish,依褒里除,1,2,-pó-,p,o,Ø,褒,褒,p,o,Ø,po,direct_match,Po1,1607_Gewu p.593,-pó- -> po
+HIPOLITO,saints_authors_martyrs,Hipólito,Spanish,依褒里除,1,3,-li-,l,i,Ø,里,里,l,i,Ø,lí,direct_match,Li2,1607_Gewu p.593,-li- -> lí
+HIPOLITO,saints_authors_martyrs,Hipólito,Spanish,依褒里除,1,4,-to,t,o,Ø,除,除,t,u,Ø,tû,direct_match,Tu5,1607_Gewu p.593,-to -> tû
+DIONISIO,saints_authors_martyrs,Dionisio (Areopagita),Spanish,隆迩施阿,1,1,Dio-,d,io,Ø,隆,隆,l,io,-ng,liông,liquid_merger_d_l_r,Liong5/liong7,1607_Gewu p.609,Dio- -> liông
+DIONISIO,saints_authors_martyrs,Dionisio (Areopagita),Spanish,隆迩施阿,1,2,-ni-,n,i,Ø,迩,邇,j,i,Ø,jí/ní,liquid_merger_d_l_r,glyph 迩: Jinn2 [var. of 邇] || underlying 邇: Jinn2,1607_Gewu p.609,-ni- -> jí/ní
+DIONISIO,saints_authors_martyrs,Dionisio (Areopagita),Spanish,隆迩施阿,1,3,-si-,s,i,Ø,施,施,s,i,Ø,si,direct_match,I5/Inn7/Si1/Si3,1607_Gewu p.609,-si- -> si
+DIONISIO,saints_authors_martyrs,Dionisio (Areopagita),Spanish,隆迩施阿,1,4,-o,Ø,o,Ø,阿,阿,Ø,o,Ø,o,direct_match,A1/A2/an2/O1,1607_Gewu p.609,-o -> o
+EUGENIO,saints_authors_martyrs,Eugenio (Obispo de Cartago),Spanish,烏鹽迩阿,1,1,Eu-,Ø,eu,Ø,烏,烏,Ø,ɔ,Ø,o͘,vowel_glide_adaptation,Oo1,1607_Gewu p.615,Eu- -> o͘
+EUGENIO,saints_authors_martyrs,Eugenio (Obispo de Cartago),Spanish,烏鹽迩阿,1,2,-ge-,ʃ~ʒ→x,e,Ø,鹽,鹽,Ø,ia,-m,iâm,vowel_glide_adaptation,Iam5/Iam7,1607_Gewu p.615,Lenited -ge- -> iâm
+EUGENIO,saints_authors_martyrs,Eugenio (Obispo de Cartago),Spanish,烏鹽迩阿,1,3,-ni-,n,i,Ø,迩,邇,j,i,Ø,jí/ní,liquid_merger_d_l_r,glyph 迩: Jinn2 [var. of 邇] || underlying 邇: Jinn2,1607_Gewu p.615,-ni- -> jí/ní
+EUGENIO,saints_authors_martyrs,Eugenio (Obispo de Cartago),Spanish,烏鹽迩阿,1,4,-o,Ø,o,Ø,阿,阿,Ø,o,Ø,o,direct_match,A1/A2/an2/O1,1607_Gewu p.615,-o -> o
+CIROLA,saints_authors_martyrs,Cirola / Cyrola,Spanish/Latin,施劳膀,7,1,Ci-,ts~s̪,i,Ø,施,施,s,i,Ø,si,direct_match,I5/Inn7/Si1/Si3,1607_Gewu p.612,Ci- -> si
+CIROLA,saints_authors_martyrs,Cirola / Cyrola,Spanish/Latin,施劳膀,7,2,-ro-,ɾ,o,Ø,劳,勞,l,o,Ø,lô,liquid_merger_d_l_r,glyph 劳: bua5/ho5/Lo5/Lo7 || underlying 勞: bua5/ho5/Lo5/Lo7,1607_Gewu p.612,-ro- -> lô
+CIROLA,saints_authors_martyrs,Cirola / Cyrola,Spanish/Latin,施劳膀,7,3,-la,l,a,Ø,膀,臘,l,a,-h,la̍h,graphic_shorthand_lah_for_la_ra_da,glyph 膀: Pong5 || underlying 臘: lah8/Lap8/Liap8,1607_Gewu p.612,Vulgar 臘 for -la
+ADAN,biblical_old_new_testament,Adán,Biblical-via-Spanish,唖蘭,26,1,A-,Ø,a,Ø,唖,啞,Ø,a,Ø,a,direct_match,glyph 唖: A1/A3/Ik4/Ok4 [var. of 啞] || underlying 啞: A1/A3/Ik4/Ok4,1606_Bianlan p.85,A- -> a
+ADAN,biblical_old_new_testament,Adán,Biblical-via-Spanish,唖蘭,26,2,-dán,d,a,n,蘭,蘭,l,a,-n,lân,liquid_merger_d_l_r,Lan5,1606_Bianlan p.85,-dán -> lân (1593 Shilu 啞難 lân)
+EVA,biblical_old_new_testament,Eva,Biblical-via-Spanish,姨媽,6,1,E-,Ø,e,Ø,姨,姨,Ø,i,Ø,î,vowel_glide_adaptation,I5,1606_Bianlan p.1,E- -> î
+EVA,biblical_old_new_testament,Eva,Biblical-via-Spanish,姨媽,6,2,-va,b~β,a,Ø,媽,媽,m,a,Ø,má,bilabial_voiced_b,Ma2,1606_Bianlan p.1,-va -> má (b/m overlap)
+VIRAGO,biblical_old_new_testament,Virago (Vulgate Gen 2:23),Latin,微臈,1,1,Vi-,b~β,i,Ø,微,微,b,i,Ø,bî,bilabial_voiced_b,bi1/Bi5/bui1,1607_Gewu p.277,Vi- -> bî
+VIRAGO,biblical_old_new_testament,Virago (Vulgate Gen 2:23),Latin,微臈,1,2,-ra(go),ɾ,a,Ø,臈,臘,l,a,-h,la̍h,liquid_merger_d_l_r,glyph 臈: Kat4 || underlying 臘: lah8/Lap8/Liap8,1607_Gewu p.277,Explicit 臈 proving 膀/勝=臘 la̍h!
+CAIN,biblical_old_new_testament,Caín,Biblical-via-Spanish,偕因,21,1,Ca-,k,a,Ø,偕,偕,k,ai,Ø,kai,direct_match,Kai1,1607_Gewu p.281,Ca- -> kai
+CAIN,biblical_old_new_testament,Caín,Biblical-via-Spanish,偕因,21,2,-ín,Ø,i,n,因,因,Ø,i,-n,in,coda_nasal_retention,In1,1607_Gewu p.281,-ín -> in
+ABEL,biblical_old_new_testament,Abel,Biblical-via-Spanish,唖迷,7,1,A-,Ø,a,Ø,唖,啞,Ø,a,Ø,a,direct_match,glyph 唖: A1/A3/Ik4/Ok4 [var. of 啞] || underlying 啞: A1/A3/Ik4/Ok4,1607_Gewu p.281,A- -> a
+ABEL,biblical_old_new_testament,Abel,Biblical-via-Spanish,唖迷,7,2,-bel,b~β,e,l,迷,迷,b,e,Ø,bê,bilabial_voiced_b,be2/Be5/bi1,1607_Gewu p.281,-bel -> bê
+ENOC,biblical_old_new_testament,Enoc,Biblical-via-Spanish,挨駱,2,1,E-,Ø,e,Ø,挨,挨,Ø,ai,Ø,ai/e,vowel_glide_adaptation,Ai1/uainn1/ue1,1607_Gewu p.284,E- -> ai
+ENOC,biblical_old_new_testament,Enoc,Biblical-via-Spanish,挨駱,2,2,-noc,n,o,k,駱,駱,l,o,-k,lo̍k,coda_liquid_stop_to_checked_ptk,loh8/Lok8,1607_Gewu p.284,"n->l, final -c -> checked -k"
+IRAD,biblical_old_new_testament,Irad,Biblical-via-Spanish,夷力,1,1,I-,Ø,i,Ø,夷,夷,Ø,i,Ø,î,direct_match,I5,1607_Gewu p.284,I- -> î
+IRAD,biblical_old_new_testament,Irad,Biblical-via-Spanish,夷力,1,2,-rad,ɾ,a,d,力,力,l,i,-k,li̍k/la̍t,coda_liquid_stop_to_checked_ptk,lat8/Lik8,1607_Gewu p.284,"r->l, final -d -> checked -k/-t"
+MAVIAEL,biblical_old_new_testament,Maviael (Mehujael),Latin,麻微唖翼,1,1,Ma-,m,a,Ø,麻,麻,m,a,Ø,mâ,direct_match,Ba5/Ma5/Moo5/mua5,1607_Gewu p.284,Ma- -> mâ
+MAVIAEL,biblical_old_new_testament,Maviael (Mehujael),Latin,麻微唖翼,1,2,-vi-,b~β,i,Ø,微,微,b,i,Ø,bî,bilabial_voiced_b,bi1/Bi5/bui1,1607_Gewu p.284,-vi- -> bî
+MAVIAEL,biblical_old_new_testament,Maviael (Mehujael),Latin,麻微唖翼,1,3,-a-,Ø,a,Ø,唖,啞,Ø,a,Ø,a,direct_match,glyph 唖: A1/A3/Ik4/Ok4 [var. of 啞] || underlying 啞: A1/A3/Ik4/Ok4,1607_Gewu p.284,-a- -> a
+MAVIAEL,biblical_old_new_testament,Maviael (Mehujael),Latin,麻微唖翼,1,4,-el,Ø,e,l,翼,翼,Ø,i,-k,i̍k,coda_liquid_stop_to_checked_ptk,Ik8/sit8,1607_Gewu p.284,-el -> checked i̍k
+MATUSAEL,biblical_old_new_testament,Matusael,Biblical-via-Spanish,麻誅沙翼,1,1,Ma-,m,a,Ø,麻,麻,m,a,Ø,mâ,direct_match,Ba5/Ma5/Moo5/mua5,1607_Gewu p.284,Ma- -> mâ
+MATUSAEL,biblical_old_new_testament,Matusael,Biblical-via-Spanish,麻誅沙翼,1,2,-tu-,t,u,Ø,誅,誅,t,u,Ø,tu,direct_match,Tu1,1607_Gewu p.284,-tu- -> tu
+MATUSAEL,biblical_old_new_testament,Matusael,Biblical-via-Spanish,麻誅沙翼,1,3,-sa-,s,a,Ø,沙,沙,s,a,Ø,sa,direct_match,Sa1/sua1,1607_Gewu p.284,-sa- -> sa
+MATUSAEL,biblical_old_new_testament,Matusael,Biblical-via-Spanish,麻誅沙翼,1,4,-el,Ø,e,l,翼,翼,Ø,i,-k,i̍k,coda_liquid_stop_to_checked_ptk,Ik8/sit8,1607_Gewu p.284,-el -> i̍k
+LAMEC,biblical_old_new_testament,Lamec,Biblical-via-Spanish,南益,5,1,La(m)-,l,a,m,南,南,l,a,-m,lâm,coda_nasal_retention,Lam5/lan5,1607_Gewu p.284,Lam- -> lâm
+LAMEC,biblical_old_new_testament,Lamec,Biblical-via-Spanish,南益,5,2,-ec,Ø,e,k,益,益,Ø,i,-k,ik,coda_liquid_stop_to_checked_ptk,ah4/Ik4/iah4/it4,1607_Gewu p.284,Final -c -> checked -k
+ADA,biblical_old_new_testament,Ada,Biblical-via-Spanish,唖勝,2,1,A-,Ø,a,Ø,唖,啞,Ø,a,Ø,a,direct_match,glyph 唖: A1/A3/Ik4/Ok4 [var. of 啞] || underlying 啞: A1/A3/Ik4/Ok4,1607_Gewu p.284,A- -> a
+ADA,biblical_old_new_testament,Ada,Biblical-via-Spanish,唖勝,2,2,-da,d,a,Ø,勝,臘,l,a,-h,la̍h,graphic_shorthand_lah_for_la_ra_da,glyph 勝: Sing1/Sing3 || underlying 臘: lah8/Lap8/Liap8,1607_Gewu p.284,Vulgar 臘 for -da
+SELA,biblical_old_new_testament,Sela (Zillah),Biblical-via-Spanish,紗勝,1,1,Se-,s,e,Ø,紗,紗,s,a,Ø,sa/se,direct_match,Sa1/se1,1607_Gewu p.284,Se- -> se/sa
+SELA,biblical_old_new_testament,Sela (Zillah),Biblical-via-Spanish,紗勝,1,2,-la,l,a,Ø,勝,臘,l,a,-h,la̍h,graphic_shorthand_lah_for_la_ra_da,glyph 勝: Sing1/Sing3 || underlying 臘: lah8/Lap8/Liap8,1607_Gewu p.284,Vulgar 臘 for -la
+JABEL,biblical_old_new_testament,Jabel,Biblical-via-Spanish,沙默,2,1,Ja-,ʃ~ʒ→x,a,Ø,沙,沙,s,a,Ø,sa,sibilant_shift_palatal_s,Sa1/sua1,1607_Gewu p.284,Conservative ~1600 J- -> s-
+JABEL,biblical_old_new_testament,Jabel,Biblical-via-Spanish,沙默,2,2,-bel,b~β,e,l,默,默,b,i,-k,bi̍k,bilabial_voiced_b,Bik8,1607_Gewu p.284,-bel -> bi̍k
+TUBALCAIN,biblical_old_new_testament,Tubalcaín / Jubal,Biblical-via-Spanish,誅識偕因,1,1,Tu-,t,u,Ø,誅,誅,t,u,Ø,tu,direct_match,Tu1,1607_Gewu p.284,Tu- -> tu
+TUBALCAIN,biblical_old_new_testament,Tubalcaín / Jubal,Biblical-via-Spanish,誅識偕因,1,2,-bal-,b~β,a,l,識,識,s,i,-k,sik/bat,bilabial_voiced_b,bat4/Tsi3/Sik4,1607_Gewu p.284,Colloquial Hokkien 識 bat4 for -bal-!!
+TUBALCAIN,biblical_old_new_testament,Tubalcaín / Jubal,Biblical-via-Spanish,誅識偕因,1,3,Ca-,k,a,Ø,偕,偕,k,ai,Ø,kai,direct_match,Kai1,1607_Gewu p.284,Ca- -> kai
+TUBALCAIN,biblical_old_new_testament,Tubalcaín / Jubal,Biblical-via-Spanish,誅識偕因,1,4,-ín,Ø,i,n,因,因,Ø,i,-n,in,coda_nasal_retention,In1,1607_Gewu p.284,-ín -> in
+ENOS,biblical_old_new_testament,Enós,Biblical-via-Spanish,挨懦士,4,1,E-,Ø,e,Ø,挨,挨,Ø,ai,Ø,ai/e,vowel_glide_adaptation,Ai1/uainn1/ue1,1607_Gewu p.285,E- -> ai
+ENOS,biblical_old_new_testament,Enós,Biblical-via-Spanish,挨懦士,4,2,-nó-,n,o,Ø,懦,懦,n,o,Ø,nō,direct_match,Ju5/Lo7/Noo7,1607_Gewu p.285,-nó- -> nō
+ENOS,biblical_old_new_testament,Enós,Biblical-via-Spanish,挨懦士,4,3,-s,coda_epenthesis,Ø_epenthetic,s,士,士,s,u,Ø,sū,coda_s_to_si_epenthesis,Su7,1607_Gewu p.285,-s -> sū
+CAINAN,biblical_old_new_testament,Cainán,Biblical-via-Spanish,偕因南,3,1,Ca-,k,a,Ø,偕,偕,k,ai,Ø,kai,direct_match,Kai1,1607_Gewu p.293,Ca- -> kai
+CAINAN,biblical_old_new_testament,Cainán,Biblical-via-Spanish,偕因南,3,2,-i-,Ø,i,Ø,因,因,Ø,i,-n,in,direct_match,In1,1607_Gewu p.293,-in- -> in
+CAINAN,biblical_old_new_testament,Cainán,Biblical-via-Spanish,偕因南,3,3,-nán,n,a,n,南,南,l,a,-m,lâm/lân,coda_nasal_retention,Lam5/lan5,1607_Gewu p.293,-nán -> lâm/lân
+MALALEEL,biblical_old_new_testament,Malaleel,Biblical-via-Spanish,瑪勝黎乙,3,1,Ma-,m,a,Ø,瑪,瑪,m,a,Ø,má,direct_match,be2/Ma2,1607_Gewu p.293,Ma- -> má
+MALALEEL,biblical_old_new_testament,Malaleel,Biblical-via-Spanish,瑪勝黎乙,3,2,-la-,l,a,Ø,勝,臘,l,a,-h,la̍h,graphic_shorthand_lah_for_la_ra_da,glyph 勝: Sing1/Sing3 || underlying 臘: lah8/Lap8/Liap8,1607_Gewu p.293,Vulgar 臘 for -la-
+MALALEEL,biblical_old_new_testament,Malaleel,Biblical-via-Spanish,瑪勝黎乙,3,3,-le-,l,e,Ø,黎,黎,l,e,Ø,lê,direct_match,Le5,1607_Gewu p.293,-le- -> lê
+MALALEEL,biblical_old_new_testament,Malaleel,Biblical-via-Spanish,瑪勝黎乙,3,4,-el,Ø,e,l,乙,乙,Ø,i,-t,it,coda_liquid_stop_to_checked_ptk,It4,1607_Gewu p.293,-el -> checked it
+JARED,biblical_old_new_testament,Jared,Biblical-via-Spanish,耶尼,3,1,Ja-,ʃ~ʒ→x,a,Ø,耶,耶,Ø,ia,Ø,iâ,vowel_glide_adaptation,Ia5,1607_Gewu p.293,Latin/Vulgate Ia- -> iâ
+JARED,biblical_old_new_testament,Jared,Biblical-via-Spanish,耶尼,3,2,-red,ɾ,e,d,尼,尼,n,i,Ø,nî/lî,liquid_merger_d_l_r,Le7/Lik4/li5/Ni5,1607_Gewu p.293,-red -> nî/lî
+MATUSALEN,biblical_old_new_testament,Matusalén,Biblical-via-Spanish,麻誅沙南,3,1,Ma-,m,a,Ø,麻,麻,m,a,Ø,mâ,direct_match,Ba5/Ma5/Moo5/mua5,1607_Gewu p.294,Ma- -> mâ
+MATUSALEN,biblical_old_new_testament,Matusalén,Biblical-via-Spanish,麻誅沙南,3,2,-tu-,t,u,Ø,誅,誅,t,u,Ø,tu,direct_match,Tu1,1607_Gewu p.294,-tu- -> tu
+MATUSALEN,biblical_old_new_testament,Matusalén,Biblical-via-Spanish,麻誅沙南,3,3,-sa-,s,a,Ø,沙,沙,s,a,Ø,sa,direct_match,Sa1/sua1,1607_Gewu p.294,-sa- -> sa
+MATUSALEN,biblical_old_new_testament,Matusalén,Biblical-via-Spanish,麻誅沙南,3,4,-lén,l,e,n,南,南,l,a,-m,lâm/lân,coda_nasal_retention,Lam5/lan5,1607_Gewu p.294,-lén -> lân/lâm
+ELIAS,biblical_old_new_testament,Elías,Biblical-via-Spanish,挨里唖氏,1,1,E-,Ø,e,Ø,挨,挨,Ø,ai,Ø,ai/e,vowel_glide_adaptation,Ai1/uainn1/ue1,1607_Gewu p.294,E- -> ai
+ELIAS,biblical_old_new_testament,Elías,Biblical-via-Spanish,挨里唖氏,1,2,-lí-,l,i,Ø,里,里,l,i,Ø,lí,direct_match,Li2,1607_Gewu p.294,-lí- -> lí
+ELIAS,biblical_old_new_testament,Elías,Biblical-via-Spanish,挨里唖氏,1,3,-a-,Ø,a,Ø,唖,啞,Ø,a,Ø,a,direct_match,glyph 唖: A1/A3/Ik4/Ok4 [var. of 啞] || underlying 啞: A1/A3/Ik4/Ok4,1607_Gewu p.294,-a- -> a
+ELIAS,biblical_old_new_testament,Elías,Biblical-via-Spanish,挨里唖氏,1,4,-s,coda_epenthesis,Ø_epenthetic,s,氏,氏,s,i,Ø,sī,coda_s_to_si_epenthesis,Si7,1607_Gewu p.294,-s -> sī
+NOE,biblical_old_new_testament,Noé,Biblical-via-Spanish,儒挨,45,1,No-,n,o,Ø,儒,儒,j,u,Ø,jû/nō,liquid_merger_d_l_r,Ju5,1607_Gewu p.295,No- -> jû/nō (cf. 懦挨)
+NOE,biblical_old_new_testament,Noé,Biblical-via-Spanish,儒挨,45,2,-é,Ø,e,Ø,挨,挨,Ø,ai,Ø,ai/e,vowel_glide_adaptation,Ai1/uainn1/ue1,1607_Gewu p.295,-é -> ai/e
+TITEA,biblical_old_new_testament,Titea,Latin,知低啞,3,1,Ti-,t,i,Ø,知,知,t,i,Ø,ti,direct_match,Ti1/Ti3/tsai1,1607_Gewu p.650,Ti- -> ti
+TITEA,biblical_old_new_testament,Titea,Latin,知低啞,3,2,-te-,t,e,Ø,低,低,t,e,Ø,te,direct_match,ke7/Te1,1607_Gewu p.650,-te- -> te
+TITEA,biblical_old_new_testament,Titea,Latin,知低啞,3,3,-a,Ø,a,Ø,啞,啞,Ø,a,Ø,a,direct_match,A1/A3/Ik4/Ok4,1607_Gewu p.650,-a -> a
+JAFET,biblical_old_new_testament,Jafet (挪亞三子),Biblical-via-Spanish,耶盻,1,1,Ja-,ʃ~ʒ→x,a,Ø,耶,耶,Ø,ia,Ø,iâ,vowel_glide_adaptation,Ia5,1607_Gewu p.295,Latin Iaphet -> iâ
+JAFET,biblical_old_new_testament,Jafet (挪亞三子),Biblical-via-Spanish,耶盻,1,2,-fet,f,e,t,盻,盻,h,e,Ø,hē,f_to_h_substitution,Ge2/He7,1607_Gewu p.295,f- -> h- in 盻 hē
+ARFAXAD,biblical_old_new_testament,Arfaxad,Biblical-via-Spanish,啞伐薩,3,1,Ar-,Ø,a,ɾ,啞,啞,Ø,a,Ø,a,direct_match,A1/A3/Ik4/Ok4,1607_Gewu p.319,Ar- -> a
+ARFAXAD,biblical_old_new_testament,Arfaxad,Biblical-via-Spanish,啞伐薩,3,2,-fa-,f,a,Ø,伐,伐,h,ua,-t,hua̍t,f_to_h_substitution,Huat8,1607_Gewu p.319,f- -> hu-
+ARFAXAD,biblical_old_new_testament,Arfaxad,Biblical-via-Spanish,啞伐薩,3,3,-xad,ʃ~ʒ→x,a,d,薩,薩,s,a,-t,sat,sibilant_shift_palatal_s,Sat4,1607_Gewu p.319,Conservative ~1600 x (/ʃ/) -> s-; final -d -> checked -t
+SALE,biblical_old_new_testament,Sale,Biblical-via-Spanish,沙歷,3,1,Sa-,s,a,Ø,沙,沙,s,a,Ø,sa,direct_match,Sa1/sua1,1607_Gewu p.319,Sa- -> sa
+SALE,biblical_old_new_testament,Sale,Biblical-via-Spanish,沙歷,3,2,-le,l,e,Ø,歷,歷,l,i,-k,li̍k,direct_match,Lik8,1607_Gewu p.319,-le -> li̍k
+HEBER,biblical_old_new_testament,Heber,Biblical-via-Spanish,挨默,5,1,He-,Ø,e,Ø,挨,挨,Ø,ai,Ø,ai/e,vowel_glide_adaptation,Ai1/uainn1/ue1,1607_Gewu p.319,Silent h-; e -> ai
+HEBER,biblical_old_new_testament,Heber,Biblical-via-Spanish,挨默,5,2,-ber,b~β,e,ɾ,默,默,b,i,-k,bi̍k,bilabial_voiced_b,Bik8,1607_Gewu p.319,"b- -> b-, final -r -> checked -k"
+FALEG,biblical_old_new_testament,Faleg (Peleg),Biblical-via-Spanish,花慄,6,1,Fa-,f,a,Ø,花,花,h,ua,Ø,hua,f_to_h_substitution,he1/Hua1/Hua5/hue1,1607_Gewu p.319,f- -> hu-
+FALEG,biblical_old_new_testament,Faleg (Peleg),Biblical-via-Spanish,花慄,6,2,-leg,l,e,ɡ,慄,慄,l,i,-k,li̍k,coda_liquid_stop_to_checked_ptk,lak8/Lik4,1607_Gewu p.319,Final -g -> checked -k
+NEMROD,biblical_old_new_testament,Nemrod,Biblical-via-Spanish,林巫巴,5,1,Nem-,n,e,m,林,林,l,i,-m,lîm,liquid_merger_d_l_r,Lim5/na5,1607_Gewu p.320,"n->l, -em -> -im"
+NEMROD,biblical_old_new_testament,Nemrod,Biblical-via-Spanish,林巫巴,5,2,-ro-,ɾ,o,Ø,巫,巫,b,u,Ø,bû,bilabial_voiced_b,Bu5,1607_Gewu p.320,Vulgate Nembroth (-b- epenthetic!) -> bû
+NEMROD,biblical_old_new_testament,Nemrod,Biblical-via-Spanish,林巫巴,5,3,-d,d,a,Ø,巴,巴,p,a,Ø,pa,direct_match,Pa1/pa3,1607_Gewu p.320,Final consonant
+SARUG,biblical_old_new_testament,Sarug,Biblical-via-Spanish,沙駱,3,1,Sa-,s,a,Ø,沙,沙,s,a,Ø,sa,direct_match,Sa1/sua1,1607_Gewu p.324,Sa- -> sa
+SARUG,biblical_old_new_testament,Sarug,Biblical-via-Spanish,沙駱,3,2,-rug,ɾ,u,ɡ,駱,駱,l,o,-k,lo̍k,coda_liquid_stop_to_checked_ptk,loh8/Lok8,1607_Gewu p.324,"r->l, final -g -> checked -k"
+NACOR,biblical_old_new_testament,Nacor,Biblical-via-Spanish,那骨,3,1,Na-,n,a,Ø,那,那,n,a,Ø,ná,direct_match,Lo5/Na2/ta2/to2,1607_Gewu p.324,Na- -> ná
+NACOR,biblical_old_new_testament,Nacor,Biblical-via-Spanish,那骨,3,2,-cor,k,o,ɾ,骨,骨,k,u,-t,kut,coda_liquid_stop_to_checked_ptk,Kut4,1607_Gewu p.324,Final -r -> checked -t
+TARE,biblical_old_new_testament,Taré,Biblical-via-Spanish,燋礼,3,1,Ta-,t,a,Ø,燋,燋,t,a,Ø,ta,direct_match,Tsiau1/ta5/tsau1,1607_Gewu p.324,Colloquial 燋 ta5 for Ta-!
+TARE,biblical_old_new_testament,Taré,Biblical-via-Spanish,燋礼,3,2,-ré,ɾ,e,Ø,礼,禮,l,e,Ø,lé,liquid_merger_d_l_r,glyph 礼: Le2/lue2 || underlying 禮: Le2/lue2,1607_Gewu p.324,-ré -> lé
+ABRAHAM,biblical_old_new_testament,Abraham,Biblical-via-Spanish,啞猫膀漢,4,1,A-,Ø,a,Ø,啞,啞,Ø,a,Ø,a,direct_match,A1/A3/Ik4/Ok4,1606_Bianlan p.261,A- -> a
+ABRAHAM,biblical_old_new_testament,Abraham,Biblical-via-Spanish,啞猫膀漢,4,2,-b(ra)-,bɾ,Ø_epenthetic,Ø,猫,貓,b,a,Ø,bâ,bilabial_voiced_b,glyph 猫: ba5/Biau5/niau1 || underlying 貓: ba5/Biau5/niau1,1606_Bianlan p.261,Br- split: colloquial 猫 bâ for b-!
+ABRAHAM,biblical_old_new_testament,Abraham,Biblical-via-Spanish,啞猫膀漢,4,3,-(b)ra-,ɾ,a,Ø,膀,臘,l,a,-h,la̍h,graphic_shorthand_lah_for_la_ra_da,glyph 膀: Pong5 || underlying 臘: lah8/Lap8/Liap8,1606_Bianlan p.261,Vulgar 臘 for -ra-
+ABRAHAM,biblical_old_new_testament,Abraham,Biblical-via-Spanish,啞猫膀漢,4,4,-ham,Ø,a,m,漢,漢,h,a,-n,hàn,coda_nasal_retention,Han3,1606_Bianlan p.261,Orthographic h- rendered as h- in 漢 hàn
+SARA,biblical_old_new_testament,Sara,Biblical-via-Spanish,沙臘,2,1,Sa-,s,a,Ø,沙,沙,s,a,Ø,sa,direct_match,Sa1/sua1,1607_Gewu p.326,Sa- -> sa
+SARA,biblical_old_new_testament,Sara,Biblical-via-Spanish,沙臘,2,2,-ra,ɾ,a,Ø,臘,臘,l,a,-h,la̍h,liquid_merger_d_l_r,lah8/Lap8/Liap8,1607_Gewu p.326,Explicit 臘 la̍h for -ra!
+ISAAC,biblical_old_new_testament,Isaac,Biblical-via-Spanish,依揀,20,1,I-,Ø,i,Ø,依,依,Ø,i,Ø,i,direct_match,I1,1607_Gewu p.326,I- -> i
+ISAAC,biblical_old_new_testament,Isaac,Biblical-via-Spanish,依揀,20,2,-saac,s,a,k,揀,揀,k,a,-n,kán,direct_match,Kan2/king2/Lian7,1607_Gewu p.326,Woodblock 揀/棟 (for 撒/薩/殺?)
+LOT,biblical_old_new_testament,Lot,Biblical-via-Spanish,罗厨,19,1,Lo-,l,o,Ø,罗,羅,l,o,Ø,lô,direct_match,glyph 罗: Lo5 [var. of 羅] || underlying 羅: Lo5,1607_Gewu p.326,Lo- -> lô
+LOT,biblical_old_new_testament,Lot,Biblical-via-Spanish,罗厨,19,2,-t,coda_epenthesis,Ø_epenthetic,t,厨,廚,t,u,Ø,tû,cluster_epenthesis,glyph 厨: Tu5 || underlying 廚: too5/Tu5,1607_Gewu p.326,Final -t -> epenthetic tû
+ESAU,biblical_old_new_testament,Esaú,Biblical-via-Spanish,依汝宇,2,1,E-,Ø,e,Ø,依,依,Ø,i,Ø,i,vowel_glide_adaptation,I1,1606_Bianlan p.154,E- -> i
+ESAU,biblical_old_new_testament,Esaú,Biblical-via-Spanish,依汝宇,2,2,-sa-,s,a,Ø,汝,沙,s,a,Ø,sa,direct_match,glyph 汝: Ju2/li2/Lu2 || underlying 沙: Sa1/sua1,1606_Bianlan p.154,Woodblock 汝 graphic slip for 沙 (cf. Gewu 沙宇)
+ESAU,biblical_old_new_testament,Esaú,Biblical-via-Spanish,依汝宇,2,3,-ú,Ø,u,Ø,宇,宇,Ø,u,Ø,ú,direct_match,U2,1606_Bianlan p.154,-ú -> ú
+JACOB,biblical_old_new_testament,Jacob,Biblical-via-Spanish,沙果,21,1,Ja-,ʃ~ʒ→x,a,Ø,沙,沙,s,a,Ø,sa,sibilant_shift_palatal_s,Sa1/sua1,1606_Bianlan p.166,Conservative ~1600 Spanish J- (/ʃ~ʒ/) -> Hokkien s- (Gewu)
+JACOB,biblical_old_new_testament,Jacob,Biblical-via-Spanish,沙果,21,2,-cob,k,o,b,果,果,k,o,Ø,kó,direct_match,Ko2/khoo2/Lo7/O2,1606_Bianlan p.166,-co(b) -> kó
+JACOB,biblical_old_new_testament,Jacob,Biblical-via-Spanish,夏各,1,1,Ja-,ʃ~ʒ→x,a,Ø,夏,夏,h,a,Ø,hā,sibilant_shift_velar_h,Ha7/he5/he7,1606_Bianlan p.248,Innovative ~1600 Spanish J- (/x/) -> Hokkien h- (Bianlan)
+JACOB,biblical_old_new_testament,Jacob,Biblical-via-Spanish,夏各,1,2,-cob,k,o,b,各,各,k,o,-k,kok,coda_liquid_stop_to_checked_ptk,Kok4,1606_Bianlan p.248,-cob -> checked kok
+BENJAMIN,biblical_old_new_testament,Benjamín,Biblical-via-Spanish,明沙民,2,1,Ben-,b~β,e,n,明,明,b,i,-ng,bîng,bilabial_voiced_b,Bing5/bin5/ling5/mia5,1607_Gewu p.357,Ben- -> bîng
+BENJAMIN,biblical_old_new_testament,Benjamín,Biblical-via-Spanish,明沙民,2,2,-ja-,ʃ~ʒ→x,a,Ø,沙,沙,s,a,Ø,sa,sibilant_shift_palatal_s,Sa1/sua1,1607_Gewu p.357,Conservative -j- -> s-
+BENJAMIN,biblical_old_new_testament,Benjamín,Biblical-via-Spanish,明沙民,2,3,-mín,m,i,n,民,民,b,i,-n,bîn,denasalization_m_to_b,Bin5,1607_Gewu p.357,-mín -> bîn
+JUDA_PATRIARCH,biblical_old_new_testament,Judá,Biblical-via-Spanish,須腊,5,1,Ju-,ʃ~ʒ→x,u,Ø,須,須,s,u,Ø,su,sibilant_shift_palatal_s,Hue1/Su1,1607_Gewu p.360,Conservative J- -> s-
+JUDA_PATRIARCH,biblical_old_new_testament,Judá,Biblical-via-Spanish,須腊,5,2,-dá,d,a,Ø,腊,臘,l,a,-h,la̍h,liquid_merger_d_l_r,glyph 腊: Sik4 || underlying 臘: lah8/Lap8/Liap8,1607_Gewu p.360,Explicit 腊/臘 la̍h for -dá!
+PUTIFAR,biblical_old_new_testament,Putifar,Biblical-via-Spanish,匏知法,2,1,Pu-,p,u,Ø,匏,匏,p,au,Ø,pâu/pû,direct_match,Pau5/pu5,1607_Gewu p.347,Pu- -> pâu
+PUTIFAR,biblical_old_new_testament,Putifar,Biblical-via-Spanish,匏知法,2,2,-ti-,t,i,Ø,知,知,t,i,Ø,ti,direct_match,Ti1/Ti3/tsai1,1607_Gewu p.347,-ti- -> ti
+PUTIFAR,biblical_old_new_testament,Putifar,Biblical-via-Spanish,匏知法,2,3,-far,f,a,ɾ,法,法,h,ua,-t,huat,f_to_h_substitution,Huat4,1607_Gewu p.347,"f- -> hu-, final -r -> checked -t"
+FARAON,biblical_old_new_testament,Faraón,Biblical-via-Spanish,花腊王,9,1,Fa-,f,a,Ø,花,花,h,ua,Ø,hua,f_to_h_substitution,he1/Hua1/Hua5/hue1,1607_Gewu p.351,Fa- -> hua
+FARAON,biblical_old_new_testament,Faraón,Biblical-via-Spanish,花腊王,9,2,-ra-,ɾ,a,Ø,腊,臘,l,a,-h,la̍h,liquid_merger_d_l_r,glyph 腊: Sik4 || underlying 臘: lah8/Lap8/Liap8,1607_Gewu p.351,Explicit 腊/臘 (and 膀!) = la̍h!
+FARAON,biblical_old_new_testament,Faraón,Biblical-via-Spanish,花腊王,9,3,-ón,Ø,o,n,王,王,Ø,o,-ng,ông,coda_nasal_retention,ng5/Ong5/Ong7,1607_Gewu p.351,Dual phonetic-semantic pun: ông = -ón & 'King'!
+MANASES,biblical_old_new_testament,Manasés,Biblical-via-Spanish,馬拿西氏,1,1,Ma-,m,a,Ø,馬,馬,m,a,Ø,má,direct_match,be2/Ma2,1607_Gewu p.356,Ma- -> má
+MANASES,biblical_old_new_testament,Manasés,Biblical-via-Spanish,馬拿西氏,1,2,-na-,n,a,Ø,拿,拿,n,a,Ø,ná,direct_match,liah8/Na2,1607_Gewu p.356,-na- -> ná
+MANASES,biblical_old_new_testament,Manasés,Biblical-via-Spanish,馬拿西氏,1,3,-sé-,s,e,Ø,西,西,s,e,Ø,se,direct_match,sai1/Se1/si1,1607_Gewu p.356,-sé- -> se
+MANASES,biblical_old_new_testament,Manasés,Biblical-via-Spanish,馬拿西氏,1,4,-s,coda_epenthesis,Ø_epenthetic,s,氏,氏,s,i,Ø,sī,coda_s_to_si_epenthesis,Si7,1607_Gewu p.356,-s -> sī
+EFRAIN,biblical_old_new_testament,Efraín,Biblical-via-Spanish,挨伏來蔭,1,1,E-,Ø,e,Ø,挨,挨,Ø,ai,Ø,ai/e,vowel_glide_adaptation,Ai1/uainn1/ue1,1607_Gewu p.356,E- -> ai
+EFRAIN,biblical_old_new_testament,Efraín,Biblical-via-Spanish,挨伏來蔭,1,2,-f(ra)-,fɾ,Ø_epenthetic,Ø,伏,伏,h,o,-k,ho̍k,f_to_h_substitution,Hok8/Hu7,1607_Gewu p.356,fr- split: f- -> ho̍k
+EFRAIN,biblical_old_new_testament,Efraín,Biblical-via-Spanish,挨伏來蔭,1,3,-(f)ra-,ɾ,a,Ø,來,來,l,ai,Ø,lâi,liquid_merger_d_l_r,Lai5/Lai7,1607_Gewu p.356,-ra- -> lâi
+EFRAIN,biblical_old_new_testament,Efraín,Biblical-via-Spanish,挨伏來蔭,1,4,-ín,Ø,i,n,蔭,蔭,Ø,i,-m,ìm,coda_nasal_retention,Im3,1607_Gewu p.356,Vulgate Ephraim (-m!) -> ìm
+MOISES,biblical_old_new_testament,Moisés,Biblical-via-Spanish,毛以西氏,32,1,Mo-,m,o,Ø,毛,毛,m,ɔ,Ø,mô͘,direct_match,mau5/mng5/Moo5,1606_Bianlan p.276,Mo- -> mô͘
+MOISES,biblical_old_new_testament,Moisés,Biblical-via-Spanish,毛以西氏,32,2,-i-,Ø,i,Ø,以,以,Ø,i,Ø,í,direct_match,I2,1606_Bianlan p.276,-i- -> í
+MOISES,biblical_old_new_testament,Moisés,Biblical-via-Spanish,毛以西氏,32,3,-sé-,s,e,Ø,西,西,s,e,Ø,se,direct_match,sai1/Se1/si1,1606_Bianlan p.276,-sé- -> se
+MOISES,biblical_old_new_testament,Moisés,Biblical-via-Spanish,毛以西氏,32,4,-s,coda_epenthesis,Ø_epenthetic,s,氏,氏,s,i,Ø,sī,coda_s_to_si_epenthesis,Si7,1606_Bianlan p.276,-s -> sī
+AARON,biblical_old_new_testament,Aarón,Biblical-via-Spanish,亜倫,4,1,Aa-,Ø,a,Ø,亜,亞,Ø,a,Ø,a,direct_match,glyph 亜: A1/A3 [var. of 亞] || underlying 亞: A1/A3,1607_Gewu p.381,Aa- -> a
+AARON,biblical_old_new_testament,Aarón,Biblical-via-Spanish,亜倫,4,2,-rón,ɾ,o,n,倫,倫,l,u,-n,lûn,liquid_merger_d_l_r,Lun5,1607_Gewu p.381,-rón -> lûn
+CORE_DATAN_ABIRON,biblical_old_new_testament,Coré / Datán / Abirón,Biblical-via-Spanish,高梨,1,1,Co-,k,o,Ø,高,高,k,o,Ø,ko,direct_match,kau1/Ko1/koo1/kuainn5,1607_Gewu p.399,Co- -> ko
+CORE_DATAN_ABIRON,biblical_old_new_testament,Coré / Datán / Abirón,Biblical-via-Spanish,高梨,1,2,-ré,ɾ,e,Ø,梨,梨,l,e,Ø,lê,liquid_merger_d_l_r,lai5/Le5/li5,1607_Gewu p.399,-ré -> lê
+CORE_DATAN_ABIRON,biblical_old_new_testament,Coré / Datán / Abirón,Biblical-via-Spanish,膀冊,1,1,Da-,d,a,Ø,膀,臘,l,a,-h,la̍h,graphic_shorthand_lah_for_la_ra_da,glyph 膀: Pong5 || underlying 臘: lah8/Lap8/Liap8,1607_Gewu p.399,Vulgar 臘 for Da-
+CORE_DATAN_ABIRON,biblical_old_new_testament,Coré / Datán / Abirón,Biblical-via-Spanish,膀冊,1,2,-tán,t,a,n,冊,丹,t,a,-n,tan,coda_nasal_retention,glyph 冊: tsheh4/Tshik4 || underlying 丹: Tan1,1607_Gewu p.399,Woodblock 冊 slip for 丹 tan
+CORE_DATAN_ABIRON,biblical_old_new_testament,Coré / Datán / Abirón,Biblical-via-Spanish,亜微朗,1,1,A-,Ø,a,Ø,亜,亞,Ø,a,Ø,a,direct_match,glyph 亜: A1/A3 [var. of 亞] || underlying 亞: A1/A3,1607_Gewu p.399,A- -> a
+CORE_DATAN_ABIRON,biblical_old_new_testament,Coré / Datán / Abirón,Biblical-via-Spanish,亜微朗,1,2,-bi-,b~β,i,Ø,微,微,b,i,Ø,bî,bilabial_voiced_b,bi1/Bi5/bui1,1607_Gewu p.399,-bi- -> bî
+CORE_DATAN_ABIRON,biblical_old_new_testament,Coré / Datán / Abirón,Biblical-via-Spanish,亜微朗,1,3,-rón,ɾ,o,n,朗,朗,l,o,-ng,lóng,liquid_merger_d_l_r,lang2/Long2,1607_Gewu p.399,-rón -> lóng
+JOSUE,biblical_old_new_testament,Josué,Biblical-via-Spanish,和稅,5,1,Jo-,ʃ~ʒ→x,o,Ø,和,和,h,o,Ø,hô,sibilant_shift_velar_h,he5/Ho5/Ho7,1607_Gewu p.401,Innovative ~1600 J- (/x/) -> h-
+JOSUE,biblical_old_new_testament,Josué,Biblical-via-Spanish,和稅,5,2,-sué,s,ue,Ø,稅,稅,s,ue,Ø,suè,direct_match,Iat8/se3/Sue3/Thuat4,1607_Gewu p.401,-sué -> suè
+OTONIEL,biblical_old_new_testament,Otoniel,Biblical-via-Spanish,阿多尼乙,2,1,O-,Ø,o,Ø,阿,阿,Ø,o,Ø,o,direct_match,A1/A2/an2/O1,1607_Gewu p.401-402,O- -> o
+OTONIEL,biblical_old_new_testament,Otoniel,Biblical-via-Spanish,阿多尼乙,2,2,-to-,t,o,Ø,多,多,t,o,Ø,to,direct_match,To1/tsue7,1607_Gewu p.401-402,-to- -> to
+OTONIEL,biblical_old_new_testament,Otoniel,Biblical-via-Spanish,阿多尼乙,2,3,-ni-,n,i,Ø,尼,尼,n,i,Ø,nî,direct_match,Le7/Lik4/li5/Ni5,1607_Gewu p.401-402,-ni- -> nî
+OTONIEL,biblical_old_new_testament,Otoniel,Biblical-via-Spanish,阿多尼乙,2,4,-el,Ø,e,l,乙,乙,Ø,i,-t,it,coda_liquid_stop_to_checked_ptk,It4,1607_Gewu p.401-402,-el -> checked it
+AOD,biblical_old_new_testament,Aod (Ehud),Biblical-via-Spanish,哀鬱,2,1,A-,Ø,a,Ø,哀,哀,Ø,ai,Ø,ai,direct_match,Ai1,1607_Gewu p.402,A- -> ai
+AOD,biblical_old_new_testament,Aod (Ehud),Biblical-via-Spanish,哀鬱,2,2,-od,Ø,o,d,鬱,鬱,Ø,u,-t,ut,coda_liquid_stop_to_checked_ptk,eh8/Ut4,1607_Gewu p.402,-od -> checked ut
+BARAC,biblical_old_new_testament,Barac,Biblical-via-Spanish,貓六交,1,1,Ba-,b~β,a,Ø,貓,貓,b,a,Ø,bâ,bilabial_voiced_b,ba5/Biau5/niau1,1607_Gewu p.402,Colloquial 貓 bâ for Ba-
+BARAC,biblical_old_new_testament,Barac,Biblical-via-Spanish,貓六交,1,2,-ra-,ɾ,a,Ø,六,六,l,io,-k,lio̍k,liquid_merger_d_l_r,lak8/Liok8/liuh8,1607_Gewu p.402,-ra- -> lio̍k
+BARAC,biblical_old_new_testament,Barac,Biblical-via-Spanish,貓六交,1,3,-c,coda_epenthesis,Ø_epenthetic,k,交,交,k,a,Ø,ka,cluster_epenthesis,ka1/Kau1,1607_Gewu p.402,Final -c -> epenthetic ka
+DEBORA,biblical_old_new_testament,Débora,Biblical-via-Spanish,黎巫勝,1,1,Dé-,d,e,Ø,黎,黎,l,e,Ø,lê,liquid_merger_d_l_r,Le5,1607_Gewu p.402,Dé- -> lê
+DEBORA,biblical_old_new_testament,Débora,Biblical-via-Spanish,黎巫勝,1,2,-bo-,b~β,o,Ø,巫,巫,b,u,Ø,bû,bilabial_voiced_b,Bu5,1607_Gewu p.402,-bo- -> bû
+DEBORA,biblical_old_new_testament,Débora,Biblical-via-Spanish,黎巫勝,1,3,-ra,ɾ,a,Ø,勝,臘,l,a,-h,la̍h,graphic_shorthand_lah_for_la_ra_da,glyph 勝: Sing1/Sing3 || underlying 臘: lah8/Lap8/Liap8,1607_Gewu p.402,Vulgar 臘 for -ra
+GEDEON,biblical_old_new_testament,Gedeón,Biblical-via-Spanish,奚黎王,1,1,Ge-,ʃ~ʒ→x,e,Ø,奚,奚,h,e,Ø,he,sibilant_shift_velar_h,He5,1607_Gewu p.402,Innovative g(e) (/x/) -> he
+GEDEON,biblical_old_new_testament,Gedeón,Biblical-via-Spanish,奚黎王,1,2,-de-,d,e,Ø,黎,黎,l,e,Ø,lê,liquid_merger_d_l_r,Le5,1607_Gewu p.402,-de- -> lê
+GEDEON,biblical_old_new_testament,Gedeón,Biblical-via-Spanish,奚黎王,1,3,-ón,Ø,o,n,王,王,Ø,o,-ng,ông,coda_nasal_retention,ng5/Ong5/Ong7,1607_Gewu p.402,-ón -> ông
+ABIMELEC,biblical_old_new_testament,Abimelec,Biblical-via-Spanish,啞微冥歷,1,1,A-,Ø,a,Ø,啞,啞,Ø,a,Ø,a,direct_match,A1/A3/Ik4/Ok4,1607_Gewu p.402,A- -> a
+ABIMELEC,biblical_old_new_testament,Abimelec,Biblical-via-Spanish,啞微冥歷,1,2,-bi-,b~β,i,Ø,微,微,b,i,Ø,bî,bilabial_voiced_b,bi1/Bi5/bui1,1607_Gewu p.402,-bi- -> bî
+ABIMELEC,biblical_old_new_testament,Abimelec,Biblical-via-Spanish,啞微冥歷,1,3,-me-,m,e,Ø,冥,冥,b,i,-ng,bîng/mî,denasalization_m_to_b,Bing5/king1/mi5,1607_Gewu p.402,-me- -> bîng/mî
+ABIMELEC,biblical_old_new_testament,Abimelec,Biblical-via-Spanish,啞微冥歷,1,4,-lec,l,e,k,歷,歷,l,i,-k,li̍k,coda_liquid_stop_to_checked_ptk,Lik8,1607_Gewu p.402,Final -c -> checked -k
+TOLA,biblical_old_new_testament,Tola,Biblical-via-Spanish,倒勝,2,1,To-,t,o,Ø,倒,倒,t,o,Ø,tó,direct_match,tau2/To2/to3/thoh8,1607_Gewu p.402,To- -> tó
+TOLA,biblical_old_new_testament,Tola,Biblical-via-Spanish,倒勝,2,2,-la,l,a,Ø,勝,臘,l,a,-h,la̍h,graphic_shorthand_lah_for_la_ra_da,glyph 勝: Sing1/Sing3 || underlying 臘: lah8/Lap8/Liap8,1607_Gewu p.402,Vulgar 臘 for -la
+ABESAN,biblical_old_new_testament,Abesán (Ibzán),Biblical-via-Spanish,啞迷產,1,1,A-,Ø,a,Ø,啞,啞,Ø,a,Ø,a,direct_match,A1/A3/Ik4/Ok4,1607_Gewu p.403,A- -> a
+ABESAN,biblical_old_new_testament,Abesán (Ibzán),Biblical-via-Spanish,啞迷產,1,2,-be-,b~β,e,Ø,迷,迷,b,e,Ø,bê,bilabial_voiced_b,be2/Be5/bi1,1607_Gewu p.403,-be- -> bê
+ABESAN,biblical_old_new_testament,Abesán (Ibzán),Biblical-via-Spanish,啞迷產,1,3,-sán,s,a,n,產,產,s,a,-n,sán,coda_nasal_retention,San2/suann2,1607_Gewu p.403,-sán -> sán
+AHIALON,biblical_old_new_testament,Ahialón (Elón),Biblical-via-Spanish,啞希朗,1,1,A-,Ø,a,Ø,啞,啞,Ø,a,Ø,a,direct_match,A1/A3/Ik4/Ok4,1607_Gewu p.403,A- -> a
+AHIALON,biblical_old_new_testament,Ahialón (Elón),Biblical-via-Spanish,啞希朗,1,2,-hia-,Ø,ia,Ø,希,希,h,i,Ø,hi,direct_match,Hi1,1607_Gewu p.403,Vulgate -hia- -> hi
+AHIALON,biblical_old_new_testament,Ahialón (Elón),Biblical-via-Spanish,啞希朗,1,3,-lón,l,o,n,朗,朗,l,o,-ng,lóng,coda_nasal_retention,lang2/Long2,1607_Gewu p.403,-lón -> lóng
+ABDON,biblical_old_new_testament,Abdón,Biblical-via-Spanish,押朗,2,1,Ab-,Ø,a,b,押,押,Ø,a,-p,ap,coda_liquid_stop_to_checked_ptk,ah4/Ap4,1607_Gewu p.403,Coda -b -> checked -p in ap!
+ABDON,biblical_old_new_testament,Abdón,Biblical-via-Spanish,押朗,2,2,-dón,d,o,n,朗,朗,l,o,-ng,lóng,liquid_merger_d_l_r,lang2/Long2,1607_Gewu p.403,-dón -> lóng
+SANSON,biblical_old_new_testament,Sansón,Biblical-via-Spanish,三順,1,1,San-,s,a,n,三,三,s,a,-m,sam,coda_nasal_retention,sann1/Sam1/Sam3,1607_Gewu p.403,Vulgate Samson (-m!) -> sam
+SANSON,biblical_old_new_testament,Sansón,Biblical-via-Spanish,三順,1,2,-són,s,o,n,順,順,s,u,-n,sūn,coda_nasal_retention,Sun7,1607_Gewu p.403,-són -> sūn
+HELI,biblical_old_new_testament,Helí,Biblical-via-Spanish,奚里,1,1,He-,Ø,e,Ø,奚,奚,h,e,Ø,he,direct_match,He5,1607_Gewu p.403,Vulgate orthographic H- -> h-
+HELI,biblical_old_new_testament,Helí,Biblical-via-Spanish,奚里,1,2,-lí,l,i,Ø,里,里,l,i,Ø,lí,direct_match,Li2,1607_Gewu p.403,-lí -> lí
+SAUL,biblical_old_new_testament,Saúl,Biblical-via-Spanish,沙鬱,3,1,Sa-,s,a,Ø,沙,沙,s,a,Ø,sa,direct_match,Sa1/sua1,1607_Gewu p.403,Sa- -> sa
+SAUL,biblical_old_new_testament,Saúl,Biblical-via-Spanish,沙鬱,3,2,-úl,Ø,u,l,鬱,鬱,Ø,u,-t,ut,coda_liquid_stop_to_checked_ptk,eh8/Ut4,1607_Gewu p.403,Final -l -> checked -t in ut!
+DAVID,biblical_old_new_testament,David,Biblical-via-Spanish,勝蜜,15,1,Da-,d,a,Ø,勝,臘,l,a,-h,la̍h,graphic_shorthand_lah_for_la_ra_da,glyph 勝: Sing1/Sing3 || underlying 臘: lah8/Lap8/Liap8,1606_Bianlan p.148,Vulgar 臘 for Da- (l- merger)
+DAVID,biblical_old_new_testament,David,Biblical-via-Spanish,勝蜜,15,2,-vid,b~β,i,d,蜜,蜜,b,i,-t,bi̍t,coda_liquid_stop_to_checked_ptk,Bit8,1606_Bianlan p.148,"v- -> b-, final -d -> checked -t!"
+ABSALON,biblical_old_new_testament,Absalón,Biblical-via-Spanish,押沙郎,2,1,Ab-,Ø,a,b,押,押,Ø,a,-p,ap,coda_liquid_stop_to_checked_ptk,ah4/Ap4,1606_Bianlan p.428,Coda -b -> checked -p
+ABSALON,biblical_old_new_testament,Absalón,Biblical-via-Spanish,押沙郎,2,2,-sa-,s,a,Ø,沙,沙,s,a,Ø,sa,direct_match,Sa1/sua1,1606_Bianlan p.428,-sa- -> sa
+ABSALON,biblical_old_new_testament,Absalón,Biblical-via-Spanish,押沙郎,2,3,-lón,l,o,n,郎,郎,l,o,-ng,lông,coda_nasal_retention,Long5/nng5,1606_Bianlan p.428,-lón -> lông
+SALOMON,biblical_old_new_testament,Salomón,Biblical-via-Spanish,沙羅汶,5,1,Sa-,s,a,Ø,沙,沙,s,a,Ø,sa,direct_match,Sa1/sua1,1607_Gewu p.56,Sa- -> sa
+SALOMON,biblical_old_new_testament,Salomón,Biblical-via-Spanish,沙羅汶,5,2,-lo-,l,o,Ø,羅,羅,l,o,Ø,lô,direct_match,Lo5,1607_Gewu p.56,-lo- -> lô
+SALOMON,biblical_old_new_testament,Salomón,Biblical-via-Spanish,沙羅汶,5,3,-món,m,o,n,汶,汶,b,u,-n,bûn,denasalization_m_to_b,Bun5/Bun7,1607_Gewu p.56,-món -> bûn
+ROBOAM,biblical_old_new_testament,Roboam,Biblical-via-Spanish,羅磨胃,1,1,Ro-,r,o,Ø,羅,羅,l,o,Ø,lô,liquid_merger_d_l_r,Lo5,1607_Gewu p.405,Ro- -> lô
+ROBOAM,biblical_old_new_testament,Roboam,Biblical-via-Spanish,羅磨胃,1,2,-bo-,b~β,o,Ø,磨,磨,b,o,Ø,bō/mô͘,bilabial_voiced_b,Bo7/bua5/Moo5,1607_Gewu p.405,-bo- -> bō
+ROBOAM,biblical_old_new_testament,Roboam,Biblical-via-Spanish,羅磨胃,1,3,-am,Ø,a,m,胃,胃,Ø,ui,Ø,uī,vowel_glide_adaptation,Ui7,1607_Gewu p.405,Final syllable
+ABIAS,biblical_old_new_testament,Abías,Biblical-via-Spanish,啞美耶氏,2,1,A-,Ø,a,Ø,啞,啞,Ø,a,Ø,a,direct_match,A1/A3/Ik4/Ok4,1607_Gewu p.405,A- -> a
+ABIAS,biblical_old_new_testament,Abías,Biblical-via-Spanish,啞美耶氏,2,2,-bí-,b~β,i,Ø,美,美,b,i,Ø,bí,bilabial_voiced_b,Bi2/sui2,1607_Gewu p.405,-bí- -> bí
+ABIAS,biblical_old_new_testament,Abías,Biblical-via-Spanish,啞美耶氏,2,3,-a-,Ø,a,Ø,耶,耶,Ø,ia,Ø,iâ,vowel_glide_adaptation,Ia5,1607_Gewu p.405,-a- -> iâ
+ABIAS,biblical_old_new_testament,Abías,Biblical-via-Spanish,啞美耶氏,2,4,-s,coda_epenthesis,Ø_epenthetic,s,氏,氏,s,i,Ø,sī,coda_s_to_si_epenthesis,Si7,1607_Gewu p.405,-s -> sī
+ASA,biblical_old_new_testament,Asá,Biblical-via-Spanish,啞沙,2,1,A-,Ø,a,Ø,啞,啞,Ø,a,Ø,a,direct_match,A1/A3/Ik4/Ok4,1607_Gewu p.405,A- -> a
+ASA,biblical_old_new_testament,Asá,Biblical-via-Spanish,啞沙,2,2,-sá,s,a,Ø,沙,沙,s,a,Ø,sa,direct_match,Sa1/sua1,1607_Gewu p.405,-sá -> sa
+JOSAFAT,biblical_old_new_testament,Josafat (Rey / Valle de Josafat),Biblical-via-Spanish,吕沙花伐,1,1,Jo-,ʃ~ʒ→x,o,Ø,吕,呂,l,u,Ø,lū,liquid_merger_d_l_r,glyph 吕: Lu7 [var. of 呂] || underlying 呂: Lu7,1607_Gewu p.521,Io-/Jo- -> lū
+JOSAFAT,biblical_old_new_testament,Josafat (Rey / Valle de Josafat),Biblical-via-Spanish,吕沙花伐,1,2,-sa-,s,a,Ø,沙,沙,s,a,Ø,sa,direct_match,Sa1/sua1,1607_Gewu p.521,-sa- -> sa
+JOSAFAT,biblical_old_new_testament,Josafat (Rey / Valle de Josafat),Biblical-via-Spanish,吕沙花伐,1,3,-fa-,f,a,Ø,花,花,h,ua,Ø,hua,f_to_h_substitution,he1/Hua1/Hua5/hue1,1607_Gewu p.521,f- -> hu-
+JOSAFAT,biblical_old_new_testament,Josafat (Rey / Valle de Josafat),Biblical-via-Spanish,吕沙花伐,1,4,-fat,f,a,t,伐,伐,h,ua,-t,hua̍t,coda_liquid_stop_to_checked_ptk,Huat8,1607_Gewu p.521,Final -t -> checked -t!
+JORAM,biblical_old_new_testament,Joram,Biblical-via-Spanish,邀南,1,1,Jo-,ʃ~ʒ→x,o,Ø,邀,邀,Ø,iau,Ø,iau,vowel_glide_adaptation,Hiau1/Iau1/io1,1607_Gewu p.405,Latin Io- -> iau
+JORAM,biblical_old_new_testament,Joram,Biblical-via-Spanish,邀南,1,2,-ram,ɾ,a,m,南,南,l,a,-m,lâm,liquid_merger_d_l_r,Lam5/lan5,1607_Gewu p.405,-ram -> lâm (-m preserved!)
+ATALIA,biblical_old_new_testament,Atalía,Biblical-via-Spanish,啞礁里耶,1,1,A-,Ø,a,Ø,啞,啞,Ø,a,Ø,a,direct_match,A1/A3/Ik4/Ok4,1607_Gewu p.405,A- -> a
+ATALIA,biblical_old_new_testament,Atalía,Biblical-via-Spanish,啞礁里耶,1,2,-ta-,t,a,Ø,礁,礁,t,a,Ø,ta,direct_match,Tsiau1/Tsiau5/Ta1,1607_Gewu p.405,Colloquial 礁 ta
+ATALIA,biblical_old_new_testament,Atalía,Biblical-via-Spanish,啞礁里耶,1,3,-lí-,l,i,Ø,里,里,l,i,Ø,lí,direct_match,Li2,1607_Gewu p.405,-lí- -> lí
+ATALIA,biblical_old_new_testament,Atalía,Biblical-via-Spanish,啞礁里耶,1,4,-a,Ø,a,Ø,耶,耶,Ø,ia,Ø,iâ,vowel_glide_adaptation,Ia5,1607_Gewu p.405,-a -> iâ
+JOAS,biblical_old_new_testament,Joás,Biblical-via-Spanish,華氏,1,1,Joá-,ʃ~ʒ→x,ua,Ø,華,華,h,ua,Ø,hua,sibilant_shift_velar_h,Hua1/Hua3/Hua5,1607_Gewu p.406,Innovative J- (/x/) -> h- + ua
+JOAS,biblical_old_new_testament,Joás,Biblical-via-Spanish,華氏,1,2,-s,coda_epenthesis,Ø_epenthetic,s,氏,氏,s,i,Ø,sī,coda_s_to_si_epenthesis,Si7,1607_Gewu p.406,-s -> sī
+AMASIAS,biblical_old_new_testament,Amasías,Biblical-via-Spanish,啞麻施耶氏,1,1,A-,Ø,a,Ø,啞,啞,Ø,a,Ø,a,direct_match,A1/A3/Ik4/Ok4,1607_Gewu p.406,A- -> a
+AMASIAS,biblical_old_new_testament,Amasías,Biblical-via-Spanish,啞麻施耶氏,1,2,-ma-,m,a,Ø,麻,麻,m,a,Ø,mâ,direct_match,Ba5/Ma5/Moo5/mua5,1607_Gewu p.406,-ma- -> mâ
+AMASIAS,biblical_old_new_testament,Amasías,Biblical-via-Spanish,啞麻施耶氏,1,3,-sí-,s,i,Ø,施,施,s,i,Ø,si,direct_match,I5/Inn7/Si1/Si3,1607_Gewu p.406,-sí- -> si
+AMASIAS,biblical_old_new_testament,Amasías,Biblical-via-Spanish,啞麻施耶氏,1,4,-a-,Ø,a,Ø,耶,耶,Ø,ia,Ø,iâ,vowel_glide_adaptation,Ia5,1607_Gewu p.406,-a- -> iâ
+AMASIAS,biblical_old_new_testament,Amasías,Biblical-via-Spanish,啞麻施耶氏,1,5,-s,coda_epenthesis,Ø_epenthetic,s,氏,氏,s,i,Ø,sī,coda_s_to_si_epenthesis,Si7,1607_Gewu p.406,-s -> sī
+AZARIAS,biblical_old_new_testament,Azarías,Biblical-via-Spanish,啞沙里啞氏,1,1,A-,Ø,a,Ø,啞,啞,Ø,a,Ø,a,direct_match,A1/A3/Ik4/Ok4,1607_Gewu p.406,A- -> a
+AZARIAS,biblical_old_new_testament,Azarías,Biblical-via-Spanish,啞沙里啞氏,1,2,-za-,ts~s̪,a,Ø,沙,沙,s,a,Ø,sa,direct_match,Sa1/sua1,1607_Gewu p.406,-za- -> sa
+AZARIAS,biblical_old_new_testament,Azarías,Biblical-via-Spanish,啞沙里啞氏,1,3,-rí-,ɾ,i,Ø,里,里,l,i,Ø,lí,liquid_merger_d_l_r,Li2,1607_Gewu p.406,-rí- -> lí
+AZARIAS,biblical_old_new_testament,Azarías,Biblical-via-Spanish,啞沙里啞氏,1,4,-a-,Ø,a,Ø,啞,啞,Ø,a,Ø,a,direct_match,A1/A3/Ik4/Ok4,1607_Gewu p.406,-a- -> a
+AZARIAS,biblical_old_new_testament,Azarías,Biblical-via-Spanish,啞沙里啞氏,1,5,-s,coda_epenthesis,Ø_epenthetic,s,氏,氏,s,i,Ø,sī,coda_s_to_si_epenthesis,Si7,1607_Gewu p.406,-s -> sī
+JOATAN,biblical_old_new_testament,Joatán (Jotam),Biblical-via-Spanish,扶華談,1,1,Jo-,ʃ~ʒ→x,o,Ø,扶,扶,h,u,Ø,hû,sibilant_shift_velar_h,Hu5,1607_Gewu p.406,Innovative J- (/x/) -> h-
+JOATAN,biblical_old_new_testament,Joatán (Jotam),Biblical-via-Spanish,扶華談,1,2,-a-,Ø,a,Ø,華,華,h,ua,Ø,hua,vowel_glide_adaptation,Hua1/Hua3/Hua5,1607_Gewu p.406,Glide -oa- -> hua
+JOATAN,biblical_old_new_testament,Joatán (Jotam),Biblical-via-Spanish,扶華談,1,3,-tam,t,a,m,談,談,t,a,-m,tâm,coda_nasal_retention,Tam5/than5,1607_Gewu p.406,Vulgate Ioatham (-m!) -> tâm
+ACAZ,biblical_old_new_testament,Acaz,Biblical-via-Spanish,啞膠氏,1,1,A-,Ø,a,Ø,啞,啞,Ø,a,Ø,a,direct_match,A1/A3/Ik4/Ok4,1607_Gewu p.406,A- -> a
+ACAZ,biblical_old_new_testament,Acaz,Biblical-via-Spanish,啞膠氏,1,2,-ca-,k,a,Ø,膠,膠,k,a,Ø,ka,direct_match,ka1/Kau1,1607_Gewu p.406,Colloquial 膠 ka
+ACAZ,biblical_old_new_testament,Acaz,Biblical-via-Spanish,啞膠氏,1,3,-z,coda_epenthesis,Ø_epenthetic,s̪~z,氏,氏,s,i,Ø,sī,coda_s_to_si_epenthesis,Si7,1607_Gewu p.406,-z -> sī
+EZEQUIAS,biblical_old_new_testament,Ezequías,Biblical-via-Spanish,挨西已耶氏,1,1,E-,Ø,e,Ø,挨,挨,Ø,ai,Ø,ai/e,vowel_glide_adaptation,Ai1/uainn1/ue1,1607_Gewu p.400,E- -> ai
+EZEQUIAS,biblical_old_new_testament,Ezequías,Biblical-via-Spanish,挨西已耶氏,1,2,-ze-,ts~s̪,e,Ø,西,西,s,e,Ø,se,direct_match,sai1/Se1/si1,1607_Gewu p.400,-ze- -> se
+EZEQUIAS,biblical_old_new_testament,Ezequías,Biblical-via-Spanish,挨西已耶氏,1,3,-quí-,k,i,Ø,已,己,k,i,Ø,kí,direct_match,glyph 已: I2 || underlying 己: Ki2/ki7,1607_Gewu p.400,-quí- -> kí (已/己 woodblock interchangeable)
+EZEQUIAS,biblical_old_new_testament,Ezequías,Biblical-via-Spanish,挨西已耶氏,1,4,-a-,Ø,a,Ø,耶,耶,Ø,ia,Ø,iâ,vowel_glide_adaptation,Ia5,1607_Gewu p.400,-a- -> iâ
+EZEQUIAS,biblical_old_new_testament,Ezequías,Biblical-via-Spanish,挨西已耶氏,1,5,-s,coda_epenthesis,Ø_epenthetic,s,氏,氏,s,i,Ø,sī,coda_s_to_si_epenthesis,Si7,1607_Gewu p.400,-s -> sī
+AMON,biblical_old_new_testament,Amón,Biblical-via-Spanish,啞汶,1,1,A-,Ø,a,Ø,啞,啞,Ø,a,Ø,a,direct_match,A1/A3/Ik4/Ok4,1607_Gewu p.406,A- -> a
+AMON,biblical_old_new_testament,Amón,Biblical-via-Spanish,啞汶,1,2,-món,m,o,n,汶,汶,b,u,-n,bûn,denasalization_m_to_b,Bun5/Bun7,1607_Gewu p.406,-món -> bûn
+JOSIAS,biblical_old_new_testament,Josías,Biblical-via-Spanish,唆始耶氏,1,1,Jo-,ʃ~ʒ→x,o,Ø,唆,唆,s,o,Ø,so,sibilant_shift_palatal_s,So1/so7,1607_Gewu p.406,Conservative J- -> s-
+JOSIAS,biblical_old_new_testament,Josías,Biblical-via-Spanish,唆始耶氏,1,2,-sí-,s,i,Ø,始,始,s,i,Ø,sí,direct_match,Si2,1607_Gewu p.406,-sí- -> sí
+JOSIAS,biblical_old_new_testament,Josías,Biblical-via-Spanish,唆始耶氏,1,3,-a-,Ø,a,Ø,耶,耶,Ø,ia,Ø,iâ,vowel_glide_adaptation,Ia5,1607_Gewu p.406,-a- -> iâ
+JOSIAS,biblical_old_new_testament,Josías,Biblical-via-Spanish,唆始耶氏,1,4,-s,coda_epenthesis,Ø_epenthetic,s,氏,氏,s,i,Ø,sī,coda_s_to_si_epenthesis,Si7,1607_Gewu p.406,-s -> sī
+JOACAZ,biblical_old_new_testament,Joacaz,Biblical-via-Spanish,唆啞咬氏,1,1,Jo-,ʃ~ʒ→x,o,Ø,唆,唆,s,o,Ø,so,sibilant_shift_palatal_s,So1/so7,1607_Gewu p.407,Conservative J- -> s-
+JOACAZ,biblical_old_new_testament,Joacaz,Biblical-via-Spanish,唆啞咬氏,1,2,-a-,Ø,a,Ø,啞,啞,Ø,a,Ø,a,direct_match,A1/A3/Ik4/Ok4,1607_Gewu p.407,-a- -> a
+JOACAZ,biblical_old_new_testament,Joacaz,Biblical-via-Spanish,唆啞咬氏,1,3,-ca-,k,a,Ø,咬,咬,k,a,Ø,ka,direct_match,ka1/ka7/Kau1/kau2,1607_Gewu p.407,Colloquial 咬 ka1
+JOACAZ,biblical_old_new_testament,Joacaz,Biblical-via-Spanish,唆啞咬氏,1,4,-z,coda_epenthesis,Ø_epenthetic,s̪~z,氏,氏,s,i,Ø,sī,coda_s_to_si_epenthesis,Si7,1607_Gewu p.407,-z -> sī
+JOAQUIN,biblical_old_new_testament,Joaquín (Rey / Padre de María),Biblical-via-Spanish,華錦,1,1,Joa-,ʃ~ʒ→x,ua,Ø,華,華,h,ua,Ø,hua,sibilant_shift_velar_h,Hua1/Hua3/Hua5,1607_Gewu p.416,Innovative J- (/x/) -> h- + ua
+JOAQUIN,biblical_old_new_testament,Joaquín (Rey / Padre de María),Biblical-via-Spanish,華錦,1,2,-quín,k,i,n,錦,錦,k,i,-m,kím,coda_nasal_retention,Gim2/Kim2,1607_Gewu p.416,Vulgate Ioachim (-m!) -> kím (vs 謹 kín)
+SEDECIAS,biblical_old_new_testament,Sedecías,Biblical-via-Spanish,西黎已啞氏,2,1,Se-,s,e,Ø,西,西,s,e,Ø,se,direct_match,sai1/Se1/si1,1607_Gewu p.407,Se- -> se
+SEDECIAS,biblical_old_new_testament,Sedecías,Biblical-via-Spanish,西黎已啞氏,2,2,-de-,d,e,Ø,黎,黎,l,e,Ø,lê,liquid_merger_d_l_r,Le5,1607_Gewu p.407,-de- -> lê
+SEDECIAS,biblical_old_new_testament,Sedecías,Biblical-via-Spanish,西黎已啞氏,2,3,-cí-,ts~s̪,i,Ø,已,己,k,i,Ø,kí,direct_match,glyph 已: I2 || underlying 己: Ki2/ki7,1607_Gewu p.407,Latin/Greek Sedekias (-ki-) -> kí
+SEDECIAS,biblical_old_new_testament,Sedecías,Biblical-via-Spanish,西黎已啞氏,2,4,-a-,Ø,a,Ø,啞,啞,Ø,a,Ø,a,direct_match,A1/A3/Ik4/Ok4,1607_Gewu p.407,-a- -> a
+SEDECIAS,biblical_old_new_testament,Sedecías,Biblical-via-Spanish,西黎已啞氏,2,5,-s,coda_epenthesis,Ø_epenthetic,s,氏,氏,s,i,Ø,sī,coda_s_to_si_epenthesis,Si7,1607_Gewu p.407,-s -> sī
+NABUCODONOSOR,biblical_old_new_testament,Nabucodonosor,Biblical-via-Spanish,那巫高儒羅梭,1,1,Na-,n,a,Ø,那,那,n,a,Ø,ná,direct_match,Lo5/Na2/ta2/to2,1607_Gewu p.407,Na- -> ná
+NABUCODONOSOR,biblical_old_new_testament,Nabucodonosor,Biblical-via-Spanish,那巫高儒羅梭,1,2,-bu-,b~β,u,Ø,巫,巫,b,u,Ø,bû,bilabial_voiced_b,Bu5,1607_Gewu p.407,-bu- -> bû
+NABUCODONOSOR,biblical_old_new_testament,Nabucodonosor,Biblical-via-Spanish,那巫高儒羅梭,1,3,-co-,k,o,Ø,高,高,k,o,Ø,ko,direct_match,kau1/Ko1/koo1/kuainn5,1607_Gewu p.407,-co- -> ko
+NABUCODONOSOR,biblical_old_new_testament,Nabucodonosor,Biblical-via-Spanish,那巫高儒羅梭,1,4,-do-,d,o,Ø,儒,儒,j,u,Ø,jû/lô,liquid_merger_d_l_r,Ju5,1607_Gewu p.407,-do- -> jû
+NABUCODONOSOR,biblical_old_new_testament,Nabucodonosor,Biblical-via-Spanish,那巫高儒羅梭,1,5,-no-,n,o,Ø,羅,羅,l,o,Ø,lô,liquid_merger_d_l_r,Lo5,1607_Gewu p.407,-no- -> lô
+NABUCODONOSOR,biblical_old_new_testament,Nabucodonosor,Biblical-via-Spanish,那巫高儒羅梭,1,6,-sor,s,o,ɾ,梭,梭,s,o,Ø,so,direct_match,So1,1607_Gewu p.407,-sor -> so
+CIRO,biblical_old_new_testament,Ciro,Classical-via-Spanish,施羅,1,1,Ci-,ts~s̪,i,Ø,施,施,s,i,Ø,si,direct_match,I5/Inn7/Si1/Si3,1607_Gewu p.408,Ci- -> si
+CIRO,biblical_old_new_testament,Ciro,Classical-via-Spanish,施羅,1,2,-ro,ɾ,o,Ø,羅,羅,l,o,Ø,lô,liquid_merger_d_l_r,Lo5,1607_Gewu p.408,-ro -> lô
+ZOROBABEL,biblical_old_new_testament,Zorobabel,Biblical-via-Spanish,唆羅貓蜜,1,1,Zo-,ts~s̪,o,Ø,唆,唆,s,o,Ø,so,direct_match,So1/so7,1607_Gewu p.408,Zo- -> so
+ZOROBABEL,biblical_old_new_testament,Zorobabel,Biblical-via-Spanish,唆羅貓蜜,1,2,-ro-,ɾ,o,Ø,羅,羅,l,o,Ø,lô,liquid_merger_d_l_r,Lo5,1607_Gewu p.408,-ro- -> lô
+ZOROBABEL,biblical_old_new_testament,Zorobabel,Biblical-via-Spanish,唆羅貓蜜,1,3,-ba-,b~β,a,Ø,貓,貓,b,a,Ø,bâ,bilabial_voiced_b,ba5/Biau5/niau1,1607_Gewu p.408,Colloquial 貓 bâ for -ba-
+ZOROBABEL,biblical_old_new_testament,Zorobabel,Biblical-via-Spanish,唆羅貓蜜,1,4,-bel,b~β,e,l,蜜,蜜,b,i,-t,bi̍t,coda_liquid_stop_to_checked_ptk,Bit8,1607_Gewu p.408,"b->b, final -l -> checked -t"
+ASUERO,biblical_old_new_testament,Asuero,Biblical-via-Spanish,啞衰洛,1,1,A-,Ø,a,Ø,啞,啞,Ø,a,Ø,a,direct_match,A1/A3/Ik4/Ok4,1606_Bianlan p.376,A- -> a
+ASUERO,biblical_old_new_testament,Asuero,Biblical-via-Spanish,啞衰洛,1,2,-sue-,s,ue,Ø,衰,衰,s,ue,Ø,sue,direct_match,Sue1/Sui1,1606_Bianlan p.376,-sue- -> sue
+ASUERO,biblical_old_new_testament,Asuero,Biblical-via-Spanish,啞衰洛,1,3,-ro,ɾ,o,Ø,洛,洛,l,o,-k,lo̍k,liquid_merger_d_l_r,Lok8,1606_Bianlan p.376,-ro -> lo̍k
+ALEJANDRO,biblical_old_new_testament,Alejandro (Magno / Janneo) & Alejandra,Classical-via-Spanish,啞黎山羅,1,1,A-,Ø,a,Ø,啞,啞,Ø,a,Ø,a,direct_match,A1/A3/Ik4/Ok4,1607_Gewu p.408,A- -> a
+ALEJANDRO,biblical_old_new_testament,Alejandro (Magno / Janneo) & Alejandra,Classical-via-Spanish,啞黎山羅,1,2,-le-,l,e,Ø,黎,黎,l,e,Ø,lê,direct_match,Le5,1607_Gewu p.408,-le- -> lê
+ALEJANDRO,biblical_old_new_testament,Alejandro (Magno / Janneo) & Alejandra,Classical-via-Spanish,啞黎山羅,1,3,-jan-,ʃ~ʒ→x,a,n,山,山,s,a,-n,san,sibilant_shift_palatal_s,sam1/San1/sian1/suann1,1607_Gewu p.408,Conservative -j- (/ʃ~ʒ/) -> s- in 山 san
+ALEJANDRO,biblical_old_new_testament,Alejandro (Magno / Janneo) & Alejandra,Classical-via-Spanish,啞黎山羅,1,4,-dro,dɾ,o,Ø,羅,羅,l,o,Ø,lô,liquid_merger_d_l_r,Lo5,1607_Gewu p.408,-dro -> lô
+ALEJANDRO,biblical_old_new_testament,Alejandro (Magno / Janneo) & Alejandra,Classical-via-Spanish,啞黎双勝,2,1,A-,Ø,a,Ø,啞,啞,Ø,a,Ø,a,direct_match,A1/A3/Ik4/Ok4,1607_Gewu p.412,A- -> a
+ALEJANDRO,biblical_old_new_testament,Alejandro (Magno / Janneo) & Alejandra,Classical-via-Spanish,啞黎双勝,2,2,-le-,l,e,Ø,黎,黎,l,e,Ø,lê,direct_match,Le5,1607_Gewu p.412,-le- -> lê
+ALEJANDRO,biblical_old_new_testament,Alejandro (Magno / Janneo) & Alejandra,Classical-via-Spanish,啞黎双勝,2,3,-jan-,ʃ~ʒ→x,a,n,双,雙,s,a,-ng,sang,sibilant_shift_palatal_s,glyph 双: sang1/siang1/sio2/Song1 || underlying 雙: sang1/siang1/sio2/Song1,1607_Gewu p.412,Colloquial 雙 sang for -jan-
+ALEJANDRO,biblical_old_new_testament,Alejandro (Magno / Janneo) & Alejandra,Classical-via-Spanish,啞黎双勝,2,4,-dra,dɾ,a,Ø,勝,臘,l,a,-h,la̍h,graphic_shorthand_lah_for_la_ra_da,glyph 勝: Sing1/Sing3 || underlying 臘: lah8/Lap8/Liap8,1607_Gewu p.412,Vulgar 臘 for -dra!
+ANTIOCO,biblical_old_new_testament,Antíoco (IV Epífanes),Classical-via-Spanish,安趙高,10,1,An-,Ø,a,n,安,安,Ø,a,-n,an,coda_nasal_retention,An1/an3/uann1,1607_Gewu p.410,An- -> an
+ANTIOCO,biblical_old_new_testament,Antíoco (IV Epífanes),Classical-via-Spanish,安趙高,10,2,-tío-,t,io,Ø,趙,趙,t,io,Ø,tiō,direct_match,Tiau7/tio7,1607_Gewu p.410,-tío- -> tiō
+ANTIOCO,biblical_old_new_testament,Antíoco (IV Epífanes),Classical-via-Spanish,安趙高,10,3,-co,k,o,Ø,高,高,k,o,Ø,ko,direct_match,kau1/Ko1/koo1/kuainn5,1607_Gewu p.410,-co -> ko
+MATATIAS,biblical_old_new_testament,Matatías,Biblical-via-Spanish,麻礁知啞氏,1,1,Ma-,m,a,Ø,麻,麻,m,a,Ø,mâ,direct_match,Ba5/Ma5/Moo5/mua5,1607_Gewu p.411,Ma- -> mâ
+MATATIAS,biblical_old_new_testament,Matatías,Biblical-via-Spanish,麻礁知啞氏,1,2,-ta-,t,a,Ø,礁,礁,t,a,Ø,ta,direct_match,Tsiau1/Tsiau5/Ta1,1607_Gewu p.411,Colloquial 礁 ta
+MATATIAS,biblical_old_new_testament,Matatías,Biblical-via-Spanish,麻礁知啞氏,1,3,-tí-,t,i,Ø,知,知,t,i,Ø,ti,direct_match,Ti1/Ti3/tsai1,1607_Gewu p.411,-tí- -> ti
+MATATIAS,biblical_old_new_testament,Matatías,Biblical-via-Spanish,麻礁知啞氏,1,4,-a-,Ø,a,Ø,啞,啞,Ø,a,Ø,a,direct_match,A1/A3/Ik4/Ok4,1607_Gewu p.411,-a- -> a
+MATATIAS,biblical_old_new_testament,Matatías,Biblical-via-Spanish,麻礁知啞氏,1,5,-s,coda_epenthesis,Ø_epenthetic,s,氏,氏,s,i,Ø,sī,coda_s_to_si_epenthesis,Si7,1607_Gewu p.411,-s -> sī
+JONATAS,biblical_old_new_testament,Jonatás,Biblical-via-Spanish,分那達氏,1,1,Jo-,ʃ~ʒ→x,o,Ø,分,分,h,u,-n,hun,sibilant_shift_velar_h,bun7/hng7/Hun1/Hun7,1607_Gewu p.412,Innovative J- (/x/) -> h-
+JONATAS,biblical_old_new_testament,Jonatás,Biblical-via-Spanish,分那達氏,1,2,-na-,n,a,Ø,那,那,n,a,Ø,ná,direct_match,Lo5/Na2/ta2/to2,1607_Gewu p.412,-na- -> ná
+JONATAS,biblical_old_new_testament,Jonatás,Biblical-via-Spanish,分那達氏,1,3,-tá-,t,a,Ø,達,達,t,a,-t,ta̍t,direct_match,Tat8,1607_Gewu p.412,-tá- -> ta̍t
+JONATAS,biblical_old_new_testament,Jonatás,Biblical-via-Spanish,分那達氏,1,4,-s,coda_epenthesis,Ø_epenthetic,s,氏,氏,s,i,Ø,sī,coda_s_to_si_epenthesis,Si7,1607_Gewu p.412,-s -> sī
+HIRCANO,biblical_old_new_testament,Hircano,Classical-via-Spanish,奚尼干懦,6,1,Hi(r)-,Ø,i,Ø,奚,奚,h,e,Ø,he,direct_match,He5,1607_Gewu p.412,Greek/Latin H- -> h-
+HIRCANO,biblical_old_new_testament,Hircano,Classical-via-Spanish,奚尼干懦,6,2,-(Hi)r-,coda_epenthesis,Ø_epenthetic,ɾ,尼,尼,n,i,Ø,nî,liquid_merger_d_l_r,Le7/Lik4/li5/Ni5,1607_Gewu p.412,Coda -r- -> nî
+HIRCANO,biblical_old_new_testament,Hircano,Classical-via-Spanish,奚尼干懦,6,3,-ca-,k,a,Ø,干,干,k,a,-n,kan,direct_match,Kan1/kan3,1607_Gewu p.412,-ca(n)- -> kan
+HIRCANO,biblical_old_new_testament,Hircano,Classical-via-Spanish,奚尼干懦,6,4,-no,n,o,Ø,懦,懦,n,o,Ø,nō,direct_match,Ju5/Lo7/Noo7,1607_Gewu p.412,-no -> nō
+ARISTOBULO,biblical_old_new_testament,Aristóbulo (纠正COMP_03误认亚里士多德),Classical-via-Spanish,啞尼实道無呂,6,1,A-,Ø,a,Ø,啞,啞,Ø,a,Ø,a,direct_match,A1/A3/Ik4/Ok4,1607_Gewu p.412,A- -> a
+ARISTOBULO,biblical_old_new_testament,Aristóbulo (纠正COMP_03误认亚里士多德),Classical-via-Spanish,啞尼实道無呂,6,2,-ri-,ɾ,i,Ø,尼,尼,n,i,Ø,nî,liquid_merger_d_l_r,Le7/Lik4/li5/Ni5,1607_Gewu p.412,-ri- -> nî
+ARISTOBULO,biblical_old_new_testament,Aristóbulo (纠正COMP_03误认亚里士多德),Classical-via-Spanish,啞尼实道無呂,6,3,-s-,coda_epenthesis,Ø_epenthetic,s,实,實,s,i,-t,si̍t,coda_sC_to_checked_t,glyph 实: Sit8/tsat8 [var. of 實] || underlying 實: Sit8/tsat8,1607_Gewu p.412,-s- before t -> si̍t
+ARISTOBULO,biblical_old_new_testament,Aristóbulo (纠正COMP_03误认亚里士多德),Classical-via-Spanish,啞尼实道無呂,6,4,-tó-,t,o,Ø,道,道,t,o,Ø,tō,direct_match,To7/thau5/tso7,1607_Gewu p.412,-tó- -> tō
+ARISTOBULO,biblical_old_new_testament,Aristóbulo (纠正COMP_03误认亚里士多德),Classical-via-Spanish,啞尼实道無呂,6,5,-bu-,b~β,u,Ø,無,無,b,u,Ø,bû,bilabial_voiced_b,bo5/Bu5/Ki3/moo5,1607_Gewu p.412,-bu- -> bû
+ARISTOBULO,biblical_old_new_testament,Aristóbulo (纠正COMP_03误认亚里士多德),Classical-via-Spanish,啞尼实道無呂,6,6,-lo,l,o,Ø,呂,呂,l,u,Ø,lū,direct_match,Lu7,1607_Gewu p.412,-lo -> lū
+POMPEYO,biblical_old_new_testament,Pompeyo,Classical-via-Spanish,旁蔽,1,1,Pom-,p,o,m,旁,旁,p,o,-ng,pông,coda_nasal_retention,Pong5,1607_Gewu p.413,Pom- -> pông
+POMPEYO,biblical_old_new_testament,Pompeyo,Classical-via-Spanish,旁蔽,1,2,-pe(yo),p,e,Ø,蔽,蔽,p,e,Ø,pè,direct_match,Pe3,1607_Gewu p.413,-pe- -> pè
+ANTIPATRO,biblical_old_new_testament,Antípatro,Classical-via-Spanish,安知巴厨呂,2,1,An-,Ø,a,n,安,安,Ø,a,-n,an,coda_nasal_retention,An1/an3/uann1,1607_Gewu p.414,An- -> an
+ANTIPATRO,biblical_old_new_testament,Antípatro,Classical-via-Spanish,安知巴厨呂,2,2,-tí-,t,i,Ø,知,知,t,i,Ø,ti,direct_match,Ti1/Ti3/tsai1,1607_Gewu p.414,-tí- -> ti
+ANTIPATRO,biblical_old_new_testament,Antípatro,Classical-via-Spanish,安知巴厨呂,2,3,-pa-,p,a,Ø,巴,巴,p,a,Ø,pa,direct_match,Pa1/pa3,1607_Gewu p.414,-pa- -> pa
+ANTIPATRO,biblical_old_new_testament,Antípatro,Classical-via-Spanish,安知巴厨呂,2,4,-t(ro),tɾ,Ø_epenthetic,Ø,厨,廚,t,u,Ø,tû,cluster_epenthesis,glyph 厨: Tu5 || underlying 廚: too5/Tu5,1607_Gewu p.414,tr- split: t- -> tû
+ANTIPATRO,biblical_old_new_testament,Antípatro,Classical-via-Spanish,安知巴厨呂,2,5,-(t)ro,ɾ,o,Ø,呂,呂,l,u,Ø,lū,liquid_merger_d_l_r,Lu7,1607_Gewu p.414,-ro -> lū
+ANTIGONO,biblical_old_new_testament,Antígono,Classical-via-Spanish,安知敖懦,4,1,An-,Ø,a,n,安,安,Ø,a,-n,an,coda_nasal_retention,An1/an3/uann1,1607_Gewu p.414,An- -> an
+ANTIGONO,biblical_old_new_testament,Antígono,Classical-via-Spanish,安知敖懦,4,2,-tí-,t,i,Ø,知,知,t,i,Ø,ti,direct_match,Ti1/Ti3/tsai1,1607_Gewu p.414,-tí- -> ti
+ANTIGONO,biblical_old_new_testament,Antígono,Classical-via-Spanish,安知敖懦,4,3,-go-,ɡ,o,Ø,敖,敖,g,o,Ø,gô,velar_voiced_g,Go5/Go7/Ngoo5/Ngoo7,1607_Gewu p.414,-go- -> gô
+ANTIGONO,biblical_old_new_testament,Antígono,Classical-via-Spanish,安知敖懦,4,4,-no,n,o,Ø,懦,懦,n,o,Ø,nō,direct_match,Ju5/Lo7/Noo7,1607_Gewu p.414,-no -> nō
+MARCO_ANTONIO,biblical_old_new_testament,Marco Antonio,Classical-via-Spanish,媽羅関敖由,1,1,Ma(r)-,m,a,Ø,媽,媽,m,a,Ø,má,direct_match,Ma2,1607_Gewu p.415,Ma- -> má
+MARCO_ANTONIO,biblical_old_new_testament,Marco Antonio,Classical-via-Spanish,媽羅関敖由,1,2,-(Ma)r-,coda_epenthesis,Ø_epenthetic,ɾ,羅,羅,l,o,Ø,lô,liquid_merger_d_l_r,Lo5,1607_Gewu p.415,Coda -r- -> lô
+MARCO_ANTONIO,biblical_old_new_testament,Marco Antonio,Classical-via-Spanish,媽羅関敖由,1,3,-co An-,k,ua,n,関,關,k,ua,-n,kuan,coda_nasal_retention,glyph 関: kuainn1/Kuan1/kun1 [var. of 關] || underlying 關: kuainn1/Kuan1/kun1,1607_Gewu p.415,Fused -co An- -> kuan!
+MARCO_ANTONIO,biblical_old_new_testament,Marco Antonio,Classical-via-Spanish,媽羅関敖由,1,4,-to-,t,o,Ø,敖,敖,g,o,Ø,gô,direct_match,Go5/Go7/Ngoo5/Ngoo7,1607_Gewu p.415,Probable woodblock variant for 道/多
+MARCO_ANTONIO,biblical_old_new_testament,Marco Antonio,Classical-via-Spanish,媽羅関敖由,1,5,-nio,n,io,Ø,由,由,Ø,iu,Ø,iû,vowel_glide_adaptation,Iu5,1607_Gewu p.415,-nio -> iû
+AUGUSTO_CESAR,biblical_old_new_testament,Augusto César,Classical-via-Spanish,歐愚述道西沙,1,1,Au-,Ø,au,Ø,歐,歐,Ø,au,Ø,au,direct_match,Au1/oo1/Oo2,1607_Gewu p.416,Au- -> au
+AUGUSTO_CESAR,biblical_old_new_testament,Augusto César,Classical-via-Spanish,歐愚述道西沙,1,2,-gu-,ɡ,u,Ø,愚,愚,g,u,Ø,gû,velar_voiced_g,Gu5,1607_Gewu p.416,-gu- -> gû
+AUGUSTO_CESAR,biblical_old_new_testament,Augusto César,Classical-via-Spanish,歐愚述道西沙,1,3,-s-,coda_epenthesis,Ø_epenthetic,s,述,述,s,u,-t,su̍t,coda_sC_to_checked_t,Sut8,1607_Gewu p.416,-s- before t -> checked su̍t
+AUGUSTO_CESAR,biblical_old_new_testament,Augusto César,Classical-via-Spanish,歐愚述道西沙,1,4,-to,t,o,Ø,道,道,t,o,Ø,tō,direct_match,To7/thau5/tso7,1607_Gewu p.416,-to -> tō
+AUGUSTO_CESAR,biblical_old_new_testament,Augusto César,Classical-via-Spanish,歐愚述道西沙,1,5,Cé-,ts~s̪,e,Ø,西,西,s,e,Ø,se,direct_match,sai1/Se1/si1,1607_Gewu p.416,Cé- -> se
+AUGUSTO_CESAR,biblical_old_new_testament,Augusto César,Classical-via-Spanish,歐愚述道西沙,1,6,-sar,s,a,ɾ,沙,沙,s,a,Ø,sa,direct_match,Sa1/sua1,1607_Gewu p.416,-sar -> sa
+HERODES,biblical_old_new_testament,Herodes,Biblical-via-Spanish,挨罗黎氏,11,1,He-,Ø,e,Ø,挨,挨,Ø,ai,Ø,ai/e,vowel_glide_adaptation,Ai1/uainn1/ue1,1607_Gewu p.437,Silent Spanish h-; e -> ai
+HERODES,biblical_old_new_testament,Herodes,Biblical-via-Spanish,挨罗黎氏,11,2,-ro-,ɾ,o,Ø,罗,羅,l,o,Ø,lô,liquid_merger_d_l_r,glyph 罗: Lo5 [var. of 羅] || underlying 羅: Lo5,1607_Gewu p.437,-ro- -> lô
+HERODES,biblical_old_new_testament,Herodes,Biblical-via-Spanish,挨罗黎氏,11,3,-de-,d,e,Ø,黎,黎,l,e,Ø,lê,liquid_merger_d_l_r,Le5,1607_Gewu p.437,-de- -> lê
+HERODES,biblical_old_new_testament,Herodes,Biblical-via-Spanish,挨罗黎氏,11,4,-s,coda_epenthesis,Ø_epenthetic,s,氏,氏,s,i,Ø,sī,coda_s_to_si_epenthesis,Si7,1607_Gewu p.437,-s -> sī
+ISAIAS,biblical_old_new_testament,Isaías,Biblical-via-Spanish,挨沙依啞氏,1,1,I-,Ø,i,Ø,挨,挨,Ø,ai,Ø,ai,vowel_glide_adaptation,Ai1/uainn1/ue1,1606_Bianlan p.269,I- -> ai
+ISAIAS,biblical_old_new_testament,Isaías,Biblical-via-Spanish,挨沙依啞氏,1,2,-sa-,s,a,Ø,沙,沙,s,a,Ø,sa,direct_match,Sa1/sua1,1606_Bianlan p.269,-sa- -> sa
+ISAIAS,biblical_old_new_testament,Isaías,Biblical-via-Spanish,挨沙依啞氏,1,3,-í-,Ø,i,Ø,依,依,Ø,i,Ø,i,direct_match,I1,1606_Bianlan p.269,-í- -> i
+ISAIAS,biblical_old_new_testament,Isaías,Biblical-via-Spanish,挨沙依啞氏,1,4,-a-,Ø,a,Ø,啞,啞,Ø,a,Ø,a,direct_match,A1/A3/Ik4/Ok4,1606_Bianlan p.269,-a- -> a
+ISAIAS,biblical_old_new_testament,Isaías,Biblical-via-Spanish,挨沙依啞氏,1,5,-s,coda_epenthesis,Ø_epenthetic,s,氏,氏,s,i,Ø,sī,coda_s_to_si_epenthesis,Si7,1606_Bianlan p.269,-s -> sī
+JEREMIAS,biblical_old_new_testament,Jeremías,Biblical-via-Spanish,矣黎綿耶氏,2,1,Je-,ʃ~ʒ→x,e,Ø,矣,矣,h,i,Ø,hî,sibilant_shift_velar_h,I2/I3,1606_Bianlan p.537,Innovative J- (/x/) -> h- (vs 山热綿耶氏 j-)
+JEREMIAS,biblical_old_new_testament,Jeremías,Biblical-via-Spanish,矣黎綿耶氏,2,2,-re-,ɾ,e,Ø,黎,黎,l,e,Ø,lê,liquid_merger_d_l_r,Le5,1606_Bianlan p.537,-re- -> lê
+JEREMIAS,biblical_old_new_testament,Jeremías,Biblical-via-Spanish,矣黎綿耶氏,2,3,-mí-,m,i,Ø,綿,綿,m,i,Ø,mî/biân,direct_match,Bian5/mi5,1606_Bianlan p.537,-mí- -> mî
+JEREMIAS,biblical_old_new_testament,Jeremías,Biblical-via-Spanish,矣黎綿耶氏,2,4,-a-,Ø,a,Ø,耶,耶,Ø,ia,Ø,iâ,vowel_glide_adaptation,Ia5,1606_Bianlan p.537,-a- -> iâ
+JEREMIAS,biblical_old_new_testament,Jeremías,Biblical-via-Spanish,矣黎綿耶氏,2,5,-s,coda_epenthesis,Ø_epenthetic,s,氏,氏,s,i,Ø,sī,coda_s_to_si_epenthesis,Si7,1606_Bianlan p.537,-s -> sī
+OSEAS,biblical_old_new_testament,Oseas,Biblical-via-Spanish,阿西啞氏,1,1,O-,Ø,o,Ø,阿,阿,Ø,o,Ø,o,direct_match,A1/A2/an2/O1,1606_Bianlan p.401,O- -> o
+OSEAS,biblical_old_new_testament,Oseas,Biblical-via-Spanish,阿西啞氏,1,2,-se-,s,e,Ø,西,西,s,e,Ø,se,direct_match,sai1/Se1/si1,1606_Bianlan p.401,-se- -> se
+OSEAS,biblical_old_new_testament,Oseas,Biblical-via-Spanish,阿西啞氏,1,3,-a-,Ø,a,Ø,啞,啞,Ø,a,Ø,a,direct_match,A1/A3/Ik4/Ok4,1606_Bianlan p.401,-a- -> a
+OSEAS,biblical_old_new_testament,Oseas,Biblical-via-Spanish,阿西啞氏,1,4,-s,coda_epenthesis,Ø_epenthetic,s,氏,氏,s,i,Ø,sī,coda_s_to_si_epenthesis,Si7,1606_Bianlan p.401,-s -> sī
+JOB,biblical_old_new_testament,Job,Biblical-via-Spanish,山阿伏,1,1,San,s,a,n,山,山,s,a,-n,san,coda_nasal_retention,sam1/San1/sian1/suann1,1606_Bianlan p.153,San -> san
+JOB,biblical_old_new_testament,Job,Biblical-via-Spanish,山阿伏,1,2,Jo-,ʃ~ʒ→x,o,Ø,阿,阿,Ø,o,Ø,o,vowel_glide_adaptation,A1/A2/an2/O1,1606_Bianlan p.153,Latin Iob -> o
+JOB,biblical_old_new_testament,Job,Biblical-via-Spanish,山阿伏,1,3,-b,coda_epenthesis,Ø_epenthetic,b,伏,伏,h,o,-k,ho̍k,coda_liquid_stop_to_checked_ptk,Hok8/Hu7,1606_Bianlan p.153,Final -b -> ho̍k
+TOBIAS,biblical_old_new_testament,Tobías,Biblical-via-Spanish,陀美唖氏,1,1,To-,t,o,Ø,陀,陀,t,o,Ø,tô,direct_match,To5/tho5,1606_Bianlan p.96,To- -> tô
+TOBIAS,biblical_old_new_testament,Tobías,Biblical-via-Spanish,陀美唖氏,1,2,-bí-,b~β,i,Ø,美,美,b,i,Ø,bí,bilabial_voiced_b,Bi2/sui2,1606_Bianlan p.96,-bí- -> bí
+TOBIAS,biblical_old_new_testament,Tobías,Biblical-via-Spanish,陀美唖氏,1,3,-a-,Ø,a,Ø,唖,啞,Ø,a,Ø,a,direct_match,glyph 唖: A1/A3/Ik4/Ok4 [var. of 啞] || underlying 啞: A1/A3/Ik4/Ok4,1606_Bianlan p.96,-a- -> a
+TOBIAS,biblical_old_new_testament,Tobías,Biblical-via-Spanish,陀美唖氏,1,4,-s,coda_epenthesis,Ø_epenthetic,s,氏,氏,s,i,Ø,sī,coda_s_to_si_epenthesis,Si7,1606_Bianlan p.96,-s -> sī
+ANA,biblical_old_new_testament,Ana (Madre de María / Profetisa),Biblical-via-Spanish,安那,4,1,A(n)-,Ø,a,n,安,安,Ø,a,-n,an,coda_nasal_retention,An1/an3/uann1,1606_Bianlan p.33,An- -> an
+ANA,biblical_old_new_testament,Ana (Madre de María / Profetisa),Biblical-via-Spanish,安那,4,2,-na,n,a,Ø,那,那,n,a,Ø,ná,direct_match,Lo5/Na2/ta2/to2,1606_Bianlan p.33,-na -> ná
+SIMEON,biblical_old_new_testament,Simeón,Biblical-via-Spanish,时冥王,2,1,Si-,s,i,Ø,时,時,s,i,Ø,sî,direct_match,glyph 时: Si5 [var. of 時] || underlying 時: Si5,1606_Bianlan p.33,Si- -> sî
+SIMEON,biblical_old_new_testament,Simeón,Biblical-via-Spanish,时冥王,2,2,-me-,m,e,Ø,冥,冥,b,i,-ng,bîng/mî,denasalization_m_to_b,Bing5/king1/mi5,1606_Bianlan p.33,-me- -> bîng/mî
+SIMEON,biblical_old_new_testament,Simeón,Biblical-via-Spanish,时冥王,2,3,-ón,Ø,o,n,王,王,Ø,o,-ng,ông,coda_nasal_retention,ng5/Ong5/Ong7,1606_Bianlan p.33,-ón -> ông
+LAZARO,biblical_old_new_testament,Lázaro,Biblical-via-Spanish,蠟沙罗,1,1,Lá-,l,a,Ø,蠟,蠟,l,a,-h,la̍h,direct_match,lah8/Liap8,1606_Bianlan p.97,Explicit 蠟 la̍h for Lá-!
+LAZARO,biblical_old_new_testament,Lázaro,Biblical-via-Spanish,蠟沙罗,1,2,-za-,ts~s̪,a,Ø,沙,沙,s,a,Ø,sa,direct_match,Sa1/sua1,1606_Bianlan p.97,-za- -> sa
+LAZARO,biblical_old_new_testament,Lázaro,Biblical-via-Spanish,蠟沙罗,1,3,-ro,ɾ,o,Ø,罗,羅,l,o,Ø,lô,liquid_merger_d_l_r,glyph 罗: Lo5 [var. of 羅] || underlying 羅: Lo5,1606_Bianlan p.97,-ro -> lô
+CANANEA,biblical_old_new_testament,Cananea,Biblical-via-Spanish,交难里耶,1,1,Ca-,k,a,Ø,交,交,k,a,Ø,ka,direct_match,ka1/Kau1,1606_Bianlan p.242,Colloquial 交 ka
+CANANEA,biblical_old_new_testament,Cananea,Biblical-via-Spanish,交难里耶,1,2,-na-,n,a,Ø,难,難,l,a,-n,lân,liquid_merger_d_l_r,glyph 难: Lan5/Lan7/lian5/oh4 || underlying 難: Lan5/Lan7/lian5/oh4,1606_Bianlan p.242,-na(n)- -> lân
+CANANEA,biblical_old_new_testament,Cananea,Biblical-via-Spanish,交难里耶,1,3,-ne-,n,e,Ø,里,里,l,i,Ø,lí,liquid_merger_d_l_r,Li2,1606_Bianlan p.242,-ne- -> lí
+CANANEA,biblical_old_new_testament,Cananea,Biblical-via-Spanish,交难里耶,1,4,-a,Ø,a,Ø,耶,耶,Ø,ia,Ø,iâ,vowel_glide_adaptation,Ia5,1606_Bianlan p.242,-a -> iâ
+JUDAS,biblical_old_new_testament,Judas (Iscariote / Macabeo),Biblical-via-Spanish,扶膀氏,1,1,Ju-,ʃ~ʒ→x,u,Ø,扶,扶,h,u,Ø,hû,sibilant_shift_velar_h,Hu5,1607_Gewu p.468,Innovative ~1600 J- (/x/) -> h-
+JUDAS,biblical_old_new_testament,Judas (Iscariote / Macabeo),Biblical-via-Spanish,扶膀氏,1,2,-da-,d,a,Ø,膀,臘,l,a,-h,la̍h,graphic_shorthand_lah_for_la_ra_da,glyph 膀: Pong5 || underlying 臘: lah8/Lap8/Liap8,1607_Gewu p.468,Vulgar 臘 for -da-
+JUDAS,biblical_old_new_testament,Judas (Iscariote / Macabeo),Biblical-via-Spanish,扶膀氏,1,3,-s,coda_epenthesis,Ø_epenthetic,s,氏,氏,s,i,Ø,sī,coda_s_to_si_epenthesis,Si7,1607_Gewu p.468,-s -> sī
+ANAS,biblical_old_new_testament,Anás,Biblical-via-Spanish,安那氏,2,1,A(n)-,Ø,a,n,安,安,Ø,a,-n,an,coda_nasal_retention,An1/an3/uann1,1606_Bianlan p.214,An- -> an
+ANAS,biblical_old_new_testament,Anás,Biblical-via-Spanish,安那氏,2,2,-ná-,n,a,Ø,那,那,n,a,Ø,ná,direct_match,Lo5/Na2/ta2/to2,1606_Bianlan p.214,-ná- -> ná
+ANAS,biblical_old_new_testament,Anás,Biblical-via-Spanish,安那氏,2,3,-s,coda_epenthesis,Ø_epenthetic,s,氏,氏,s,i,Ø,sī,coda_s_to_si_epenthesis,Si7,1606_Bianlan p.214,-s -> sī
+CAIFAS,biblical_old_new_testament,Caifás,Biblical-via-Spanish,該華氏,1,1,Cai-,k,ai,Ø,該,該,k,ai,Ø,kai,direct_match,Kai1,1607_Gewu p.471,Cai- -> kai
+CAIFAS,biblical_old_new_testament,Caifás,Biblical-via-Spanish,該華氏,1,2,-fá-,f,a,Ø,華,華,h,ua,Ø,hua,f_to_h_substitution,Hua1/Hua3/Hua5,1607_Gewu p.471,f- -> hu-
+CAIFAS,biblical_old_new_testament,Caifás,Biblical-via-Spanish,該華氏,1,3,-s,coda_epenthesis,Ø_epenthetic,s,氏,氏,s,i,Ø,sī,coda_s_to_si_epenthesis,Si7,1607_Gewu p.471,-s -> sī
+PONCIO_PILATO,biblical_old_new_testament,Poncio Pilato / Pilato,Biblical-via-Spanish,本事卑膀厨,2,1,Pon-,p,o,n,本,本,p,u,-n,pún,coda_nasal_retention,Pun2,1606_Bianlan p.30,Pon- -> pún
+PONCIO_PILATO,biblical_old_new_testament,Poncio Pilato / Pilato,Biblical-via-Spanish,本事卑膀厨,2,2,-cio,ts~s̪,io,Ø,事,事,s,u,Ø,sū,direct_match,lai7/sai7/Su7/tai7,1606_Bianlan p.30,-cio -> sū
+PONCIO_PILATO,biblical_old_new_testament,Poncio Pilato / Pilato,Biblical-via-Spanish,本事卑膀厨,2,3,Pi-,p,i,Ø,卑,卑,p,i,Ø,pi,direct_match,Pi1/Pi7,1606_Bianlan p.30,Pi- -> pi
+PONCIO_PILATO,biblical_old_new_testament,Poncio Pilato / Pilato,Biblical-via-Spanish,本事卑膀厨,2,4,-la-,l,a,Ø,膀,臘,l,a,-h,la̍h,graphic_shorthand_lah_for_la_ra_da,glyph 膀: Pong5 || underlying 臘: lah8/Lap8/Liap8,1606_Bianlan p.30,Alternates 膀/勝/𦛨 = vulgar 臘 la̍h!
+PONCIO_PILATO,biblical_old_new_testament,Poncio Pilato / Pilato,Biblical-via-Spanish,本事卑膀厨,2,5,-to,t,o,Ø,厨,廚,t,u,Ø,tû,direct_match,glyph 厨: Tu5 || underlying 廚: too5/Tu5,1606_Bianlan p.30,-to -> tû
+BARRABAS,biblical_old_new_testament,Barrabás,Biblical-via-Spanish,猫膀識氏,2,1,Ba-,b~β,a,Ø,猫,貓,b,a,Ø,bâ,bilabial_voiced_b,glyph 猫: ba5/Biau5/niau1 || underlying 貓: ba5/Biau5/niau1,1607_Gewu p.474,Colloquial 猫 bâ for Ba-
+BARRABAS,biblical_old_new_testament,Barrabás,Biblical-via-Spanish,猫膀識氏,2,2,-rra-,r,a,Ø,膀,臘,l,a,-h,la̍h,graphic_shorthand_lah_for_la_ra_da,glyph 膀: Pong5 || underlying 臘: lah8/Lap8/Liap8,1607_Gewu p.474,Vulgar 臘 for -rra-
+BARRABAS,biblical_old_new_testament,Barrabás,Biblical-via-Spanish,猫膀識氏,2,3,-bá-,b~β,a,Ø,識,識,b,a,-t,bat,bilabial_voiced_b,bat4/Tsi3/Sik4,1607_Gewu p.474,Colloquial Hokkien 識 bat4 for -bá-!!
+BARRABAS,biblical_old_new_testament,Barrabás,Biblical-via-Spanish,猫膀識氏,2,4,-s,coda_epenthesis,Ø_epenthetic,s,氏,氏,s,i,Ø,sī,coda_s_to_si_epenthesis,Si7,1607_Gewu p.474,-s -> sī
+SIMON_CIRINEO,biblical_old_new_testament,Simón Cirineo / Simón,Biblical-via-Spanish,心文时黎娘,1,1,Si-,s,i,m,心,心,s,i,-m,sim,coda_nasal_retention,Sim1,1606_Bianlan p.58,Sim- -> sim
+SIMON_CIRINEO,biblical_old_new_testament,Simón Cirineo / Simón,Biblical-via-Spanish,心文时黎娘,1,2,-món,m,o,n,文,文,b,u,-n,bûn,denasalization_m_to_b,Bun5/Bun7,1606_Bianlan p.58,-món -> bûn
+SIMON_CIRINEO,biblical_old_new_testament,Simón Cirineo / Simón,Biblical-via-Spanish,心文时黎娘,1,3,Ci-,ts~s̪,i,Ø,时,時,s,i,Ø,sî,direct_match,glyph 时: Si5 [var. of 時] || underlying 時: Si5,1606_Bianlan p.58,Ci- -> sî
+SIMON_CIRINEO,biblical_old_new_testament,Simón Cirineo / Simón,Biblical-via-Spanish,心文时黎娘,1,4,-ri-,ɾ,i,Ø,黎,黎,l,e,Ø,lê,liquid_merger_d_l_r,Le5,1606_Bianlan p.58,-ri- -> lê
+SIMON_CIRINEO,biblical_old_new_testament,Simón Cirineo / Simón,Biblical-via-Spanish,心文时黎娘,1,5,-neo,n,eo,Ø,娘,娘,n,iu,Ø,niû,direct_match,Liong5/nia5/niu5,1606_Bianlan p.58,-neo -> niû
+SIMON_MAGO,biblical_old_new_testament,Simón Mago,Biblical-via-Spanish,时文媽敖,8,1,Si-,s,i,Ø,时,時,s,i,Ø,sî,direct_match,glyph 时: Si5 [var. of 時] || underlying 時: Si5,1607_Gewu p.630,Si- -> sî
+SIMON_MAGO,biblical_old_new_testament,Simón Mago,Biblical-via-Spanish,时文媽敖,8,2,-món,m,o,n,文,文,b,u,-n,bûn,denasalization_m_to_b,Bun5/Bun7,1607_Gewu p.630,-món -> bûn
+SIMON_MAGO,biblical_old_new_testament,Simón Mago,Biblical-via-Spanish,时文媽敖,8,3,Ma-,m,a,Ø,媽,媽,m,a,Ø,má,direct_match,Ma2,1607_Gewu p.630,Ma- -> má
+SIMON_MAGO,biblical_old_new_testament,Simón Mago,Biblical-via-Spanish,时文媽敖,8,4,-go,ɡ,o,Ø,敖,敖,g,o,Ø,gô,velar_voiced_g,Go5/Go7/Ngoo5/Ngoo7,1607_Gewu p.630,-go -> gô
+VALERIANO,biblical_old_new_testament,Valeriano,Classical-via-Spanish,猫黎嗹儒,1,1,Va-,b~β,a,Ø,猫,貓,b,a,Ø,bâ,bilabial_voiced_b,glyph 猫: ba5/Biau5/niau1 || underlying 貓: ba5/Biau5/niau1,1607_Gewu p.592,Colloquial 猫 bâ for Va-!
+VALERIANO,biblical_old_new_testament,Valeriano,Classical-via-Spanish,猫黎嗹儒,1,2,-le-,l,e,Ø,黎,黎,l,e,Ø,lê,direct_match,Le5,1607_Gewu p.592,-le- -> lê
+VALERIANO,biblical_old_new_testament,Valeriano,Classical-via-Spanish,猫黎嗹儒,1,3,-ria-,ɾ,ia,n,嗹,連,l,ia,-n,liân,liquid_merger_d_l_r,glyph 嗹: lian1/Lian5 || underlying 連: liam5/Lian2/Lian5/ni5,1607_Gewu p.592,-rian- -> liân
+VALERIANO,biblical_old_new_testament,Valeriano,Classical-via-Spanish,猫黎嗹儒,1,4,-no,n,o,Ø,儒,儒,j,u,Ø,jû/nō,liquid_merger_d_l_r,Ju5,1607_Gewu p.592,-no -> jû/nō
+DECIO,biblical_old_new_testament,Decio,Classical-via-Spanish,黎鞘,1,1,De-,d,e,Ø,黎,黎,l,e,Ø,lê,liquid_merger_d_l_r,Le5,1607_Gewu p.592,De- -> lê
+DECIO,biblical_old_new_testament,Decio,Classical-via-Spanish,黎鞘,1,2,-cio,ts~s̪,io,Ø,鞘,鞘,s,iau,Ø,siàu,direct_match,Sau1/Siau3/siu3,1607_Gewu p.592,-cio -> siàu
+MAXIMIANO,biblical_old_new_testament,Maximiano,Classical-via-Spanish,目心綿罗,1,1,Ma(x)-,m,a,k,目,目,b,o,-k,bo̍k,denasalization_m_to_b,bak8/Bok8,1607_Gewu p.565,"Mak- -> bo̍k (m->b, -k retained)"
+MAXIMIANO,biblical_old_new_testament,Maximiano,Classical-via-Spanish,目心綿罗,1,2,-si-,s,i,m,心,心,s,i,-m,sim,coda_nasal_retention,Sim1,1607_Gewu p.565,-xim- -> sim
+MAXIMIANO,biblical_old_new_testament,Maximiano,Classical-via-Spanish,目心綿罗,1,3,-mia-,m,ia,n,綿,綿,b,ia,-n,biân,denasalization_m_to_b,Bian5/mi5,1607_Gewu p.565,-mian- -> biân
+MAXIMIANO,biblical_old_new_testament,Maximiano,Classical-via-Spanish,目心綿罗,1,4,-no,n,o,Ø,罗,羅,l,o,Ø,lô,liquid_merger_d_l_r,glyph 罗: Lo5 [var. of 羅] || underlying 羅: Lo5,1607_Gewu p.565,-no -> lô
+DIOCLECIANO,biblical_old_new_testament,Diocleciano / Maximiano,Classical-via-Spanish,猫陵知乞唖儒,1,1,Ma-/Dio-,b~β,a,Ø,猫,貓,b,a,Ø,bâ,bilabial_voiced_b,glyph 猫: ba5/Biau5/niau1 || underlying 貓: ba5/Biau5/niau1,1607_Gewu p.596,1st syllable (possibly Baleriano/Diocleciano conflation)
+DIOCLECIANO,biblical_old_new_testament,Diocleciano / Maximiano,Classical-via-Spanish,猫陵知乞唖儒,1,2,-le-,l,e,Ø,陵,陵,l,i,-ng,lîng,direct_match,Ling5/nia7,1607_Gewu p.596,-le- -> lîng
+DIOCLECIANO,biblical_old_new_testament,Diocleciano / Maximiano,Classical-via-Spanish,猫陵知乞唖儒,1,3,-ti-,t,i,Ø,知,知,t,i,Ø,ti,direct_match,Ti1/Ti3/tsai1,1607_Gewu p.596,-ti-/-ci- -> ti
+DIOCLECIANO,biblical_old_new_testament,Diocleciano / Maximiano,Classical-via-Spanish,猫陵知乞唖儒,1,4,-ri-,ɾ,i,Ø,乞,兒,l,i,Ø,lî,graphic_shorthand_er_for_ri,glyph 乞: At4/Khit4 || underlying 兒: Ji5,1607_Gewu p.596,Vulgar 兒
+DIOCLECIANO,biblical_old_new_testament,Diocleciano / Maximiano,Classical-via-Spanish,猫陵知乞唖儒,1,5,-a-,Ø,a,Ø,唖,啞,Ø,a,Ø,a,direct_match,glyph 唖: A1/A3/Ik4/Ok4 [var. of 啞] || underlying 啞: A1/A3/Ik4/Ok4,1607_Gewu p.596,-a- -> a
+DIOCLECIANO,biblical_old_new_testament,Diocleciano / Maximiano,Classical-via-Spanish,猫陵知乞唖儒,1,6,-no,n,o,Ø,儒,儒,j,u,Ø,jû/nō,liquid_merger_d_l_r,Ju5,1607_Gewu p.596,-no -> jû/nō
+KUBLAI_TARTAR_EMPEROR,biblical_old_new_testament,Cubilai / Coblaso (韃國皇帝，1607《格物》序),Asian-via-Spanish,高微勝束,1,1,Co-,k,o,Ø,高,高,k,o,Ø,ko,direct_match,kau1/Ko1/koo1/kuainn5,1607_Gewu p.17,Co-/Cu- -> ko
+KUBLAI_TARTAR_EMPEROR,biblical_old_new_testament,Cubilai / Coblaso (韃國皇帝，1607《格物》序),Asian-via-Spanish,高微勝束,1,2,-bi-,b~β,i,Ø,微,微,b,i,Ø,bî,bilabial_voiced_b,bi1/Bi5/bui1,1607_Gewu p.17,-bi- -> bî
+KUBLAI_TARTAR_EMPEROR,biblical_old_new_testament,Cubilai / Coblaso (韃國皇帝，1607《格物》序),Asian-via-Spanish,高微勝束,1,3,-la-,l,a,Ø,勝,臘,l,a,-h,la̍h,graphic_shorthand_lah_for_la_ra_da,glyph 勝: Sing1/Sing3 || underlying 臘: lah8/Lap8/Liap8,1607_Gewu p.17,Vulgar 臘 for -la-
+KUBLAI_TARTAR_EMPEROR,biblical_old_new_testament,Cubilai / Coblaso (韃國皇帝，1607《格物》序),Asian-via-Spanish,高微勝束,1,4,-so/-i,s,o,Ø,束,束,s,o,-k,sok,direct_match,Tshi3/Sok4,1607_Gewu p.17,Final syllable (or 來 lâi miscut as 束)
+ESPANA,geography_toponyms_ethnonyms,España,Spanish,預実班啞,1,1,E-,Ø,e,Ø,預,預,Ø,u,Ø,ū,vowel_glide_adaptation,U7,1607_Gewu p.593,E- -> ū (cf. 一/挨 for Es-)
+ESPANA,geography_toponyms_ethnonyms,España,Spanish,預実班啞,1,2,-s-,coda_epenthesis,Ø_epenthetic,s,実,實,s,i,-t,si̍t,coda_sC_to_checked_t,glyph 実: Sit8/tsat8 [var. of 實] || underlying 實: Sit8/tsat8,1607_Gewu p.593,-s- before p -> checked si̍t
+ESPANA,geography_toponyms_ethnonyms,España,Spanish,預実班啞,1,3,-pa-,p,a,n,班,班,p,a,-n,pan,coda_nasal_retention,pai1/Pan1,1607_Gewu p.593,-pa(ñ)- -> pan
+ESPANA,geography_toponyms_ethnonyms,España,Spanish,預実班啞,1,4,-ña,ɲ,a,Ø,啞,啞,Ø,a,Ø,a,vowel_glide_adaptation,A1/A3/Ik4/Ok4,1607_Gewu p.593,Final -a (nasal absorbed into 班 pan)
+CASTILLA,geography_toponyms_ethnonyms,Castilla,Spanish,干施蠟,1,1,Ca(s)-,k,a,Ø,干,干,k,a,-n,kan,direct_match,Kan1/kan3,1607_Gewu p.122,Traditional Hokkien 干絲蠟 (Ka-si-la̍h)
+CASTILLA,geography_toponyms_ethnonyms,Castilla,Spanish,干施蠟,1,2,-s(ti)-,s,i,Ø,施,施,s,i,Ø,si,direct_match,I5/Inn7/Si1/Si3,1607_Gewu p.122,-sti- -> si
+CASTILLA,geography_toponyms_ethnonyms,Castilla,Spanish,干施蠟,1,3,-lla,ʎ,a,Ø,蠟,蠟,l,a,-h,la̍h,liquid_merger_d_l_r,lah8/Liap8,1607_Gewu p.122,Castilian palatal lateral /ʎ/ -> Hokkien l- (la̍h; 干施耶 reflects yeísmo /j/ -> iâ!)
+CASTILLA,geography_toponyms_ethnonyms,Castilla,Spanish,干施耶,2,1,Ca(s)-,k,a,Ø,干,干,k,a,-n,kan,direct_match,Kan1/kan3,1607_Gewu p.322,Ca- -> kan
+CASTILLA,geography_toponyms_ethnonyms,Castilla,Spanish,干施耶,2,2,-s(ti)-,s,i,Ø,施,施,s,i,Ø,si,direct_match,I5/Inn7/Si1/Si3,1607_Gewu p.322,-sti- -> si
+CASTILLA,geography_toponyms_ethnonyms,Castilla,Spanish,干施耶,2,3,-lla,ʎ,a,Ø,耶,耶,Ø,ia,Ø,iâ,vowel_glide_adaptation,Ia5,1607_Gewu p.322,Early Andalusian/Manila yeísmo (/ʎ/ -> /j/) in 1607 Gewu p.454!
+FRANCOS,geography_toponyms_ethnonyms,Francos / Feringgi (佛郎機),Asian-via-Spanish,佛郎機,7,1,F(ran)-,fɾ,Ø_epenthetic,Ø,佛,佛,h,u,-t,hut,f_to_h_substitution,Hut4/Hut8/Pit8/put8,1593_Shilu p.23,Fr- split: f- -> hut
+FRANCOS,geography_toponyms_ethnonyms,Francos / Feringgi (佛郎機),Asian-via-Spanish,佛郎機,7,2,-(F)ran-,ɾ,a,n,郎,郎,l,o,-ng,lông,liquid_merger_d_l_r,Long5/nng5,1593_Shilu p.23,-ran- -> lông
+FRANCOS,geography_toponyms_ethnonyms,Francos / Feringgi (佛郎機),Asian-via-Spanish,佛郎機,7,3,-gui,ɡ,i,Ø,機,機,k,i,Ø,ki,direct_match,Ki1/kui1,1593_Shilu p.23,Malay/Persian Feringgi -> -ki
+MANILA,geography_toponyms_ethnonyms,Manila,Asian-via-Spanish,民希蠟,1,1,Ma-,m,a,Ø,民,民,b,i,-n,bîn,denasalization_m_to_b,Bin5,1593_Shilu p.16,Ma(n)- -> bîn
+MANILA,geography_toponyms_ethnonyms,Manila,Asian-via-Spanish,民希蠟,1,2,-ni-,n,i,Ø,希,希,h,i,Ø,hi,vowel_glide_adaptation,Hi1,1593_Shilu p.16,Manila -> bîn-hi-la̍h (Tagalog Maynila)
+MANILA,geography_toponyms_ethnonyms,Manila,Asian-via-Spanish,民希蠟,1,3,-la,l,a,Ø,蠟,蠟,l,a,-h,la̍h,direct_match,lah8/Liap8,1593_Shilu p.16,-la -> la̍h
+LUZON,geography_toponyms_ethnonyms,Luzón,Asian-via-Spanish,呂宋,2,1,Lu-,l,u,Ø,呂,呂,l,u,Ø,lū,direct_match,Lu7,1593_Shilu p.83,Lu- -> lū
+LUZON,geography_toponyms_ethnonyms,Luzón,Asian-via-Spanish,呂宋,2,2,-zón,ts~s̪,o,n,宋,宋,s,o,-ng,sòng,coda_nasal_retention,sang3/Song3,1593_Shilu p.83,-zón -> sòng
+MALACA,geography_toponyms_ethnonyms,Malaca,Asian-via-Spanish,蔴力甲,1,1,Ma-,m,a,Ø,蔴,蔴,m,a,Ø,mâ,direct_match,Ba5/Ma5/Moo5,1593_Shilu p.83,Ma- -> mâ
+MALACA,geography_toponyms_ethnonyms,Malaca,Asian-via-Spanish,蔴力甲,1,2,-la-,l,a,Ø,力,力,l,a,-t,la̍t/li̍k,direct_match,lat8/Lik8,1593_Shilu p.83,Colloquial 力 la̍t8 for -la-
+MALACA,geography_toponyms_ethnonyms,Malaca,Asian-via-Spanish,蔴力甲,1,3,-ca,k,a,Ø,甲,甲,k,a,-h,kah/kap,direct_match,kah4/Kap4,1593_Shilu p.83,-ca -> kah
+MALACA,geography_toponyms_ethnonyms,Malaca,Asian-via-Spanish,馬勝甲,2,1,Ma-,m,a,Ø,馬,馬,m,a,Ø,má,direct_match,be2/Ma2,1593_Shilu p.93,Ma- -> má
+MALACA,geography_toponyms_ethnonyms,Malaca,Asian-via-Spanish,馬勝甲,2,2,-la-,l,a,Ø,勝,臘,l,a,-h,la̍h,graphic_shorthand_lah_for_la_ra_da,glyph 勝: Sing1/Sing3 || underlying 臘: lah8/Lap8/Liap8,1593_Shilu p.93,1593 Shilu p.93 earliest proof of 勝=臘 la̍h!
+MALACA,geography_toponyms_ethnonyms,Malaca,Asian-via-Spanish,馬勝甲,2,3,-ca,k,a,Ø,甲,甲,k,a,-h,kah/kap,direct_match,kah4/Kap4,1593_Shilu p.93,-ca -> kah
+MEXICO,geography_toponyms_ethnonyms,México,Spanish,微色果,1,1,Mé-,m,e,Ø,微,微,b,i,Ø,bî,denasalization_m_to_b,bi1/Bi5/bui1,1593_Shilu p.83,Mé- -> bî
+MEXICO,geography_toponyms_ethnonyms,México,Spanish,微色果,1,2,-xi-,ʃ~ʒ→x,i,Ø,色,色,s,i,-k,sik,sibilant_shift_palatal_s,Sik4,1593_Shilu p.83,1593 Spanish x = /ʃ/ -> Hokkien s- (sik)!
+MEXICO,geography_toponyms_ethnonyms,México,Spanish,微色果,1,3,-co,k,o,Ø,果,果,k,o,Ø,kó,direct_match,Ko2/khoo2/Lo7/O2,1593_Shilu p.83,-co -> kó
+ROMA,geography_toponyms_ethnonyms,Roma,Spanish/Latin,羅瑪,15,1,Ro-,r,o,Ø,羅,羅,l,o,Ø,lô,liquid_merger_d_l_r,Lo5,1607_Gewu p.413,Ro- -> lô
+ROMA,geography_toponyms_ethnonyms,Roma,Spanish/Latin,羅瑪,15,2,-ma,m,a,Ø,瑪,瑪,m,a,Ø,má,direct_match,be2/Ma2,1607_Gewu p.413,-ma -> má
+BRETANA,geography_toponyms_ethnonyms,Bretaña / Britania,Spanish,猫黎丹耶,1,1,B(re)-,bɾ,Ø_epenthetic,Ø,猫,貓,b,a,Ø,bâ,bilabial_voiced_b,glyph 猫: ba5/Biau5/niau1 || underlying 貓: ba5/Biau5/niau1,1607_Gewu p.597,Br- split: colloquial 猫 bâ
+BRETANA,geography_toponyms_ethnonyms,Bretaña / Britania,Spanish,猫黎丹耶,1,2,-(B)re-,ɾ,e,Ø,黎,黎,l,e,Ø,lê,liquid_merger_d_l_r,Le5,1607_Gewu p.597,-re- -> lê
+BRETANA,geography_toponyms_ethnonyms,Bretaña / Britania,Spanish,猫黎丹耶,1,3,-ta-,t,a,n,丹,丹,t,a,-n,tan,coda_nasal_retention,Tan1,1607_Gewu p.597,-ta(ñ)- -> tan
+BRETANA,geography_toponyms_ethnonyms,Bretaña / Britania,Spanish,猫黎丹耶,1,4,-ña,ɲ,a,Ø,耶,耶,Ø,ia,Ø,iâ,vowel_glide_adaptation,Ia5,1607_Gewu p.597,Palatal glide -ña -> iâ
+COLONIA,geography_toponyms_ethnonyms,Colonia,Spanish,高崙里耶,1,1,Co-,k,o,Ø,高,高,k,o,Ø,ko,direct_match,kau1/Ko1/koo1/kuainn5,1607_Gewu p.597,Co- -> ko
+COLONIA,geography_toponyms_ethnonyms,Colonia,Spanish,高崙里耶,1,2,-lo-,l,o,n,崙,崙,l,u,-n,lûn,coda_nasal_retention,Lun5/lun7,1607_Gewu p.597,-lo(n)- -> lûn
+COLONIA,geography_toponyms_ethnonyms,Colonia,Spanish,高崙里耶,1,3,-ni-,n,i,Ø,里,里,l,i,Ø,lí,liquid_merger_d_l_r,Li2,1607_Gewu p.597,-ni- -> lí
+COLONIA,geography_toponyms_ethnonyms,Colonia,Spanish,高崙里耶,1,4,-a,Ø,a,Ø,耶,耶,Ø,ia,Ø,iâ,vowel_glide_adaptation,Ia5,1607_Gewu p.597,-a -> iâ
+LYON,geography_toponyms_ethnonyms,León / Lyon,Spanish,隆,1,1,Lyon,l,io,n,隆,隆,l,io,-ng,liông,coda_nasal_retention,Liong5/liong7,1607_Gewu p.599,Lyon -> liông
+MERIDA,geography_toponyms_ethnonyms,Mérida,Spanish,冥里膀,2,1,Mé-,m,e,Ø,冥,冥,b,i,-ng,bîng/mî,denasalization_m_to_b,Bing5/king1/mi5,1607_Gewu p.567,Mé- -> bîng/mî
+MERIDA,geography_toponyms_ethnonyms,Mérida,Spanish,冥里膀,2,2,-ri-,ɾ,i,Ø,里,里,l,i,Ø,lí,liquid_merger_d_l_r,Li2,1607_Gewu p.567,-ri- -> lí
+MERIDA,geography_toponyms_ethnonyms,Mérida,Spanish,冥里膀,2,3,-da,d,a,Ø,膀,臘,l,a,-h,la̍h,graphic_shorthand_lah_for_la_ra_da,glyph 膀: Pong5 || underlying 臘: lah8/Lap8/Liap8,1607_Gewu p.567,Vulgar 臘 for -da!
+GRECIA,geography_toponyms_ethnonyms,Grecia / Griegos,Spanish,俱黎舍,1,1,G(re)-,ɡɾ,Ø_epenthetic,Ø,俱,俱,k,u,Ø,ku,cluster_epenthesis,Ku1/Ku7,1607_Gewu p.88-89,Gr- split: g- -> ku
+GRECIA,geography_toponyms_ethnonyms,Grecia / Griegos,Spanish,俱黎舍,1,2,-(G)re-,ɾ,e,Ø,黎,黎,l,e,Ø,lê,liquid_merger_d_l_r,Le5,1607_Gewu p.88-89,-re- -> lê
+GRECIA,geography_toponyms_ethnonyms,Grecia / Griegos,Spanish,俱黎舍,1,3,-cia,ts~s̪,ia,Ø,舍,舍,s,ia,Ø,sià,direct_match,Sia2/Sia3,1607_Gewu p.88-89,-cia -> sià
+GRECIA,geography_toponyms_ethnonyms,Grecia / Griegos,Spanish,義乙挨敖,1,1,G(rie)-,ɡɾ,Ø_epenthetic,Ø,義,義,g,i,Ø,gī,velar_voiced_g,Gi7,1607_Gewu p.650,Gr- split: voiced velar g- -> gī
+GRECIA,geography_toponyms_ethnonyms,Grecia / Griegos,Spanish,義乙挨敖,1,2,-(G)ri-,ɾ,i,Ø,乙,兒,l,i,Ø,lî/it,graphic_shorthand_er_for_ri,glyph 乙: It4 || underlying 兒: Ji5,1607_Gewu p.650,Vulgar 兒 for -ri-
+GRECIA,geography_toponyms_ethnonyms,Grecia / Griegos,Spanish,義乙挨敖,1,3,-e-,Ø,e,Ø,挨,挨,Ø,ai,Ø,ai/e,vowel_glide_adaptation,Ai1/uainn1/ue1,1607_Gewu p.650,-e- -> ai/e
+GRECIA,geography_toponyms_ethnonyms,Grecia / Griegos,Spanish,義乙挨敖,1,4,-go,ɡ,o,Ø,敖,敖,g,o,Ø,gô,velar_voiced_g,Go5/Go7/Ngoo5/Ngoo7,1607_Gewu p.650,-go -> gô
+TURCOS,geography_toponyms_ethnonyms,Turcos,Spanish,除呂渠氏,1,1,Tu(r)-,t,u,Ø,除,除,t,u,Ø,tû,direct_match,Tu5,1606_Bianlan p.44,Tu- -> tû
+TURCOS,geography_toponyms_ethnonyms,Turcos,Spanish,除呂渠氏,1,2,-(Tu)r-,coda_epenthesis,Ø_epenthetic,ɾ,呂,呂,l,u,Ø,lū,liquid_merger_d_l_r,Lu7,1606_Bianlan p.44,Coda -r- -> epenthetic lū
+TURCOS,geography_toponyms_ethnonyms,Turcos,Spanish,除呂渠氏,1,3,-co-,k,o,Ø,渠,渠,k,u,Ø,kû,direct_match,Ku5,1606_Bianlan p.44,-co- -> kû
+TURCOS,geography_toponyms_ethnonyms,Turcos,Spanish,除呂渠氏,1,4,-s,coda_epenthesis,Ø_epenthetic,s,氏,氏,s,i,Ø,sī,coda_s_to_si_epenthesis,Si7,1606_Bianlan p.44,-s -> sī
+AFRICA,geography_toponyms_ethnonyms,África,Spanish,啞輝尼咬,1,1,Á-,Ø,a,Ø,啞,啞,Ø,a,Ø,a,direct_match,A1/A3/Ik4/Ok4,1607_Gewu p.612,Á- -> a
+AFRICA,geography_toponyms_ethnonyms,África,Spanish,啞輝尼咬,1,2,-f(ri)-,fɾ,Ø_epenthetic,Ø,輝,輝,h,ui,Ø,hui,f_to_h_substitution,Hui1,1607_Gewu p.612,fr- split: f- -> hui
+AFRICA,geography_toponyms_ethnonyms,África,Spanish,啞輝尼咬,1,3,-(f)ri-,ɾ,i,Ø,尼,尼,n,i,Ø,nî,liquid_merger_d_l_r,Le7/Lik4/li5/Ni5,1607_Gewu p.612,-ri- -> nî
+AFRICA,geography_toponyms_ethnonyms,África,Spanish,啞輝尼咬,1,4,-ca,k,a,Ø,咬,咬,k,a,Ø,ka,direct_match,ka1/ka7/Kau1/kau2,1607_Gewu p.612,Colloquial 咬 ka1 for -ca!
+EGIPTO,geography_toponyms_ethnonyms,Egipto,Spanish,挨習道,39,1,E-,Ø,e,Ø,挨,挨,Ø,ai,Ø,ai/e,vowel_glide_adaptation,Ai1/uainn1/ue1,1606_Bianlan p.149,E- -> ai/e
+EGIPTO,geography_toponyms_ethnonyms,Egipto,Spanish,挨習道,39,2,-gip-,ʃ~ʒ→x,i,p,習,習,s,i,-p,si̍p,sibilant_shift_palatal_s,Sip8,1606_Bianlan p.149,Conservative g(i) (/ʒ~ʃ/) -> s- + checked -p for -p-!!
+EGIPTO,geography_toponyms_ethnonyms,Egipto,Spanish,挨習道,39,3,-to,t,o,Ø,道,道,t,o,Ø,tō,direct_match,To7/thau5/tso7,1606_Bianlan p.149,-to -> tō
+ARABIA,geography_toponyms_ethnonyms,Arabia,Spanish,啞膀微,1,1,A-,Ø,a,Ø,啞,啞,Ø,a,Ø,a,direct_match,A1/A3/Ik4/Ok4,1607_Gewu p.209,A- -> a
+ARABIA,geography_toponyms_ethnonyms,Arabia,Spanish,啞膀微,1,2,-ra-,ɾ,a,Ø,膀,臘,l,a,-h,la̍h,graphic_shorthand_lah_for_la_ra_da,glyph 膀: Pong5 || underlying 臘: lah8/Lap8/Liap8,1607_Gewu p.209,Vulgar 臘 for -ra-
+ARABIA,geography_toponyms_ethnonyms,Arabia,Spanish,啞膀微,1,3,-bia,b~β,ia,Ø,微,微,b,i,Ø,bî,bilabial_voiced_b,bi1/Bi5/bui1,1607_Gewu p.209,-bia -> bî
+ARARAT,geography_toponyms_ethnonyms,Ararat,Biblical-via-Spanish,唖膀力,1,1,A-,Ø,a,Ø,唖,啞,Ø,a,Ø,a,direct_match,glyph 唖: A1/A3/Ik4/Ok4 [var. of 啞] || underlying 啞: A1/A3/Ik4/Ok4,1607_Gewu p.596,A- -> a
+ARARAT,geography_toponyms_ethnonyms,Ararat,Biblical-via-Spanish,唖膀力,1,2,-ra-,ɾ,a,Ø,膀,臘,l,a,-h,la̍h,graphic_shorthand_lah_for_la_ra_da,glyph 膀: Pong5 || underlying 臘: lah8/Lap8/Liap8,1607_Gewu p.596,Vulgar 臘 for -ra-
+ARARAT,geography_toponyms_ethnonyms,Ararat,Biblical-via-Spanish,唖膀力,1,3,-rat,ɾ,a,t,力,力,l,a,-t,la̍t/li̍k,coda_liquid_stop_to_checked_ptk,lat8/Lik8,1607_Gewu p.596,Colloquial 力 la̍t8 for -rat!!
+ARMENIA,geography_toponyms_ethnonyms,Armenia,Classical-via-Spanish,啞黎冥嶺,1,1,A(r)-,Ø,a,Ø,啞,啞,Ø,a,Ø,a,direct_match,A1/A3/Ik4/Ok4,1607_Gewu p.413,A- -> a
+ARMENIA,geography_toponyms_ethnonyms,Armenia,Classical-via-Spanish,啞黎冥嶺,1,2,-(A)r-,coda_epenthesis,Ø_epenthetic,ɾ,黎,黎,l,e,Ø,lê,liquid_merger_d_l_r,Le5,1607_Gewu p.413,Coda -r- -> lê
+ARMENIA,geography_toponyms_ethnonyms,Armenia,Classical-via-Spanish,啞黎冥嶺,1,3,-me-,m,e,Ø,冥,冥,b,i,-ng,bîng/mî,denasalization_m_to_b,Bing5/king1/mi5,1607_Gewu p.413,-me- -> bîng/mî
+ARMENIA,geography_toponyms_ethnonyms,Armenia,Classical-via-Spanish,啞黎冥嶺,1,4,-nia,n,ia,Ø,嶺,嶺,n,ia,Ø,niá,direct_match,Ling2/nia2,1607_Gewu p.413,Colloquial Hokkien 嶺 niá2 for -nia!!
+PERSIA,geography_toponyms_ethnonyms,Persia,Classical-via-Spanish,別舍,1,1,Per-,p,e,ɾ,別,別,p,ia,-t,pia̍t,coda_liquid_stop_to_checked_ptk,pat8/Piat4/Piat8,1607_Gewu p.408,Per- -> pia̍t (cf. 別孫 Persona!)
+PERSIA,geography_toponyms_ethnonyms,Persia,Classical-via-Spanish,別舍,1,2,-sia,s,ia,Ø,舍,舍,s,ia,Ø,sià,direct_match,Sia2/Sia3,1607_Gewu p.408,-sia -> sià
+PARTOS,geography_toponyms_ethnonyms,Partos,Classical-via-Spanish,巴突士,2,1,Par-,p,a,ɾ,巴,巴,p,a,Ø,pa,direct_match,Pa1/pa3,1607_Gewu p.414,Par- -> pa
+PARTOS,geography_toponyms_ethnonyms,Partos,Classical-via-Spanish,巴突士,2,2,-to-,t,o,Ø,突,突,t,u,-t,tu̍t,direct_match,Tut8,1607_Gewu p.414,-to- -> tu̍t
+PARTOS,geography_toponyms_ethnonyms,Partos,Classical-via-Spanish,巴突士,2,3,-s,coda_epenthesis,Ø_epenthetic,s,士,士,s,u,Ø,sū,coda_s_to_si_epenthesis,Su7,1607_Gewu p.414,-s -> sū
+BABILONIA,geography_toponyms_ethnonyms,Babilonia,Biblical-via-Spanish,貓里倫耶,2,1,Ba(bi)-,b~β,a,Ø,貓,貓,b,a,Ø,bâ,bilabial_voiced_b,ba5/Biau5/niau1,1607_Gewu p.407,Colloquial 貓 bâ for Ba-
+BABILONIA,geography_toponyms_ethnonyms,Babilonia,Biblical-via-Spanish,貓里倫耶,2,2,-bi-,b~β,i,Ø,里,里,l,i,Ø,lí,liquid_merger_d_l_r,Li2,1607_Gewu p.407,Assimilated -bi-/-lo-
+BABILONIA,geography_toponyms_ethnonyms,Babilonia,Biblical-via-Spanish,貓里倫耶,2,3,-lo(n)-,l,o,n,倫,倫,l,u,-n,lûn,coda_nasal_retention,Lun5,1607_Gewu p.407,-lon- -> lûn
+BABILONIA,geography_toponyms_ethnonyms,Babilonia,Biblical-via-Spanish,貓里倫耶,2,4,-nia,n,ia,Ø,耶,耶,Ø,ia,Ø,iâ,vowel_glide_adaptation,Ia5,1607_Gewu p.407,-nia -> iâ
+CALDEA,geography_toponyms_ethnonyms,Caldea / Caldeos,Biblical-via-Spanish,交螺阿,1,1,Cal-,k,a,l,交,交,k,a,Ø,ka,direct_match,ka1/Kau1,1607_Gewu p.650,Colloquial 交 ka
+CALDEA,geography_toponyms_ethnonyms,Caldea / Caldeos,Biblical-via-Spanish,交螺阿,1,2,-de-,d,e,Ø,螺,螺,l,o,Ø,lô/lê,liquid_merger_d_l_r,le5/Lo5/loo5/loo7,1607_Gewu p.650,Colloquial 螺 lê5 for -de-!
+CALDEA,geography_toponyms_ethnonyms,Caldea / Caldeos,Biblical-via-Spanish,交螺阿,1,3,-a/-o,Ø,o,Ø,阿,阿,Ø,o,Ø,o/a,direct_match,A1/A2/an2/O1,1607_Gewu p.650,-a/-o -> o/a
+SENAAR,geography_toponyms_ethnonyms,Senaar,Biblical-via-Spanish,心拿,1,1,Se-,s,e,Ø,心,心,s,i,-m,sim,direct_match,Sim1,1607_Gewu p.320,Se(n)- -> sim
+SENAAR,geography_toponyms_ethnonyms,Senaar,Biblical-via-Spanish,心拿,1,2,-naar,n,a,ɾ,拿,拿,n,a,Ø,ná,direct_match,liah8/Na2,1607_Gewu p.320,-naar -> ná
+SIRIA,geography_toponyms_ethnonyms,Siria / Celesiria,Classical-via-Spanish,施里耶,1,1,Si-,s,i,Ø,施,施,s,i,Ø,si,direct_match,I5/Inn7/Si1/Si3,1607_Gewu p.410,Si- -> si
+SIRIA,geography_toponyms_ethnonyms,Siria / Celesiria,Classical-via-Spanish,施里耶,1,2,-ri-,ɾ,i,Ø,里,里,l,i,Ø,lí,liquid_merger_d_l_r,Li2,1607_Gewu p.410,-ri- -> lí
+SIRIA,geography_toponyms_ethnonyms,Siria / Celesiria,Classical-via-Spanish,施里耶,1,3,-a,Ø,a,Ø,耶,耶,Ø,ia,Ø,iâ,vowel_glide_adaptation,Ia5,1607_Gewu p.410,-a -> iâ
+ANTIOQUIA,geography_toponyms_ethnonyms,Antioquía,Classical-via-Spanish,安趙已耶,1,1,An-,Ø,a,n,安,安,Ø,a,-n,an,coda_nasal_retention,An1/an3/uann1,1607_Gewu p.415,An- -> an
+ANTIOQUIA,geography_toponyms_ethnonyms,Antioquía,Classical-via-Spanish,安趙已耶,1,2,-tio-,t,io,Ø,趙,趙,t,io,Ø,tiō,direct_match,Tiau7/tio7,1607_Gewu p.415,-tio- -> tiō
+ANTIOQUIA,geography_toponyms_ethnonyms,Antioquía,Classical-via-Spanish,安趙已耶,1,3,-quí-,k,i,Ø,已,己,k,i,Ø,kí,direct_match,glyph 已: I2 || underlying 己: Ki2/ki7,1607_Gewu p.415,-quí- -> kí
+ANTIOQUIA,geography_toponyms_ethnonyms,Antioquía,Classical-via-Spanish,安趙已耶,1,4,-a,Ø,a,Ø,耶,耶,Ø,ia,Ø,iâ,vowel_glide_adaptation,Ia5,1607_Gewu p.415,-a -> iâ
+JERUSALEN,geography_toponyms_ethnonyms,Jerusalén,Biblical-via-Spanish,西呂沙陵,12,1,Je-,ʃ~ʒ→x,e,Ø,西,西,s,e,Ø,se,sibilant_shift_palatal_s,sai1/Se1/si1,1606_Bianlan p.32,Conservative ~1600 J- (/ʃ~ʒ/) -> s- (而 jî in Gewu p.608)
+JERUSALEN,geography_toponyms_ethnonyms,Jerusalén,Biblical-via-Spanish,西呂沙陵,12,2,-ru-,ɾ,u,Ø,呂,呂,l,u,Ø,lū,liquid_merger_d_l_r,Lu7,1606_Bianlan p.32,-ru- -> lū
+JERUSALEN,geography_toponyms_ethnonyms,Jerusalén,Biblical-via-Spanish,西呂沙陵,12,3,-sa-,s,a,Ø,沙,沙,s,a,Ø,sa,direct_match,Sa1/sua1,1606_Bianlan p.32,-sa- -> sa
+JERUSALEN,geography_toponyms_ethnonyms,Jerusalén,Biblical-via-Spanish,西呂沙陵,12,4,-lén,l,e,n,陵,陵,l,i,-ng,lîng,coda_nasal_retention,Ling5/nia7,1606_Bianlan p.32,-lén -> lîng
+BELEN,geography_toponyms_ethnonyms,Belén,Biblical-via-Spanish,默嶺,10,1,Be-,b~β,e,Ø,默,默,b,i,-k,bi̍k,bilabial_voiced_b,Bik8,1607_Gewu p.428,Be- -> bi̍k
+BELEN,geography_toponyms_ethnonyms,Belén,Biblical-via-Spanish,默嶺,10,2,-lén,l,e,n,嶺,嶺,l,i,-ng,lîng,coda_nasal_retention,Ling2/nia2,1607_Gewu p.428,-lén -> lîng
+NAZARET,geography_toponyms_ethnonyms,Nazaret / Nazareno,Biblical-via-Spanish,那沙陵,2,1,Na-,n,a,Ø,那,那,n,a,Ø,ná,direct_match,Lo5/Na2/ta2/to2,1607_Gewu p.416,Na- -> ná
+NAZARET,geography_toponyms_ethnonyms,Nazaret / Nazareno,Biblical-via-Spanish,那沙陵,2,2,-za-,ts~s̪,a,Ø,沙,沙,s,a,Ø,sa,direct_match,Sa1/sua1,1607_Gewu p.416,-za- -> sa
+NAZARET,geography_toponyms_ethnonyms,Nazaret / Nazareno,Biblical-via-Spanish,那沙陵,2,3,-re(n),ɾ,e,n,陵,陵,l,i,-ng,lîng,liquid_merger_d_l_r,Ling5/nia7,1607_Gewu p.416,-ren(o)/-ret -> lîng
+GALILEA,geography_toponyms_ethnonyms,Galilea,Biblical-via-Spanish,牙黎里耶,1,1,Ga-,ɡ,a,Ø,牙,牙,g,a,Ø,gâ,velar_voiced_g,Ga5/ge5/ging5/ha5,1607_Gewu p.416,Ga- -> voiced velar gâ
+GALILEA,geography_toponyms_ethnonyms,Galilea,Biblical-via-Spanish,牙黎里耶,1,2,-li-,l,i,Ø,黎,黎,l,e,Ø,lê,direct_match,Le5,1607_Gewu p.416,-li- -> lê
+GALILEA,geography_toponyms_ethnonyms,Galilea,Biblical-via-Spanish,牙黎里耶,1,3,-le-,l,e,Ø,里,里,l,i,Ø,lí,direct_match,Li2,1607_Gewu p.416,-le- -> lí
+GALILEA,geography_toponyms_ethnonyms,Galilea,Biblical-via-Spanish,牙黎里耶,1,4,-a,Ø,a,Ø,耶,耶,Ø,ia,Ø,iâ,vowel_glide_adaptation,Ia5,1607_Gewu p.416,-a -> iâ
+JORDAN,geography_toponyms_ethnonyms,Jordán,Biblical-via-Spanish,术蘭,1,1,Jor-,ʃ~ʒ→x,o,ɾ,术,朮,s,u,-t,su̍t,sibilant_shift_palatal_s,glyph 术: Sut8/Tsut8 [var. of 朮] || underlying 朮: Sut8/Tsut8,1606_Bianlan p.223,"Conservative J- -> s-, coda -r -> checked -t!"
+JORDAN,geography_toponyms_ethnonyms,Jordán,Biblical-via-Spanish,术蘭,1,2,-dán,d,a,n,蘭,蘭,l,a,-n,lân,liquid_merger_d_l_r,Lan5,1606_Bianlan p.223,-dán -> lân
+GETSEMANI,geography_toponyms_ethnonyms,Getsemaní,Biblical-via-Spanish,奚西媽哖,2,1,Get-,ʃ~ʒ→x,e,t,奚,奚,h,e,Ø,he,sibilant_shift_velar_h,He5,1607_Gewu p.468,Innovative g(e) (/x/) -> he
+GETSEMANI,geography_toponyms_ethnonyms,Getsemaní,Biblical-via-Spanish,奚西媽哖,2,2,-se-,s,e,Ø,西,西,s,e,Ø,se,direct_match,sai1/Se1/si1,1607_Gewu p.468,-se- -> se
+GETSEMANI,geography_toponyms_ethnonyms,Getsemaní,Biblical-via-Spanish,奚西媽哖,2,3,-ma-,m,a,Ø,媽,媽,m,a,Ø,má,direct_match,Ma2,1607_Gewu p.468,-ma- -> má
+GETSEMANI,geography_toponyms_ethnonyms,Getsemaní,Biblical-via-Spanish,奚西媽哖,2,4,-ní,n,i,Ø,哖,哖,n,i,Ø,nî,direct_match,Ni5,1607_Gewu p.468,Mouth-radical 哖 nî for -ní
+CALVARIO,geography_toponyms_ethnonyms,Calvario,Biblical-via-Spanish,交𦛨猫寮,1,1,Ca(l)-,k,a,Ø,交,交,k,a,Ø,ka,direct_match,ka1/Kau1,1607_Gewu p.477,Colloquial 交 ka
+CALVARIO,geography_toponyms_ethnonyms,Calvario,Biblical-via-Spanish,交𦛨猫寮,1,2,-(Ca)l-,coda_epenthesis,Ø_epenthetic,l,𦛨,臘,l,a,-h,la̍h,graphic_shorthand_lah_for_la_ra_da,glyph 𦛨: lah8/Lap8/Liap8 [var. of 臘] || underlying 臘: lah8/Lap8/Liap8,1607_Gewu p.477,Coda -l- -> epenthetic la̍h (𦛨/膀 = 臘!)
+CALVARIO,geography_toponyms_ethnonyms,Calvario,Biblical-via-Spanish,交𦛨猫寮,1,3,-va-,b~β,a,Ø,猫,貓,b,a,Ø,bâ,bilabial_voiced_b,glyph 猫: ba5/Biau5/niau1 || underlying 貓: ba5/Biau5/niau1,1607_Gewu p.477,Colloquial 猫 bâ for -va-!
+CALVARIO,geography_toponyms_ethnonyms,Calvario,Biblical-via-Spanish,交𦛨猫寮,1,4,-rio,ɾ,io,Ø,寮,寮,l,iau,Ø,liâu,liquid_merger_d_l_r,Liau5/tiau5,1607_Gewu p.477,-rio -> liâu
+OLIVETE,geography_toponyms_ethnonyms,Olivete,Biblical-via-Spanish,阿厘迷除,1,1,O-,Ø,o,Ø,阿,阿,Ø,o,Ø,o,direct_match,A1/A2/an2/O1,1607_Gewu p.501,O- -> o
+OLIVETE,geography_toponyms_ethnonyms,Olivete,Biblical-via-Spanish,阿厘迷除,1,2,-li-,l,i,Ø,厘,厘,l,i,Ø,lî,direct_match,Li5/Tian5,1607_Gewu p.501,-li- -> lî
+OLIVETE,geography_toponyms_ethnonyms,Olivete,Biblical-via-Spanish,阿厘迷除,1,3,-ve-,b~β,e,Ø,迷,迷,b,e,Ø,bê,bilabial_voiced_b,be2/Be5/bi1,1607_Gewu p.501,-ve- -> bê
+OLIVETE,geography_toponyms_ethnonyms,Olivete,Biblical-via-Spanish,阿厘迷除,1,4,-te,t,e,Ø,除,除,t,u,Ø,tû,direct_match,Tu5,1607_Gewu p.501,-te -> tû
+CANAAN,geography_toponyms_ethnonyms,Canaán,Biblical-via-Spanish,干那罕,8,1,Ca-,k,a,Ø,干,干,k,a,-n,kan,direct_match,Kan1/kan3,1607_Gewu p.356,Ca(n)- -> kan
+CANAAN,geography_toponyms_ethnonyms,Canaán,Biblical-via-Spanish,干那罕,8,2,-na-,n,a,Ø,那,那,n,a,Ø,ná,direct_match,Lo5/Na2/ta2/to2,1607_Gewu p.356,-na- -> ná
+CANAAN,geography_toponyms_ethnonyms,Canaán,Biblical-via-Spanish,干那罕,8,3,-án,Ø,a,n,罕,罕,h,a,-n,hán,coda_nasal_retention,Han2,1607_Gewu p.356,Vulgate Chanaan -> hán
+GOSEN,geography_toponyms_ethnonyms,Gosén (Gessén),Biblical-via-Spanish,奚省,6,1,Ge-,ʃ~ʒ→x,e,Ø,奚,奚,h,e,Ø,he,sibilant_shift_velar_h,He5,1607_Gewu p.371,Vulgate Gessen: g(e) (/x/) -> he
+GOSEN,geography_toponyms_ethnonyms,Gosén (Gessén),Biblical-via-Spanish,奚省,6,2,-ssén,s,e,n,省,省,s,i,-ng,síng,coda_nasal_retention,Sing2,1607_Gewu p.371,-sén -> síng
+SINAI,geography_toponyms_ethnonyms,Sinaí,Biblical-via-Spanish,申那依,1,1,Si-,s,i,Ø,申,申,s,i,-n,sin,direct_match,Sin1,1607_Gewu p.397,Si(n)- -> sin
+SINAI,geography_toponyms_ethnonyms,Sinaí,Biblical-via-Spanish,申那依,1,2,-na-,n,a,Ø,那,那,n,a,Ø,ná,direct_match,Lo5/Na2/ta2/to2,1607_Gewu p.397,-na- -> ná
+SINAI,geography_toponyms_ethnonyms,Sinaí,Biblical-via-Spanish,申那依,1,3,-í,Ø,i,Ø,依,依,Ø,i,Ø,i,direct_match,I1,1607_Gewu p.397,-í -> i
+SODOMA,geography_toponyms_ethnonyms,Sodoma,Biblical-via-Spanish,唆罗馬,3,1,So-,s,o,Ø,唆,唆,s,o,Ø,so,direct_match,So1/so7,1607_Gewu p.326,So- -> so
+SODOMA,geography_toponyms_ethnonyms,Sodoma,Biblical-via-Spanish,唆罗馬,3,2,-do-,d,o,Ø,罗,羅,l,o,Ø,lô,liquid_merger_d_l_r,glyph 罗: Lo5 [var. of 羅] || underlying 羅: Lo5,1607_Gewu p.326,-do- -> lô
+SODOMA,geography_toponyms_ethnonyms,Sodoma,Biblical-via-Spanish,唆罗馬,3,3,-ma,m,a,Ø,馬,馬,m,a,Ø,má,direct_match,be2/Ma2,1607_Gewu p.326,-ma -> má
+SEGOR,geography_toponyms_ethnonyms,Segor (Zoar),Biblical-via-Spanish,西紇臘,1,1,Se-,s,e,Ø,西,西,s,e,Ø,se,direct_match,sai1/Se1/si1,1607_Gewu p.329,Se- -> se
+SEGOR,geography_toponyms_ethnonyms,Segor (Zoar),Biblical-via-Spanish,西紇臘,1,2,-go-,ɡ,o,Ø,紇,紇,h,u,-t,hu̍t/git,velar_voiced_g,Git4/Hut8,1607_Gewu p.329,-go- -> git/hu̍t
+SEGOR,geography_toponyms_ethnonyms,Segor (Zoar),Biblical-via-Spanish,西紇臘,1,3,-r,coda_epenthesis,Ø_epenthetic,ɾ,臘,臘,l,a,-h,la̍h,liquid_merger_d_l_r,lah8/Lap8/Liap8,1607_Gewu p.329,Final -r -> epenthetic la̍h
+SIQUEM,geography_toponyms_ethnonyms,Siquem,Biblical-via-Spanish,时錦,3,1,Si-,s,i,Ø,时,時,s,i,Ø,sî,direct_match,glyph 时: Si5 [var. of 時] || underlying 時: Si5,1607_Gewu p.344,Si- -> sî
+SIQUEM,geography_toponyms_ethnonyms,Siquem,Biblical-via-Spanish,时錦,3,2,-quem,k,e,m,錦,錦,k,i,-m,kím,coda_nasal_retention,Gim2/Kim2,1607_Gewu p.344,-quem -> kím (-m preserved!)
+DOTAN,geography_toponyms_ethnonyms,Dotán (Dothain),Biblical-via-Spanish,罗礁因,1,1,Do-,d,o,Ø,罗,羅,l,o,Ø,lô,liquid_merger_d_l_r,glyph 罗: Lo5 [var. of 羅] || underlying 羅: Lo5,1607_Gewu p.345,Do- -> lô
+DOTAN,geography_toponyms_ethnonyms,Dotán (Dothain),Biblical-via-Spanish,罗礁因,1,2,-ta-,t,a,Ø,礁,礁,t,a,Ø,ta,direct_match,Tsiau1/Tsiau5/Ta1,1607_Gewu p.345,Colloquial 礁 ta
+DOTAN,geography_toponyms_ethnonyms,Dotán (Dothain),Biblical-via-Spanish,罗礁因,1,3,-in,Ø,i,n,因,因,Ø,i,-n,in,coda_nasal_retention,In1,1607_Gewu p.345,Vulgate Dothain (-in) -> in!
+FIAHIROT,geography_toponyms_ethnonyms,Phihahiroth / Fiahirot,Biblical-via-Spanish,非亜希律,1,1,Phi-,f,i,Ø,非,非,h,ui,Ø,hui,f_to_h_substitution,Hui1,1607_Gewu p.394,f- -> hui
+FIAHIROT,geography_toponyms_ethnonyms,Phihahiroth / Fiahirot,Biblical-via-Spanish,非亜希律,1,2,-ha-,Ø,a,Ø,亜,亞,Ø,a,Ø,a,direct_match,glyph 亜: A1/A3 [var. of 亞] || underlying 亞: A1/A3,1607_Gewu p.394,-ha- -> a
+FIAHIROT,geography_toponyms_ethnonyms,Phihahiroth / Fiahirot,Biblical-via-Spanish,非亜希律,1,3,-hi-,Ø,i,Ø,希,希,h,i,Ø,hi,direct_match,Hi1,1607_Gewu p.394,-hi- -> hi
+FIAHIROT,geography_toponyms_ethnonyms,Phihahiroth / Fiahirot,Biblical-via-Spanish,非亜希律,1,4,-roth,ɾ,o,t,律,律,l,u,-t,lu̍t,coda_liquid_stop_to_checked_ptk,Lut8,1607_Gewu p.394,"r->l, final -t(h) -> checked -t!"
+JUDIOS,geography_toponyms_ethnonyms,Judíos (纠正COMP_03误收如大/如太/猶太),Spanish,孚留氏,1,1,Ju-,ʃ~ʒ→x,u,Ø,孚,孚,h,u,Ø,hû,sibilant_shift_velar_h,Hu1,1606_Bianlan p.537,Innovative ~1600 J- (/x/) -> h-
+JUDIOS,geography_toponyms_ethnonyms,Judíos (纠正COMP_03误收如大/如太/猶太),Spanish,孚留氏,1,2,-dío-,d,io,Ø,留,留,l,iu,Ø,liû,liquid_merger_d_l_r,lau5/Liu5,1606_Bianlan p.537,d- -> l- (番 in 孚番氏 is graphic slip for 留)
+JUDIOS,geography_toponyms_ethnonyms,Judíos (纠正COMP_03误收如大/如太/猶太),Spanish,孚留氏,1,3,-s,coda_epenthesis,Ø_epenthetic,s,氏,氏,s,i,Ø,sī,coda_s_to_si_epenthesis,Si7,1606_Bianlan p.537,-s -> sī
+HEBREO,geography_toponyms_ethnonyms,Hebreo / Heber-番,Spanish,下迷番,94,1,He-,Ø,e,Ø,下,下,h,e,Ø,hē,direct_match,e7/Ha3/Ha7/ke7,1607_Gewu p.301,He- -> hē
+HEBREO,geography_toponyms_ethnonyms,Hebreo / Heber-番,Spanish,下迷番,94,2,-bre-,bɾ,e,Ø,迷,迷,b,e,Ø,bê,bilabial_voiced_b,be2/Be5/bi1,1607_Gewu p.301,-bre-/-ber -> bê (番 = Hokkien ethnonymic suffix hoan)
+CELIDONIA,natural_history_philosophy_antiquity,Celidonia (1593《實錄》佛郎機醫藥草),Spanish,西理羅仔,1,1,Ce-,ts~s̪,e,Ø,西,西,s,e,Ø,se,direct_match,sai1/Se1/si1,1593_Shilu p.145,Ce- -> se
+CELIDONIA,natural_history_philosophy_antiquity,Celidonia (1593《實錄》佛郎機醫藥草),Spanish,西理羅仔,1,2,-li-,l,i,Ø,理,理,l,i,Ø,lí,direct_match,Li2,1593_Shilu p.145,-li- -> lí
+CELIDONIA,natural_history_philosophy_antiquity,Celidonia (1593《實錄》佛郎機醫藥草),Spanish,西理羅仔,1,3,-do-,d,o,Ø,羅,羅,l,o,Ø,lô,liquid_merger_d_l_r,Lo5,1593_Shilu p.145,-do- -> lô
+CELIDONIA,natural_history_philosophy_antiquity,Celidonia (1593《實錄》佛郎機醫藥草),Spanish,西理羅仔,1,4,-nia,n,ia,Ø,仔,仔,Ø,a,Ø,á,vowel_glide_adaptation,a2/ann2/la2/Tsu2,1593_Shilu p.145,Hokkien colloquial diminutive/final -á
+FENIX,natural_history_philosophy_antiquity,Fénix (1607《格物》阿拉伯神鳥),Spanish,灰啤氏,1,1,Fé-,f,e,Ø,灰,灰,h,ue,Ø,hue/he,f_to_h_substitution,he1/hua1/Hue1/hu1,1607_Gewu p.209,Fé- -> hue/he (cf. 灰 = Fe!)
+FENIX,natural_history_philosophy_antiquity,Fénix (1607《格物》阿拉伯神鳥),Spanish,灰啤氏,1,2,-ni-,n,i,Ø,啤,卑,p,i,Ø,pi/nî,direct_match,glyph 啤: Pi1/Pi7 [var. of 卑] || underlying 卑: Pi1/Pi7,1607_Gewu p.209,Graphic/phonetic medial syllable
+FENIX,natural_history_philosophy_antiquity,Fénix (1607《格物》阿拉伯神鳥),Spanish,灰啤氏,1,3,-x,coda_epenthesis,Ø_epenthetic,ks,氏,氏,s,i,Ø,sī,coda_s_to_si_epenthesis,Si7,1607_Gewu p.209,Final -x -> sī
+MITRIDATES,natural_history_philosophy_antiquity,Mitrídates (1607《格物》記性章),Classical-via-Spanish,綿知勝提氏,1,1,Mi-,m,i,Ø,綿,綿,m,i,Ø,mî,direct_match,Bian5/mi5,1607_Gewu p.65,Mi- -> colloquial mî
+MITRIDATES,natural_history_philosophy_antiquity,Mitrídates (1607《格物》記性章),Classical-via-Spanish,綿知勝提氏,1,2,-trí-,tɾ,i,Ø,知,知,t,i,Ø,ti,cluster_epenthesis,Ti1/Ti3/tsai1,1607_Gewu p.65,-tri- reduced to ti
+MITRIDATES,natural_history_philosophy_antiquity,Mitrídates (1607《格物》記性章),Classical-via-Spanish,綿知勝提氏,1,3,-da-,d,a,Ø,勝,臘,l,a,-h,la̍h,graphic_shorthand_lah_for_la_ra_da,glyph 勝: Sing1/Sing3 || underlying 臘: lah8/Lap8/Liap8,1607_Gewu p.65,Vulgar 臘 for -da-
+MITRIDATES,natural_history_philosophy_antiquity,Mitrídates (1607《格物》記性章),Classical-via-Spanish,綿知勝提氏,1,4,-te-,t,e,Ø,提,提,th,e,Ø,thê,direct_match,Si5/The5/theh8/thueh8,1607_Gewu p.65,-te- -> thê
+MITRIDATES,natural_history_philosophy_antiquity,Mitrídates (1607《格物》記性章),Classical-via-Spanish,綿知勝提氏,1,5,-s,coda_epenthesis,Ø_epenthetic,s,氏,氏,s,i,Ø,sī,coda_s_to_si_epenthesis,Si7,1607_Gewu p.65,-s -> sī
+DIDIMO,natural_history_philosophy_antiquity,Dídimo (1607《格物》耳司聽章),Classical-via-Spanish,厘々胃,1,1,Dí-,d,i,Ø,厘,厘,l,i,Ø,lî,liquid_merger_d_l_r,Li5/Tian5,1607_Gewu p.71,Dí- -> lî
+DIDIMO,natural_history_philosophy_antiquity,Dídimo (1607《格物》耳司聽章),Classical-via-Spanish,厘々胃,1,2,-di-,d,i,Ø,厘,厘,l,i,Ø,lî,liquid_merger_d_l_r,Li5/Tian5,1607_Gewu p.71,Iteration mark 々 = 厘 lî
+DIDIMO,natural_history_philosophy_antiquity,Dídimo (1607《格物》耳司聽章),Classical-via-Spanish,厘々胃,1,3,-mo,m,o,Ø,胃,冒,m,ɔ,Ø,mō͘/bō,direct_match,glyph 胃: Ui7 || underlying 冒: mau7/Moo7,1607_Gewu p.71,Woodblock 胃 slip for 冒 (cf. 山西論里胃)
+JOEL,biblical_old_new_testament,Joel (先知，1606《便覽》p.401),Biblical-via-Spanish,阿厌鲁,1,1,Jo-,ʃ~ʒ→x,o,Ø,阿,阿,Ø,o,Ø,o,vowel_glide_adaptation,A1/A2/an2/O1,1606_Bianlan p.401,Latin Ioel -> o
+JOEL,biblical_old_new_testament,Joel (先知，1606《便覽》p.401),Biblical-via-Spanish,阿厌鲁,1,2,-e-,Ø,e,Ø,厌,厭,Ø,ia,-m,iàm,vowel_glide_adaptation,glyph 厌: ia3/Iam1/Iam3/ian3 [var. of 厭] || underlying 厭: ia3/Iam1/Iam3/ian3,1606_Bianlan p.401,-e- -> iàm
+JOEL,biblical_old_new_testament,Joel (先知，1606《便覽》p.401),Biblical-via-Spanish,阿厌鲁,1,3,-l,coda_epenthesis,Ø_epenthetic,l,鲁,魯,l,ɔ,Ø,ló͘,liquid_merger_d_l_r,glyph 鲁: Loo2 [var. of 魯] || underlying 魯: Loo2,1606_Bianlan p.401,Final -l -> epenthetic ló͘
+NOEMA,biblical_old_new_testament,Noema (創4:22織紝之祖),Biblical-via-Spanish,即挨媽,1,1,No-,n,o,Ø,即,即,ts,i,-k,tsik,direct_match,Tsik4/tsiah4/tsit4/tsiunn3,1607_Gewu p.284,Probable woodblock variant for 那/郎
+NOEMA,biblical_old_new_testament,Noema (創4:22織紝之祖),Biblical-via-Spanish,即挨媽,1,2,-e-,Ø,e,Ø,挨,挨,Ø,ai,Ø,ai/e,vowel_glide_adaptation,Ai1/uainn1/ue1,1607_Gewu p.284,-e- -> ai/e
+NOEMA,biblical_old_new_testament,Noema (創4:22織紝之祖),Biblical-via-Spanish,即挨媽,1,3,-ma,m,a,Ø,媽,媽,m,a,Ø,má,direct_match,Ma2,1607_Gewu p.284,-ma -> má
+SEM,biblical_old_new_testament,Sem (挪亞長子),Biblical-via-Spanish,甚,4,1,Sem,s,e,m,甚,甚,s,i,-m,sīm,coda_nasal_retention,siann2/sim2/Sim7,1607_Gewu p.295,Final -m preserved intact in Hokkien sīm!
+CAM,biblical_old_new_testament,Cam (挪亞次子),Biblical-via-Spanish,甘,1,1,Cam,k,a,m,甘,甘,k,a,-m,kam,coda_nasal_retention,Ham1/ka1/Kam1,1607_Gewu p.295,Final -m preserved intact in Hokkien kam!
+JAIR,biblical_old_new_testament,Jaír (士師),Biblical-via-Spanish,坯乙,2,1,Ja-,ʃ~ʒ→x,a,Ø,坯,坯,ph,ue,Ø,phue,direct_match,Phi1/Phue1,1607_Gewu p.403,Probable woodblock variant for 沙/夏
+JAIR,biblical_old_new_testament,Jaír (士師),Biblical-via-Spanish,坯乙,2,2,-ír,Ø,i,ɾ,乙,乙,Ø,i,-t,it,coda_liquid_stop_to_checked_ptk,It4,1607_Gewu p.403,Final -r -> checked -t in it
+JEFTE,biblical_old_new_testament,Jefté (士師),Biblical-via-Spanish,翁短,2,1,Jef-,ʃ~ʒ→x,e,f,翁,翁,Ø,o,-ng,ong,vowel_glide_adaptation,ang1/Ong1,1607_Gewu p.403,Initial syllable
+JEFTE,biblical_old_new_testament,Jefté (士師),Biblical-via-Spanish,翁短,2,2,-té,t,e,Ø,短,短,t,ua,-n,tuán,direct_match,te2/Tuan2,1607_Gewu p.403,t- -> t-
+OCOZIAS,biblical_old_new_testament,Ocozías (猶大王),Biblical-via-Spanish,阿施啞氏,1,1,O(co)-,Ø,o,Ø,阿,阿,Ø,o,Ø,o,direct_match,A1/A2/an2/O1,1607_Gewu p.405,O- -> o
+OCOZIAS,biblical_old_new_testament,Ocozías (猶大王),Biblical-via-Spanish,阿施啞氏,1,2,-zí-,ts~s̪,i,Ø,施,施,s,i,Ø,si,direct_match,I5/Inn7/Si1/Si3,1607_Gewu p.405,-zí- -> si
+OCOZIAS,biblical_old_new_testament,Ocozías (猶大王),Biblical-via-Spanish,阿施啞氏,1,3,-a-,Ø,a,Ø,啞,啞,Ø,a,Ø,a,direct_match,A1/A3/Ik4/Ok4,1607_Gewu p.405,-a- -> a
+OCOZIAS,biblical_old_new_testament,Ocozías (猶大王),Biblical-via-Spanish,阿施啞氏,1,4,-s,coda_epenthesis,Ø_epenthetic,s,氏,氏,s,i,Ø,sī,coda_s_to_si_epenthesis,Si7,1607_Gewu p.405,-s -> sī
+RESA,biblical_old_new_testament,Resa (路加福音家譜),Biblical-via-Spanish,黎螺沙,1,1,Re-,r,e,Ø,黎,黎,l,e,Ø,lê,liquid_merger_d_l_r,Le5,1607_Gewu p.408,Re- -> lê
+RESA,biblical_old_new_testament,Resa (路加福音家譜),Biblical-via-Spanish,黎螺沙,1,2,-sa,s,a,Ø,沙,沙,s,a,Ø,sa,direct_match,Sa1/sua1,1607_Gewu p.408,-sa -> sa (螺 epenthetic)
+JOANA,biblical_old_new_testament,Joana (路加福音家譜),Biblical-via-Spanish,羨那,1,1,Joa-,ʃ~ʒ→x,ua,Ø,羨,羨,s,ia,-n,siān,sibilant_shift_palatal_s,Ian7/Sian7,1607_Gewu p.408,Conservative J- -> s- in 羨 siān
+JOANA,biblical_old_new_testament,Joana (路加福音家譜),Biblical-via-Spanish,羨那,1,2,-na,n,a,Ø,那,那,n,a,Ø,ná,direct_match,Lo5/Na2/ta2/to2,1607_Gewu p.408,-na -> ná
+AMOS_GENEALOGY,biblical_old_new_testament,Amós (路加福音家譜),Biblical-via-Spanish,啞毛士,1,1,A-,Ø,a,Ø,啞,啞,Ø,a,Ø,a,direct_match,A1/A3/Ik4/Ok4,1607_Gewu p.409,A- -> a
+AMOS_GENEALOGY,biblical_old_new_testament,Amós (路加福音家譜),Biblical-via-Spanish,啞毛士,1,2,-mó-,m,o,Ø,毛,毛,m,ɔ,Ø,mô͘,direct_match,mau5/mng5/Moo5,1607_Gewu p.409,-mó- -> mô͘
+AMOS_GENEALOGY,biblical_old_new_testament,Amós (路加福音家譜),Biblical-via-Spanish,啞毛士,1,3,-s,coda_epenthesis,Ø_epenthetic,s,士,士,s,u,Ø,sū,coda_s_to_si_epenthesis,Su7,1607_Gewu p.409,-s -> sū
+CUNCIANO,geography_toponyms_ethnonyms,Cunciano / Pinos (梅里達鄉野，1607《格物》p.568),Spanish,君斜懦,1,1,Cun-,k,u,n,君,君,k,u,-n,kun,coda_nasal_retention,Kun1,1607_Gewu p.568,Cun- -> kun
+CUNCIANO,geography_toponyms_ethnonyms,Cunciano / Pinos (梅里達鄉野，1607《格物》p.568),Spanish,君斜懦,1,2,-cia-,ts~s̪,ia,Ø,斜,斜,s,ia,Ø,siâ,direct_match,tshia3/Tshia5/tshuah8/Sia5,1607_Gewu p.568,-cia- -> siâ
+CUNCIANO,geography_toponyms_ethnonyms,Cunciano / Pinos (梅里達鄉野，1607《格物》p.568),Spanish,君斜懦,1,3,-no,n,o,Ø,懦,懦,n,o,Ø,nō,direct_match,Ju5/Lo7/Noo7,1607_Gewu p.568,-no -> nō
+SANTO_OLEO,sacraments_liturgy_virtues,Santo óleo (半音半意混合詞),Spanish,山厨油,3,1,San-,s,a,n,山,山,s,a,-n,san,coda_nasal_retention,sam1/San1/sian1/suann1,1607_Gewu p.549,San -> san
+SANTO_OLEO,sacraments_liturgy_virtues,Santo óleo (半音半意混合詞),Spanish,山厨油,3,2,-to,t,o,Ø,厨,廚,t,u,Ø,tû,direct_match,glyph 厨: Tu5 || underlying 廚: too5/Tu5,1607_Gewu p.549,-to -> tû (油 = Chinese calque 'oil')
+APOLO,natural_history_philosophy_antiquity,Apolo,Classical-via-Spanish,唖保罗,4,1,A-,Ø,a,Ø,唖,啞,Ø,a,Ø,a,direct_match,glyph 唖: A1/A3/Ik4/Ok4 [var. of 啞] || underlying 啞: A1/A3/Ik4/Ok4,1607_Gewu p.580,A- -> a
+APOLO,natural_history_philosophy_antiquity,Apolo,Classical-via-Spanish,唖保罗,4,2,-po-,p,o,Ø,保,保,p,o,Ø,pó,direct_match,Po2,1607_Gewu p.580,-po- -> pó
+APOLO,natural_history_philosophy_antiquity,Apolo,Classical-via-Spanish,唖保罗,4,3,-lo,l,o,Ø,罗,羅,l,o,Ø,lô,direct_match,glyph 罗: Lo5 [var. of 羅] || underlying 羅: Lo5,1607_Gewu p.580,-lo -> lô
