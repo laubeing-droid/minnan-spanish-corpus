@@ -1,0 +1,304 @@
+{
+  "@context": [
+    "http://www.w3.org/ns/csvw",
+    {
+      "@language": "en"
+    }
+  ],
+  "dc:conformsTo": "http://cldf.clld.org/v1.0/terms.rdf#Wordlist",
+  "rdf:ID": "minnan-spanish-corpus-cldf",
+  "dc:title": "minnan-spanish-corpus (1592-1838): Early Minnan-Spanish, Guanhua Mandarin, and Neo-Latin CLDF Dataset",
+  "dc:description": "Cross-Linguistic Data Formats (CLDF 1.2 Wordlist) export derived deterministically from 18 sealed historical sources (1592-1838; 5691 pages; 90408 attested forms; 33378 parameters). Diplomatic raw ink (Form) is strictly preserved alongside non-destructive Wave 8 overlay readings (Overlay_Form).",
+  "dc:creator": "Liu, Weibin",
+  "dc:license": "https://opensource.org/licenses/MIT",
+  "dc:source": "sources.bib",
+  "dcat:accessURL": "https://github.com/laubeing-droid/minnan-spanish-corpus",
+  "prov:wasGeneratedBy": [
+    {
+      "dc:title": "literature/tools/export_cldf_tei.py",
+      "dc:description": "Zero-external-dependency deterministic CLDF 1.2 & TEI P5 exporter"
+    }
+  ],
+  "dialect": {
+    "encoding": "utf-8",
+    "lineTerminators": [
+      "\n"
+    ],
+    "quoteChar": "\"",
+    "doubleQuote": true,
+    "delimiter": ",",
+    "header": true
+  },
+  "tables": [
+    {
+      "url": "forms.csv",
+      "dc:conformsTo": "http://cldf.clld.org/v1.0/terms.rdf#FormTable",
+      "dialect": {
+        "encoding": "utf-8",
+        "lineTerminators": [
+          "\n"
+        ],
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "delimiter": ",",
+        "header": true
+      },
+      "tableSchema": {
+        "columns": [
+          {
+            "name": "ID",
+            "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#id",
+            "datatype": {
+              "base": "string",
+              "format": "[a-zA-Z0-9_\\-]+"
+            },
+            "required": true
+          },
+          {
+            "name": "Language_ID",
+            "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#languageReference",
+            "datatype": "string",
+            "required": true
+          },
+          {
+            "name": "Parameter_ID",
+            "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#parameterReference",
+            "datatype": "string",
+            "required": true
+          },
+          {
+            "name": "Form",
+            "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#form",
+            "datatype": "string",
+            "required": true,
+            "dc:description": "Diplomatic raw ink transcription preserved verbatim without silent normalization."
+          },
+          {
+            "name": "Overlay_Form",
+            "datatype": "string",
+            "required": false,
+            "dc:description": "Non-destructive Wave 8 high-resolution visual verification overlay reading, if patched."
+          },
+          {
+            "name": "Hanzi",
+            "datatype": "string",
+            "required": false,
+            "dc:description": "Attested Chinese character(s) accompanying the historical form, if present in source."
+          },
+          {
+            "name": "Gloss",
+            "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#comment",
+            "datatype": "string",
+            "required": false,
+            "dc:description": "Original Spanish, Latin, English, or bilingual gloss from the historical source."
+          },
+          {
+            "name": "Source",
+            "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#source",
+            "datatype": "string",
+            "separator": ";",
+            "required": true
+          },
+          {
+            "name": "Page",
+            "datatype": "string",
+            "required": true,
+            "dc:description": "Zero-padded PDF page coordinate and original folio label when attested."
+          },
+          {
+            "name": "Verdict_Status",
+            "datatype": "string",
+            "required": true,
+            "dc:description": "Editorial verification status: raw, CORRECTED, VERIFIED_VARIANT, or VERIFIED_ILLEGIBLE."
+          },
+          {
+            "name": "Overlay_Patch_ID",
+            "datatype": "string",
+            "required": false,
+            "dc:description": "Wave 8 overlay patch identifier(s) (e.g. W8-061) when overlaid."
+          }
+        ],
+        "primaryKey": [
+          "ID"
+        ],
+        "foreignKeys": [
+          {
+            "columnReference": [
+              "Language_ID"
+            ],
+            "reference": {
+              "resource": "languages.csv",
+              "columnReference": [
+                "ID"
+              ]
+            }
+          },
+          {
+            "columnReference": [
+              "Parameter_ID"
+            ],
+            "reference": {
+              "resource": "parameters.csv",
+              "columnReference": [
+                "ID"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "url": "languages.csv",
+      "dc:conformsTo": "http://cldf.clld.org/v1.0/terms.rdf#LanguageTable",
+      "dialect": {
+        "encoding": "utf-8",
+        "lineTerminators": [
+          "\n"
+        ],
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "delimiter": ",",
+        "header": true
+      },
+      "tableSchema": {
+        "columns": [
+          {
+            "name": "ID",
+            "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#id",
+            "datatype": {
+              "base": "string",
+              "format": "[a-zA-Z0-9_\\-]+"
+            },
+            "required": true
+          },
+          {
+            "name": "Name",
+            "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#name",
+            "datatype": "string",
+            "required": true
+          },
+          {
+            "name": "Macroarea",
+            "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#macroarea",
+            "datatype": "string",
+            "required": true
+          },
+          {
+            "name": "Latitude",
+            "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#latitude",
+            "datatype": {
+              "base": "decimal",
+              "minimum": -90,
+              "maximum": 90
+            },
+            "required": true
+          },
+          {
+            "name": "Longitude",
+            "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#longitude",
+            "datatype": {
+              "base": "decimal",
+              "minimum": -180,
+              "maximum": 180
+            },
+            "required": true
+          },
+          {
+            "name": "Glottocode",
+            "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#glottocode",
+            "datatype": {
+              "base": "string",
+              "format": "[a-z]{4}[0-9]{4}"
+            },
+            "required": true
+          },
+          {
+            "name": "ISO639P3code",
+            "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#iso639P3code",
+            "datatype": {
+              "base": "string",
+              "format": "[a-z]{3}"
+            },
+            "required": true
+          },
+          {
+            "name": "Variety_Period",
+            "datatype": "string",
+            "required": true
+          },
+          {
+            "name": "Description",
+            "datatype": "string",
+            "required": true
+          }
+        ],
+        "primaryKey": [
+          "ID"
+        ]
+      }
+    },
+    {
+      "url": "parameters.csv",
+      "dc:conformsTo": "http://cldf.clld.org/v1.0/terms.rdf#ParameterTable",
+      "dialect": {
+        "encoding": "utf-8",
+        "lineTerminators": [
+          "\n"
+        ],
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "delimiter": ",",
+        "header": true
+      },
+      "tableSchema": {
+        "columns": [
+          {
+            "name": "ID",
+            "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#id",
+            "datatype": {
+              "base": "string",
+              "format": "[a-zA-Z0-9_\\-]+"
+            },
+            "required": true
+          },
+          {
+            "name": "Name",
+            "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#name",
+            "datatype": "string",
+            "required": true
+          },
+          {
+            "name": "Description",
+            "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#description",
+            "datatype": "string",
+            "required": false
+          },
+          {
+            "name": "Concepticon_ID",
+            "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#concepticonReference",
+            "datatype": "string",
+            "required": false
+          },
+          {
+            "name": "Hanzi_Headword",
+            "datatype": "string",
+            "required": false
+          },
+          {
+            "name": "Primary_Gloss",
+            "datatype": "string",
+            "required": false
+          },
+          {
+            "name": "Concept_Kind",
+            "datatype": "string",
+            "required": true
+          }
+        ],
+        "primaryKey": [
+          "ID"
+        ]
+      }
+    }
+  ]
+}

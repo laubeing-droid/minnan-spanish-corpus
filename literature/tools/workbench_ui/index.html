@@ -1,0 +1,1869 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>闽南历史文献全库研究工作台 (1592–1838) · Local Offline Archival Workbench</title>
+<style>
+:root {
+  --bg: #f6f1e7;
+  --bg-elev: #fffdf8;
+  --bg-muted: #efe8da;
+  --bg-code: #f2ece0;
+  --ink: #221d17;
+  --ink-2: #574d41;
+  --ink-3: #7f7363;
+  --border: #ddd3c0;
+  --border-strong: #c7b99f;
+  --accent: #8c2d19;
+  --accent-soft: #f7e6e1;
+  --accent-2: #244f73;
+  --accent-2-soft: #e4eef6;
+  --jade: #2f6847;
+  --jade-soft: #e2f1e8;
+  --ochre: #9a5d14;
+  --ochre-soft: #f9eedc;
+  --slate: #5c5766;
+  --slate-soft: #eceaf0;
+  --shadow: 0 2px 10px rgba(42, 31, 18, 0.06);
+  --shadow-lg: 0 14px 40px rgba(24, 18, 12, 0.24);
+  --radius: 10px;
+  --font-serif: "Noto Serif SC", "Source Han Serif SC", "Songti SC", "STSong", "SimSun", Georgia, serif;
+  --font-sans: "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system-ui, -apple-system, sans-serif;
+  --font-phon: "Cambria", "Charis SIL", "Gentium Plus", "Times New Roman", Georgia, serif;
+  --font-mono: "Cascadia Code", "Consolas", "SFMono-Regular", Menlo, monospace;
+}
+[data-theme="dark"] {
+  --bg: #161412;
+  --bg-elev: #201d19;
+  --bg-muted: #2a2620;
+  --bg-code: #26221d;
+  --ink: #ede6d8;
+  --ink-2: #c2b7a3;
+  --ink-3: #928675;
+  --border: #3a342c;
+  --border-strong: #544b3e;
+  --accent: #e06d53;
+  --accent-soft: #3a221c;
+  --accent-2: #6ba5d6;
+  --accent-2-soft: #1d2d3b;
+  --jade: #6bc08e;
+  --jade-soft: #1b3124;
+  --ochre: #e4a954;
+  --ochre-soft: #362916;
+  --slate: #b5aec4;
+  --slate-soft: #2b2833;
+  --shadow: 0 2px 12px rgba(0, 0, 0, 0.35);
+  --shadow-lg: 0 18px 50px rgba(0, 0, 0, 0.65);
+}
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: var(--accent-2); text-decoration: none; }
+button, input, select { font-family: inherit; font-size: inherit; color: inherit; }
+
+/* Top archival masthead */
+.masthead {
+  background: var(--bg-elev);
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  box-shadow: var(--shadow);
+}
+.masthead-inner {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 12px 20px 0;
+}
+.masthead-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 10px;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.seal {
+  width: 38px;
+  height: 38px;
+  border-radius: 6px;
+  background: var(--accent);
+  color: #fffdf8;
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: 17px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  letter-spacing: 1px;
+  flex-shrink: 0;
+  border: 1px solid rgba(255,255,255,0.25);
+}
+.brand h1 {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 19px;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+}
+.brand-sub {
+  font-size: 12px;
+  color: var(--ink-3);
+}
+.masthead-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.pill-stat {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  background: var(--bg-muted);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 3px 10px;
+  font-size: 12px;
+  color: var(--ink-2);
+}
+.pill-stat strong { color: var(--ink); font-weight: 600; }
+.pill-offline {
+  background: var(--jade-soft);
+  color: var(--jade);
+  border-color: transparent;
+  font-weight: 600;
+}
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  border: 1px solid var(--border-strong);
+  background: var(--bg-elev);
+  color: var(--ink);
+  padding: 6px 12px;
+  border-radius: 7px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 500;
+  transition: background 0.15s, border-color 0.15s, transform 0.08s;
+}
+.btn:hover { background: var(--bg-muted); border-color: var(--ink-3); }
+.btn:active { transform: translateY(1px); }
+.btn-primary {
+  background: var(--accent);
+  color: #fffdf8;
+  border-color: var(--accent);
+}
+.btn-primary:hover { filter: brightness(1.08); background: var(--accent); }
+.btn-sm { padding: 4px 9px; font-size: 12px; border-radius: 6px; }
+.btn:disabled { opacity: 0.45; cursor: not-allowed; }
+
+/* Navigation tabs */
+.tabs {
+  display: flex;
+  gap: 4px;
+  overflow-x: auto;
+  scrollbar-width: thin;
+}
+.tab-btn {
+  border: none;
+  background: transparent;
+  color: var(--ink-2);
+  padding: 9px 16px;
+  font-size: 13.5px;
+  font-weight: 600;
+  cursor: pointer;
+  border-bottom: 2.5px solid transparent;
+  white-space: nowrap;
+  transition: color 0.15s, border-color 0.15s;
+}
+.tab-btn:hover { color: var(--ink); }
+.tab-btn.active {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+}
+
+/* Main workspace */
+.container {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 18px 20px 44px;
+}
+.view { display: none; }
+.view.active { display: block; }
+
+/* Cards & panels */
+.panel {
+  background: var(--bg-elev);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 16px 18px;
+  box-shadow: var(--shadow);
+  margin-bottom: 16px;
+}
+.panel-title {
+  margin: 0 0 10px;
+  font-family: var(--font-serif);
+  font-size: 16px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.muted { color: var(--ink-3); font-size: 12.5px; }
+
+/* Search controls */
+.search-bar-row {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+.search-input {
+  flex: 1;
+  min-width: 240px;
+  padding: 9px 13px;
+  border: 1.5px solid var(--border-strong);
+  border-radius: 8px;
+  background: var(--bg);
+  font-size: 15px;
+  outline: none;
+}
+.search-input:focus {
+  border-color: var(--accent);
+  background: var(--bg-elev);
+}
+.mode-group {
+  display: inline-flex;
+  border: 1px solid var(--border-strong);
+  border-radius: 8px;
+  overflow: hidden;
+  background: var(--bg-muted);
+}
+.mode-btn {
+  border: none;
+  background: transparent;
+  padding: 7px 11px;
+  font-size: 12.5px;
+  cursor: pointer;
+  color: var(--ink-2);
+  font-weight: 500;
+}
+.mode-btn.active {
+  background: var(--accent);
+  color: #fffdf8;
+}
+.filter-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 10px;
+}
+.filter-row select, .filter-row input[type="number"], .filter-row input[type="text"] {
+  padding: 6px 9px;
+  border: 1px solid var(--border-strong);
+  border-radius: 7px;
+  background: var(--bg);
+  font-size: 13px;
+  max-width: 100%;
+}
+.chip-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+  font-size: 12px;
+  color: var(--ink-3);
+}
+.chip {
+  border: 1px solid var(--border);
+  background: var(--bg-muted);
+  color: var(--ink-2);
+  border-radius: 999px;
+  padding: 2px 10px;
+  cursor: pointer;
+  font-size: 12px;
+}
+.chip:hover { border-color: var(--accent); color: var(--accent); }
+
+/* Badges */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  border-radius: 5px;
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.2px;
+  white-space: nowrap;
+}
+.badge-year { background: var(--accent-2-soft); color: var(--accent-2); }
+.badge-sec { background: var(--bg-muted); color: var(--ink-2); border: 1px solid var(--border); }
+.badge-corrected { background: var(--accent-soft); color: var(--accent); }
+.badge-variant { background: var(--ochre-soft); color: var(--ochre); }
+.badge-illegible { background: var(--slate-soft); color: var(--slate); }
+.badge-raw { background: var(--jade-soft); color: var(--jade); }
+.badge-tone { background: var(--ochre-soft); color: var(--ochre); font-family: var(--font-serif); }
+
+/* Record card */
+.results-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 12px;
+  font-size: 13px;
+  color: var(--ink-2);
+}
+.rec-card {
+  background: var(--bg-elev);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 14px 16px;
+  margin-bottom: 12px;
+  box-shadow: var(--shadow);
+}
+.rec-card.has-overlay {
+  border-left: 4px solid var(--accent);
+}
+.rec-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 8px;
+  margin-bottom: 10px;
+  padding-bottom: 8px;
+  border-bottom: 1px dashed var(--border);
+}
+.rec-title-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 7px;
+}
+.rec-book {
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: 14.5px;
+}
+.rec-loc {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--ink-3);
+}
+.compare-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+@media (max-width: 860px) {
+  .compare-grid { grid-template-columns: 1fr; }
+}
+.col-box {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 10px 12px;
+}
+.col-box.overlay-box {
+  background: var(--accent-soft);
+  border-color: rgba(140, 45, 25, 0.25);
+}
+.col-label {
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--ink-3);
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  margin-bottom: 6px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.field-hanzi {
+  font-family: var(--font-serif);
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.5;
+  color: var(--ink);
+  word-break: break-word;
+}
+.field-rom {
+  font-family: var(--font-phon);
+  font-size: 15.5px;
+  color: var(--accent-2);
+  margin-top: 3px;
+  word-break: break-word;
+}
+.field-gloss {
+  font-size: 13.5px;
+  color: var(--ink-2);
+  margin-top: 3px;
+  word-break: break-word;
+}
+.field-diplo {
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  color: var(--ink-3);
+  background: var(--bg-code);
+  padding: 5px 8px;
+  border-radius: 5px;
+  margin-top: 6px;
+  word-break: break-all;
+}
+.zh-gloss-bar {
+  background: var(--accent-2-soft);
+  border: 1px solid rgba(36, 79, 115, 0.2);
+  border-radius: 8px;
+  padding: 8px 12px;
+  margin-bottom: 10px;
+  font-size: 13.5px;
+}
+.zh-gloss-bar strong { color: var(--accent-2); }
+.rec-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.rec-actions-left, .rec-actions-right {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+}
+.diff-old {
+  text-decoration: line-through;
+  color: var(--accent);
+  background: rgba(140, 45, 25, 0.12);
+  padding: 1px 5px;
+  border-radius: 4px;
+}
+.diff-new {
+  color: var(--jade);
+  background: var(--jade-soft);
+  padding: 1px 5px;
+  border-radius: 4px;
+  font-weight: 600;
+}
+
+/* KPI grid */
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 12px;
+  margin-bottom: 16px;
+}
+.kpi-card {
+  background: var(--bg-elev);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 14px 16px;
+  box-shadow: var(--shadow);
+}
+.kpi-num {
+  font-family: var(--font-serif);
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+.kpi-label {
+  font-size: 12.5px;
+  color: var(--ink-3);
+  margin-top: 4px;
+}
+
+/* Tables */
+.table-wrap {
+  overflow-x: auto;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+th, td {
+  text-align: left;
+  padding: 9px 10px;
+  border-bottom: 1px solid var(--border);
+  vertical-align: top;
+}
+th {
+  background: var(--bg-muted);
+  font-weight: 700;
+  color: var(--ink-2);
+  white-space: nowrap;
+}
+tr:hover td { background: var(--bg-muted); }
+
+/* Charts */
+.charts-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+@media (max-width: 1060px) {
+  .charts-grid { grid-template-columns: 1fr; }
+}
+.chart-svg-wrap {
+  width: 100%;
+  overflow-x: auto;
+  position: relative;
+}
+.chart-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 6px 0 10px;
+  font-size: 12px;
+  color: var(--ink-2);
+}
+.legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.legend-swatch {
+  width: 12px;
+  height: 12px;
+  border-radius: 3px;
+  display: inline-block;
+}
+.svg-tooltip {
+  position: fixed;
+  pointer-events: none;
+  z-index: 90;
+  background: var(--ink);
+  color: var(--bg-elev);
+  padding: 7px 10px;
+  border-radius: 7px;
+  font-size: 12px;
+  line-height: 1.45;
+  box-shadow: var(--shadow-lg);
+  display: none;
+  max-width: 300px;
+}
+
+/* Hub cards */
+.hub-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+  gap: 12px;
+}
+.hub-card {
+  background: var(--bg-elev);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 14px 16px;
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 10px;
+}
+.hub-card h3 {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 15px;
+  line-height: 1.4;
+}
+.mini-bar-bg {
+  height: 7px;
+  background: var(--bg-muted);
+  border-radius: 99px;
+  overflow: hidden;
+  margin-top: 6px;
+}
+.mini-bar-fill {
+  height: 100%;
+  background: var(--accent);
+  border-radius: 99px;
+}
+
+/* Tile Viewer Modal */
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(16, 13, 10, 0.78);
+  z-index: 100;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 18px;
+}
+.modal-backdrop.open { display: flex; }
+.modal-shell {
+  background: var(--bg-elev);
+  border: 1px solid var(--border-strong);
+  border-radius: 12px;
+  width: min(1220px, 96vw);
+  height: min(880px, 92vh);
+  display: flex;
+  flex-direction: column;
+  box-shadow: var(--shadow-lg);
+  overflow: hidden;
+}
+.modal-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 10px 14px;
+  background: var(--bg-muted);
+  border-bottom: 1px solid var(--border);
+}
+.modal-title {
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: 14.5px;
+}
+.modal-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+}
+.modal-stage {
+  flex: 1;
+  overflow: hidden;
+  position: relative;
+  background: #1a1815;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: grab;
+  user-select: none;
+}
+.modal-stage.dragging { cursor: grabbing; }
+.modal-stage img {
+  max-width: none;
+  transform-origin: center center;
+  transition: transform 0.06s linear;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.5);
+}
+.modal-empty {
+  color: #e6dfd3;
+  text-align: center;
+  padding: 28px;
+  max-width: 480px;
+}
+
+/* Toast */
+.toast {
+  position: fixed;
+  bottom: 22px;
+  right: 22px;
+  background: var(--ink);
+  color: var(--bg-elev);
+  padding: 9px 15px;
+  border-radius: 8px;
+  font-size: 13px;
+  box-shadow: var(--shadow-lg);
+  opacity: 0;
+  transform: translateY(10px);
+  transition: opacity 0.2s, transform 0.2s;
+  pointer-events: none;
+  z-index: 120;
+}
+.toast.show { opacity: 1; transform: translateY(0); }
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-top: 14px;
+}
+.empty-state {
+  text-align: center;
+  padding: 36px 18px;
+  color: var(--ink-3);
+}
+</style>
+</head>
+<body>
+<header class="masthead">
+  <div class="masthead-inner">
+    <div class="masthead-top">
+      <div class="brand">
+        <div class="seal" aria-hidden="true">閩典</div>
+        <div>
+          <h1>闽南历史文献全库研究工作台 (1592–1838)</h1>
+          <div class="brand-sub">Early Hokkien Diplomatic Corpus · 原始墨迹 × Wave 8 覆层 × 白话派生译注 × 本地高清原图</div>
+        </div>
+      </div>
+      <div class="masthead-actions">
+        <span class="pill-stat pill-offline">100% 本地离线 · 零外链</span>
+        <span class="pill-stat"><strong id="stat-books">18</strong> 典籍</span>
+        <span class="pill-stat"><strong id="stat-pages">5,691</strong> 页</span>
+        <span class="pill-stat"><strong id="stat-records">106,756</strong> 记录</span>
+        <span class="pill-stat"><strong id="stat-overlays">339</strong> 覆层</span>
+        <button class="btn btn-sm" id="theme-toggle" type="button">暗松烟模式</button>
+      </div>
+    </div>
+    <nav class="tabs" role="tablist">
+      <button class="tab-btn active" data-tab="search" role="tab" type="button">1. 三向检索工作台</button>
+      <button class="tab-btn" data-tab="overlays" role="tab" type="button">2. 339 项高精校覆层审计</button>
+      <button class="tab-btn" data-tab="analytics" role="tab" type="button">3. 200 年音韵与句法看板</button>
+      <button class="tab-btn" data-tab="hub" role="tab" type="button">4. 全库 18 书与专题宝库</button>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <!-- TAB 1: 3-WAY SEARCH -->
+  <section id="view-search" class="view active">
+    <div class="panel">
+      <div class="search-bar-row">
+        <input id="q-input" class="search-input" type="text" placeholder="检索汉字（繁简通检，如 实录 / 天主 / 銀）、早期罗马字（lang / quim / chit）、西/拉/英/白话释义（Dios / plata / 黄金）…" autocomplete="off">
+        <div class="mode-group" id="mode-group">
+          <button class="mode-btn active" data-mode="all" type="button">全字段 All</button>
+          <button class="mode-btn" data-mode="hanzi" type="button">汉字 Hanzi</button>
+          <button class="mode-btn" data-mode="rom" type="button">罗马字 Rom</button>
+          <button class="mode-btn" data-mode="western" type="button">释义 Gloss</button>
+        </div>
+        <button id="btn-search" class="btn btn-primary" type="button">检索</button>
+        <button id="btn-reset" class="btn" type="button">重置</button>
+      </div>
+      <div class="filter-row">
+        <select id="f-book" aria-label="按典籍筛选">
+          <option value="">全部 18 部典籍 (1592–1838)</option>
+        </select>
+        <select id="f-section" aria-label="按规范栏目筛选">
+          <option value="">全部 8 大规范栏目</option>
+        </select>
+        <label style="display:inline-flex;align-items:center;gap:5px;font-size:12.5px;">
+          年代
+          <input id="f-ymin" type="number" min="1590" max="1850" placeholder="1592" style="width:76px;">
+          –
+          <input id="f-ymax" type="number" min="1590" max="1850" placeholder="1838" style="width:76px;">
+        </label>
+        <label style="display:inline-flex;align-items:center;gap:5px;font-size:13px;cursor:pointer;">
+          <input id="f-overlay-only" type="checkbox">
+          仅看 Wave 8 精校覆层
+        </label>
+        <select id="f-limit" aria-label="每页条数">
+          <option value="25">25 条/页</option>
+          <option value="50" selected>50 条/页</option>
+          <option value="100">100 条/页</option>
+        </select>
+      </div>
+      <div class="chip-row">
+        <span>快捷检索示例：</span>
+        <button class="chip" data-q="天主" data-mode="hanzi" type="button">天主</button>
+        <button class="chip" data-q="僚氏" data-mode="hanzi" type="button">僚氏</button>
+        <button class="chip" data-q="实录" data-mode="hanzi" type="button">实录 (简→繁)</button>
+        <button class="chip" data-q="lang" data-mode="rom" type="button">lang (人)</button>
+        <button class="chip" data-q="Dios" data-mode="western" type="button">Dios (西语)</button>
+        <button class="chip" data-q="黄金" data-mode="western" type="button">黄金 (白话译注)</button>
+        <button class="chip" data-q="乞" data-mode="hanzi" type="button">乞 (被动/使役)</button>
+        <button class="chip" data-q="阮" data-mode="hanzi" type="button">阮 (1PL代词)</button>
+      </div>
+    </div>
+
+    <div class="results-meta" id="search-meta">正在加载语料索引…</div>
+    <div id="search-results"></div>
+    <div class="pagination" id="search-pagination"></div>
+  </section>
+
+  <!-- TAB 2: 339 OVERLAY EXPLORER -->
+  <section id="view-overlays" class="view">
+    <div class="kpi-grid" id="ov-kpis"></div>
+    <div class="panel">
+      <div class="filter-row" style="margin-bottom:0;">
+        <select id="ov-verdict">
+          <option value="">全部裁定 (VERDICT)</option>
+          <option value="CORRECTED">CORRECTED (纠错覆层)</option>
+          <option value="VERIFIED_VARIANT">VERIFIED_VARIANT (核实原貌变体)</option>
+          <option value="VERIFIED_ILLEGIBLE">VERIFIED_ILLEGIBLE (核实墨迹难辨)</option>
+        </select>
+        <select id="ov-loop">
+          <option value="">全部审计回路 (LOOP)</option>
+        </select>
+        <select id="ov-source">
+          <option value="">全部典籍来源</option>
+        </select>
+        <input id="ov-q" type="text" placeholder="按编号、原字、新字或裁定依据过滤…" style="flex:1;min-width:200px;">
+        <span class="muted" id="ov-count-label"></span>
+      </div>
+    </div>
+    <div class="panel" style="padding:0;overflow:hidden;">
+      <div class="table-wrap" style="border:none;">
+        <table>
+          <thead>
+            <tr>
+              <th>编号 / 状态</th>
+              <th>审计回路</th>
+              <th>来源与页码</th>
+              <th>字段</th>
+              <th>原始墨迹 → 覆层裁定</th>
+              <th>高清目验裁定依据</th>
+              <th>原图</th>
+            </tr>
+          </thead>
+          <tbody id="ov-tbody"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- TAB 3: PHONOLOGY & SYNTAX ANALYTICS -->
+  <section id="view-analytics" class="view">
+    <div class="charts-grid">
+      <div class="panel">
+        <div class="panel-title">
+          <span>浊塞音 vs 鼻音声母演变 (1604–1838 · AUDIT_03)</span>
+          <span class="muted">b/(b+m) · l/(l+n) · g/(g+ng) 百分比</span>
+        </div>
+        <div class="chart-legend">
+          <span class="legend-item"><span class="legend-swatch" style="background:#8c2d19"></span>b / (b+m) %</span>
+          <span class="legend-item"><span class="legend-swatch" style="background:#244f73"></span>l / (l+n) %</span>
+          <span class="legend-item"><span class="legend-swatch" style="background:#2f6847"></span>g / (g+ng) %</span>
+        </div>
+        <div class="chart-svg-wrap" id="chart-voiced"></div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-title">
+          <span>入声塞音韵尾与鼻音韵尾分布 (1604–1838 · AUDIT_03)</span>
+          <div>
+            <button class="btn btn-sm active" id="coda-btn-checked" type="button">入声 -p/-t/-k/-h</button>
+            <button class="btn btn-sm" id="coda-btn-nasal" type="button">鼻音 -m/-n/-ng</button>
+          </div>
+        </div>
+        <div class="chart-legend" id="coda-legend"></div>
+        <div class="chart-svg-wrap" id="chart-codas"></div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-title">
+          <span>早期闽南语虚词与代词历时分布 (1592–1838 · AUDIT_04)</span>
+          <span class="muted">经句法消歧：乞 · 共 · 阮 · 恁 · 伊</span>
+        </div>
+        <div class="chart-legend">
+          <span class="legend-item"><span class="legend-swatch" style="background:#8c2d19"></span>乞 (被动/使役/与格)</span>
+          <span class="legend-item"><span class="legend-swatch" style="background:#9a5d14"></span>共 (处置/伴随)</span>
+          <span class="legend-item"><span class="legend-swatch" style="background:#244f73"></span>阮/恁 (1PL/2PL)</span>
+          <span class="legend-item"><span class="legend-swatch" style="background:#2f6847"></span>伊 (3SG)</span>
+        </div>
+        <div class="chart-svg-wrap" id="chart-syntax"></div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-title">
+          <span>全库 18 书体量构成与 8 大规范栏目分布</span>
+          <span class="muted">106,756 条检索记录</span>
+        </div>
+        <div class="chart-svg-wrap" id="chart-composition"></div>
+      </div>
+    </div>
+
+    <div class="panel">
+      <div class="panel-title">
+        <span>早期闽南语核心虚词历时明细表 (AUDIT_04 · 14 书消歧统计)</span>
+        <span class="muted">涵盖汉字与早期罗马字双向频次</span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>年代</th>
+              <th>典籍</th>
+              <th>语体</th>
+              <th>洁净汉字</th>
+              <th>罗马字单元</th>
+              <th>乞 (口语虚词)</th>
+              <th>共 (口语虚词)</th>
+              <th>阮 (goan)</th>
+              <th>恁 (lin)</th>
+              <th>伊 (i)</th>
+            </tr>
+          </thead>
+          <tbody id="syntax-tbody"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- TAB 4: 18-BOOK & THEMATIC HUB -->
+  <section id="view-hub" class="view">
+    <div class="panel">
+      <div class="panel-title">
+        <span>全库 18 部封存典籍导航 (1592–1838)</span>
+        <div style="display:flex;gap:6px;">
+          <button class="btn btn-sm" id="sort-year" type="button">按年代排序</button>
+          <button class="btn btn-sm" id="sort-records" type="button">按记录数排序</button>
+        </div>
+      </div>
+      <div class="hub-grid" id="books-grid"></div>
+    </div>
+
+    <div class="panel">
+      <div class="panel-title">
+        <span>4 大实证研究审计报告 (Empirical Audits · AUDIT_01–04)</span>
+        <span class="muted">docs/empirical_audits/</span>
+      </div>
+      <div class="hub-grid" id="audits-grid"></div>
+    </div>
+
+    <div class="panel">
+      <div class="panel-title">
+        <span>4 大专题研究数据库 (Thematic Databases · DB_01–04)</span>
+        <span class="muted">docs/thematic_databases/</span>
+      </div>
+      <div class="hub-grid" id="dbs-grid"></div>
+    </div>
+  </section>
+</main>
+
+<!-- Local High-Res Tile Viewer Modal -->
+<div class="modal-backdrop" id="tile-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+  <div class="modal-shell">
+    <div class="modal-header">
+      <div class="modal-title" id="modal-title">本地高清原图查看器</div>
+      <div class="modal-controls">
+        <button class="btn btn-sm" id="tile-prev" type="button">← 上一页</button>
+        <span id="tile-page-badge" class="badge badge-year">p.1</span>
+        <button class="btn btn-sm" id="tile-next" type="button">下一页 →</button>
+        <button class="btn btn-sm" id="tile-zoom-out" type="button">缩小 −</button>
+        <span id="tile-zoom-label" class="muted" style="min-width:46px;text-align:center;">100%</span>
+        <button class="btn btn-sm" id="tile-zoom-in" type="button">放大 +</button>
+        <button class="btn btn-sm" id="tile-zoom-fit" type="button">适应窗口</button>
+        <button class="btn btn-sm btn-primary" id="tile-close" type="button">关闭 (Esc)</button>
+      </div>
+    </div>
+    <div class="modal-stage" id="tile-stage">
+      <img id="tile-img" alt="本地高清文献扫描页" style="display:none;">
+      <div id="tile-empty" class="modal-empty" style="display:none;"></div>
+    </div>
+  </div>
+</div>
+
+<div class="svg-tooltip" id="svg-tooltip"></div>
+<div class="toast" id="toast"></div>
+
+<script>
+(function() {
+  "use strict";
+
+  const STATE = {
+    overview: null,
+    books: [],
+    timeline: [],
+    analytics: null,
+    overlaysData: null,
+    searchMode: "all",
+    searchOffset: 0,
+    codaMode: "checked",
+    booksSort: "year",
+    tile: { source: "", page: 1, title: "", scale: 1, tx: 0, ty: 0, dragging: false, sx: 0, sy: 0 }
+  };
+
+  const SECTION_LABELS = {
+    FRONT_MATTER: "卷首题序 FRONT_MATTER",
+    BODY_LEXICON: "辞典词汇 BODY_LEXICON",
+    BODY_GRAMMAR: "语法音韵 BODY_GRAMMAR",
+    BODY_DOCTRINE_PROSE: "教理正文 BODY_DOCTRINE_PROSE",
+    BODY_LITERARY_BILINGUAL: "双语文献 BODY_LITERARY_BILINGUAL",
+    BODY_COMMERCIAL_FOLKLIFE: "商贸民俗 BODY_COMMERCIAL_FOLKLIFE",
+    INDEX_APPENDIX: "索引附录 INDEX_APPENDIX",
+    BLANK_COVER_NONTEXT: "空白封面 BLANK_COVER_NONTEXT"
+  };
+
+  function $(id) { return document.getElementById(id); }
+
+  function esc(str) {
+    return String(str == null ? "" : str)
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;")
+      .replace(/'/g, "&#39;");
+  }
+
+  function fmtNum(n) {
+    return Number(n || 0).toLocaleString("en-US");
+  }
+
+  let toastTimer = null;
+  function showToast(msg) {
+    const el = $("toast");
+    el.textContent = msg;
+    el.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => el.classList.remove("show"), 2200);
+  }
+
+  async function apiJson(url) {
+    const resp = await fetch(url);
+    const data = await resp.json();
+    if (!resp.ok) {
+      throw new Error(data.message || data.error || ("HTTP " + resp.status));
+    }
+    return data;
+  }
+
+  function copyText(text, label) {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(() => showToast("已复制 " + label));
+    } else {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand("copy");
+      document.body.removeChild(ta);
+      showToast("已复制 " + label);
+    }
+  }
+
+  /* Theme toggle */
+  function initTheme() {
+    const saved = localStorage.getItem("minnan_workbench_theme") || "light";
+    applyTheme(saved);
+    $("theme-toggle").addEventListener("click", () => {
+      const cur = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      applyTheme(cur);
+      localStorage.setItem("minnan_workbench_theme", cur);
+    });
+  }
+  function applyTheme(theme) {
+    document.documentElement.setAttribute("data-theme", theme);
+    $("theme-toggle").textContent = theme === "dark" ? "亮宣纸模式" : "暗松烟模式";
+  }
+
+  /* Tab navigation */
+  function switchTab(tabId) {
+    document.querySelectorAll(".tab-btn").forEach(b => {
+      b.classList.toggle("active", b.dataset.tab === tabId);
+    });
+    document.querySelectorAll(".view").forEach(v => {
+      v.classList.toggle("active", v.id === "view-" + tabId);
+    });
+    if (tabId === "overlays" && !STATE.overlaysData) loadOverlays();
+    if (tabId === "analytics" && STATE.analytics) renderAllCharts();
+    if (tabId === "hub") renderHub();
+  }
+
+  /* Overview & initial bootstrap */
+  async function bootstrap() {
+    initTheme();
+    document.querySelectorAll(".tab-btn").forEach(btn => {
+      btn.addEventListener("click", () => switchTab(btn.dataset.tab));
+    });
+
+    const [overview, booksData, analytics] = await Promise.all([
+      apiJson("/api/overview"),
+      apiJson("/api/books"),
+      apiJson("/api/analytics")
+    ]);
+    STATE.overview = overview;
+    STATE.books = booksData.books || [];
+    STATE.timeline = booksData.timeline || [];
+    STATE.analytics = analytics;
+
+    $("stat-books").textContent = fmtNum(overview.book_count);
+    $("stat-pages").textContent = fmtNum(overview.total_pages_indexed);
+    $("stat-records").textContent = fmtNum(overview.total_records_indexed);
+    $("stat-overlays").textContent = fmtNum(overview.overlay_patch_count);
+
+    // Populate dropdowns
+    const fBook = $("f-book");
+    STATE.timeline.forEach(b => {
+      const opt = document.createElement("option");
+      opt.value = b.book_id;
+      opt.textContent = `[${b.year_display}] ${b.book_id} · ${b.title.slice(0, 34)} (${fmtNum(b.records_indexed)})`;
+      fBook.appendChild(opt);
+    });
+
+    const fSec = $("f-section");
+    (overview.canonical_sections || []).forEach(s => {
+      const opt = document.createElement("option");
+      opt.value = s.category;
+      opt.textContent = `${SECTION_LABELS[s.category] || s.category} (${fmtNum(s.records)})`;
+      fSec.appendChild(opt);
+    });
+
+    bindSearchEvents();
+    bindOverlayEvents();
+    bindAnalyticsEvents();
+    bindHubEvents();
+    bindTileModalEvents();
+
+    // Initial search showcase: show Wave 8 overlaid records or default sample
+    runSearch(0);
+  }
+
+  /* ================= TAB 1: SEARCH ================= */
+  function bindSearchEvents() {
+    $("mode-group").querySelectorAll(".mode-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        STATE.searchMode = btn.dataset.mode;
+        $("mode-group").querySelectorAll(".mode-btn").forEach(b => b.classList.toggle("active", b === btn));
+        runSearch(0);
+      });
+    });
+    $("btn-search").addEventListener("click", () => runSearch(0));
+    $("q-input").addEventListener("keydown", e => { if (e.key === "Enter") runSearch(0); });
+    ["f-book", "f-section", "f-overlay-only", "f-limit"].forEach(id => {
+      $(id).addEventListener("change", () => runSearch(0));
+    });
+    ["f-ymin", "f-ymax"].forEach(id => {
+      $(id).addEventListener("keydown", e => { if (e.key === "Enter") runSearch(0); });
+    });
+    $("btn-reset").addEventListener("click", () => {
+      $("q-input").value = "";
+      $("f-book").value = "";
+      $("f-section").value = "";
+      $("f-ymin").value = "";
+      $("f-ymax").value = "";
+      $("f-overlay-only").checked = false;
+      STATE.searchMode = "all";
+      $("mode-group").querySelectorAll(".mode-btn").forEach(b => b.classList.toggle("active", b.dataset.mode === "all"));
+      runSearch(0);
+    });
+    document.querySelectorAll(".chip").forEach(ch => {
+      ch.addEventListener("click", () => {
+        $("q-input").value = ch.dataset.q;
+        STATE.searchMode = ch.dataset.mode || "all";
+        $("mode-group").querySelectorAll(".mode-btn").forEach(b => b.classList.toggle("active", b.dataset.mode === STATE.searchMode));
+        runSearch(0);
+      });
+    });
+  }
+
+  async function runSearch(offset) {
+    STATE.searchOffset = offset;
+    const params = new URLSearchParams();
+    const q = $("q-input").value.trim();
+    if (q) params.set("q", q);
+    params.set("mode", STATE.searchMode);
+    if ($("f-book").value) params.set("source", $("f-book").value);
+    if ($("f-section").value) params.set("section", $("f-section").value);
+    if ($("f-overlay-only").checked) params.set("overlay_only", "1");
+    if ($("f-ymin").value) params.set("year_min", $("f-ymin").value);
+    if ($("f-ymax").value) params.set("year_max", $("f-ymax").value);
+    const limit = parseInt($("f-limit").value, 10) || 50;
+    params.set("limit", String(limit));
+    params.set("offset", String(offset));
+
+    $("search-meta").textContent = "检索中…";
+    try {
+      const data = await apiJson("/api/search?" + params.toString());
+      renderSearchResults(data);
+    } catch (err) {
+      $("search-meta").textContent = "检索出错：" + err.message;
+      $("search-results").innerHTML = "";
+    }
+  }
+
+  function statusBadgeHtml(status) {
+    if (status === "CORRECTED") return '<span class="badge badge-corrected">Wave 8 · CORRECTED</span>';
+    if (status === "VERIFIED_VARIANT") return '<span class="badge badge-variant">Wave 8 · VERIFIED_VARIANT</span>';
+    if (status === "VERIFIED_ILLEGIBLE") return '<span class="badge badge-illegible">Wave 8 · VERIFIED_ILLEGIBLE</span>';
+    return '<span class="badge badge-raw">RAW SEALED INK</span>';
+  }
+
+  function renderSearchResults(data) {
+    const start = data.total_matches ? data.offset + 1 : 0;
+    const end = data.offset + data.returned;
+    $("search-meta").innerHTML =
+      `<span>共匹配 <strong>${fmtNum(data.total_matches)}</strong> 条记录（当前展示 ${fmtNum(start)}–${fmtNum(end)}）</span>` +
+      `<span class="muted">耗时 ${data.elapsed_ms} ms · 繁简与变音符自动归一化</span>`;
+
+    const box = $("search-results");
+    if (!data.results || data.results.length === 0) {
+      box.innerHTML = '<div class="panel empty-state">未检索到匹配记录，请尝试放宽筛选条件或切换检索模式。</div>';
+      $("search-pagination").innerHTML = "";
+      return;
+    }
+
+    const frag = document.createDocumentFragment();
+    data.results.forEach(r => {
+      const card = document.createElement("article");
+      const hasOv = r.overlay_status && r.overlay_status !== "raw";
+      card.className = "rec-card" + (hasOv ? " has-overlay" : "");
+
+      const toneBadges = Array.isArray(r.tone_category) && r.tone_category.length
+        ? r.tone_category.map(t => `<span class="badge badge-tone">声调: ${esc(t)}</span>`).join(" ")
+        : "";
+      const m4Badge = r.dhs_m4_status && r.dhs_m4_status !== "v1_only"
+        ? `<span class="badge badge-sec">DHS M4: ${esc(r.dhs_m4_status)}</span>`
+        : "";
+
+      const overlayPanel = hasOv
+        ? `<div class="col-box overlay-box">
+             <div class="col-label">
+               <span>精校覆层 (Wave 8 Overlay · ${esc(r.overlay_patch_id || "")})</span>
+               <span>${esc(r.overlay_loop || "")}</span>
+             </div>
+             ${r.overlay_old_text || r.overlay_new_text
+               ? `<div style="margin-bottom:6px;"><span class="diff-old">${esc(r.overlay_old_text || "")}</span> → <span class="diff-new">${esc(r.overlay_new_text || "")}</span></div>`
+               : ""}
+             <div class="field-gloss"><strong>覆层文本：</strong>${esc(r.overlay_text || "")}</div>
+             ${r.overlay_reason ? `<div class="muted" style="margin-top:5px;">目验依据：${esc(r.overlay_reason)}</div>` : ""}
+           </div>`
+        : `<div class="col-box">
+             <div class="col-label"><span>精校覆层状态 (Overlay Status)</span><span>原貌无改写</span></div>
+             <div class="muted">此记录保持原始封存墨迹（raw），无 Wave 8 覆层改写。</div>
+             ${r.expanded_western && r.expanded_western !== r.gloss
+               ? `<div class="field-gloss" style="margin-top:6px;"><strong>17c 西/拉缩写展开：</strong>${esc(r.expanded_western)}</div>`
+               : ""}
+           </div>`;
+
+      const zhGlossHtml = r.zh_gloss_plain
+        ? `<div class="zh-gloss-bar">
+             <strong>白话中文派生译注：</strong>${esc(r.zh_gloss_plain)}
+             <span class="muted" style="margin-left:8px;">[${esc(r.gloss_confidence || "derived")}]</span>
+           </div>`
+        : "";
+
+      card.innerHTML = `
+        <div class="rec-head">
+          <div class="rec-title-wrap">
+            <span class="badge badge-year">${esc(r.year_display)}</span>
+            <span class="rec-book">${esc(r.book_title)}</span>
+            <span class="rec-loc">${esc(r.source_id)} · p.${r.pdf_page}${r.folio_label ? " · " + esc(r.folio_label) : ""} · ${esc(r.entry_ref)}</span>
+          </div>
+          <div class="rec-title-wrap">
+            <span class="badge badge-sec">${esc(r.canonical_section)}</span>
+            ${statusBadgeHtml(r.overlay_status)}
+            ${toneBadges}
+            ${m4Badge}
+          </div>
+        </div>
+        <div class="compare-grid">
+          <div class="col-box">
+            <div class="col-label"><span>原始墨迹 (Raw Sealed Ink · 只读原貌)</span><span>${esc(r.raw_section_type)}</span></div>
+            ${r.hanzi ? `<div class="field-hanzi">${esc(r.hanzi)}</div>` : ""}
+            ${r.romanization ? `<div class="field-rom">${esc(r.romanization)}</div>` : ""}
+            ${r.gloss ? `<div class="field-gloss">${esc(r.gloss)}</div>` : ""}
+            <div class="field-diplo">${esc(r.diplomatic_line)}</div>
+          </div>
+          ${overlayPanel}
+        </div>
+        ${zhGlossHtml}
+        <div class="rec-actions">
+          <div class="rec-actions-left">
+            <span class="rec-loc">${esc(r.record_id)}</span>
+          </div>
+          <div class="rec-actions-right">
+            <button class="btn btn-sm js-copy-chicago" type="button">复制 Chicago 引文</button>
+            <button class="btn btn-sm js-copy-bibtex" type="button">复制 BibTeX</button>
+            <button class="btn btn-sm ${r.has_tile ? "btn-primary" : ""} js-view-tile" type="button" ${r.has_tile ? "" : 'title="本地未放置该页原图，点击仍可查看提示"'}>
+              ${r.has_tile ? "查看本地高清原图" : "原图未就绪 (本地)"}
+            </button>
+          </div>
+        </div>
+      `;
+
+      card.querySelector(".js-copy-chicago").addEventListener("click", () => copyText(r.citation_chicago, "Chicago 引文"));
+      card.querySelector(".js-copy-bibtex").addEventListener("click", () => copyText(r.citation_bibtex, "BibTeX 引文"));
+      card.querySelector(".js-view-tile").addEventListener("click", () => openTileModal(r.source_id, r.pdf_page, `${r.book_title} · ${r.source_id}`));
+      frag.appendChild(card);
+    });
+    box.innerHTML = "";
+    box.appendChild(frag);
+
+    // Pagination
+    const pag = $("search-pagination");
+    pag.innerHTML = "";
+    if (data.total_matches > data.limit) {
+      const prev = document.createElement("button");
+      prev.className = "btn btn-sm";
+      prev.textContent = "← 上一页";
+      prev.disabled = data.offset <= 0;
+      prev.addEventListener("click", () => runSearch(Math.max(0, data.offset - data.limit)));
+
+      const info = document.createElement("span");
+      info.className = "muted";
+      const curPage = Math.floor(data.offset / data.limit) + 1;
+      const totPages = Math.ceil(data.total_matches / data.limit);
+      info.textContent = `第 ${curPage} / ${totPages} 页`;
+
+      const next = document.createElement("button");
+      next.className = "btn btn-sm";
+      next.textContent = "下一页 →";
+      next.disabled = data.offset + data.limit >= data.total_matches;
+      next.addEventListener("click", () => runSearch(data.offset + data.limit));
+
+      pag.append(prev, info, next);
+    }
+  }
+
+  /* ================= TAB 2: OVERLAYS ================= */
+  function bindOverlayEvents() {
+    ["ov-verdict", "ov-loop", "ov-source"].forEach(id => {
+      $(id).addEventListener("change", () => fetchOverlays());
+    });
+    let t = null;
+    $("ov-q").addEventListener("input", () => {
+      clearTimeout(t);
+      t = setTimeout(fetchOverlays, 180);
+    });
+  }
+
+  async function loadOverlays() {
+    const data = await apiJson("/api/overlays?limit=400");
+    STATE.overlaysData = data;
+
+    // KPIs
+    const st = data.facets.by_status || {};
+    $("ov-kpis").innerHTML = `
+      <div class="kpi-card"><div class="kpi-num">${fmtNum(data.total_overlays)}</div><div class="kpi-label">Wave 8A+8B 视觉精校总裁定</div></div>
+      <div class="kpi-card"><div class="kpi-num" style="color:var(--accent)">${fmtNum(st.CORRECTED || 0)}</div><div class="kpi-label">CORRECTED · 纠错覆层</div></div>
+      <div class="kpi-card"><div class="kpi-num" style="color:var(--ochre)">${fmtNum(st.VERIFIED_VARIANT || 0)}</div><div class="kpi-label">VERIFIED_VARIANT · 核实原貌变体</div></div>
+      <div class="kpi-card"><div class="kpi-num" style="color:var(--slate)">${fmtNum(st.VERIFIED_ILLEGIBLE || 0)}</div><div class="kpi-label">VERIFIED_ILLEGIBLE · 核实墨迹难辨</div></div>
+    `;
+
+    // Populate loop & source dropdowns
+    const loopSel = $("ov-loop");
+    Object.entries(data.facets.by_loop || {}).sort().forEach(([k, v]) => {
+      const opt = document.createElement("option");
+      opt.value = k;
+      opt.textContent = `${k} (${v})`;
+      loopSel.appendChild(opt);
+    });
+    const srcSel = $("ov-source");
+    Object.entries(data.facets.by_source || {}).sort().forEach(([k, v]) => {
+      const opt = document.createElement("option");
+      opt.value = k;
+      opt.textContent = `${k} (${v})`;
+      srcSel.appendChild(opt);
+    });
+    renderOverlaysTable(data);
+  }
+
+  async function fetchOverlays() {
+    const params = new URLSearchParams({ limit: "400" });
+    if ($("ov-verdict").value) params.set("verdict", $("ov-verdict").value);
+    if ($("ov-loop").value) params.set("loop", $("ov-loop").value);
+    if ($("ov-source").value) params.set("source", $("ov-source").value);
+    if ($("ov-q").value.trim()) params.set("q", $("ov-q").value.trim());
+    const data = await apiJson("/api/overlays?" + params.toString());
+    renderOverlaysTable(data);
+  }
+
+  function renderOverlaysTable(data) {
+    $("ov-count-label").textContent = `显示 ${fmtNum(data.returned)} / ${fmtNum(data.total_overlays)} 项`;
+    const tbody = $("ov-tbody");
+    tbody.innerHTML = "";
+    const frag = document.createDocumentFragment();
+    (data.overlays || []).forEach(p => {
+      const tr = document.createElement("tr");
+      tr.innerHTML = `
+        <td><strong>${esc(p.patch_id)}</strong><br>${statusBadgeHtml(p.status)}</td>
+        <td><span class="badge badge-sec">${esc(p.loop)}</span></td>
+        <td><span class="rec-loc">${esc(p.source_id)}</span><br><strong>p.${esc(p.pdf_page)}</strong></td>
+        <td><code>${esc(p.field)}</code></td>
+        <td><span class="diff-old">${esc(p.old_text)}</span><br>→ <span class="diff-new">${esc(p.new_text)}</span></td>
+        <td style="max-width:420px;">${esc(p.reason)}</td>
+        <td><button class="btn btn-sm ${p.has_tile ? "btn-primary" : ""} js-ov-tile" type="button">原图</button></td>
+      `;
+      tr.querySelector(".js-ov-tile").addEventListener("click", () => openTileModal(p.source_id, p.pdf_page, `${p.patch_id} · ${p.source_id}`));
+      frag.appendChild(tr);
+    });
+    tbody.appendChild(frag);
+  }
+
+  /* ================= TAB 3: PURE INLINE SVG CHARTS ================= */
+  function bindAnalyticsEvents() {
+    $("coda-btn-checked").addEventListener("click", () => {
+      STATE.codaMode = "checked";
+      $("coda-btn-checked").classList.add("btn-primary");
+      $("coda-btn-nasal").classList.remove("btn-primary");
+      renderCodaChart();
+    });
+    $("coda-btn-nasal").addEventListener("click", () => {
+      STATE.codaMode = "nasal";
+      $("coda-btn-nasal").classList.add("btn-primary");
+      $("coda-btn-checked").classList.remove("btn-primary");
+      renderCodaChart();
+    });
+    $("coda-btn-checked").classList.add("btn-primary");
+  }
+
+  function bindSvgTooltips(container) {
+    const tip = $("svg-tooltip");
+    container.querySelectorAll("[data-tip]").forEach(el => {
+      el.style.cursor = "pointer";
+      el.addEventListener("mouseenter", e => {
+        tip.innerHTML = el.getAttribute("data-tip");
+        tip.style.display = "block";
+        moveTooltip(e);
+      });
+      el.addEventListener("mousemove", moveTooltip);
+      el.addEventListener("mouseleave", () => { tip.style.display = "none"; });
+    });
+  }
+  function moveTooltip(e) {
+    const tip = $("svg-tooltip");
+    tip.style.left = Math.min(window.innerWidth - 310, e.clientX + 14) + "px";
+    tip.style.top = Math.max(10, e.clientY - 12) + "px";
+  }
+
+  function shortSourceLabel(sid, year) {
+    const map = {
+      "20_Angelica_Ms60": "1604 罗马本",
+      "19_BnF_Chinois9276": "1604 巴黎本",
+      "02_UB_Ms1027": "1620 漳州语法",
+      "01_DHS_v1": "1626 DHS",
+      "B05_AUST_Tomo214Bis": "1679 B05",
+      "B06_AUST_Tomo216": "1700 B06",
+      "22_AUST_Tomo211": "1716 T211",
+      "B08_Bayer_1730_Chincheo": "1730 Bayer",
+      "B12_Dyer_1838": "1838 Dyer",
+      "17_BNE_MSS6040": "1592 明心",
+      "18_BNE_R33396": "1593 实录",
+      "HAB_14vols": "1600 HAB14",
+      "21_ONB_Sin282A_131DA152": "1606 便览",
+      "B02_ONB_101F7281": "1607 格物",
+      "B08_Bayer_1730_v1": "1730 Bayer1"
+    };
+    return map[sid] || `${year} ${sid.slice(0, 8)}`;
+  }
+
+  function renderAllCharts() {
+    renderVoicedChart();
+    renderCodaChart();
+    renderSyntaxChart();
+    renderCompositionChart();
+    renderSyntaxTable();
+  }
+
+  function renderVoicedChart() {
+    const rows = (STATE.analytics.voiced_stops_nasals || []).filter(r => !r.is_duplicate_witness);
+    const W = 640, H = 290, padL = 44, padR = 16, padT = 16, padB = 64;
+    const plotW = W - padL - padR, plotH = H - padT - padB;
+    const groupW = plotW / Math.max(1, rows.length);
+    const barW = Math.max(6, (groupW - 14) / 3);
+    const colors = ["#8c2d19", "#244f73", "#2f6847"];
+    const keys = ["b_over_bm_pct", "l_over_ln_pct", "g_over_gng_pct"];
+    const names = ["b/(b+m)", "l/(l+n)", "g/(g+ng)"];
+
+    let svg = `<svg viewBox="0 0 ${W} ${H}" width="100%" style="max-height:300px;display:block;">`;
+    [0, 25, 50, 75, 100].forEach(v => {
+      const y = padT + plotH * (1 - v / 100);
+      svg += `<line x1="${padL}" y1="${y}" x2="${W - padR}" y2="${y}" stroke="currentColor" stroke-opacity="0.14" stroke-dasharray="3,3"/>`;
+      svg += `<text x="${padL - 6}" y="${y + 4}" text-anchor="end" font-size="10.5" fill="currentColor" fill-opacity="0.65">${v}%</text>`;
+    });
+
+    rows.forEach((r, i) => {
+      const gx = padL + i * groupW + 7;
+      keys.forEach((k, j) => {
+        const val = Number(r[k] || 0);
+        const bh = (val / 100) * plotH;
+        const x = gx + j * barW;
+        const y = padT + plotH - bh;
+        const tip = `<strong>${esc(r.label)}</strong><br>${names[j]}: <strong>${val.toFixed(2)}%</strong><br>洁净音节数: ${fmtNum(r.total_tokens)}`;
+        svg += `<rect x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${(barW - 1.5).toFixed(1)}" height="${bh.toFixed(1)}" rx="2" fill="${colors[j]}" data-tip="${esc(tip)}"/>`;
+      });
+      const cx = gx + (barW * 3) / 2;
+      svg += `<text x="${cx.toFixed(1)}" y="${H - padB + 14}" text-anchor="end" transform="rotate(-30 ${cx.toFixed(1)} ${H - padB + 14})" font-size="10.5" fill="currentColor" fill-opacity="0.85">${esc(shortSourceLabel(r.source_id, r.year))}</text>`;
+    });
+    svg += "</svg>";
+    const el = $("chart-voiced");
+    el.innerHTML = svg;
+    bindSvgTooltips(el);
+  }
+
+  function renderCodaChart() {
+    const rows = (STATE.analytics.checked_and_nasal_codas || []).filter(r => !r.is_duplicate_witness);
+    const isChecked = STATE.codaMode === "checked";
+    const series = isChecked
+      ? [
+          { key: "bilabial_stop_pct", label: "-p/-b 双唇入声", color: "#8c2d19" },
+          { key: "alveolar_stop_pct", label: "-t/-r 舌尖入声", color: "#b55d24" },
+          { key: "velar_stop_pct", label: "-k/-c/-g 舌根入声", color: "#244f73" },
+          { key: "explicit_glottal_h_pct", label: "-h 喉塞入声", color: "#2f6847" }
+        ]
+      : [
+          { key: "nasal_m_pct", label: "-m 双唇鼻尾", color: "#8c2d19" },
+          { key: "nasal_n_pct", label: "-n 舌尖鼻尾", color: "#244f73" },
+          { key: "nasal_ng_pct", label: "-ng 舌根鼻尾", color: "#2f6847" }
+        ];
+
+    $("coda-legend").innerHTML = series
+      .map(s => `<span class="legend-item"><span class="legend-swatch" style="background:${s.color}"></span>${s.label}</span>`)
+      .join("");
+
+    const maxVal = Math.max(15, ...rows.map(r => series.reduce((a, s) => a + Number(r[s.key] || 0), 0))) * 1.12;
+    const W = 640, H = 290, padL = 44, padR = 16, padT = 16, padB = 64;
+    const plotW = W - padL - padR, plotH = H - padT - padB;
+    const step = plotW / Math.max(1, rows.length);
+    const barW = Math.min(34, step - 14);
+
+    let svg = `<svg viewBox="0 0 ${W} ${H}" width="100%" style="max-height:300px;display:block;">`;
+    for (let i = 0; i <= 4; i++) {
+      const v = (maxVal / 4) * i;
+      const y = padT + plotH * (1 - v / maxVal);
+      svg += `<line x1="${padL}" y1="${y}" x2="${W - padR}" y2="${y}" stroke="currentColor" stroke-opacity="0.14" stroke-dasharray="3,3"/>`;
+      svg += `<text x="${padL - 6}" y="${y + 4}" text-anchor="end" font-size="10.5" fill="currentColor" fill-opacity="0.65">${v.toFixed(0)}%</text>`;
+    }
+
+    rows.forEach((r, idx) => {
+      const x = padL + idx * step + (step - barW) / 2;
+      let acc = 0;
+      series.forEach(s => {
+        const val = Number(r[s.key] || 0);
+        const h = (val / maxVal) * plotH;
+        const y = padT + plotH - ((acc + val) / maxVal) * plotH;
+        acc += val;
+        if (val > 0) {
+          const tip = `<strong>${esc(r.label)}</strong><br>${s.label}: <strong>${val.toFixed(2)}%</strong><br>合计: ${acc.toFixed(2)}% (总音节 ${fmtNum(r.total_tokens)})`;
+          svg += `<rect x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${barW.toFixed(1)}" height="${Math.max(1.5, h).toFixed(1)}" fill="${s.color}" data-tip="${esc(tip)}"/>`;
+        }
+      });
+      const cx = x + barW / 2;
+      svg += `<text x="${cx.toFixed(1)}" y="${H - padB + 14}" text-anchor="end" transform="rotate(-30 ${cx.toFixed(1)} ${H - padB + 14})" font-size="10.5" fill="currentColor" fill-opacity="0.85">${esc(shortSourceLabel(r.source_id, r.year))}</text>`;
+    });
+    svg += "</svg>";
+    const el = $("chart-codas");
+    el.innerHTML = svg;
+    bindSvgTooltips(el);
+  }
+
+  function renderSyntaxChart() {
+    const rows = (STATE.analytics.syntax_timeline || []).filter(
+      r => (r.khit_vernacular + r.kong_vernacular + r.ruan_goan + r.nen_lin + r.yi_i) > 0
+    );
+    const maxVal = Math.max(10, ...rows.map(r => Math.max(r.khit_vernacular, r.kong_vernacular, r.ruan_goan + r.nen_lin, r.yi_i))) * 1.15;
+    const W = 640, H = 290, padL = 44, padR = 16, padT = 16, padB = 64;
+    const plotW = W - padL - padR, plotH = H - padT - padB;
+    const groupW = plotW / Math.max(1, rows.length);
+    const barW = Math.max(5, (groupW - 12) / 4);
+    const colors = ["#8c2d19", "#9a5d14", "#244f73", "#2f6847"];
+    const labels = ["乞 (口语虚词)", "共 (口语虚词)", "阮+恁 (复数代词)", "伊 (第三人称)"];
+
+    let svg = `<svg viewBox="0 0 ${W} ${H}" width="100%" style="max-height:300px;display:block;">`;
+    for (let i = 0; i <= 4; i++) {
+      const v = Math.round((maxVal / 4) * i);
+      const y = padT + plotH * (1 - v / maxVal);
+      svg += `<line x1="${padL}" y1="${y}" x2="${W - padR}" y2="${y}" stroke="currentColor" stroke-opacity="0.14" stroke-dasharray="3,3"/>`;
+      svg += `<text x="${padL - 6}" y="${y + 4}" text-anchor="end" font-size="10.5" fill="currentColor" fill-opacity="0.65">${v}</text>`;
+    }
+
+    rows.forEach((r, idx) => {
+      const gx = padL + idx * groupW + 6;
+      const vals = [r.khit_vernacular, r.kong_vernacular, r.ruan_goan + r.nen_lin, r.yi_i];
+      vals.forEach((v, j) => {
+        const bh = (v / maxVal) * plotH;
+        const x = gx + j * barW;
+        const y = padT + plotH - bh;
+        if (v > 0) {
+          const tip = `<strong>${esc(r.title)} (${esc(r.year_display)})</strong><br>${labels[j]}: <strong>${v}</strong> 次`;
+          svg += `<rect x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${(barW - 1.2).toFixed(1)}" height="${Math.max(2, bh).toFixed(1)}" rx="2" fill="${colors[j]}" data-tip="${esc(tip)}"/>`;
+        }
+      });
+      const cx = gx + barW * 2;
+      svg += `<text x="${cx.toFixed(1)}" y="${H - padB + 14}" text-anchor="end" transform="rotate(-30 ${cx.toFixed(1)} ${H - padB + 14})" font-size="10.5" fill="currentColor" fill-opacity="0.85">${esc(shortSourceLabel(r.book_id, r.year))}</text>`;
+    });
+    svg += "</svg>";
+    const el = $("chart-syntax");
+    el.innerHTML = svg;
+    bindSvgTooltips(el);
+  }
+
+  function renderCompositionChart() {
+    const books = (STATE.analytics.corpus_composition.books || []).slice(0, 12);
+    const maxRecs = Math.max(1, ...books.map(b => b.records_indexed));
+    const W = 640, rowH = 22, topPad = 8, leftW = 175, rightPad = 56;
+    const H = topPad + books.length * rowH + 62;
+    const barMaxW = W - leftW - rightPad;
+
+    let svg = `<svg viewBox="0 0 ${W} ${H}" width="100%" style="display:block;">`;
+    books.forEach((b, i) => {
+      const y = topPad + i * rowH;
+      const w = (b.records_indexed / maxRecs) * barMaxW;
+      const tip = `<strong>${esc(b.title)}</strong><br>年代: ${esc(b.year_display)}<br>页数: ${fmtNum(b.pages_indexed)} · 记录: ${fmtNum(b.records_indexed)} · 覆层: ${b.overlaid_records}`;
+      svg += `<text x="${leftW - 8}" y="${y + 14}" text-anchor="end" font-size="11" fill="currentColor" fill-opacity="0.88">${esc(b.book_id.slice(0, 22))}</text>`;
+      svg += `<rect x="${leftW}" y="${y + 3}" width="${Math.max(2, w).toFixed(1)}" height="14" rx="3" fill="#244f73" fill-opacity="0.88" data-tip="${esc(tip)}"/>`;
+      svg += `<text x="${(leftW + w + 5).toFixed(1)}" y="${y + 14}" font-size="10.5" fill="currentColor" fill-opacity="0.72">${fmtNum(b.records_indexed)}</text>`;
+    });
+
+    // Proportional stacked bar for 8 canonical sections
+    const secY = topPad + books.length * rowH + 16;
+    svg += `<text x="6" y="${secY - 4}" font-size="11" font-weight="700" fill="currentColor" fill-opacity="0.75">8 大规范栏目占比 (全库 106,756 记录)：</text>`;
+    const secPalette = ["#8c2d19", "#244f73", "#2f6847", "#9a5d14", "#6e4c85", "#2c7a7b", "#7a6a58", "#9e988e"];
+    const secs = STATE.overview ? STATE.overview.canonical_sections : [];
+    let sx = 6;
+    const fullW = W - 12;
+    secs.forEach((s, i) => {
+      const sw = (s.share_pct / 100) * fullW;
+      const tip = `<strong>${esc(SECTION_LABELS[s.category] || s.category)}</strong><br>记录数: ${fmtNum(s.records)} (${s.share_pct}%)<br>页数: ${fmtNum(s.pages)}`;
+      svg += `<rect x="${sx.toFixed(1)}" y="${secY + 2}" width="${Math.max(1.5, sw).toFixed(1)}" height="18" fill="${secPalette[i % secPalette.length]}" data-tip="${esc(tip)}"/>`;
+      sx += sw;
+    });
+    svg += `<text x="6" y="${secY + 35}" font-size="10.5" fill="currentColor" fill-opacity="0.65">悬停各色块查看 8 栏目精确占比（BODY_LEXICON 49.0% · DOCTRINE 17.7% · GRAMMAR 11.1% · INDEX 8.9% 等）</text>`;
+    svg += "</svg>";
+
+    const el = $("chart-composition");
+    el.innerHTML = svg;
+    bindSvgTooltips(el);
+  }
+
+  function renderSyntaxTable() {
+    const rows = STATE.analytics.syntax_timeline || [];
+    const tbody = $("syntax-tbody");
+    tbody.innerHTML = rows.map(r => `
+      <tr>
+        <td><span class="badge badge-year">${esc(r.year_display)}</span></td>
+        <td><strong>${esc(r.book_id)}</strong><br><span class="muted">${esc(r.title.slice(0, 44))}</span></td>
+        <td class="muted">${esc(r.register_zh)}</td>
+        <td>${fmtNum(r.clean_cjk_chars)}</td>
+        <td>${fmtNum(r.romanized_units)}</td>
+        <td><strong>${r.khit_vernacular}</strong> <span class="muted">(${r.khit_hanzi}汉/${r.khit_rom}罗)</span></td>
+        <td><strong>${r.kong_vernacular}</strong> <span class="muted">(${r.kong_hanzi}汉/${r.kong_rom}罗)</span></td>
+        <td>${r.ruan_goan}</td>
+        <td>${r.nen_lin}</td>
+        <td>${r.yi_i}</td>
+      </tr>
+    `).join("");
+  }
+
+  /* ================= TAB 4: 18-BOOK & THEMATIC HUB ================= */
+  function bindHubEvents() {
+    $("sort-year").addEventListener("click", () => { STATE.booksSort = "year"; renderHubBooks(); });
+    $("sort-records").addEventListener("click", () => { STATE.booksSort = "records"; renderHubBooks(); });
+  }
+
+  function renderHub() {
+    renderHubBooks();
+    renderHubAudits();
+    renderHubDbs();
+  }
+
+  function renderHubBooks() {
+    const list = [...STATE.books];
+    if (STATE.booksSort === "year") {
+      list.sort((a, b) => a.year - b.year || a.book_id.localeCompare(b.book_id));
+    } else {
+      list.sort((a, b) => b.records_indexed - a.records_indexed);
+    }
+    const maxRec = Math.max(1, ...list.map(b => b.records_indexed));
+    const grid = $("books-grid");
+    grid.innerHTML = "";
+    list.forEach(b => {
+      const card = document.createElement("div");
+      card.className = "hub-card";
+      const pct = Math.max(3, Math.round((b.records_indexed / maxRec) * 100));
+      card.innerHTML = `
+        <div>
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;margin-bottom:6px;">
+            <span class="badge badge-year">${esc(b.year_display)}</span>
+            <span class="badge badge-sec">${esc(b.language_scope)}</span>
+          </div>
+          <h3>${esc(b.title)}</h3>
+          <div class="rec-loc" style="margin-top:4px;">${esc(b.book_id)}</div>
+          <div class="muted" style="margin-top:6px;">
+            ${fmtNum(b.pages_indexed)} 页 · <strong>${fmtNum(b.records_indexed)}</strong> 记录 · ${b.overlaid_records} 覆层
+            ${b.has_derived_gloss ? ` · 白话译注 ${fmtNum(b.derived_gloss_records)} 条` : ""}
+          </div>
+          <div class="mini-bar-bg"><div class="mini-bar-fill" style="width:${pct}%"></div></div>
+        </div>
+        <div style="display:flex;gap:6px;flex-wrap:wrap;">
+          <button class="btn btn-sm btn-primary js-jump-book" type="button">在工作台检索此书</button>
+          ${b.has_tiles && b.sample_tile_source
+            ? `<button class="btn btn-sm js-open-sample" type="button">原图预览 (p.${b.sample_tile_page})</button>`
+            : `<span class="muted" style="align-self:center;">本地无原图包</span>`}
+        </div>
+      `;
+      card.querySelector(".js-jump-book").addEventListener("click", () => {
+        $("f-book").value = b.book_id;
+        $("q-input").value = "";
+        switchTab("search");
+        runSearch(0);
+      });
+      const sampleBtn = card.querySelector(".js-open-sample");
+      if (sampleBtn) {
+        sampleBtn.addEventListener("click", () => openTileModal(b.sample_tile_source, b.sample_tile_page, `${b.title} · ${b.sample_tile_source}`));
+      }
+      grid.appendChild(card);
+    });
+  }
+
+  function renderHubAudits() {
+    const audits = (STATE.analytics && STATE.analytics.empirical_audits) || [];
+    $("audits-grid").innerHTML = audits.map(a => {
+      const mPairs = Object.entries(a.metrics || {}).map(([k, v]) => `<span class="badge badge-sec">${esc(k)}: ${fmtNum(v)}</span>`).join(" ");
+      return `
+        <div class="hub-card">
+          <div>
+            <span class="badge badge-corrected">${esc(a.id)}</span>
+            <h3 style="margin-top:7px;">${esc(a.title)}</h3>
+            <p class="muted" style="margin:6px 0;">${esc(a.summary)}</p>
+            <div style="display:flex;flex-wrap:wrap;gap:5px;margin-top:8px;">${mPairs}</div>
+          </div>
+          <div class="rec-loc">${esc(a.file_md)}</div>
+        </div>
+      `;
+    }).join("");
+  }
+
+  function renderHubDbs() {
+    const dbs = (STATE.analytics && STATE.analytics.thematic_databases) || [];
+    $("dbs-grid").innerHTML = dbs.map(d => `
+      <div class="hub-card">
+        <div>
+          <div style="display:flex;justify-content:space-between;align-items:center;">
+            <span class="badge badge-year">${esc(d.id)}</span>
+            <strong style="font-family:var(--font-serif);font-size:17px;color:var(--accent);">${fmtNum(d.primary_count)} ${esc(d.primary_unit)}</strong>
+          </div>
+          <h3 style="margin-top:7px;">${esc(d.title)}</h3>
+          <p class="muted" style="margin:6px 0;">${esc(d.summary)}</p>
+        </div>
+        <div class="rec-loc">${(d.files || []).map(f => esc(f)).join("<br>")}</div>
+      </div>
+    `).join("");
+  }
+
+  /* ================= LOCAL HIGH-RES TILE VIEWER MODAL ================= */
+  function bindTileModalEvents() {
+    $("tile-close").addEventListener("click", closeTileModal);
+    $("tile-modal").addEventListener("click", e => { if (e.target === $("tile-modal")) closeTileModal(); });
+    document.addEventListener("keydown", e => {
+      if (e.key === "Escape" && $("tile-modal").classList.contains("open")) closeTileModal();
+    });
+    $("tile-zoom-in").addEventListener("click", () => setTileZoom(STATE.tile.scale * 1.25));
+    $("tile-zoom-out").addEventListener("click", () => setTileZoom(STATE.tile.scale / 1.25));
+    $("tile-zoom-fit").addEventListener("click", resetTileTransform);
+    $("tile-prev").addEventListener("click", () => {
+      if (STATE.tile.page > 1) loadTileImage(STATE.tile.source, STATE.tile.page - 1);
+    });
+    $("tile-next").addEventListener("click", () => {
+      loadTileImage(STATE.tile.source, STATE.tile.page + 1);
+    });
+
+    const stage = $("tile-stage");
+    stage.addEventListener("wheel", e => {
+      e.preventDefault();
+      const factor = e.deltaY < 0 ? 1.15 : 1 / 1.15;
+      setTileZoom(STATE.tile.scale * factor);
+    }, { passive: false });
+
+    stage.addEventListener("mousedown", e => {
+      if (e.button !== 0) return;
+      STATE.tile.dragging = true;
+      STATE.tile.sx = e.clientX - STATE.tile.tx;
+      STATE.tile.sy = e.clientY - STATE.tile.ty;
+      stage.classList.add("dragging");
+    });
+    window.addEventListener("mousemove", e => {
+      if (!STATE.tile.dragging) return;
+      STATE.tile.tx = e.clientX - STATE.tile.sx;
+      STATE.tile.ty = e.clientY - STATE.tile.sy;
+      applyTileTransform();
+    });
+    window.addEventListener("mouseup", () => {
+      STATE.tile.dragging = false;
+      stage.classList.remove("dragging");
+    });
+  }
+
+  function openTileModal(source, page, title) {
+    STATE.tile.title = title || source;
+    $("modal-title").textContent = STATE.tile.title;
+    $("tile-modal").classList.add("open");
+    loadTileImage(source, Number(page) || 1);
+  }
+
+  function closeTileModal() {
+    $("tile-modal").classList.remove("open");
+  }
+
+  function resetTileTransform() {
+    const img = $("tile-img");
+    const stage = $("tile-stage");
+    if (img.naturalWidth && img.naturalHeight) {
+      const fit = Math.min((stage.clientWidth - 24) / img.naturalWidth, (stage.clientHeight - 24) / img.naturalHeight, 1);
+      STATE.tile.scale = Math.max(0.2, fit);
+    } else {
+      STATE.tile.scale = 1;
+    }
+    STATE.tile.tx = 0;
+    STATE.tile.ty = 0;
+    applyTileTransform();
+  }
+
+  function setTileZoom(newScale) {
+    STATE.tile.scale = Math.max(0.15, Math.min(6.0, newScale));
+    applyTileTransform();
+  }
+
+  function applyTileTransform() {
+    const img = $("tile-img");
+    img.style.transform = `translate(${STATE.tile.tx}px, ${STATE.tile.ty}px) scale(${STATE.tile.scale})`;
+    $("tile-zoom-label").textContent = Math.round(STATE.tile.scale * 100) + "%";
+  }
+
+  async function loadTileImage(source, page) {
+    STATE.tile.source = source;
+    STATE.tile.page = page;
+    $("tile-page-badge").textContent = `p.${page}`;
+    $("tile-prev").disabled = page <= 1;
+
+    const img = $("tile-img");
+    const empty = $("tile-empty");
+    img.style.display = "none";
+    empty.style.display = "block";
+    empty.innerHTML = "正在从本地服务器加载高清扫描页…";
+
+    const url = `/api/tile?source=${encodeURIComponent(source)}&page=${encodeURIComponent(page)}`;
+    try {
+      const resp = await fetch(url);
+      if (!resp.ok) {
+        const err = await resp.json().catch(() => ({ message: "HTTP " + resp.status }));
+        empty.innerHTML = `
+          <h3 style="margin:0 0 8px;color:#f3d2a2;">本地原图未找到 (${resp.status})</h3>
+          <p style="margin:0 0 8px;">来源：<code>${esc(source)}</code> · 第 <strong>${page}</strong> 页</p>
+          <p style="margin:0;opacity:0.85;">${esc(err.message || "该页高清 PNG 切片未存放在本地 literature/tiles/ 目录中。")}</p>
+        `;
+        return;
+      }
+      const blob = await resp.blob();
+      const objUrl = URL.createObjectURL(blob);
+      if (img.dataset.objUrl) URL.revokeObjectURL(img.dataset.objUrl);
+      img.dataset.objUrl = objUrl;
+      img.onload = () => {
+        empty.style.display = "none";
+        img.style.display = "block";
+        resetTileTransform();
+      };
+      img.src = objUrl;
+    } catch (e) {
+      empty.innerHTML = `加载失败：${esc(e.message)}`;
+    }
+  }
+
+  bootstrap().catch(err => {
+    $("search-meta").textContent = "初始化失败：" + err.message;
+  });
+})();
+</script>
+</body>
+</html>

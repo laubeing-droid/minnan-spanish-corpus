@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this corpus, dataset, or software, please cite it using the metadata below."
+type: dataset
+title: "minnan-spanish-corpus: Early Minnan-Spanish, Guanhua Mandarin, and Neo-Latin Historical Bilingual Corpus (1592-1838)"
+abstract: "A sealed, read-only diplomatic corpus and reproducible data-standards toolkit covering 18 primary historical works (1592-1838; 5,691 physical pages; 106,756 indexed records) documenting Early Zhangzhou Hokkien, Manila Sangley Hokkien, Late-Ming/Early-Qing Guanhua Mandarin, 1838 Zhangzhou Hokkien, Early Modern Spanish, and Neo-Latin contact philology. Preserves sealed diplomatic raw-ink transcriptions alongside a non-destructive Wave 8 visually audited overlay layer (130 patches) and deterministic CLDF 1.2 and TEI P5 XML exports. Source facsimile images are excluded for copyright compliance."
+authors:
+  - family-names: "Liu"
+    given-names: "Weibin"
+version: "1.0.0"
+date-released: "2026-12-26"
+license: MIT
+repository-code: "https://github.com/laubeing-droid/minnan-spanish-corpus"
+url: "https://github.com/laubeing-droid/minnan-spanish-corpus"
+keywords:
+  - "Hokkien"
+  - "Minnan"
+  - "Southern Min"
+  - "Zhangzhou dialect"
+  - "Sangley"
+  - "Early Modern Spanish"
+  - "Guanhua Mandarin"
+  - "Neo-Latin"
+  - "historical linguistics"
+  - "missionary lexicography"
+  - "CLDF"
+  - "TEI-XML"
+  - "digital humanities"
+references:
+  - type: software
+    title: "minnan-historiography-book: Methodology and Computational Historiography Companion"
+    authors:
+      - family-names: "Liu"
+        given-names: "Weibin"
+    repository-code: "https://github.com/laubeing-droid/minnan-historiography-book"

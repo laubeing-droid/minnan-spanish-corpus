@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0.0",
+  "schema_version": "2.0.0",
   "l12_copyright_compliant": true,
   "read_only_sealed_sources": true,
   "year_span": "1592-1838",
@@ -8,8 +8,51 @@
   "total_pages_indexed": 5691,
   "total_records_indexed": 106756,
   "overlay_file": "docs/qa_cross_audit/wave8_overlay_patches.jsonl",
-  "overlay_patch_count": 130,
-  "total_overlaid_records": 129,
+  "overlay_patch_count": 339,
+  "total_overlaid_records": 342,
+  "section_taxonomy_file": "docs/qa_cross_audit/section_type_taxonomy.json",
+  "canonical_section_counts": {
+    "FRONT_MATTER": 6526,
+    "BODY_LEXICON": 52347,
+    "BODY_GRAMMAR": 11820,
+    "BODY_DOCTRINE_PROSE": 18859,
+    "BODY_LITERARY_BILINGUAL": 5718,
+    "BODY_COMMERCIAL_FOLKLIFE": 1778,
+    "INDEX_APPENDIX": 9490,
+    "BLANK_COVER_NONTEXT": 218
+  },
+  "dhs_v2_m4_integration": {
+    "m4_files_loaded": 21,
+    "m4_rows_loaded": 4659,
+    "m4_rows_skipped_no_position": 103,
+    "adjudications_loaded": 43,
+    "unique_keys_indexed": 3976,
+    "matched_dhs_records": 3957,
+    "adjudicated_dhs_records": 44,
+    "tone_decoded_dhs_records": 20373,
+    "mandarin_r_decoded_dhs_records": 7854,
+    "tone_mapping_lock": "APPROVED_LOCKED_20261223",
+    "zero_ust_teacher_text": true
+  },
+  "search_engine_v2": {
+    "hanzi_variant_module": "literature/tools/hanzi_variants.py",
+    "hanzi_variant_groups": 910,
+    "hanzi_variant_mapped_chars": 1943,
+    "hanzi_variant_default_enabled": true,
+    "tailo_fuzzy_normalization": true,
+    "derived_gloss_layer": {
+      "manifest_file": "derived_layers/spanish_latin_zh_glosses/GLOSS_LAYER_MANIFEST.json",
+      "schema_version": "1.0.0",
+      "books_covered": 12,
+      "total_western_records": 52304,
+      "semantic_gloss_coverage_pct": 78.72
+    },
+    "export_formats": [
+      "xlsx",
+      "bibtex",
+      "chicago"
+    ]
+  },
   "books": [
     {
       "book_id": "01_DHS_Hispanico_Sinicum",
@@ -31,7 +74,17 @@
       "file_count": 1103,
       "pages_indexed": 1103,
       "records_indexed": 21235,
-      "overlaid_records": 14,
+      "overlaid_records": 29,
+      "canonical_section_counts": {
+        "FRONT_MATTER": 0,
+        "BODY_LEXICON": 21235,
+        "BODY_GRAMMAR": 0,
+        "BODY_DOCTRINE_PROSE": 0,
+        "BODY_LITERARY_BILINGUAL": 0,
+        "BODY_COMMERCIAL_FOLKLIFE": 0,
+        "INDEX_APPENDIX": 0,
+        "BLANK_COVER_NONTEXT": 0
+      },
       "content_sha256": "3e2029497faee8273138b813b503da65199069a7b8fb971810748ccca3bd84d7"
     },
     {
@@ -53,7 +106,17 @@
       "file_count": 3,
       "pages_indexed": 122,
       "records_indexed": 1370,
-      "overlaid_records": 2,
+      "overlaid_records": 8,
+      "canonical_section_counts": {
+        "FRONT_MATTER": 1,
+        "BODY_LEXICON": 0,
+        "BODY_GRAMMAR": 1207,
+        "BODY_DOCTRINE_PROSE": 0,
+        "BODY_LITERARY_BILINGUAL": 0,
+        "BODY_COMMERCIAL_FOLKLIFE": 140,
+        "INDEX_APPENDIX": 0,
+        "BLANK_COVER_NONTEXT": 22
+      },
       "content_sha256": "ea6c10c1926ac2bb8bcd8ea4c27fa6b51ae9a9dde106e539477dffd8c17bf62c"
     },
     {
@@ -76,6 +139,16 @@
       "pages_indexed": 10,
       "records_indexed": 555,
       "overlaid_records": 7,
+      "canonical_section_counts": {
+        "FRONT_MATTER": 3,
+        "BODY_LEXICON": 0,
+        "BODY_GRAMMAR": 309,
+        "BODY_DOCTRINE_PROSE": 243,
+        "BODY_LITERARY_BILINGUAL": 0,
+        "BODY_COMMERCIAL_FOLKLIFE": 0,
+        "INDEX_APPENDIX": 0,
+        "BLANK_COVER_NONTEXT": 0
+      },
       "content_sha256": "32138f57ff9cf1dac70138ca1809e065a244aab9946a453b5cb07976190682bf"
     },
     {
@@ -97,7 +170,17 @@
       "file_count": 3,
       "pages_indexed": 169,
       "records_indexed": 1077,
-      "overlaid_records": 13,
+      "overlaid_records": 18,
+      "canonical_section_counts": {
+        "FRONT_MATTER": 0,
+        "BODY_LEXICON": 810,
+        "BODY_GRAMMAR": 0,
+        "BODY_DOCTRINE_PROSE": 0,
+        "BODY_LITERARY_BILINGUAL": 267,
+        "BODY_COMMERCIAL_FOLKLIFE": 0,
+        "INDEX_APPENDIX": 0,
+        "BLANK_COVER_NONTEXT": 0
+      },
       "content_sha256": "f12d5f9bbe1d24c5257a417d2fb503b6efa240d4965b16a8f6cf94ce5ab1e6c7"
     },
     {
@@ -119,7 +202,17 @@
       "file_count": 2,
       "pages_indexed": 178,
       "records_indexed": 1039,
-      "overlaid_records": 3,
+      "overlaid_records": 21,
+      "canonical_section_counts": {
+        "FRONT_MATTER": 0,
+        "BODY_LEXICON": 884,
+        "BODY_GRAMMAR": 0,
+        "BODY_DOCTRINE_PROSE": 0,
+        "BODY_LITERARY_BILINGUAL": 155,
+        "BODY_COMMERCIAL_FOLKLIFE": 0,
+        "INDEX_APPENDIX": 0,
+        "BLANK_COVER_NONTEXT": 0
+      },
       "content_sha256": "1cf692123b28240dae05f47c4651eeb7e4823986c084f7a3a823fe52cdd39d71"
     },
     {
@@ -155,7 +248,17 @@
       "file_count": 5,
       "pages_indexed": 461,
       "records_indexed": 4885,
-      "overlaid_records": 0,
+      "overlaid_records": 15,
+      "canonical_section_counts": {
+        "FRONT_MATTER": 5,
+        "BODY_LEXICON": 3078,
+        "BODY_GRAMMAR": 0,
+        "BODY_DOCTRINE_PROSE": 0,
+        "BODY_LITERARY_BILINGUAL": 149,
+        "BODY_COMMERCIAL_FOLKLIFE": 1638,
+        "INDEX_APPENDIX": 14,
+        "BLANK_COVER_NONTEXT": 1
+      },
       "content_sha256": "09280091fb0ed933f427bf78d79a97d9f8de1c0b6d84a34cdbc022af2b873c8e"
     },
     {
@@ -178,7 +281,17 @@
       "file_count": 1,
       "pages_indexed": 164,
       "records_indexed": 1748,
-      "overlaid_records": 8,
+      "overlaid_records": 22,
+      "canonical_section_counts": {
+        "FRONT_MATTER": 31,
+        "BODY_LEXICON": 0,
+        "BODY_GRAMMAR": 0,
+        "BODY_DOCTRINE_PROSE": 1672,
+        "BODY_LITERARY_BILINGUAL": 1,
+        "BODY_COMMERCIAL_FOLKLIFE": 0,
+        "INDEX_APPENDIX": 20,
+        "BLANK_COVER_NONTEXT": 24
+      },
       "content_sha256": "a0a4039faf3f72b642c6368c484a002a6100efd365067ef9a54e1da030fa574f"
     },
     {
@@ -201,7 +314,17 @@
       "file_count": 1,
       "pages_indexed": 315,
       "records_indexed": 4122,
-      "overlaid_records": 13,
+      "overlaid_records": 18,
+      "canonical_section_counts": {
+        "FRONT_MATTER": 169,
+        "BODY_LEXICON": 0,
+        "BODY_GRAMMAR": 0,
+        "BODY_DOCTRINE_PROSE": 0,
+        "BODY_LITERARY_BILINGUAL": 3925,
+        "BODY_COMMERCIAL_FOLKLIFE": 0,
+        "INDEX_APPENDIX": 0,
+        "BLANK_COVER_NONTEXT": 28
+      },
       "content_sha256": "e1e06bbc8635d555f0e9d89bdaee36f9232757f429a0ff890b962e96389293a1"
     },
     {
@@ -224,7 +347,17 @@
       "file_count": 1,
       "pages_indexed": 559,
       "records_indexed": 5201,
-      "overlaid_records": 22,
+      "overlaid_records": 45,
+      "canonical_section_counts": {
+        "FRONT_MATTER": 305,
+        "BODY_LEXICON": 0,
+        "BODY_GRAMMAR": 0,
+        "BODY_DOCTRINE_PROSE": 4857,
+        "BODY_LITERARY_BILINGUAL": 0,
+        "BODY_COMMERCIAL_FOLKLIFE": 0,
+        "INDEX_APPENDIX": 7,
+        "BLANK_COVER_NONTEXT": 32
+      },
       "content_sha256": "82cfa388b43b77a5db93b4044dc73dd1fd3538abebd796dbe7cea6f5953d77d5"
     },
     {
@@ -246,7 +379,17 @@
       "file_count": 1,
       "pages_indexed": 677,
       "records_indexed": 6273,
-      "overlaid_records": 15,
+      "overlaid_records": 62,
+      "canonical_section_counts": {
+        "FRONT_MATTER": 384,
+        "BODY_LEXICON": 0,
+        "BODY_GRAMMAR": 0,
+        "BODY_DOCTRINE_PROSE": 5870,
+        "BODY_LITERARY_BILINGUAL": 0,
+        "BODY_COMMERCIAL_FOLKLIFE": 0,
+        "INDEX_APPENDIX": 2,
+        "BLANK_COVER_NONTEXT": 17
+      },
       "content_sha256": "58d9ef5468b4e2c94b68184066e4f7e78fcf9bb912a997272aec8268a304f9ac"
     },
     {
@@ -268,7 +411,17 @@
       "file_count": 1,
       "pages_indexed": 10,
       "records_indexed": 476,
-      "overlaid_records": 1,
+      "overlaid_records": 3,
+      "canonical_section_counts": {
+        "FRONT_MATTER": 6,
+        "BODY_LEXICON": 464,
+        "BODY_GRAMMAR": 0,
+        "BODY_DOCTRINE_PROSE": 0,
+        "BODY_LITERARY_BILINGUAL": 0,
+        "BODY_COMMERCIAL_FOLKLIFE": 0,
+        "INDEX_APPENDIX": 0,
+        "BLANK_COVER_NONTEXT": 6
+      },
       "content_sha256": "f4c31b1c018c7fad9ebcf352b814461734febe923729482f66162eef7aa00f1d"
     },
     {
@@ -290,7 +443,17 @@
       "file_count": 1,
       "pages_indexed": 20,
       "records_indexed": 2006,
-      "overlaid_records": 1,
+      "overlaid_records": 14,
+      "canonical_section_counts": {
+        "FRONT_MATTER": 16,
+        "BODY_LEXICON": 1981,
+        "BODY_GRAMMAR": 0,
+        "BODY_DOCTRINE_PROSE": 0,
+        "BODY_LITERARY_BILINGUAL": 0,
+        "BODY_COMMERCIAL_FOLKLIFE": 0,
+        "INDEX_APPENDIX": 0,
+        "BLANK_COVER_NONTEXT": 9
+      },
       "content_sha256": "6535d7983331a1bdb5ea78c908b38a969db7e92e6da38744f10d32b35408b6d1"
     },
     {
@@ -312,7 +475,17 @@
       "file_count": 1,
       "pages_indexed": 402,
       "records_indexed": 11729,
-      "overlaid_records": 0,
+      "overlaid_records": 2,
+      "canonical_section_counts": {
+        "FRONT_MATTER": 5367,
+        "BODY_LEXICON": 377,
+        "BODY_GRAMMAR": 4482,
+        "BODY_DOCTRINE_PROSE": 1438,
+        "BODY_LITERARY_BILINGUAL": 0,
+        "BODY_COMMERCIAL_FOLKLIFE": 0,
+        "INDEX_APPENDIX": 16,
+        "BLANK_COVER_NONTEXT": 49
+      },
       "content_sha256": "d4672278b6157a4abd1d09eb06e5d32c987d6cf4b9e428c1f0ba8207c4ac36c0"
     },
     {
@@ -335,6 +508,16 @@
       "pages_indexed": 410,
       "records_indexed": 11602,
       "overlaid_records": 0,
+      "canonical_section_counts": {
+        "FRONT_MATTER": 120,
+        "BODY_LEXICON": 5943,
+        "BODY_GRAMMAR": 0,
+        "BODY_DOCTRINE_PROSE": 4214,
+        "BODY_LITERARY_BILINGUAL": 1221,
+        "BODY_COMMERCIAL_FOLKLIFE": 0,
+        "INDEX_APPENDIX": 104,
+        "BLANK_COVER_NONTEXT": 0
+      },
       "content_sha256": "744c7c29286cf0337f61a5ca23097d7942d12341bf8653b28c83eb1262baf8fb"
     },
     {
@@ -356,7 +539,17 @@
       "file_count": 1,
       "pages_indexed": 251,
       "records_indexed": 14582,
-      "overlaid_records": 18,
+      "overlaid_records": 41,
+      "canonical_section_counts": {
+        "FRONT_MATTER": 0,
+        "BODY_LEXICON": 7939,
+        "BODY_GRAMMAR": 0,
+        "BODY_DOCTRINE_PROSE": 0,
+        "BODY_LITERARY_BILINGUAL": 0,
+        "BODY_COMMERCIAL_FOLKLIFE": 0,
+        "INDEX_APPENDIX": 6637,
+        "BLANK_COVER_NONTEXT": 6
+      },
       "content_sha256": "6f242c668c324a52d6bc3a2bad9d673339af14efd98ebea6d517d3745ed5230d"
     },
     {
@@ -378,7 +571,17 @@
       "file_count": 1,
       "pages_indexed": 612,
       "records_indexed": 7179,
-      "overlaid_records": 7,
+      "overlaid_records": 27,
+      "canonical_section_counts": {
+        "FRONT_MATTER": 6,
+        "BODY_LEXICON": 7171,
+        "BODY_GRAMMAR": 0,
+        "BODY_DOCTRINE_PROSE": 0,
+        "BODY_LITERARY_BILINGUAL": 0,
+        "BODY_COMMERCIAL_FOLKLIFE": 0,
+        "INDEX_APPENDIX": 2,
+        "BLANK_COVER_NONTEXT": 0
+      },
       "content_sha256": "5ec3e01adba62b4c3054c1f21f9c51c2885a44123d2ecee1f73d8edccfa6505a"
     },
     {
@@ -400,7 +603,17 @@
       "file_count": 1,
       "pages_indexed": 147,
       "records_indexed": 7110,
-      "overlaid_records": 4,
+      "overlaid_records": 7,
+      "canonical_section_counts": {
+        "FRONT_MATTER": 63,
+        "BODY_LEXICON": 0,
+        "BODY_GRAMMAR": 5185,
+        "BODY_DOCTRINE_PROSE": 565,
+        "BODY_LITERARY_BILINGUAL": 0,
+        "BODY_COMMERCIAL_FOLKLIFE": 0,
+        "INDEX_APPENDIX": 1285,
+        "BLANK_COVER_NONTEXT": 12
+      },
       "content_sha256": "e14d128406fd0621863ebcbbea73293950da2e9eafeca9c9931faa94b1241549"
     },
     {
@@ -422,7 +635,17 @@
       "file_count": 1,
       "pages_indexed": 81,
       "records_indexed": 4567,
-      "overlaid_records": 1,
+      "overlaid_records": 3,
+      "canonical_section_counts": {
+        "FRONT_MATTER": 50,
+        "BODY_LEXICON": 2465,
+        "BODY_GRAMMAR": 637,
+        "BODY_DOCTRINE_PROSE": 0,
+        "BODY_LITERARY_BILINGUAL": 0,
+        "BODY_COMMERCIAL_FOLKLIFE": 0,
+        "INDEX_APPENDIX": 1403,
+        "BLANK_COVER_NONTEXT": 12
+      },
       "content_sha256": "4326e75ae9eb0fa2fc1f452ed21db1f8600f96181eaebc9a86fb300f4b2c1e3f"
     }
   ]

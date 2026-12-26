@@ -1,0 +1,44 @@
+{
+  "title": "minnan-spanish-corpus: Early Minnan-Spanish, Guanhua Mandarin, and Neo-Latin Historical Bilingual Corpus (1592-1838)",
+  "upload_type": "dataset",
+  "publication_date": "2026-12-26",
+  "version": "1.0.0",
+  "creators": [
+    {
+      "name": "Liu, Weibin"
+    }
+  ],
+  "description": "A reproducible historical linguistic corpus and standards-compliant export suite covering 18 sealed primary sources (1592-1838; 5,691 physical pages; 106,756 indexed records) documenting Early Zhangzhou Hokkien (nan-x-zhangzhou-17c), Manila Sangley Hokkien (nan-x-manila-16c), Late-Ming and Early-Qing Guanhua Mandarin (cmn-x-guanhua-17c), 1838 Zhangzhou Hokkien (nan-x-zhangzhou-1838), Early Modern Spanish (spa-x-17c), and Neo-Latin (lat-x-18c). Includes a read-only three-way search index, a non-destructive Wave 8 visually verified overlay layer (130 patches) preserving raw diplomatic ink intact, scholarly comparative editions, a Frictionless CSVW / CLDF 1.2 Wordlist package, and TEI P5 XML exports. Modern facsimile scans and source PDFs are excluded for copyright compliance; the underlying 16th-19th century historical texts are in the public domain.",
+  "access_right": "open",
+  "license": "MIT",
+  "language": "nan",
+  "keywords": [
+    "Hokkien",
+    "Minnan",
+    "Southern Min",
+    "Zhangzhou dialect",
+    "Manila Sangley",
+    "Early Modern Spanish",
+    "Guanhua Mandarin",
+    "Neo-Latin",
+    "historical linguistics",
+    "missionary lexicography",
+    "diplomatic transcription",
+    "CLDF",
+    "TEI P5",
+    "digital humanities"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/laubeing-droid/minnan-spanish-corpus",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/laubeing-droid/minnan-historiography-book",
+      "relation": "references",
+      "scheme": "url"
+    }
+  ],
+  "notes": "Zero source PDFs or facsimile scans are distributed in this archive for copyright compliance. Diplomatic base transcriptions remain immutable; visually verified corrections are attached non-destructively via docs/qa_cross_audit/wave8_overlay_patches.jsonl."
+}

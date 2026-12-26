@@ -5,13 +5,17 @@ corpus files committed in this repository (1592–1838).
 
 ## Summary
 
+- **Schema version**: `2.0.0`
 - **Books indexed**: `18`
 - **Year span**: `1592-1838`
 - **Source files**: `1129`
 - **Total pages indexed**: `5691`
 - **Total searchable records**: `106756`
-- **Wave 8 overlay patches active**: `130` (`129` overlaid records)
-- **L12 Compliance**: Reads ONLY git-committed diplomatic files; NEVER reads `UST.md`, `m4_assembled/`, `_external_refs/`, or page images.
+- **Wave 8 overlay patches active**: `339` (`342` overlaid records)
+- **Canonical section taxonomy**: `docs/qa_cross_audit/section_type_taxonomy.json` (8 canonical categories)
+- **DHS v2 M4 & Tone-Lock**: `3957` matched DHS records, `44` specialist-adjudicated records, `20373` tone-decoded DHS records (`APPROVED_LOCKED_20261223`)
+- **Search Engine v2**: `910` Hanzi Trad/Simp/Historical variant groups (`1943` characters), fuzzy `--tailo` Hokkien query expansion, lazy `--with-gloss` join (`12` books / `52304` plain-Chinese gloss records), and XLSX/BibTeX/Chicago publication exports
+- **L12 Compliance**: Reads ONLY git-committed diplomatic files and L12-pure M4 manuscript-ink resolutions; NEVER reads `UST.md`, `m4_assembled/`, `_external_refs/`, or page images.
 
 ## Indexed Books
 
@@ -39,16 +43,25 @@ corpus files committed in this repository (1592–1838).
 ## CLI Usage
 
 ```bash
-# Rebuild corpus_manifest.json + CORPUS_INDEX_README.md (read-only over sealed files)
+# Rebuild corpus_manifest.json (v2.0.0) + CORPUS_INDEX_README.md (read-only over sealed files)
 python literature/tools/corpus_search.py --build
 
 # Optional: build local SQLite FTS5 cache (kept untracked in corpus_index/.cache/)
 python literature/tools/corpus_search.py --build --build-cache
 
-# 3-way searches (Hanzi / Romanization / Spanish-Latin-English Gloss)
-python literature/tools/corpus_search.py --hanzi 僚氏
-python literature/tools/corpus_search.py --rom lang --year-range 1592-1650
-python literature/tools/corpus_search.py --gloss Dios --source DHS --json
+# Trad/Simp/Historical Hanzi variant search (default ON; use --exact for strict ink-only)
+python literature/tools/corpus_search.py --hanzi 妈祖
+python literature/tools/corpus_search.py --hanzi 明心宝鉴 --limit 10
+python literature/tools/corpus_search.py --hanzi 僚氏 --exact
+
+# Fuzzy modern Tâi-lô / POJ -> 17th-c. Spanish-Hokkien & Dyer query
+python literature/tools/corpus_search.py --tailo tsúi --limit 15
+python literature/tools/corpus_search.py --tailo khit --source DHS
+
+# Lazy Plain-Chinese derived gloss join + publication exports (XLSX / BibTeX / Chicago)
+python literature/tools/corpus_search.py --hanzi 船 --source UB_Ms1027 --with-gloss
+python literature/tools/corpus_search.py --gloss Dios --with-gloss --limit 25 \
+  --export-xlsx out.xlsx --export-bibtex out.bib --export-chicago out_chicago.txt
 ```
 
 ## Wave 8 Overlay Traceability

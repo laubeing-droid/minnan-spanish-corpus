@@ -1,0 +1,264 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0" xml:id="minnan-spanish-corpus">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">minnan-spanish-corpus: Early Minnan-Spanish, Guanhua Mandarin, and Neo-Latin Historical Bilingual Corpus (1592-1838)</title>
+        <respStmt>
+          <resp>Corpus compilation, diplomatic curation, and TEI P5 serialization</resp>
+          <persName>Liu, Weibin</persName>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition>Version 1.0.0 — 18 sealed historical works (5691 physical pages, 106756 indexed records, 339 Wave 8 non-destructive overlay patches)</edition>
+      </editionStmt>
+      <publicationStmt>
+        <publisher>minnan-spanish-corpus Open Research Repository</publisher>
+        <date when="2026-12-26">2026-12-26</date>
+        <availability status="free">
+          <licence target="https://opensource.org/licenses/MIT">MIT License for repository transcriptions, metadata, and software; underlying 16th-19th c. texts are in the public domain; modern facsimile page images are excluded for copyright reasons.</licence>
+        </availability>
+        <idno type="URI">https://github.com/laubeing-droid/minnan-spanish-corpus</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <listBibl type="primary-sources">
+          <bibl xml:id="src_dhs1626" n="01_DHS_Hispanico_Sinicum" subtype="folio-indexed-representative">
+            <title>《西班牙—华语辞典》 Dictionario Hispánico Sinicum (UST Manila)</title>
+            <author>Dominican Missionaries in Manila</author>
+            <date when="1626">c. 1626-1642</date>
+            <pubPlace>Manila</pubPlace>
+            <publisher>Archivo de la Universidad de Santo Tom\'as (AUST), Manila</publisher>
+            <idno type="shelfmark">Libros, Tomo 215</idno>
+            <idno type="corpus-sha256">3e2029497faee8273138b813b503da65199069a7b8fb971810748ccca3bd84d7</idno>
+            <extent>1103 pages; 21235 records; 29 overlaid records</extent>
+            <note type="material">Manuscript dictionary (4-column Spanish, Hanzi, Hokkien, Mandarin)</note>
+            <ptr type="tei-document" target="01_DHS_Hispanico_Sinicum.xml" />
+          </bibl>
+          <bibl xml:id="src_ub1027" n="02_UB_Ms1027" subtype="full">
+            <title>《漳州话语法》 Arte de la Lengua Chio Chiu (UB Ms. 1027)</title>
+            <author>Man\c cano, Melchor de and Dominican Missionaries in Manila</author>
+            <date when="1620">c. 1620</date>
+            <pubPlace>Manila</pubPlace>
+            <publisher>CRAI Biblioteca de Fons Antic, Universitat de Barcelona</publisher>
+            <idno type="shelfmark">Ms. 1027</idno>
+            <idno type="corpus-sha256">ea6c10c1926ac2bb8bcd8ea4c27fa6b51ae9a9dde106e539477dffd8c17bf62c</idno>
+            <extent>122 pages; 1370 records; 8 overlaid records</extent>
+            <note type="material">Manuscript grammar of Zhangzhou Hokkien</note>
+            <ptr type="tei-document" target="02_UB_Ms1027.xml" />
+          </bibl>
+          <bibl xml:id="src_aust211" n="22_AUST_Tomo211" subtype="full">
+            <title>《漳州话天主教教理问答 / 生理人语法》残页 (AUST Folletos Tomo 211)</title>
+            <author>Dominican Missionaries in Manila</author>
+            <date when="1716">c. 1716-1720</date>
+            <pubPlace>Manila</pubPlace>
+            <publisher>Archivo de la Universidad de Santo Tom\'as (AUST), Manila</publisher>
+            <idno type="shelfmark">Folletos, Tomo 211</idno>
+            <idno type="corpus-sha256">32138f57ff9cf1dac70138ca1809e065a244aab9946a453b5cb07976190682bf</idno>
+            <extent>10 pages; 555 records; 7 overlaid records</extent>
+            <note type="material">Manuscript fragments (catechism and grammar leaves)</note>
+            <ptr type="tei-document" target="22_AUST_Tomo211.xml" />
+          </bibl>
+          <bibl xml:id="src_angelica60" n="20_Angelica_Ms60" subtype="full">
+            <title>《华语—西班牙语辞典》罗马本 Dictionarium Sino-Hispanicum (Angelica Ms. 60)</title>
+            <author>Chirino, Pedro and Manila Sangley Scribes</author>
+            <date when="1604">1604</date>
+            <pubPlace>Manila</pubPlace>
+            <publisher>Biblioteca Angelica, Rome</publisher>
+            <idno type="shelfmark">Mss. Fondo Antico 60</idno>
+            <idno type="corpus-sha256">f12d5f9bbe1d24c5257a417d2fb503b6efa240d4965b16a8f6cf94ce5ab1e6c7</idno>
+            <extent>169 pages; 1077 records; 18 overlaid records</extent>
+            <note type="material">Manuscript Hokkien-Spanish vocabulary with Hanzi</note>
+            <ptr type="tei-document" target="20_Angelica_Ms60.xml" />
+          </bibl>
+          <bibl xml:id="src_bnf9276" n="19_BnF_Chinois9276" subtype="full">
+            <title>《华语—西班牙语辞典》巴黎平行本 Dictionarium Sino-Hispanicum (BnF Chinois 9276)</title>
+            <author>Manila Dominican / Jesuit Workshop</author>
+            <date when="1604">1604</date>
+            <pubPlace>Manila</pubPlace>
+            <publisher>Biblioth\`eque nationale de France, Paris</publisher>
+            <idno type="shelfmark">Chinois 9276</idno>
+            <idno type="corpus-sha256">1cf692123b28240dae05f47c4651eeb7e4823986c084f7a3a823fe52cdd39d71</idno>
+            <extent>178 pages; 1039 records; 21 overlaid records</extent>
+            <note type="material">Manuscript Hokkien-Spanish vocabulary (romanization and Spanish glosses)</note>
+            <ptr type="tei-document" target="19_BnF_Chinois9276.xml" />
+          </bibl>
+          <bibl xml:id="src_hab91_2" n="HAB_14vols" subtype="full">
+            <title>《奥古斯特公爵图书馆菲律宾唐人手稿》14册 (HAB Cod. Guelf. 91.2 Extrav. 01-14)</title>
+            <author>Manila Sangley Community Scribes</author>
+            <date when="1600">c. 1600-1620s</date>
+            <pubPlace>Manila</pubPlace>
+            <publisher>Herzog August Bibliothek (HAB), Wolfenb\"uttel</publisher>
+            <idno type="shelfmark">Cod. Guelf. 91.2 Extrav. 01--14</idno>
+            <idno type="corpus-sha256">09280091fb0ed933f427bf78d79a97d9f8de1c0b6d84a34cdbc022af2b873c8e</idno>
+            <extent>461 pages; 4885 records; 15 overlaid records</extent>
+            <note type="material">Manuscripts (bilingual glossaries, contracts, letters, literary texts)</note>
+            <ptr type="tei-document" target="HAB_14vols.xml" />
+          </bibl>
+          <bibl xml:id="src_cobo1593" n="18_BNE_R33396" subtype="full">
+            <title>《无极天主正教真传实录》 Bian zhengjiao zhenchuan shilu (Juan Cobo, BNE R/33396)</title>
+            <author>Cobo, Juan</author>
+            <date when="1593">1593</date>
+            <pubPlace>Manila (Pari\'an)</pubPlace>
+            <publisher>Biblioteca Nacional de Espa\~na (BNE), Madrid</publisher>
+            <idno type="shelfmark">R/33396</idno>
+            <idno type="corpus-sha256">a0a4039faf3f72b642c6368c484a002a6100efd365067ef9a54e1da030fa574f</idno>
+            <extent>164 pages; 1748 records; 22 overlaid records</extent>
+            <note type="material">Xylographic woodblock print (Pedro de Vera press)</note>
+            <ptr type="tei-document" target="18_BNE_R33396.xml" />
+          </bibl>
+          <bibl xml:id="src_cobo1592" n="17_BNE_MSS6040" subtype="full">
+            <title>《明心宝鉴》汉西对译 Beng Sim Po Cam (Juan Cobo, BNE MSS/6040)</title>
+            <author>Cobo, Juan</author>
+            <date when="1592">c. 1592</date>
+            <pubPlace>Manila</pubPlace>
+            <publisher>Biblioteca Nacional de Espa\~na (BNE), Madrid</publisher>
+            <idno type="shelfmark">MSS/6040</idno>
+            <idno type="corpus-sha256">e1e06bbc8635d555f0e9d89bdaee36f9232757f429a0ff890b962e96389293a1</idno>
+            <extent>315 pages; 4122 records; 18 overlaid records</extent>
+            <note type="material">Bilingual Chinese-Spanish manuscript translation</note>
+            <ptr type="tei-document" target="17_BNE_MSS6040.xml" />
+          </bibl>
+          <bibl xml:id="src_nieva1606" n="21_ONB_Sin282A_131DA152" subtype="full">
+            <title>《新刊僚氏正教便览》 Memorial de la vida christiana en lengua china (Domingo de Nieva, ONB Sin 282-A)</title>
+            <author>Nieva, Domingo de</author>
+            <date when="1606">1606</date>
+            <pubPlace>Binondo, Manila</pubPlace>
+            <publisher>\"Osterreichische Nationalbibliothek (\"ONB), Vienna</publisher>
+            <idno type="shelfmark">Sin 282-A (131DA152)</idno>
+            <idno type="corpus-sha256">82cfa388b43b77a5db93b4044dc73dd1fd3538abebd796dbe7cea6f5953d77d5</idno>
+            <extent>559 pages; 5201 records; 45 overlaid records</extent>
+            <note type="material">Xylographic woodblock print (Pedro de Vera press)</note>
+            <ptr type="tei-document" target="21_ONB_Sin282A_131DA152.xml" />
+          </bibl>
+          <bibl xml:id="src_mayor1607" n="B02_ONB_101F7281" subtype="full">
+            <title>《新刊格物穷理便览》 Símbolo de la fe en lengua y letra china (Tomás Mayor, ONB 101.F.7281)</title>
+            <author>Mayor, Tom\'as</author>
+            <date when="1607">1607</date>
+            <pubPlace>Binondo, Manila</pubPlace>
+            <publisher>\"Osterreichische Nationalbibliothek (\"ONB), Vienna</publisher>
+            <idno type="shelfmark">101.F.7281</idno>
+            <idno type="corpus-sha256">58d9ef5468b4e2c94b68184066e4f7e78fcf9bb912a997272aec8268a304f9ac</idno>
+            <extent>677 pages; 6273 records; 62 overlaid records</extent>
+            <note type="material">Xylographic woodblock print (Pedro de Vera press)</note>
+            <ptr type="tei-document" target="B02_ONB_101F7281.xml" />
+          </bibl>
+          <bibl xml:id="src_aust214bis" n="B05_AUST_Tomo214Bis" subtype="full">
+            <title>Vocabulario Español-Chino del dialecto de Emuy con letras romanas (AUST Tomo 214 Bis)</title>
+            <author>Dominican Missionaries in Fujian and Manila</author>
+            <date when="1650">17th-19th c.</date>
+            <pubPlace>Manila / Fujian</pubPlace>
+            <publisher>Archivo de la Universidad de Santo Tom\'as (AUST), Manila</publisher>
+            <idno type="shelfmark">Tomo 214 Bis</idno>
+            <idno type="corpus-sha256">f4c31b1c018c7fad9ebcf352b814461734febe923729482f66162eef7aa00f1d</idno>
+            <extent>10 pages; 476 records; 3 overlaid records</extent>
+            <note type="material">Manuscript Spanish-Hokkien romanized vocabulary</note>
+            <ptr type="tei-document" target="B05_AUST_Tomo214Bis.xml" />
+          </bibl>
+          <bibl xml:id="src_aust216" n="B06_AUST_Tomo216" subtype="full">
+            <title>Vocabulario Chino-Español del dialecto de Emuy (AUST Tomo 216)</title>
+            <author>Dominican Missionaries in Fujian and Manila</author>
+            <date when="1650">17th-19th c.</date>
+            <pubPlace>Manila / Fujian</pubPlace>
+            <publisher>Archivo de la Universidad de Santo Tom\'as (AUST), Manila</publisher>
+            <idno type="shelfmark">Tomo 216</idno>
+            <idno type="corpus-sha256">6535d7983331a1bdb5ea78c908b38a969db7e92e6da38744f10d32b35408b6d1</idno>
+            <extent>20 pages; 2006 records; 14 overlaid records</extent>
+            <note type="material">Manuscript Hokkien-Spanish romanized vocabulary</note>
+            <ptr type="tei-document" target="B06_AUST_Tomo216.xml" />
+          </bibl>
+          <bibl xml:id="src_bayer1730v1" n="B08_Bayer_1730_v1" subtype="full">
+            <title>Museum Sinicum, Vol. 1 (T. S. Bayer, St. Petersburg)</title>
+            <author>Bayer, Theophilus Siegfried</author>
+            <date when="1730">1730</date>
+            <pubPlace>St. Petersburg</pubPlace>
+            <publisher>Typographia Academiae Imperatoriae, St. Petersburg</publisher>
+            <idno type="shelfmark">1730 Print, Vol. 1</idno>
+            <idno type="corpus-sha256">d4672278b6157a4abd1d09eb06e5d32c987d6cf4b9e428c1f0ba8207c4ac36c0</idno>
+            <extent>402 pages; 11729 records; 2 overlaid records</extent>
+            <note type="material">Printed Latin sinological treatise with Mandarin and Hokkien (Chincheo) examples</note>
+            <ptr type="tei-document" target="B08_Bayer_1730_v1.xml" />
+          </bibl>
+          <bibl xml:id="src_bayer1730v2" n="B08_Bayer_1730_v2" subtype="full">
+            <title>Museum Sinicum, Vol. 2 (T. S. Bayer, St. Petersburg)</title>
+            <author>Bayer, Theophilus Siegfried</author>
+            <date when="1730">1730</date>
+            <pubPlace>St. Petersburg</pubPlace>
+            <publisher>Typographia Academiae Imperatoriae, St. Petersburg</publisher>
+            <idno type="shelfmark">1730 Print, Vol. 2</idno>
+            <idno type="corpus-sha256">744c7c29286cf0337f61a5ca23097d7942d12341bf8653b28c83eb1262baf8fb</idno>
+            <extent>410 pages; 11602 records; 0 overlaid records</extent>
+            <note type="material">Printed Latin sinological lexicon and treatises</note>
+            <ptr type="tei-document" target="B08_Bayer_1730_v2.xml" />
+          </bibl>
+          <bibl xml:id="src_diaz1643leiden" n="B09_Diaz_1643_Leiden" subtype="full">
+            <title>Vocabulario de letra China con la explicacion Castellana (Francisco Díaz, Leiden Ms.)</title>
+            <author>D\'iaz, Francisco</author>
+            <date when="1643">1643</date>
+            <pubPlace>Fujian / Manila</pubPlace>
+            <publisher>Leiden University Libraries</publisher>
+            <idno type="shelfmark">Acad. 229</idno>
+            <idno type="corpus-sha256">6f242c668c324a52d6bc3a2bad9d673339af14efd98ebea6d517d3745ed5230d</idno>
+            <extent>251 pages; 14582 records; 41 overlaid records</extent>
+            <note type="material">Manuscript Mandarin-Spanish dictionary</note>
+            <ptr type="tei-document" target="B09_Diaz_1643_Leiden.xml" />
+          </bibl>
+          <bibl xml:id="src_diaz1643sbb" n="B09_Diaz_1643_SBB" subtype="full">
+            <title>Vocabulario de letra China con la explicacion Castellana (Francisco Díaz, SBB Berlin Ms.)</title>
+            <author>D\'iaz, Francisco</author>
+            <date when="1643">1643</date>
+            <pubPlace>Fujian / Manila</pubPlace>
+            <publisher>Staatsbibliothek zu Berlin -- Preu{\ss}ischer Kulturbesitz</publisher>
+            <idno type="shelfmark">Ms. Sin. 13 (PPN3358707539)</idno>
+            <idno type="corpus-sha256">5ec3e01adba62b4c3054c1f21f9c51c2885a44123d2ecee1f73d8edccfa6505a</idno>
+            <extent>612 pages; 7179 records; 27 overlaid records</extent>
+            <note type="material">Manuscript Mandarin-Spanish dictionary with Neo-Latin interlinear glosses</note>
+            <ptr type="tei-document" target="B09_Diaz_1643_SBB.xml" />
+          </bibl>
+          <bibl xml:id="src_varo1703" n="B10_Varo_1703" subtype="full">
+            <title>Arte de la lengua Mandarina (Francisco Varo, Canton)</title>
+            <author>Varo, Francisco</author>
+            <date when="1703">1703</date>
+            <pubPlace>Canton (Guangzhou)</pubPlace>
+            <publisher>Canton Woodblock Edition (ed. Pedro de la Pi\~nuela)</publisher>
+            <idno type="shelfmark">Canton 1703 Print</idno>
+            <idno type="corpus-sha256">e14d128406fd0621863ebcbbea73293950da2e9eafeca9c9931faa94b1241549</idno>
+            <extent>147 pages; 7110 records; 7 overlaid records</extent>
+            <note type="material">Xylographic woodblock print grammar of Guanhua Mandarin</note>
+            <ptr type="tei-document" target="B10_Varo_1703.xml" />
+          </bibl>
+          <bibl xml:id="src_dyer1838" n="B12_Dyer_1838" subtype="full">
+            <title>A Vocabulary of the Hok-këèn Dialect &amp; Treatise on the Hok-këèn Tones (Samuel Dyer, Malacca)</title>
+            <author>Dyer, Samuel</author>
+            <date when="1838">1838</date>
+            <pubPlace>Malacca</pubPlace>
+            <publisher>Anglo-Chinese College Press, Malacca</publisher>
+            <idno type="shelfmark">Malacca 1838 Print</idno>
+            <idno type="corpus-sha256">4326e75ae9eb0fa2fc1f452ed21db1f8600f96181eaebc9a86fb300f4b2c1e3f</idno>
+            <extent>81 pages; 4567 records; 3 overlaid records</extent>
+            <note type="material">Printed English-Zhangzhou Hokkien vocabulary and tone treatise</note>
+            <ptr type="tei-document" target="B12_Dyer_1838.xml" />
+          </bibl>
+        </listBibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p n="diplomatic-principle">All base readings reproduce sealed diplomatic blind-read transcriptions verbatim without silent orthographic normalization to modern Hokkien, Mandarin, or Spanish standards.</p>
+        <p n="wave8-overlay-principle">Visually audited corrections and verifications from docs/qa_cross_audit/wave8_overlay_patches.jsonl are encoded non-destructively via TEI Critical Apparatus (&lt;app type='wave8-overlay'&gt; containing &lt;rdg type='diplomatic'&gt; and &lt;lem resp='#wave8-qa'&gt;).</p>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="nan-x-zhangzhou-17c">Early Zhangzhou Hokkien (17th-18th c.) (Glottocode: minn1241; ISO 639-3: nan)</language>
+        <language ident="nan-x-manila-16c">Manila Sangley Hokkien (late 16th-early 17th c.) (Glottocode: minn1241; ISO 639-3: nan)</language>
+        <language ident="cmn-x-guanhua-17c">Late-Ming / Early-Qing Guanhua Mandarin (17th-18th c.) (Glottocode: mand1415; ISO 639-3: cmn)</language>
+        <language ident="nan-x-zhangzhou-1838">1838 Zhangzhou Hokkien (Dyer, Malacca) (Glottocode: minn1241; ISO 639-3: nan)</language>
+        <language ident="spa-x-17c">Early Modern Spanish (Golden Age / Manila Dominican) (Glottocode: stan1288; ISO 639-3: spa)</language>
+        <language ident="lat-x-18c">Neo-Latin (17th-18th c. Sinological &amp; Missionary) (Glottocode: lati1261; ISO 639-3: lat)</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-26">Initial deterministic TEI P5 corpus header and 18-book export generated by literature/tools/export_cldf_tei.py.</change>
+    </revisionDesc>
+  </teiHeader>
+</teiCorpus>
