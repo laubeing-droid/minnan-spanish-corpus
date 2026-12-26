@@ -692,8 +692,8 @@ def extract_page_records(
     return records
 
 
-def load_overlay_patches(overlay_path: Optional[Path]) -> Dict[str, Dict[str, Any]]:
-    """Load optional Wave 8 overlay patches into a lookup dict.
+def load_overlay_patches(overlay_path: Optional[Path]) -> Dict[str, List[Dict[str, Any]]]:
+    """Load optional Wave 8 overlay patches into a lookup dict (key -> list of patches).
 
     Supports keying by:
       - `record_id`
@@ -701,7 +701,7 @@ def load_overlay_patches(overlay_path: Optional[Path]) -> Dict[str, Dict[str, An
       - `(source_id, pdf_page, position)` -> `f"{source_id}:p{pdf_page:04d}:pos:{position}"`
       - page-level `(source_id, pdf_page)` -> `f"{source_id}:p{pdf_page:04d}:*"`
     """
-    patches: Dict[str, Dict[str, Any]] = {}
+    patches: Dict[str, List[Dict[str, Any]]] = {}
     if not overlay_path or not overlay_path.exists():
         return patches
     with overlay_path.open("r", encoding="utf-8") as fh:
@@ -725,30 +725,71 @@ def load_overlay_patches(overlay_path: Optional[Path]) -> Dict[str, Dict[str, An
                 else:
                     keys.append(f"{src}:p{pg:04d}:*")
             for k in keys:
-                patches[k] = obj
+                patches.setdefault(k, []).append(obj)
     return patches
 
 
-def apply_overlay(record: Dict[str, Any], patches: Dict[str, Dict[str, Any]]) -> Dict[str, Any]:
+def _patch_matches_record(patch: Dict[str, Any], record: Dict[str, Any]) -> bool:
+    """Return True if a page-level Wave 8 patch applies to this specific record."""
+    old_text = _clean_str(patch.get("old_text"))
+    if not old_text:
+        return record.get("entry_ref", "").endswith(":1")
+    if old_text.startswith("[MISSING"):
+        m = re.search(r"before\s+([^\]]+)\]", old_text)
+        if m:
+            anchor = normalize_hanzi(m.group(1))
+            if anchor and anchor in normalize_hanzi(record["diplomatic_line"]):
+                return True
+        return record.get("entry_ref", "").endswith(":1")
+    raw_hay = record["diplomatic_line"]
+    if old_text in raw_hay:
+        return True
+    old_hz = normalize_hanzi(old_text)
+    if old_hz and CJK_RE.search(old_hz) and old_hz in normalize_hanzi(raw_hay):
+        return True
+    old_lat = normalize_latin(old_text)
+    if old_lat and old_lat in normalize_latin(raw_hay):
+        return True
+    return False
+
+
+def apply_overlay(record: Dict[str, Any], patches: Dict[str, List[Dict[str, Any]]]) -> Dict[str, Any]:
     """Attach Wave 8 overlay metadata without mutating original diplomatic text."""
     if not patches:
         return record
-    patch = (
+    exact_candidates = (
         patches.get(record["record_id"])
         or patches.get(f"{record['book_id']}:p{record['pdf_page']:04d}:{record['entry_ref']}")
-        or patches.get(f"{record['source_id']}:p{record['pdf_page']:04d}:*")
-        or patches.get(f"{record['book_id']}:p{record['pdf_page']:04d}:*")
     )
-    if not patch:
+    matched_patches: List[Dict[str, Any]] = []
+    if exact_candidates:
+        matched_patches.extend(exact_candidates)
+    else:
+        page_candidates = (
+            patches.get(f"{record['source_id']}:p{record['pdf_page']:04d}:*")
+            or patches.get(f"{record['book_id']}:p{record['pdf_page']:04d}:*")
+            or []
+        )
+        for p in page_candidates:
+            if _patch_matches_record(p, record):
+                matched_patches.append(p)
+    if not matched_patches:
         return record
-    overlay_text = _clean_str(
-        patch.get("overlay_text")
-        or patch.get("patched_text")
-        or patch.get("corrected_text")
-        or patch.get("replacement")
-    )
+    patch = matched_patches[0]
+    overlay_texts = [
+        _clean_str(
+            p.get("overlay_text")
+            or p.get("patched_text")
+            or p.get("corrected_text")
+            or p.get("new_text")
+            or p.get("replacement")
+        )
+        for p in matched_patches
+    ]
+    overlay_text = _join_nonempty(overlay_texts, sep=" ; ")
     overlay_status = _clean_str(patch.get("overlay_status") or patch.get("status")) or "overlaid"
-    patch_id = _clean_str(patch.get("patch_id") or patch.get("id")) or None
+    patch_ids = [_clean_str(p.get("patch_id") or p.get("id")) for p in matched_patches]
+    patch_id = _join_nonempty(patch_ids, sep=",") or None
     record = dict(record)
     record["overlay_text"] = overlay_text or None
     record["overlay_status"] = overlay_status
@@ -1022,7 +1063,7 @@ def build_manifest(
             if overlay_path and overlay_path.exists() and overlay_path.is_relative_to(repo_root)
             else None
         ),
-        "overlay_patch_count": len(patches),
+        "overlay_patch_count": len({id(p) for plist in patches.values() for p in plist}),
         "total_overlaid_records": total_overlaid,
         "books": books_meta,
     }

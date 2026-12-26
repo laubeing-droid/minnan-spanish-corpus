@@ -7,9 +7,9 @@
   "total_source_files": 1129,
   "total_pages_indexed": 5691,
   "total_records_indexed": 106756,
-  "overlay_file": null,
-  "overlay_patch_count": 0,
-  "total_overlaid_records": 0,
+  "overlay_file": "docs/qa_cross_audit/wave8_overlay_patches.jsonl",
+  "overlay_patch_count": 130,
+  "total_overlaid_records": 129,
   "books": [
     {
       "book_id": "01_DHS_Hispanico_Sinicum",
@@ -31,7 +31,7 @@
       "file_count": 1103,
       "pages_indexed": 1103,
       "records_indexed": 21235,
-      "overlaid_records": 0,
+      "overlaid_records": 14,
       "content_sha256": "3e2029497faee8273138b813b503da65199069a7b8fb971810748ccca3bd84d7"
     },
     {
@@ -53,7 +53,7 @@
       "file_count": 3,
       "pages_indexed": 122,
       "records_indexed": 1370,
-      "overlaid_records": 0,
+      "overlaid_records": 2,
       "content_sha256": "ea6c10c1926ac2bb8bcd8ea4c27fa6b51ae9a9dde106e539477dffd8c17bf62c"
     },
     {
@@ -75,7 +75,7 @@
       "file_count": 1,
       "pages_indexed": 10,
       "records_indexed": 555,
-      "overlaid_records": 0,
+      "overlaid_records": 7,
       "content_sha256": "32138f57ff9cf1dac70138ca1809e065a244aab9946a453b5cb07976190682bf"
     },
     {
@@ -97,7 +97,7 @@
       "file_count": 3,
       "pages_indexed": 169,
       "records_indexed": 1077,
-      "overlaid_records": 0,
+      "overlaid_records": 13,
       "content_sha256": "f12d5f9bbe1d24c5257a417d2fb503b6efa240d4965b16a8f6cf94ce5ab1e6c7"
     },
     {
@@ -119,7 +119,7 @@
       "file_count": 2,
       "pages_indexed": 178,
       "records_indexed": 1039,
-      "overlaid_records": 0,
+      "overlaid_records": 3,
       "content_sha256": "1cf692123b28240dae05f47c4651eeb7e4823986c084f7a3a823fe52cdd39d71"
     },
     {
@@ -178,7 +178,7 @@
       "file_count": 1,
       "pages_indexed": 164,
       "records_indexed": 1748,
-      "overlaid_records": 0,
+      "overlaid_records": 8,
       "content_sha256": "a0a4039faf3f72b642c6368c484a002a6100efd365067ef9a54e1da030fa574f"
     },
     {
@@ -201,7 +201,7 @@
       "file_count": 1,
       "pages_indexed": 315,
       "records_indexed": 4122,
-      "overlaid_records": 0,
+      "overlaid_records": 13,
       "content_sha256": "e1e06bbc8635d555f0e9d89bdaee36f9232757f429a0ff890b962e96389293a1"
     },
     {
@@ -224,7 +224,7 @@
       "file_count": 1,
       "pages_indexed": 559,
       "records_indexed": 5201,
-      "overlaid_records": 0,
+      "overlaid_records": 22,
       "content_sha256": "82cfa388b43b77a5db93b4044dc73dd1fd3538abebd796dbe7cea6f5953d77d5"
     },
     {
@@ -246,7 +246,7 @@
       "file_count": 1,
       "pages_indexed": 677,
       "records_indexed": 6273,
-      "overlaid_records": 0,
+      "overlaid_records": 15,
       "content_sha256": "58d9ef5468b4e2c94b68184066e4f7e78fcf9bb912a997272aec8268a304f9ac"
     },
     {
@@ -268,7 +268,7 @@
       "file_count": 1,
       "pages_indexed": 10,
       "records_indexed": 476,
-      "overlaid_records": 0,
+      "overlaid_records": 1,
       "content_sha256": "f4c31b1c018c7fad9ebcf352b814461734febe923729482f66162eef7aa00f1d"
     },
     {
@@ -290,7 +290,7 @@
       "file_count": 1,
       "pages_indexed": 20,
       "records_indexed": 2006,
-      "overlaid_records": 0,
+      "overlaid_records": 1,
       "content_sha256": "6535d7983331a1bdb5ea78c908b38a969db7e92e6da38744f10d32b35408b6d1"
     },
     {
@@ -356,7 +356,7 @@
       "file_count": 1,
       "pages_indexed": 251,
       "records_indexed": 14582,
-      "overlaid_records": 0,
+      "overlaid_records": 18,
       "content_sha256": "6f242c668c324a52d6bc3a2bad9d673339af14efd98ebea6d517d3745ed5230d"
     },
     {
@@ -378,7 +378,7 @@
       "file_count": 1,
       "pages_indexed": 612,
       "records_indexed": 7179,
-      "overlaid_records": 0,
+      "overlaid_records": 7,
       "content_sha256": "5ec3e01adba62b4c3054c1f21f9c51c2885a44123d2ecee1f73d8edccfa6505a"
     },
     {
@@ -400,7 +400,7 @@
       "file_count": 1,
       "pages_indexed": 147,
       "records_indexed": 7110,
-      "overlaid_records": 0,
+      "overlaid_records": 4,
       "content_sha256": "e14d128406fd0621863ebcbbea73293950da2e9eafeca9c9931faa94b1241549"
     },
     {
@@ -422,7 +422,7 @@
       "file_count": 1,
       "pages_indexed": 81,
       "records_indexed": 4567,
-      "overlaid_records": 0,
+      "overlaid_records": 1,
       "content_sha256": "4326e75ae9eb0fa2fc1f452ed21db1f8600f96181eaebc9a86fb300f4b2c1e3f"
     }
   ]

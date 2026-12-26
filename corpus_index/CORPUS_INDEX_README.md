@@ -10,7 +10,7 @@ corpus files committed in this repository (1592–1838).
 - **Source files**: `1129`
 - **Total pages indexed**: `5691`
 - **Total searchable records**: `106756`
-- **Wave 8 overlay patches active**: `0` (`0` overlaid records)
+- **Wave 8 overlay patches active**: `130` (`129` overlaid records)
 - **L12 Compliance**: Reads ONLY git-committed diplomatic files; NEVER reads `UST.md`, `m4_assembled/`, `_external_refs/`, or page images.
 
 ## Indexed Books
