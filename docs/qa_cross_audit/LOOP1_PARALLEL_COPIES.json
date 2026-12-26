@@ -1,0 +1,4116 @@
+{
+  "audit_id": "W7_LOOP1_PARALLEL_COPIES",
+  "pair_1a_angelica_vs_bnf": {
+    "pair_id": "PAIR_1A_ANGELICA60_VS_BNF9276",
+    "structural_finding": "BnF Chinois 9276 contains 0/1039 Hanzi entries (romanization + Spanish gloss twin only), whereas Angelica Ms. 60 contains 1077/1077 Hanzi entries. Alignment performed via (romanization, Spanish gloss) sequence matching.",
+    "sources": {
+      "angelica": {
+        "files": [
+          "literature\\workspace_p2_angelica60\\diplomatic_p0001_0060.jsonl",
+          "literature\\workspace_p2_angelica60\\diplomatic_p0061_0115.jsonl",
+          "literature\\workspace_p2_angelica60\\diplomatic_p0116_0169.jsonl"
+        ],
+        "total_pages": 169,
+        "total_entries": 1077,
+        "nonempty_hanzi_entries": 1077
+      },
+      "bnf": {
+        "files": [
+          "literature\\workspace_p2_bnf9276\\diplomatic_p0001_0089.jsonl",
+          "literature\\workspace_p2_bnf9276\\diplomatic_p0090_0178.jsonl"
+        ],
+        "total_pages": 178,
+        "total_entries": 1039,
+        "nonempty_hanzi_entries": 0
+      }
+    },
+    "summary_counts": {
+      "matched_entries_total": 1037,
+      "matched_in_sequence": 1035,
+      "matched_reordered": 2,
+      "matched_high_agreement_rom_and_gloss": 957,
+      "romanization_divergences_lt_0_72": 20,
+      "gloss_divergences_lt_0_65": 5,
+      "angelica_only_unmatched": 40,
+      "bnf_only_unmatched": 2
+    },
+    "romanization_divergences_top30": [
+      {
+        "hanzi_angelica": "乱",
+        "match_type": "seq_fuzzy_rom_gloss",
+        "rom_sim": 0.25,
+        "gloss_sim": 1.0,
+        "angelica": {
+          "pdf_page": 138,
+          "folio": "p. 137",
+          "row": 9,
+          "hanzi": "乱",
+          "rom": "loam",
+          "gloss": "En vano."
+        },
+        "bnf": {
+          "pdf_page": 148,
+          "folio": "p. 69",
+          "row": 9,
+          "hanzi": "",
+          "rom": "Svan",
+          "gloss": "En vano."
+        }
+      },
+      {
+        "hanzi_angelica": "咳嗽",
+        "match_type": "seq_fuzzy_rom_gloss",
+        "rom_sim": 0.333,
+        "gloss_sim": 1.0,
+        "angelica": {
+          "pdf_page": 112,
+          "folio": "p. 111",
+          "row": 1,
+          "hanzi": "咳嗽",
+          "rom": "Sou",
+          "gloss": "Mascar."
+        },
+        "bnf": {
+          "pdf_page": 122,
+          "folio": "p. 56",
+          "row": 1,
+          "hanzi": "",
+          "rom": "Pom",
+          "gloss": "Mascar."
+        }
+      },
+      {
+        "hanzi_angelica": "聼風泳",
+        "match_type": "seq_fuzzy_rom_gloss",
+        "rom_sim": 0.333,
+        "gloss_sim": 1.0,
+        "angelica": {
+          "pdf_page": 148,
+          "folio": "p. 147",
+          "row": 1,
+          "hanzi": "聼風泳",
+          "rom": "tamo bong eng",
+          "gloss": ""
+        },
+        "bnf": {
+          "pdf_page": 160,
+          "folio": "p. 75",
+          "row": 2,
+          "hanzi": "",
+          "rom": "quie eng su",
+          "gloss": ""
+        }
+      },
+      {
+        "hanzi_angelica": "拘項",
+        "match_type": "reordered_rom_gloss",
+        "rom_sim": 0.333,
+        "gloss_sim": 1.0,
+        "angelica": {
+          "pdf_page": 150,
+          "folio": "p. 149",
+          "row": 9,
+          "hanzi": "拘項",
+          "rom": "cu am",
+          "gloss": ""
+        },
+        "bnf": {
+          "pdf_page": 144,
+          "folio": "p. 67",
+          "row": 8,
+          "hanzi": "",
+          "rom": "Cí sí mi lang",
+          "gloss": ""
+        }
+      },
+      {
+        "hanzi_angelica": "絞",
+        "match_type": "seq_fuzzy_rom_gloss",
+        "rom_sim": 0.333,
+        "gloss_sim": 0.923,
+        "angelica": {
+          "pdf_page": 150,
+          "folio": "p. 149",
+          "row": 5,
+          "hanzi": "絞",
+          "rom": "ca",
+          "gloss": "tormᵗᵒ"
+        },
+        "bnf": {
+          "pdf_page": 162,
+          "folio": "p. 76",
+          "row": 7,
+          "hanzi": "",
+          "rom": "çha qha cu",
+          "gloss": "torm.to"
+        }
+      },
+      {
+        "hanzi_angelica": "父",
+        "match_type": "seq_fuzzy_rom_gloss",
+        "rom_sim": 0.4,
+        "gloss_sim": 1.0,
+        "angelica": {
+          "pdf_page": 42,
+          "folio": "p. 41",
+          "row": 4,
+          "hanzi": "父",
+          "rom": "Pee",
+          "gloss": "Padre."
+        },
+        "bnf": {
+          "pdf_page": 52,
+          "folio": "p. 21",
+          "row": 4,
+          "hanzi": "",
+          "rom": "Pœ.",
+          "gloss": "Padre."
+        }
+      },
+      {
+        "hanzi_angelica": "莫吉",
+        "match_type": "seq_fuzzy_rom_gloss",
+        "rom_sim": 0.429,
+        "gloss_sim": 1.0,
+        "angelica": {
+          "pdf_page": 78,
+          "folio": "p. 77",
+          "row": 9,
+          "hanzi": "莫吉",
+          "rom": "Bo [墨迹不明]",
+          "gloss": "No es menester."
+        },
+        "bnf": {
+          "pdf_page": 88,
+          "folio": "p. 39",
+          "row": 9,
+          "hanzi": "",
+          "rom": "Bo quig.",
+          "gloss": "No es menester."
+        }
+      },
+      {
+        "hanzi_angelica": "哮",
+        "match_type": "seq_fuzzy_rom_gloss",
+        "rom_sim": 0.5,
+        "gloss_sim": 1.0,
+        "angelica": {
+          "pdf_page": 110,
+          "folio": "p. 109",
+          "row": 10,
+          "hanzi": "哮",
+          "rom": "Ha.",
+          "gloss": "Asma."
+        },
+        "bnf": {
+          "pdf_page": 120,
+          "folio": "p. 55",
+          "row": 10,
+          "hanzi": "",
+          "rom": "He",
+          "gloss": "Asma."
+        }
+      },
+      {
+        "hanzi_angelica": "魚",
+        "match_type": "seq_fuzzy_rom_gloss",
+        "rom_sim": 0.5,
+        "gloss_sim": 1.0,
+        "angelica": {
+          "pdf_page": 147,
+          "folio": "p. 146",
+          "row": 3,
+          "hanzi": "魚",
+          "rom": "hu",
+          "gloss": "pescado"
+        },
+        "bnf": {
+          "pdf_page": 158,
+          "folio": "p. 74",
+          "row": 2,
+          "hanzi": "",
+          "rom": "xu",
+          "gloss": "pescado."
+        }
+      },
+      {
+        "hanzi_angelica": "言",
+        "match_type": "seq_fuzzy_rom_gloss",
+        "rom_sim": 0.5,
+        "gloss_sim": 1.0,
+        "angelica": {
+          "pdf_page": 147,
+          "folio": "p. 146",
+          "row": 6,
+          "hanzi": "言",
+          "rom": "yan",
+          "gloss": "prabra"
+        },
+        "bnf": {
+          "pdf_page": 158,
+          "folio": "p. 74",
+          "row": 4,
+          "hanzi": "",
+          "rom": "Uosoí / yan",
+          "gloss": "prabra"
+        }
+      },
+      {
+        "hanzi_angelica": "做案",
+        "match_type": "seq_fuzzy_rom_gloss",
+        "rom_sim": 0.5,
+        "gloss_sim": 1.0,
+        "angelica": {
+          "pdf_page": 148,
+          "folio": "p. 147",
+          "row": 6,
+          "hanzi": "做案",
+          "rom": "çho an",
+          "gloss": "[墨迹不明]"
+        },
+        "bnf": {
+          "pdf_page": 162,
+          "folio": "p. 76",
+          "row": 8,
+          "hanzi": "",
+          "rom": "Cu thau am",
+          "gloss": ""
+        }
+      },
+      {
+        "hanzi_angelica": "待伊来",
+        "match_type": "seq_fuzzy_rom_gloss",
+        "rom_sim": 0.5,
+        "gloss_sim": 0.727,
+        "angelica": {
+          "pdf_page": 154,
+          "folio": "p. 153",
+          "row": 6,
+          "hanzi": "待伊来",
+          "rom": "tai i lai",
+          "gloss": "espera"
+        },
+        "bnf": {
+          "pdf_page": 166,
+          "folio": "p. 78",
+          "row": 6,
+          "hanzi": "",
+          "rom": "tai",
+          "gloss": "upera"
+        }
+      },
+      {
+        "hanzi_angelica": "去看乙了亦未",
+        "match_type": "reordered_rom_gloss",
+        "rom_sim": 0.6,
+        "gloss_sim": 1.0,
+        "angelica": {
+          "pdf_page": 162,
+          "folio": "p. 161",
+          "row": 5,
+          "hanzi": "去看乙了亦未",
+          "rom": "qhu qhoa líao a bue",
+          "gloss": ""
+        },
+        "bnf": {
+          "pdf_page": 176,
+          "folio": "p. 83",
+          "row": 7,
+          "hanzi": "",
+          "rom": "Diao ya bue.",
+          "gloss": ""
+        }
+      },
+      {
+        "hanzi_angelica": "鉎",
+        "match_type": "seq_fuzzy_rom_gloss",
+        "rom_sim": 0.667,
+        "gloss_sim": 1.0,
+        "angelica": {
+          "pdf_page": 3,
+          "folio": "p. 2",
+          "row": 8,
+          "hanzi": "鉎",
+          "rom": "Sĕa",
+          "gloss": "Azero"
+        },
+        "bnf": {
+          "pdf_page": 10,
+          "folio": "p. 1",
+          "row": 8,
+          "hanzi": "",
+          "rom": "Sĕe",
+          "gloss": "Azero."
+        }
+      },
+      {
+        "hanzi_angelica": "熟",
+        "match_type": "seq_fuzzy_rom_gloss",
+        "rom_sim": 0.667,
+        "gloss_sim": 1.0,
+        "angelica": {
+          "pdf_page": 56,
+          "folio": "p. 55",
+          "row": 5,
+          "hanzi": "熟",
+          "rom": "Sec.",
+          "gloss": "Cozido."
+        },
+        "bnf": {
+          "pdf_page": 66,
+          "folio": "p. 28",
+          "row": 5,
+          "hanzi": "",
+          "rom": "See",
+          "gloss": "Cozido."
+        }
+      },
+      {
+        "hanzi_angelica": "火",
+        "match_type": "seq_fuzzy_rom_gloss",
+        "rom_sim": 0.667,
+        "gloss_sim": 1.0,
+        "angelica": {
+          "pdf_page": 147,
+          "folio": "p. 146",
+          "row": 19,
+          "hanzi": "火",
+          "rom": "hue",
+          "gloss": ""
+        },
+        "bnf": {
+          "pdf_page": 158,
+          "folio": "p. 74",
+          "row": 12,
+          "hanzi": "",
+          "rom": "xue/",
+          "gloss": ""
+        }
+      },
+      {
+        "hanzi_angelica": "攪擾",
+        "match_type": "seq_fuzzy_rom_gloss",
+        "rom_sim": 0.7,
+        "gloss_sim": 0.75,
+        "angelica": {
+          "pdf_page": 110,
+          "folio": "p. 109",
+          "row": 7,
+          "hanzi": "攪擾",
+          "rom": "Cuíau Tíau",
+          "gloss": "estoruar."
+        },
+        "bnf": {
+          "pdf_page": 120,
+          "folio": "p. 55",
+          "row": 7,
+          "hanzi": "",
+          "rom": "Quian Zíau.",
+          "gloss": "ostornar."
+        }
+      },
+      {
+        "hanzi_angelica": "幾過",
+        "match_type": "seq_fuzzy_rom_gloss",
+        "rom_sim": 0.714,
+        "gloss_sim": 1.0,
+        "angelica": {
+          "pdf_page": 122,
+          "folio": "p. 121",
+          "row": 5,
+          "hanzi": "幾過",
+          "rom": "Cuí cue",
+          "gloss": "Cuantas vezes."
+        },
+        "bnf": {
+          "pdf_page": 132,
+          "folio": "p. 61",
+          "row": 5,
+          "hanzi": "",
+          "rom": "Cuí ene.",
+          "gloss": "Cuantas vezes."
+        }
+      },
+      {
+        "hanzi_angelica": "留宿",
+        "match_type": "seq_fuzzy_rom_gloss",
+        "rom_sim": 0.714,
+        "gloss_sim": 1.0,
+        "angelica": {
+          "pdf_page": 126,
+          "folio": "p. 125",
+          "row": 11,
+          "hanzi": "留宿",
+          "rom": "Lau hia",
+          "gloss": "Ospedar."
+        },
+        "bnf": {
+          "pdf_page": 136,
+          "folio": "p. 63",
+          "row": 11,
+          "hanzi": "",
+          "rom": "Lau sua",
+          "gloss": "ospedar."
+        }
+      },
+      {
+        "hanzi_angelica": "逃避",
+        "match_type": "seq_fuzzy_rom_gloss",
+        "rom_sim": 0.714,
+        "gloss_sim": 0.952,
+        "angelica": {
+          "pdf_page": 114,
+          "folio": "p. 113",
+          "row": 7,
+          "hanzi": "逃避",
+          "rom": "To cíam.",
+          "gloss": "Esconderse"
+        },
+        "bnf": {
+          "pdf_page": 124,
+          "folio": "p. 57",
+          "row": 8,
+          "hanzi": "",
+          "rom": "To phía",
+          "gloss": "Esconder. se"
+        }
+      }
+    ],
+    "gloss_divergences_top30": [
+      {
+        "hanzi_angelica": "口",
+        "match_type": "seq_fuzzy_rom_gloss",
+        "rom_sim": 0.857,
+        "gloss_sim": 0.2,
+        "angelica": {
+          "pdf_page": 147,
+          "folio": "p. 146",
+          "row": 7,
+          "hanzi": "口",
+          "rom": "chuy",
+          "gloss": "boca"
+        },
+        "bnf": {
+          "pdf_page": 158,
+          "folio": "p. 74",
+          "row": 6,
+          "hanzi": "",
+          "rom": "huy.",
+          "gloss": "sĭncor."
+        }
+      },
+      {
+        "hanzi_angelica": "億",
+        "match_type": "seq_fuzzy_rom_gloss",
+        "rom_sim": 1.0,
+        "gloss_sim": 0.462,
+        "angelica": {
+          "pdf_page": 54,
+          "folio": "p. 53",
+          "row": 3,
+          "hanzi": "億",
+          "rom": "Ec.",
+          "gloss": "100000 / 100 Veses 100[墨迹不明]"
+        },
+        "bnf": {
+          "pdf_page": 64,
+          "folio": "p. 27",
+          "row": 3,
+          "hanzi": "",
+          "rom": "Ec.",
+          "gloss": "100000."
+        }
+      },
+      {
+        "hanzi_angelica": "作狀",
+        "match_type": "seq_fuzzy_rom_gloss",
+        "rom_sim": 1.0,
+        "gloss_sim": 0.5,
+        "angelica": {
+          "pdf_page": 150,
+          "folio": "p. 149",
+          "row": 1,
+          "hanzi": "作狀",
+          "rom": "çho çhunc",
+          "gloss": "petᵒⁿ"
+        },
+        "bnf": {
+          "pdf_page": 162,
+          "folio": "p. 76",
+          "row": 1,
+          "hanzi": "",
+          "rom": "çho çhunc",
+          "gloss": "ono pet."
+        }
+      },
+      {
+        "hanzi_angelica": "莫挨延",
+        "match_type": "seq_fuzzy_rom_gloss",
+        "rom_sim": 0.889,
+        "gloss_sim": 0.615,
+        "angelica": {
+          "pdf_page": 152,
+          "folio": "p. 151",
+          "row": 4,
+          "hanzi": "莫挨延",
+          "rom": "bo ei ien",
+          "gloss": "no gastes tp̃õ"
+        },
+        "bnf": {
+          "pdf_page": 164,
+          "folio": "p. 77",
+          "row": 4,
+          "hanzi": "",
+          "rom": "bo ci ien",
+          "gloss": "no gasto 1 ps."
+        }
+      },
+      {
+        "hanzi_angelica": "告狀",
+        "match_type": "seq_fuzzy_rom_gloss",
+        "rom_sim": 1.0,
+        "gloss_sim": 0.63,
+        "angelica": {
+          "pdf_page": 150,
+          "folio": "p. 149",
+          "row": 2,
+          "hanzi": "告狀",
+          "rom": "co çhun",
+          "gloss": "presento peticion / pido pleito"
+        },
+        "bnf": {
+          "pdf_page": 162,
+          "folio": "p. 76",
+          "row": 2,
+          "hanzi": "",
+          "rom": "co çhun",
+          "gloss": "presente* prono pudo pluto"
+        }
+      }
+    ],
+    "angelica_only_sample_30": [
+      {
+        "pdf_page": 41,
+        "folio": "p. 40",
+        "section": "ZAZI_LEXICON_PRIMARY",
+        "hanzi": "鳥之",
+        "rom": "",
+        "gloss": ""
+      },
+      {
+        "pdf_page": 118,
+        "folio": "p. 117",
+        "section": "CONVERSATIONAL_PHRASES_PRIMARY",
+        "hanzi": "鑄銅",
+        "rom": "",
+        "gloss": ""
+      },
+      {
+        "pdf_page": 120,
+        "folio": "p. 119",
+        "section": "CONVERSATIONAL_PHRASES_PRIMARY",
+        "hanzi": "掘窟",
+        "rom": "",
+        "gloss": ""
+      },
+      {
+        "pdf_page": 134,
+        "folio": "p. 133",
+        "section": "CONVERSATIONAL_PHRASES_PRIMARY",
+        "hanzi": "辣",
+        "rom": "",
+        "gloss": ""
+      },
+      {
+        "pdf_page": 134,
+        "folio": "p. 133",
+        "section": "CONVERSATIONAL_PHRASES_PRIMARY",
+        "hanzi": "渇",
+        "rom": "",
+        "gloss": ""
+      },
+      {
+        "pdf_page": 134,
+        "folio": "p. 133",
+        "section": "CONVERSATIONAL_PHRASES_PRIMARY",
+        "hanzi": "是乜人",
+        "rom": "Ci mí lang",
+        "gloss": "Sí"
+      },
+      {
+        "pdf_page": 143,
+        "folio": "p. 142",
+        "section": "ZAZI_LEXICON_PRIMARY",
+        "hanzi": "耳",
+        "rom": "",
+        "gloss": ""
+      },
+      {
+        "pdf_page": 143,
+        "folio": "p. 142",
+        "section": "ZAZI_LEXICON_PRIMARY",
+        "hanzi": "頭",
+        "rom": "",
+        "gloss": ""
+      },
+      {
+        "pdf_page": 143,
+        "folio": "p. 142",
+        "section": "ZAZI_LEXICON_PRIMARY",
+        "hanzi": "玉",
+        "rom": "",
+        "gloss": ""
+      },
+      {
+        "pdf_page": 143,
+        "folio": "p. 142",
+        "section": "ZAZI_LEXICON_PRIMARY",
+        "hanzi": "陳",
+        "rom": "",
+        "gloss": ""
+      },
+      {
+        "pdf_page": 145,
+        "folio": "p. 144",
+        "section": "ZAZI_LEXICON_PRIMARY",
+        "hanzi": "目",
+        "rom": "",
+        "gloss": ""
+      },
+      {
+        "pdf_page": 145,
+        "folio": "p. 144",
+        "section": "ZAZI_LEXICON_PRIMARY",
+        "hanzi": "見",
+        "rom": "",
+        "gloss": ""
+      },
+      {
+        "pdf_page": 145,
+        "folio": "p. 144",
+        "section": "ZAZI_LEXICON_PRIMARY",
+        "hanzi": "戈",
+        "rom": "",
+        "gloss": ""
+      },
+      {
+        "pdf_page": 145,
+        "folio": "p. 144",
+        "section": "ZAZI_LEXICON_PRIMARY",
+        "hanzi": "酒",
+        "rom": "",
+        "gloss": ""
+      },
+      {
+        "pdf_page": 145,
+        "folio": "p. 144",
+        "section": "ZAZI_LEXICON_PRIMARY",
+        "hanzi": "馬",
+        "rom": "",
+        "gloss": ""
+      },
+      {
+        "pdf_page": 145,
+        "folio": "p. 144",
+        "section": "ZAZI_LEXICON_PRIMARY",
+        "hanzi": "禾",
+        "rom": "",
+        "gloss": ""
+      },
+      {
+        "pdf_page": 145,
+        "folio": "p. 144",
+        "section": "ZAZI_LEXICON_PRIMARY",
+        "hanzi": "刀",
+        "rom": "",
+        "gloss": ""
+      },
+      {
+        "pdf_page": 145,
+        "folio": "p. 144",
+        "section": "ZAZI_LEXICON_PRIMARY",
+        "hanzi": "米",
+        "rom": "",
+        "gloss": ""
+      },
+      {
+        "pdf_page": 145,
+        "folio": "p. 144",
+        "section": "ZAZI_LEXICON_PRIMARY",
+        "hanzi": "食",
+        "rom": "",
+        "gloss": ""
+      },
+      {
+        "pdf_page": 145,
+        "folio": "p. 144",
+        "section": "ZAZI_LEXICON_PRIMARY",
+        "hanzi": "女",
+        "rom": "",
+        "gloss": ""
+      },
+      {
+        "pdf_page": 145,
+        "folio": "p. 144",
+        "section": "ZAZI_LEXICON_PRIMARY",
+        "hanzi": "尾",
+        "rom": "",
+        "gloss": ""
+      },
+      {
+        "pdf_page": 145,
+        "folio": "p. 144",
+        "section": "ZAZI_LEXICON_PRIMARY",
+        "hanzi": "四",
+        "rom": "",
+        "gloss": ""
+      },
+      {
+        "pdf_page": 145,
+        "folio": "p. 144",
+        "section": "ZAZI_LEXICON_PRIMARY",
+        "hanzi": "石",
+        "rom": "",
+        "gloss": ""
+      },
+      {
+        "pdf_page": 145,
+        "folio": "p. 144",
+        "section": "ZAZI_LEXICON_PRIMARY",
+        "hanzi": "革",
+        "rom": "",
+        "gloss": ""
+      },
+      {
+        "pdf_page": 145,
+        "folio": "p. 144",
+        "section": "ZAZI_LEXICON_PRIMARY",
+        "hanzi": "竹",
+        "rom": "",
+        "gloss": ""
+      },
+      {
+        "pdf_page": 145,
+        "folio": "p. 144",
+        "section": "ZAZI_LEXICON_PRIMARY",
+        "hanzi": "鳥",
+        "rom": "",
+        "gloss": ""
+      },
+      {
+        "pdf_page": 145,
+        "folio": "p. 144",
+        "section": "ZAZI_LEXICON_PRIMARY",
+        "hanzi": "山",
+        "rom": "",
+        "gloss": ""
+      },
+      {
+        "pdf_page": 145,
+        "folio": "p. 144",
+        "section": "ZAZI_LEXICON_PRIMARY",
+        "hanzi": "宮",
+        "rom": "",
+        "gloss": ""
+      },
+      {
+        "pdf_page": 145,
+        "folio": "p. 144",
+        "section": "ZAZI_LEXICON_PRIMARY",
+        "hanzi": "門",
+        "rom": "",
+        "gloss": ""
+      },
+      {
+        "pdf_page": 145,
+        "folio": "p. 144",
+        "section": "ZAZI_LEXICON_PRIMARY",
+        "hanzi": "草",
+        "rom": "",
+        "gloss": ""
+      }
+    ],
+    "bnf_only_sample_30": [
+      {
+        "pdf_page": 124,
+        "folio": "p. 57",
+        "section": "ZAZI_LEXICON_PRIMARY",
+        "hanzi": "",
+        "rom": "Chue*",
+        "gloss": "Buscar."
+      },
+      {
+        "pdf_page": 160,
+        "folio": "p. 75",
+        "section": "CONVERSATIONAL_PHRASES_PRIMARY",
+        "hanzi": "",
+        "rom": "çho an",
+        "gloss": "pueglo."
+      }
+    ],
+    "angelica_only_by_section": {
+      "ZAZI_LEXICON_PRIMARY": 33,
+      "CONVERSATIONAL_PHRASES_PRIMARY": 7
+    },
+    "bnf_only_by_section": {
+      "ZAZI_LEXICON_PRIMARY": 1,
+      "CONVERSATIONAL_PHRASES_PRIMARY": 1
+    },
+    "wave8_crop_candidates_top40": [
+      {
+        "priority_category": "ROMANIZATION_DIVERGENCE_SAME_GLOSS",
+        "score": 1.825,
+        "reason": "Aligned entry (Angelica Hanzi='乱', gloss_sim=1.0) has divergent romanization: Angelica='loam' vs BnF='Svan' (rom_sim=0.25)",
+        "angelica": {
+          "pdf_page": 138,
+          "folio": "p. 137",
+          "row": 9,
+          "hanzi": "乱",
+          "rom": "loam",
+          "gloss": "En vano."
+        },
+        "bnf": {
+          "pdf_page": 148,
+          "folio": "p. 69",
+          "row": 9,
+          "hanzi": "",
+          "rom": "Svan",
+          "gloss": "En vano."
+        }
+      },
+      {
+        "priority_category": "GLOSS_DIVERGENCE_SAME_ROM",
+        "score": 1.77,
+        "reason": "Aligned entry (Angelica Hanzi='口', rom_sim=0.857) has divergent gloss: Angelica='boca' vs BnF='sĭncor.' (gloss_sim=0.2)",
+        "angelica": {
+          "pdf_page": 147,
+          "folio": "p. 146",
+          "row": 7,
+          "hanzi": "口",
+          "rom": "chuy",
+          "gloss": "boca"
+        },
+        "bnf": {
+          "pdf_page": 158,
+          "folio": "p. 74",
+          "row": 6,
+          "hanzi": "",
+          "rom": "huy.",
+          "gloss": "sĭncor."
+        }
+      },
+      {
+        "priority_category": "ROMANIZATION_DIVERGENCE_SAME_GLOSS",
+        "score": 1.767,
+        "reason": "Aligned entry (Angelica Hanzi='咳嗽', gloss_sim=1.0) has divergent romanization: Angelica='Sou' vs BnF='Pom' (rom_sim=0.333)",
+        "angelica": {
+          "pdf_page": 112,
+          "folio": "p. 111",
+          "row": 1,
+          "hanzi": "咳嗽",
+          "rom": "Sou",
+          "gloss": "Mascar."
+        },
+        "bnf": {
+          "pdf_page": 122,
+          "folio": "p. 56",
+          "row": 1,
+          "hanzi": "",
+          "rom": "Pom",
+          "gloss": "Mascar."
+        }
+      },
+      {
+        "priority_category": "ROMANIZATION_DIVERGENCE_SAME_GLOSS",
+        "score": 1.767,
+        "reason": "Aligned entry (Angelica Hanzi='聼風泳', gloss_sim=1.0) has divergent romanization: Angelica='tamo bong eng' vs BnF='quie eng su' (rom_sim=0.333)",
+        "angelica": {
+          "pdf_page": 148,
+          "folio": "p. 147",
+          "row": 1,
+          "hanzi": "聼風泳",
+          "rom": "tamo bong eng",
+          "gloss": ""
+        },
+        "bnf": {
+          "pdf_page": 160,
+          "folio": "p. 75",
+          "row": 2,
+          "hanzi": "",
+          "rom": "quie eng su",
+          "gloss": ""
+        }
+      },
+      {
+        "priority_category": "ROMANIZATION_DIVERGENCE_SAME_GLOSS",
+        "score": 1.767,
+        "reason": "Aligned entry (Angelica Hanzi='拘項', gloss_sim=1.0) has divergent romanization: Angelica='cu am' vs BnF='Cí sí mi lang' (rom_sim=0.333)",
+        "angelica": {
+          "pdf_page": 150,
+          "folio": "p. 149",
+          "row": 9,
+          "hanzi": "拘項",
+          "rom": "cu am",
+          "gloss": ""
+        },
+        "bnf": {
+          "pdf_page": 144,
+          "folio": "p. 67",
+          "row": 8,
+          "hanzi": "",
+          "rom": "Cí sí mi lang",
+          "gloss": ""
+        }
+      },
+      {
+        "priority_category": "ROMANIZATION_DIVERGENCE_SAME_GLOSS",
+        "score": 1.744,
+        "reason": "Aligned entry (Angelica Hanzi='絞', gloss_sim=0.923) has divergent romanization: Angelica='ca' vs BnF='çha qha cu' (rom_sim=0.333)",
+        "angelica": {
+          "pdf_page": 150,
+          "folio": "p. 149",
+          "row": 5,
+          "hanzi": "絞",
+          "rom": "ca",
+          "gloss": "tormᵗᵒ"
+        },
+        "bnf": {
+          "pdf_page": 162,
+          "folio": "p. 76",
+          "row": 7,
+          "hanzi": "",
+          "rom": "çha qha cu",
+          "gloss": "torm.to"
+        }
+      },
+      {
+        "priority_category": "ROMANIZATION_DIVERGENCE_SAME_GLOSS",
+        "score": 1.72,
+        "reason": "Aligned entry (Angelica Hanzi='父', gloss_sim=1.0) has divergent romanization: Angelica='Pee' vs BnF='Pœ.' (rom_sim=0.4)",
+        "angelica": {
+          "pdf_page": 42,
+          "folio": "p. 41",
+          "row": 4,
+          "hanzi": "父",
+          "rom": "Pee",
+          "gloss": "Padre."
+        },
+        "bnf": {
+          "pdf_page": 52,
+          "folio": "p. 21",
+          "row": 4,
+          "hanzi": "",
+          "rom": "Pœ.",
+          "gloss": "Padre."
+        }
+      },
+      {
+        "priority_category": "ROMANIZATION_DIVERGENCE_SAME_GLOSS",
+        "score": 1.7,
+        "reason": "Aligned entry (Angelica Hanzi='莫吉', gloss_sim=1.0) has divergent romanization: Angelica='Bo [墨迹不明]' vs BnF='Bo quig.' (rom_sim=0.429)",
+        "angelica": {
+          "pdf_page": 78,
+          "folio": "p. 77",
+          "row": 9,
+          "hanzi": "莫吉",
+          "rom": "Bo [墨迹不明]",
+          "gloss": "No es menester."
+        },
+        "bnf": {
+          "pdf_page": 88,
+          "folio": "p. 39",
+          "row": 9,
+          "hanzi": "",
+          "rom": "Bo quig.",
+          "gloss": "No es menester."
+        }
+      },
+      {
+        "priority_category": "ROMANIZATION_DIVERGENCE_SAME_GLOSS",
+        "score": 1.65,
+        "reason": "Aligned entry (Angelica Hanzi='哮', gloss_sim=1.0) has divergent romanization: Angelica='Ha.' vs BnF='He' (rom_sim=0.5)",
+        "angelica": {
+          "pdf_page": 110,
+          "folio": "p. 109",
+          "row": 10,
+          "hanzi": "哮",
+          "rom": "Ha.",
+          "gloss": "Asma."
+        },
+        "bnf": {
+          "pdf_page": 120,
+          "folio": "p. 55",
+          "row": 10,
+          "hanzi": "",
+          "rom": "He",
+          "gloss": "Asma."
+        }
+      },
+      {
+        "priority_category": "ROMANIZATION_DIVERGENCE_SAME_GLOSS",
+        "score": 1.65,
+        "reason": "Aligned entry (Angelica Hanzi='魚', gloss_sim=1.0) has divergent romanization: Angelica='hu' vs BnF='xu' (rom_sim=0.5)",
+        "angelica": {
+          "pdf_page": 147,
+          "folio": "p. 146",
+          "row": 3,
+          "hanzi": "魚",
+          "rom": "hu",
+          "gloss": "pescado"
+        },
+        "bnf": {
+          "pdf_page": 158,
+          "folio": "p. 74",
+          "row": 2,
+          "hanzi": "",
+          "rom": "xu",
+          "gloss": "pescado."
+        }
+      },
+      {
+        "priority_category": "ROMANIZATION_DIVERGENCE_SAME_GLOSS",
+        "score": 1.65,
+        "reason": "Aligned entry (Angelica Hanzi='言', gloss_sim=1.0) has divergent romanization: Angelica='yan' vs BnF='Uosoí / yan' (rom_sim=0.5)",
+        "angelica": {
+          "pdf_page": 147,
+          "folio": "p. 146",
+          "row": 6,
+          "hanzi": "言",
+          "rom": "yan",
+          "gloss": "prabra"
+        },
+        "bnf": {
+          "pdf_page": 158,
+          "folio": "p. 74",
+          "row": 4,
+          "hanzi": "",
+          "rom": "Uosoí / yan",
+          "gloss": "prabra"
+        }
+      },
+      {
+        "priority_category": "ROMANIZATION_DIVERGENCE_SAME_GLOSS",
+        "score": 1.65,
+        "reason": "Aligned entry (Angelica Hanzi='做案', gloss_sim=1.0) has divergent romanization: Angelica='çho an' vs BnF='Cu thau am' (rom_sim=0.5)",
+        "angelica": {
+          "pdf_page": 148,
+          "folio": "p. 147",
+          "row": 6,
+          "hanzi": "做案",
+          "rom": "çho an",
+          "gloss": "[墨迹不明]"
+        },
+        "bnf": {
+          "pdf_page": 162,
+          "folio": "p. 76",
+          "row": 8,
+          "hanzi": "",
+          "rom": "Cu thau am",
+          "gloss": ""
+        }
+      },
+      {
+        "priority_category": "GLOSS_DIVERGENCE_SAME_ROM",
+        "score": 1.65,
+        "reason": "Aligned entry (Angelica Hanzi='億', rom_sim=1.0) has divergent gloss: Angelica='100000 / 100 Veses 100[墨迹不明]' vs BnF='100000.' (gloss_sim=0.462)",
+        "angelica": {
+          "pdf_page": 54,
+          "folio": "p. 53",
+          "row": 3,
+          "hanzi": "億",
+          "rom": "Ec.",
+          "gloss": "100000 / 100 Veses 100[墨迹不明]"
+        },
+        "bnf": {
+          "pdf_page": 64,
+          "folio": "p. 27",
+          "row": 3,
+          "hanzi": "",
+          "rom": "Ec.",
+          "gloss": "100000."
+        }
+      },
+      {
+        "priority_category": "GLOSS_DIVERGENCE_SAME_ROM",
+        "score": 1.625,
+        "reason": "Aligned entry (Angelica Hanzi='作狀', rom_sim=1.0) has divergent gloss: Angelica='petᵒⁿ' vs BnF='ono pet.' (gloss_sim=0.5)",
+        "angelica": {
+          "pdf_page": 150,
+          "folio": "p. 149",
+          "row": 1,
+          "hanzi": "作狀",
+          "rom": "çho çhunc",
+          "gloss": "petᵒⁿ"
+        },
+        "bnf": {
+          "pdf_page": 162,
+          "folio": "p. 76",
+          "row": 1,
+          "hanzi": "",
+          "rom": "çho çhunc",
+          "gloss": "ono pet."
+        }
+      },
+      {
+        "priority_category": "ROMANIZATION_DIVERGENCE_SAME_GLOSS",
+        "score": 1.58,
+        "reason": "Aligned entry (Angelica Hanzi='去看乙了亦未', gloss_sim=1.0) has divergent romanization: Angelica='qhu qhoa líao a bue' vs BnF='Diao ya bue.' (rom_sim=0.6)",
+        "angelica": {
+          "pdf_page": 162,
+          "folio": "p. 161",
+          "row": 5,
+          "hanzi": "去看乙了亦未",
+          "rom": "qhu qhoa líao a bue",
+          "gloss": ""
+        },
+        "bnf": {
+          "pdf_page": 176,
+          "folio": "p. 83",
+          "row": 7,
+          "hanzi": "",
+          "rom": "Diao ya bue.",
+          "gloss": ""
+        }
+      },
+      {
+        "priority_category": "ROMANIZATION_DIVERGENCE_SAME_GLOSS",
+        "score": 1.568,
+        "reason": "Aligned entry (Angelica Hanzi='待伊来', gloss_sim=0.727) has divergent romanization: Angelica='tai i lai' vs BnF='tai' (rom_sim=0.5)",
+        "angelica": {
+          "pdf_page": 154,
+          "folio": "p. 153",
+          "row": 6,
+          "hanzi": "待伊来",
+          "rom": "tai i lai",
+          "gloss": "espera"
+        },
+        "bnf": {
+          "pdf_page": 166,
+          "folio": "p. 78",
+          "row": 6,
+          "hanzi": "",
+          "rom": "tai",
+          "gloss": "upera"
+        }
+      },
+      {
+        "priority_category": "GLOSS_DIVERGENCE_SAME_ROM",
+        "score": 1.54,
+        "reason": "Aligned entry (Angelica Hanzi='告狀', rom_sim=1.0) has divergent gloss: Angelica='presento peticion / pido pleito' vs BnF='presente* prono pudo pluto' (gloss_sim=0.63)",
+        "angelica": {
+          "pdf_page": 150,
+          "folio": "p. 149",
+          "row": 2,
+          "hanzi": "告狀",
+          "rom": "co çhun",
+          "gloss": "presento peticion / pido pleito"
+        },
+        "bnf": {
+          "pdf_page": 162,
+          "folio": "p. 76",
+          "row": 2,
+          "hanzi": "",
+          "rom": "co çhun",
+          "gloss": "presente* prono pudo pluto"
+        }
+      },
+      {
+        "priority_category": "ROMANIZATION_DIVERGENCE_SAME_GLOSS",
+        "score": 1.533,
+        "reason": "Aligned entry (Angelica Hanzi='鉎', gloss_sim=1.0) has divergent romanization: Angelica='Sĕa' vs BnF='Sĕe' (rom_sim=0.667)",
+        "angelica": {
+          "pdf_page": 3,
+          "folio": "p. 2",
+          "row": 8,
+          "hanzi": "鉎",
+          "rom": "Sĕa",
+          "gloss": "Azero"
+        },
+        "bnf": {
+          "pdf_page": 10,
+          "folio": "p. 1",
+          "row": 8,
+          "hanzi": "",
+          "rom": "Sĕe",
+          "gloss": "Azero."
+        }
+      },
+      {
+        "priority_category": "ROMANIZATION_DIVERGENCE_SAME_GLOSS",
+        "score": 1.533,
+        "reason": "Aligned entry (Angelica Hanzi='熟', gloss_sim=1.0) has divergent romanization: Angelica='Sec.' vs BnF='See' (rom_sim=0.667)",
+        "angelica": {
+          "pdf_page": 56,
+          "folio": "p. 55",
+          "row": 5,
+          "hanzi": "熟",
+          "rom": "Sec.",
+          "gloss": "Cozido."
+        },
+        "bnf": {
+          "pdf_page": 66,
+          "folio": "p. 28",
+          "row": 5,
+          "hanzi": "",
+          "rom": "See",
+          "gloss": "Cozido."
+        }
+      },
+      {
+        "priority_category": "ROMANIZATION_DIVERGENCE_SAME_GLOSS",
+        "score": 1.533,
+        "reason": "Aligned entry (Angelica Hanzi='火', gloss_sim=1.0) has divergent romanization: Angelica='hue' vs BnF='xue/' (rom_sim=0.667)",
+        "angelica": {
+          "pdf_page": 147,
+          "folio": "p. 146",
+          "row": 19,
+          "hanzi": "火",
+          "rom": "hue",
+          "gloss": ""
+        },
+        "bnf": {
+          "pdf_page": 158,
+          "folio": "p. 74",
+          "row": 12,
+          "hanzi": "",
+          "rom": "xue/",
+          "gloss": ""
+        }
+      },
+      {
+        "priority_category": "GLOSS_DIVERGENCE_SAME_ROM",
+        "score": 1.511,
+        "reason": "Aligned entry (Angelica Hanzi='莫挨延', rom_sim=0.889) has divergent gloss: Angelica='no gastes tp̃õ' vs BnF='no gasto 1 ps.' (gloss_sim=0.615)",
+        "angelica": {
+          "pdf_page": 152,
+          "folio": "p. 151",
+          "row": 4,
+          "hanzi": "莫挨延",
+          "rom": "bo ei ien",
+          "gloss": "no gastes tp̃õ"
+        },
+        "bnf": {
+          "pdf_page": 164,
+          "folio": "p. 77",
+          "row": 4,
+          "hanzi": "",
+          "rom": "bo ci ien",
+          "gloss": "no gasto 1 ps."
+        }
+      },
+      {
+        "priority_category": "ROMANIZATION_DIVERGENCE_SAME_GLOSS",
+        "score": 1.5,
+        "reason": "Aligned entry (Angelica Hanzi='幾過', gloss_sim=1.0) has divergent romanization: Angelica='Cuí cue' vs BnF='Cuí ene.' (rom_sim=0.714)",
+        "angelica": {
+          "pdf_page": 122,
+          "folio": "p. 121",
+          "row": 5,
+          "hanzi": "幾過",
+          "rom": "Cuí cue",
+          "gloss": "Cuantas vezes."
+        },
+        "bnf": {
+          "pdf_page": 132,
+          "folio": "p. 61",
+          "row": 5,
+          "hanzi": "",
+          "rom": "Cuí ene.",
+          "gloss": "Cuantas vezes."
+        }
+      },
+      {
+        "priority_category": "ROMANIZATION_DIVERGENCE_SAME_GLOSS",
+        "score": 1.5,
+        "reason": "Aligned entry (Angelica Hanzi='留宿', gloss_sim=1.0) has divergent romanization: Angelica='Lau hia' vs BnF='Lau sua' (rom_sim=0.714)",
+        "angelica": {
+          "pdf_page": 126,
+          "folio": "p. 125",
+          "row": 11,
+          "hanzi": "留宿",
+          "rom": "Lau hia",
+          "gloss": "Ospedar."
+        },
+        "bnf": {
+          "pdf_page": 136,
+          "folio": "p. 63",
+          "row": 11,
+          "hanzi": "",
+          "rom": "Lau sua",
+          "gloss": "ospedar."
+        }
+      },
+      {
+        "priority_category": "ROMANIZATION_DIVERGENCE_SAME_GLOSS",
+        "score": 1.486,
+        "reason": "Aligned entry (Angelica Hanzi='逃避', gloss_sim=0.952) has divergent romanization: Angelica='To cíam.' vs BnF='To phía' (rom_sim=0.714)",
+        "angelica": {
+          "pdf_page": 114,
+          "folio": "p. 113",
+          "row": 7,
+          "hanzi": "逃避",
+          "rom": "To cíam.",
+          "gloss": "Esconderse"
+        },
+        "bnf": {
+          "pdf_page": 124,
+          "folio": "p. 57",
+          "row": 8,
+          "hanzi": "",
+          "rom": "To phía",
+          "gloss": "Esconder. se"
+        }
+      },
+      {
+        "priority_category": "ROMANIZATION_DIVERGENCE_SAME_GLOSS",
+        "score": 1.435,
+        "reason": "Aligned entry (Angelica Hanzi='攪擾', gloss_sim=0.75) has divergent romanization: Angelica='Cuíau Tíau' vs BnF='Quian Zíau.' (rom_sim=0.7)",
+        "angelica": {
+          "pdf_page": 110,
+          "folio": "p. 109",
+          "row": 7,
+          "hanzi": "攪擾",
+          "rom": "Cuíau Tíau",
+          "gloss": "estoruar."
+        },
+        "bnf": {
+          "pdf_page": 120,
+          "folio": "p. 55",
+          "row": 7,
+          "hanzi": "",
+          "rom": "Quian Zíau.",
+          "gloss": "ostornar."
+        }
+      }
+    ]
+  },
+  "pair_1b_diaz_leiden_vs_sbb": {
+    "pair_id": "PAIR_1B_B09_DIAZ_1643_LEIDEN_VS_SBB",
+    "sources": {
+      "leiden": {
+        "file": "literature\\workspace_ext_b09_diaz_leiden\\diplomatic_B09_Diaz_1643_Leiden_251p.jsonl",
+        "total_pages": 251,
+        "body_entries": 7941,
+        "radical_index_entries": 6638,
+        "unique_single_hanzi": 6561,
+        "placeholder_or_missing_hanzi_entries": 40
+      },
+      "sbb": {
+        "file": "literature\\workspace_ext_b09_diaz_sbb\\diplomatic_B09_Diaz_1643_SBB_612p.jsonl",
+        "total_pages": 612,
+        "body_entries": 7179,
+        "radical_index_entries": 0,
+        "unique_single_hanzi": 6152,
+        "placeholder_or_missing_hanzi_entries": 49
+      }
+    },
+    "summary_counts": {
+      "shared_unique_hanzi": 5721,
+      "leiden_only_unique_hanzi": 840,
+      "sbb_only_unique_hanzi": 431,
+      "paired_entry_instances": 6505,
+      "paired_high_agreement": 2692,
+      "romanization_divergences_lt_0_55": 590,
+      "gloss_divergences_lt_0_25_same_rom": 228,
+      "hanzi_slip_candidates_same_rom_high_gloss": 47
+    },
+    "romanization_initial_distribution": {
+      "leiden": {
+        "c": 1610,
+        "f": 153,
+        "g": 202,
+        "h": 722,
+        "i": 884,
+        "k": 914,
+        "l": 450,
+        "m": 312,
+        "n": 196,
+        "o": 14,
+        "p": 578,
+        "s": 469,
+        "t": 502,
+        "u": 179,
+        "x": 328
+      },
+      "sbb": {
+        "c": 1458,
+        "f": 235,
+        "g": 201,
+        "h": 636,
+        "i": 804,
+        "k": 1061,
+        "l": 460,
+        "m": 296,
+        "n": 170,
+        "o": 9,
+        "p": 492,
+        "s": 390,
+        "t": 513,
+        "u": 155,
+        "x": 288
+      }
+    },
+    "hanzi_slip_candidates_top30": [
+      {
+        "rom_norm": "iao",
+        "gloss_sim": 0.985,
+        "leiden": {
+          "pdf_page": 77,
+          "folio": "f.74v-75r",
+          "pos": "L1",
+          "hanzi": "窔",
+          "rom": "yào",
+          "gloss": "Lugar obscuro de la Casa. retrete."
+        },
+        "sbb": {
+          "pdf_page": 230,
+          "folio": "226",
+          "pos": "1_r4",
+          "hanzi": "宎",
+          "rom": "Yaò",
+          "gloss": "Lugar obscuro de la cassa, retrete."
+        }
+      },
+      {
+        "rom_norm": "che",
+        "gloss_sim": 0.938,
+        "leiden": {
+          "pdf_page": 25,
+          "folio": "f.22v-23r",
+          "pos": "R2",
+          "hanzi": "懾",
+          "rom": "chě",
+          "gloss": "gran miedo. pauor."
+        },
+        "sbb": {
+          "pdf_page": 79,
+          "folio": "75",
+          "pos": "3_r1",
+          "hanzi": "慴",
+          "rom": "Chě",
+          "gloss": "Gran miedo, pavor."
+        }
+      },
+      {
+        "rom_norm": "ien",
+        "gloss_sim": 0.929,
+        "leiden": {
+          "pdf_page": 80,
+          "folio": "f.77v-78r",
+          "pos": "R1",
+          "hanzi": "灩",
+          "rom": "yén",
+          "gloss": "Resplandores viuos del agua."
+        },
+        "sbb": {
+          "pdf_page": 241,
+          "folio": "237",
+          "pos": "3_r2",
+          "hanzi": "灧",
+          "rom": "Yén",
+          "gloss": "Resplandores, o, visos del agua."
+        }
+      },
+      {
+        "rom_norm": "kuen",
+        "gloss_sim": 0.901,
+        "leiden": {
+          "pdf_page": 122,
+          "folio": "insert tussen 118-119 (side B) + 119r",
+          "pos": "R2",
+          "hanzi": "褌",
+          "rom": "Kuēn",
+          "gloss": "faldas de los vestidos de las mugeres."
+        },
+        "sbb": {
+          "pdf_page": 363,
+          "folio": "359",
+          "pos": "c1r4",
+          "hanzi": "裩",
+          "rom": "Kuēn",
+          "gloss": "Falsas de los vestidos de muge=res."
+        }
+      },
+      {
+        "rom_norm": "li",
+        "gloss_sim": 0.879,
+        "leiden": {
+          "pdf_page": 130,
+          "folio": "f. 126v-127r",
+          "pos": "L2",
+          "hanzi": "盠",
+          "rom": "Lý",
+          "gloss": "Discordes el int.or y el Ext.or"
+        },
+        "sbb": {
+          "pdf_page": 384,
+          "folio": "380",
+          "pos": "3_r2",
+          "hanzi": "盭",
+          "rom": "Lí",
+          "gloss": "Discordes el interior y el exterior."
+        }
+      },
+      {
+        "rom_norm": "pi",
+        "gloss_sim": 0.872,
+        "leiden": {
+          "pdf_page": 159,
+          "folio": "155v-156r",
+          "pos": "L2",
+          "hanzi": "鞸",
+          "rom": "pý",
+          "gloss": "Kān ~ El coxinete o simile q. ponen sobre la silla del caballo."
+        },
+        "sbb": {
+          "pdf_page": 462,
+          "folio": "458",
+          "pos": "c2r4",
+          "hanzi": "鞁",
+          "rom": "Pí",
+          "gloss": "El coxin o simile que ponen sobre la silla del cavallo . Kān . ^ ."
+        }
+      },
+      {
+        "rom_norm": "chin",
+        "gloss_sim": 0.85,
+        "leiden": {
+          "pdf_page": 33,
+          "folio": "f. 30v-31r",
+          "pos": "R2",
+          "hanzi": "譖",
+          "rom": "Chín",
+          "gloss": "Levantar falso = deshazer algo acabarlo"
+        },
+        "sbb": {
+          "pdf_page": 104,
+          "folio": "100",
+          "pos": "2_r4",
+          "hanzi": "讚",
+          "rom": "Chín",
+          "gloss": "Levantar falso, deshacer alg.º acabarse assi."
+        }
+      },
+      {
+        "rom_norm": "kao",
+        "gloss_sim": 0.849,
+        "leiden": {
+          "pdf_page": 96,
+          "folio": "f.93v-94r",
+          "pos": "L1",
+          "hanzi": "橰",
+          "rom": "Kāo",
+          "gloss": "Tequin de caña p.a botar la Embarcacion."
+        },
+        "sbb": {
+          "pdf_page": 289,
+          "folio": "285",
+          "pos": "2_r2",
+          "hanzi": "搞",
+          "rom": "Kāo",
+          "gloss": "Tequin, caña para botar enbarcacion"
+        }
+      },
+      {
+        "rom_norm": "kien",
+        "gloss_sim": 0.833,
+        "leiden": {
+          "pdf_page": 106,
+          "folio": "103v-104r",
+          "pos": "R1",
+          "hanzi": "譣",
+          "rom": "Kièn",
+          "gloss": "afligir angustia. Angustiar. [margin: 蹇]"
+        },
+        "sbb": {
+          "pdf_page": 320,
+          "folio": "316",
+          "pos": "3_r2",
+          "hanzi": "謇",
+          "rom": "Kièn",
+          "gloss": "Afligere, angustia, angustiar."
+        }
+      },
+      {
+        "rom_norm": "kuei",
+        "gloss_sim": 0.831,
+        "leiden": {
+          "pdf_page": 120,
+          "folio": "117v-118r",
+          "pos": "R1",
+          "hanzi": "䯻",
+          "rom": "Kuéy",
+          "gloss": "vn adereço de Cabellos o tocado de mugeres."
+        },
+        "sbb": {
+          "pdf_page": 359,
+          "folio": "355",
+          "pos": "c3r3",
+          "hanzi": "鬠",
+          "rom": "Kuéi",
+          "gloss": "Un aderezo de cavellera o tocado de las mugeres."
+        }
+      },
+      {
+        "rom_norm": "iui",
+        "gloss_sim": 0.819,
+        "leiden": {
+          "pdf_page": 93,
+          "folio": "f.90v-91r",
+          "pos": "L1",
+          "hanzi": "銳",
+          "rom": "Júy",
+          "gloss": "Puntiagudo. afilado. agudo. El corte de Espada."
+        },
+        "sbb": {
+          "pdf_page": 281,
+          "folio": "277",
+          "pos": "1_r2",
+          "hanzi": "鋭",
+          "rom": "Juí",
+          "gloss": "Punti agudo. Affilado, agudo. El corte de la espada por ser agudo."
+        }
+      },
+      {
+        "rom_norm": "iao",
+        "gloss_sim": 0.8,
+        "leiden": {
+          "pdf_page": 76,
+          "folio": "f.73v-74r",
+          "pos": "R1",
+          "hanzi": "么",
+          "rom": "yāo",
+          "gloss": "Dado de vna pinta. diablillo. El maldicion Suya."
+        },
+        "sbb": {
+          "pdf_page": 228,
+          "folio": "224",
+          "pos": "1_r2",
+          "hanzi": "幺",
+          "rom": "Yaō",
+          "gloss": "Dado de una pinta, diablillo, es maldiçion. | cubus; unius maculae"
+        }
+      },
+      {
+        "rom_norm": "me",
+        "gloss_sim": 0.797,
+        "leiden": {
+          "pdf_page": 140,
+          "folio": "f. 136v-137r",
+          "pos": "L1",
+          "hanzi": "默",
+          "rom": "Mě",
+          "gloss": "Callar. pensar. ~ Kàn inspiracion ~ xý reuelacion. ~ Siàng meditar contemplar. [left margin: 簡重也 17f19]"
+        },
+        "sbb": {
+          "pdf_page": 413,
+          "folio": "409",
+          "pos": "c2r2",
+          "hanzi": "黙",
+          "rom": "Mĕ",
+          "gloss": "Callar, pensar = ^. Càn. Inspiracion = ^. Xí. Revelacion ^. Siàm. Contemplar meditar."
+        }
+      },
+      {
+        "rom_norm": "tien",
+        "gloss_sim": 0.793,
+        "leiden": {
+          "pdf_page": 191,
+          "folio": "187v-188r",
+          "pos": "R1",
+          "hanzi": "巓",
+          "rom": "Tiēn",
+          "gloss": "xān ^ la Cumbre del monte."
+        },
+        "sbb": {
+          "pdf_page": 549,
+          "folio": "543",
+          "pos": "2_r2",
+          "hanzi": "巔",
+          "rom": "Tiēn",
+          "gloss": "Principio = Xān . ʌ . La cumbre de el monte."
+        }
+      },
+      {
+        "rom_norm": "io",
+        "gloss_sim": 0.792,
+        "leiden": {
+          "pdf_page": 84,
+          "folio": "f.81v-82r",
+          "pos": "R1",
+          "hanzi": "棫",
+          "rom": "yŏ",
+          "gloss": "vna yerba particular."
+        },
+        "sbb": {
+          "pdf_page": 255,
+          "folio": "251",
+          "pos": "c1r4",
+          "hanzi": "稢",
+          "rom": "Yŏ",
+          "gloss": "Un çacate o yerba particular."
+        }
+      },
+      {
+        "rom_norm": "kiuen",
+        "gloss_sim": 0.783,
+        "leiden": {
+          "pdf_page": 113,
+          "folio": "110v-111r",
+          "pos": "R2",
+          "hanzi": "羂",
+          "rom": "Kiuén",
+          "gloss": "Laço o Laçada coger con laço."
+        },
+        "sbb": {
+          "pdf_page": 342,
+          "folio": "338",
+          "pos": "3_r4",
+          "hanzi": "罥",
+          "rom": "Kiuén",
+          "gloss": "Laço, o laçada, coger assi con lazo. | laqueus"
+        }
+      },
+      {
+        "rom_norm": "kao",
+        "gloss_sim": 0.78,
+        "leiden": {
+          "pdf_page": 96,
+          "folio": "f.93v-94r",
+          "pos": "L2",
+          "hanzi": "槀",
+          "rom": "Kaò",
+          "gloss": "Minuta. Borrador en q. se Escriue o p.a Escriuir en limpio."
+        },
+        "sbb": {
+          "pdf_page": 289,
+          "folio": "285",
+          "pos": "3_r4",
+          "hanzi": "稾",
+          "rom": "Kào",
+          "gloss": "Minuta, borrador, en que se escrive. Chàoᶜ. 1. Escrivir en borrador."
+        }
+      },
+      {
+        "rom_norm": "lui",
+        "gloss_sim": 0.78,
+        "leiden": {
+          "pdf_page": 137,
+          "folio": "f. 133v-134r",
+          "pos": "L1",
+          "hanzi": "檑",
+          "rom": "Lúy",
+          "gloss": "Kù atambor o Simile p.a Señalar los quartos de la guardia."
+        },
+        "sbb": {
+          "pdf_page": 405,
+          "folio": "401",
+          "pos": "c3r2",
+          "hanzi": "櫑",
+          "rom": "Luí",
+          "gloss": "Un tambor vel simile (señal de los quartos de la guardia) tocarle. ^. Kù."
+        }
+      },
+      {
+        "rom_norm": "ko",
+        "gloss_sim": 0.771,
+        "leiden": {
+          "pdf_page": 116,
+          "folio": "113v-114r",
+          "pos": "L1",
+          "hanzi": "鞈",
+          "rom": "Kŏ",
+          "gloss": "vn vestido militar. Cuero o Coleto."
+        },
+        "sbb": {
+          "pdf_page": 348,
+          "folio": "344",
+          "pos": "1_r1",
+          "hanzi": "韐",
+          "rom": "Kŏ",
+          "gloss": "Un vestido de soldados cuero o coleto"
+        }
+      },
+      {
+        "rom_norm": "ma",
+        "gloss_sim": 0.768,
+        "leiden": {
+          "pdf_page": 138,
+          "folio": "f. 134v-135r",
+          "pos": "L2",
+          "hanzi": "痲",
+          "rom": "Mâ",
+          "gloss": "Sarampion. ~ tièn pecas pecoso ~ chū salir le Sarampion ~ pý Entumecerse calambre."
+        },
+        "sbb": {
+          "pdf_page": 409,
+          "folio": "405",
+          "pos": "c1r4",
+          "hanzi": "痳",
+          "rom": "Mâ",
+          "gloss": "Sarampion, pecas = ^. Liên. Pecoso, pecas. Chū. ^. Sarampion salir. = ^. Pí. Entomecerse, calambre."
+        }
+      },
+      {
+        "rom_norm": "keu",
+        "gloss_sim": 0.765,
+        "leiden": {
+          "pdf_page": 98,
+          "folio": "f.95v-96r",
+          "pos": "L2",
+          "hanzi": "耇",
+          "rom": "Keù",
+          "gloss": "De mucha Edad. de Edad decrepita vt de 80 años y p.a arriba."
+        },
+        "sbb": {
+          "pdf_page": 295,
+          "folio": "291.",
+          "pos": "1_r2",
+          "hanzi": "耉",
+          "rom": "Keù",
+          "gloss": "De mucha edad, de decrepita. Ut de 80. 100. años."
+        }
+      },
+      {
+        "rom_norm": "mo",
+        "gloss_sim": 0.762,
+        "leiden": {
+          "pdf_page": 143,
+          "folio": "f. 139v-140r",
+          "pos": "R2",
+          "hanzi": "麼",
+          "rom": "Mô",
+          "gloss": "xîn ~ que c.a? que ay? que quieres como. iāo ~ vna nonada"
+        },
+        "sbb": {
+          "pdf_page": 424,
+          "folio": "420",
+          "pos": "c2r4",
+          "hanzi": "麽",
+          "rom": "Mô",
+          "gloss": "Como? Xín mò. Que cossa? que ay? que quieres? Yaō. ^. Una nadada."
+        }
+      },
+      {
+        "rom_norm": "keu",
+        "gloss_sim": 0.747,
+        "leiden": {
+          "pdf_page": 98,
+          "folio": "f.95v-96r",
+          "pos": "L1",
+          "hanzi": "褠",
+          "rom": "Keū",
+          "gloss": "Linterna de bexuco. Entoldar por el frio la Casa."
+        },
+        "sbb": {
+          "pdf_page": 294,
+          "folio": "290",
+          "pos": "2_r3",
+          "hanzi": "鞲",
+          "rom": "Keū",
+          "gloss": "Entoldar por el frio, la casa."
+        }
+      },
+      {
+        "rom_norm": "cu",
+        "gloss_sim": 0.74,
+        "leiden": {
+          "pdf_page": 17,
+          "folio": "f.14v-15r",
+          "pos": "R1",
+          "hanzi": "眥 / 睚",
+          "rom": "çú",
+          "gloss": "Parpago de los ojos. las pestañas; no los pelos le coin de l'œil"
+        },
+        "sbb": {
+          "pdf_page": 56,
+          "folio": "52.",
+          "pos": "1_r4",
+          "hanzi": "眦",
+          "rom": "Çú˙.",
+          "gloss": "Parparo de los ojos las pesta=ñas o pestañas no los pelos. | palpebra"
+        }
+      },
+      {
+        "rom_norm": "li",
+        "gloss_sim": 0.74,
+        "leiden": {
+          "pdf_page": 129,
+          "folio": "f. 125v-126r",
+          "pos": "L2",
+          "hanzi": "縭",
+          "rom": "Lŷ",
+          "gloss": "Kiě ~ vna Cinta q. ata la madre a su hija en Señal del cuydado q. ha de tener de Su casa. 結 ~ c5f2 sponsalia 110f7"
+        },
+        "sbb": {
+          "pdf_page": 380,
+          "folio": "376",
+          "pos": "3_r4",
+          "hanzi": "褵",
+          "rom": "Lî",
+          "gloss": "Una çinta que ata la m.e a la hija, señal del cuidado, que ha de tener de su cassa. Kiĕ. 1. | cingulum"
+        }
+      },
+      {
+        "rom_norm": "luon",
+        "gloss_sim": 0.732,
+        "leiden": {
+          "pdf_page": 138,
+          "folio": "f. 134v-135r",
+          "pos": "L1",
+          "hanzi": "圞",
+          "rom": "Luôn",
+          "gloss": "Tuôn ~ C.a redonda circular ut la luna llena."
+        },
+        "sbb": {
+          "pdf_page": 408,
+          "folio": "404",
+          "pos": "c2r4",
+          "hanzi": "圝",
+          "rom": "Luôn",
+          "gloss": "Cossa redonda, circular: como la luna. Tuôn. ^."
+        }
+      },
+      {
+        "rom_norm": "lieu",
+        "gloss_sim": 0.725,
+        "leiden": {
+          "pdf_page": 132,
+          "folio": "f. 128v-129r",
+          "pos": "L2",
+          "hanzi": "桺",
+          "rom": "Lièu",
+          "gloss": "~ xú el arbol Sauce ~ tiâo las ramos o mimbres Suyos."
+        },
+        "sbb": {
+          "pdf_page": 390,
+          "folio": "386",
+          "pos": "2_r4",
+          "hanzi": "栁",
+          "rom": "Lieù",
+          "gloss": "Sauze, arbol. 1. Tiâo. Las ra=mas o mimbras suyas. | sambucus"
+        }
+      },
+      {
+        "rom_norm": "lien",
+        "gloss_sim": 0.723,
+        "leiden": {
+          "pdf_page": 131,
+          "folio": "f. 127v-128r",
+          "pos": "L2",
+          "hanzi": "蘝",
+          "rom": "Liên",
+          "gloss": "piě ~ vna yerba medicinal."
+        },
+        "sbb": {
+          "pdf_page": 387,
+          "folio": "383",
+          "pos": "3_r3",
+          "hanzi": "蘞",
+          "rom": "Liên",
+          "gloss": "Una yerva medicinal. Pĕ. 1."
+        }
+      },
+      {
+        "rom_norm": "li",
+        "gloss_sim": 0.7,
+        "leiden": {
+          "pdf_page": 130,
+          "folio": "f. 126v-127r",
+          "pos": "L2",
+          "hanzi": "蒞",
+          "rom": "Lý",
+          "gloss": "Tomar recebir el Cargo."
+        },
+        "sbb": {
+          "pdf_page": 385,
+          "folio": "381",
+          "pos": "1_r1",
+          "hanzi": "莅",
+          "rom": "Lí",
+          "gloss": "Tomar, recebir al cargo. | accipio; regimen"
+        }
+      },
+      {
+        "rom_norm": "kuen",
+        "gloss_sim": 0.686,
+        "leiden": {
+          "pdf_page": 122,
+          "folio": "insert tussen 118-119 (side B) + 119r",
+          "pos": "R1",
+          "hanzi": "崑",
+          "rom": "Kuēn",
+          "gloss": "^ lūn xān. vnos montes altiss.os q̃ distan de china mil leguas p.r la parte de oriente."
+        },
+        "sbb": {
+          "pdf_page": 363,
+          "folio": "359",
+          "pos": "c1r2",
+          "hanzi": "崐",
+          "rom": "Kuēn",
+          "gloss": "Los montes altissimos que di=çen estan de China mil leguas."
+        }
+      }
+    ],
+    "romanization_divergences_top30": [
+      {
+        "hanzi": "空",
+        "rom_sim": 0.364,
+        "gloss_sim": 1.0,
+        "leiden": {
+          "pdf_page": 124,
+          "folio": "120v-121r",
+          "pos": "L1",
+          "rom": "c\\ Kùng",
+          "gloss": "agujeros."
+        },
+        "sbb": {
+          "pdf_page": 366,
+          "folio": "362",
+          "pos": "c3r3",
+          "rom": "Kùmᶜ",
+          "gloss": "Agujeros."
+        }
+      },
+      {
+        "hanzi": "緩",
+        "rom_sim": 0.4,
+        "gloss_sim": 1.0,
+        "leiden": {
+          "pdf_page": 72,
+          "folio": "f.69v-70r",
+          "pos": "recto_col1",
+          "rom": "huón",
+          "gloss": "Detencion. Dilacion."
+        },
+        "sbb": {
+          "pdf_page": 203,
+          "folio": "199",
+          "pos": "1_r2",
+          "rom": "Hoàn f / Hoan",
+          "gloss": "Detençion, dilaçion."
+        }
+      },
+      {
+        "hanzi": "悾",
+        "rom_sim": 0.444,
+        "gloss_sim": 1.0,
+        "leiden": {
+          "pdf_page": 123,
+          "folio": "119v-120r",
+          "pos": "R2",
+          "rom": "c/ Kūng",
+          "gloss": "Lerdo. rudo. ignorante"
+        },
+        "sbb": {
+          "pdf_page": 366,
+          "folio": "362",
+          "pos": "c2r4",
+          "rom": "Kūmᶜ l. Kuēmᶜ",
+          "gloss": "Lerdo, rudo, ignorante."
+        }
+      },
+      {
+        "hanzi": "蟬",
+        "rom_sim": 0.462,
+        "gloss_sim": 1.0,
+        "leiden": {
+          "pdf_page": 207,
+          "folio": "203v-204r",
+          "pos": "L1",
+          "rom": "xên",
+          "gloss": "^ çù La Cigarra."
+        },
+        "sbb": {
+          "pdf_page": 588,
+          "folio": "582",
+          "pos": "1_r3",
+          "rom": "Xên ʃ Xiên",
+          "gloss": "ʌ. Çù. La cigarra."
+        }
+      },
+      {
+        "hanzi": "僮",
+        "rom_sim": 0.5,
+        "gloss_sim": 1.0,
+        "leiden": {
+          "pdf_page": 197,
+          "folio": "193v-194r",
+          "pos": "L2",
+          "rom": "[Tûng]",
+          "gloss": "^ pǒ. Esclavo."
+        },
+        "sbb": {
+          "pdf_page": 564,
+          "folio": "558",
+          "pos": "2_r4",
+          "rom": "Tûᶜm",
+          "gloss": "^. Pŏ. Esclavo."
+        }
+      },
+      {
+        "hanzi": "凊",
+        "rom_sim": 0.5,
+        "gloss_sim": 1.0,
+        "leiden": {
+          "pdf_page": 11,
+          "folio": "f.8v-9r",
+          "pos": "R2",
+          "rom": "çíng",
+          "gloss": "Mucho fresco frio."
+        },
+        "sbb": {
+          "pdf_page": 40,
+          "folio": "36",
+          "pos": "1_r1",
+          "rom": "Çímᶜ",
+          "gloss": "Mucho fresco, frio."
+        }
+      },
+      {
+        "hanzi": "崢",
+        "rom_sim": 0.5,
+        "gloss_sim": 1.0,
+        "leiden": {
+          "pdf_page": 5,
+          "folio": "f.2v-3r",
+          "pos": "L2",
+          "rom": "çēng",
+          "gloss": "monte alto"
+        },
+        "sbb": {
+          "pdf_page": 19,
+          "folio": "15",
+          "pos": "c1r4",
+          "rom": "Çēmᶜ",
+          "gloss": "Monte alto."
+        }
+      },
+      {
+        "hanzi": "遒",
+        "rom_sim": 0.5,
+        "gloss_sim": 1.0,
+        "leiden": {
+          "pdf_page": 11,
+          "folio": "f.8v-9r",
+          "pos": "L1",
+          "rom": "çîeu",
+          "gloss": "^ de fortaleza valiente"
+        },
+        "sbb": {
+          "pdf_page": 38,
+          "folio": "34",
+          "pos": "1_r3",
+          "rom": "Çiêuᶜ ('t siêu)",
+          "gloss": "De fortaleza valiente."
+        }
+      },
+      {
+        "hanzi": "戈",
+        "rom_sim": 0.545,
+        "gloss_sim": 1.0,
+        "leiden": {
+          "pdf_page": 124,
+          "folio": "120v-121r",
+          "pos": "L2",
+          "rom": "Kuō",
+          "gloss": "arma ut lança."
+        },
+        "sbb": {
+          "pdf_page": 367,
+          "folio": "363",
+          "pos": "c1r4",
+          "rom": "Kūo l. Kō",
+          "gloss": "Arma, ut lança."
+        }
+      },
+      {
+        "hanzi": "劻",
+        "rom_sim": 0.5,
+        "gloss_sim": 0.99,
+        "leiden": {
+          "pdf_page": 119,
+          "folio": "116v-117r",
+          "pos": "L2",
+          "rom": "c/ Kuāng",
+          "gloss": "hazer las cosas del Rey con diligencia y firmeça."
+        },
+        "sbb": {
+          "pdf_page": 356,
+          "folio": "352",
+          "pos": "c2r1",
+          "rom": "Kuāmᶜ",
+          "gloss": "Hazer las cossas del Rey con diligençia, y firmeça."
+        }
+      },
+      {
+        "hanzi": "檠",
+        "rom_sim": 0.4,
+        "gloss_sim": 0.987,
+        "leiden": {
+          "pdf_page": 109,
+          "folio": "106v-107r",
+          "pos": "L2",
+          "rom": "c^ Kîng",
+          "gloss": "asiento del Candil a modo de Candelero."
+        },
+        "sbb": {
+          "pdf_page": 329,
+          "folio": "325",
+          "pos": "2_r1",
+          "rom": "Kîmᶜ",
+          "gloss": "Asiento del candil a modo de can=delero."
+        }
+      },
+      {
+        "hanzi": "裹",
+        "rom_sim": 0.545,
+        "gloss_sim": 0.974,
+        "leiden": {
+          "pdf_page": 124,
+          "folio": "120v-121r",
+          "pos": "L2",
+          "rom": "Kuò",
+          "gloss": "Enbolver. Empañar. ^ Kiŏ Empañar los pies."
+        },
+        "sbb": {
+          "pdf_page": 367,
+          "folio": "363",
+          "pos": "c2r3",
+          "rom": "Kuò l. uo.",
+          "gloss": "Enbolver, empañar. 1. Kìo. Empañar los pies."
+        }
+      },
+      {
+        "hanzi": "恇",
+        "rom_sim": 0.5,
+        "gloss_sim": 0.966,
+        "leiden": {
+          "pdf_page": 119,
+          "folio": "116v-117r",
+          "pos": "L2",
+          "rom": "c/ Kuāng",
+          "gloss": "de poco Esfuerço y animo. temeroso. pusilanime."
+        },
+        "sbb": {
+          "pdf_page": 356,
+          "folio": "352",
+          "pos": "c1r4",
+          "rom": "Kuāmᶜ",
+          "gloss": "De poco esfuerzo, y animo, temero=so, pusilanime."
+        }
+      },
+      {
+        "hanzi": "樅",
+        "rom_sim": 0.5,
+        "gloss_sim": 0.965,
+        "leiden": {
+          "pdf_page": 19,
+          "folio": "f.16v-17r",
+          "pos": "R1",
+          "rom": "çūng",
+          "gloss": "Lugar en q ponen sus instrumentos musicos."
+        },
+        "sbb": {
+          "pdf_page": 61,
+          "folio": "57",
+          "pos": "3_r4",
+          "rom": "Çūm‘",
+          "gloss": "Lugar en que ponen sus in=strumentos musicos."
+        }
+      },
+      {
+        "hanzi": "惚",
+        "rom_sim": 0.5,
+        "gloss_sim": 0.963,
+        "leiden": {
+          "pdf_page": 66,
+          "folio": "f.63v-64r",
+          "pos": "verso_col2",
+          "rom": "hǒ",
+          "gloss": "Desconocer hazer sin reparo. Sin tantear lo."
+        },
+        "sbb": {
+          "pdf_page": 197,
+          "folio": "193",
+          "pos": "3_r4",
+          "rom": "°Hŏ Huŏ",
+          "gloss": "Desconoçer, hazer sin reparo sin tantear."
+        }
+      },
+      {
+        "hanzi": "幗",
+        "rom_sim": 0.5,
+        "gloss_sim": 0.957,
+        "leiden": {
+          "pdf_page": 119,
+          "folio": "116v-117r",
+          "pos": "R2",
+          "rom": "Kuĕ",
+          "gloss": "Luto de las mugeres. en la Cabeça con que cubren el rostro"
+        },
+        "sbb": {
+          "pdf_page": 357,
+          "folio": "353",
+          "pos": "c2r3",
+          "rom": "Kuě l. Kuǒ",
+          "gloss": "Luto de las mugeres en la cave=za con que cubren el rostro."
+        }
+      },
+      {
+        "hanzi": "筐",
+        "rom_sim": 0.5,
+        "gloss_sim": 0.957,
+        "leiden": {
+          "pdf_page": 119,
+          "folio": "116v-117r",
+          "pos": "L1",
+          "rom": "c/ Kuāng",
+          "gloss": "Como bandeja de guardar c.as comestibles con sus apartados."
+        },
+        "sbb": {
+          "pdf_page": 356,
+          "folio": "352",
+          "pos": "c1r2",
+          "rom": "Kuāmᶜ",
+          "gloss": "Como vandeja de guardar cosas comestibles con sus apartados."
+        }
+      },
+      {
+        "hanzi": "栱",
+        "rom_sim": 0.286,
+        "gloss_sim": 0.955,
+        "leiden": {
+          "pdf_page": 123,
+          "folio": "119v-120r",
+          "pos": "R1",
+          "rom": "Kùng",
+          "gloss": "Capiteles. Los canes a do asientan las llaves"
+        },
+        "sbb": {
+          "pdf_page": 365,
+          "folio": "361",
+          "pos": "c3r3",
+          "rom": "Kùm l. Kuem",
+          "gloss": "Capiteles, los canes a do assentar las llaves."
+        }
+      },
+      {
+        "hanzi": "鶯",
+        "rom_sim": 0.4,
+        "gloss_sim": 0.955,
+        "leiden": {
+          "pdf_page": 82,
+          "folio": "f.79v-80r",
+          "pos": "L1",
+          "rom": "ȳng",
+          "gloss": "vn paxaro muy amarillo"
+        },
+        "sbb": {
+          "pdf_page": 246,
+          "folio": "242",
+          "pos": "3_r1",
+          "rom": "Im̄",
+          "gloss": "Un paxaro muy amarillo."
+        }
+      },
+      {
+        "hanzi": "蜿",
+        "rom_sim": 0.5,
+        "gloss_sim": 0.952,
+        "leiden": {
+          "pdf_page": 203,
+          "folio": "199v-200r",
+          "pos": "R2",
+          "rom": "vòn",
+          "gloss": "Culebra. ^ iên culebrear."
+        },
+        "sbb": {
+          "pdf_page": 579,
+          "folio": "573",
+          "pos": "2_r2",
+          "rom": "Vòn ʃ Vòn",
+          "gloss": "Culebra. ʌ. Yên. Culebrear."
+        }
+      },
+      {
+        "hanzi": "窪",
+        "rom_sim": 0.4,
+        "gloss_sim": 0.95,
+        "leiden": {
+          "pdf_page": 201,
+          "folio": "197v-198r",
+          "pos": "L1",
+          "rom": "vā",
+          "gloss": "^ hiá tý Tierra humida."
+        },
+        "sbb": {
+          "pdf_page": 573,
+          "folio": "567",
+          "pos": "1_r2",
+          "rom": "Uā ſ Uāi",
+          "gloss": "^. Hiá tý. Tierra humeda."
+        }
+      },
+      {
+        "hanzi": "層",
+        "rom_sim": 0.5,
+        "gloss_sim": 0.944,
+        "leiden": {
+          "pdf_page": 5,
+          "folio": "f.2v-3r",
+          "pos": "L2",
+          "rom": "çêng",
+          "gloss": "Sobrado. numeral de Ellos y de passos."
+        },
+        "sbb": {
+          "pdf_page": 19,
+          "folio": "15",
+          "pos": "c2r4",
+          "rom": "Çêmᶜ",
+          "gloss": "Sobrado, y numeral dellos y de passos."
+        }
+      },
+      {
+        "hanzi": "沍",
+        "rom_sim": 0.4,
+        "gloss_sim": 0.936,
+        "leiden": {
+          "pdf_page": 66,
+          "folio": "f.63v-64r",
+          "pos": "verso_col1",
+          "rom": "hǒ",
+          "gloss": "El Ruydo o Echo del agua."
+        },
+        "sbb": {
+          "pdf_page": 197,
+          "folio": "193",
+          "pos": "1_r4",
+          "rom": "Hŏ ſ Huŏ",
+          "gloss": "El ruido, o eco del agua."
+        }
+      },
+      {
+        "hanzi": "齕",
+        "rom_sim": 0.5,
+        "gloss_sim": 0.923,
+        "leiden": {
+          "pdf_page": 66,
+          "folio": "f.63v-64r",
+          "pos": "verso_col2",
+          "rom": "hǒ",
+          "gloss": "De Malas tretas. Caballo q. muerde y Cozea."
+        },
+        "sbb": {
+          "pdf_page": 198,
+          "folio": "194",
+          "pos": "1_r1",
+          "rom": "Hŏ Huŏ",
+          "gloss": "De malas tretas, cavallo muerde y cocea"
+        }
+      },
+      {
+        "hanzi": "霍",
+        "rom_sim": 0.4,
+        "gloss_sim": 0.917,
+        "leiden": {
+          "pdf_page": 65,
+          "folio": "f.62v-63r",
+          "pos": "recto_col2",
+          "rom": "hǒ",
+          "gloss": "de Improuiso"
+        },
+        "sbb": {
+          "pdf_page": 196,
+          "folio": "192",
+          "pos": "2_r2",
+          "rom": "Hŏ ſ Huŏ",
+          "gloss": "De improviso."
+        }
+      },
+      {
+        "hanzi": "劭",
+        "rom_sim": 0.462,
+        "gloss_sim": 0.917,
+        "leiden": {
+          "pdf_page": 205,
+          "folio": "201v-202r",
+          "pos": "R2",
+          "rom": "xaó",
+          "gloss": "de Alta y Sup.or virtud."
+        },
+        "sbb": {
+          "pdf_page": 584,
+          "folio": "578",
+          "pos": "1_r2",
+          "rom": "Xáo ʃ Xiáo",
+          "gloss": "De alta y superior virtud."
+        }
+      },
+      {
+        "hanzi": "喝",
+        "rom_sim": 0.4,
+        "gloss_sim": 0.911,
+        "leiden": {
+          "pdf_page": 65,
+          "folio": "f.62v-63r",
+          "pos": "recto_col2",
+          "rom": "hǒ",
+          "gloss": "El q. va delante El Mandarin dando vozes q. se aparten. Kīng ^ atemorizar con vozes"
+        },
+        "sbb": {
+          "pdf_page": 195,
+          "folio": "191",
+          "pos": "3_r1",
+          "rom": "Hŏ ſ Huŏ",
+          "gloss": "El que va delante del mandarin dando vozes, se aparten = kūm. 1. atemorizar con bozes."
+        }
+      },
+      {
+        "hanzi": "瑩",
+        "rom_sim": 0.4,
+        "gloss_sim": 0.909,
+        "leiden": {
+          "pdf_page": 82,
+          "folio": "f.79v-80r",
+          "pos": "R1",
+          "rom": "ýng",
+          "gloss": "Perla resplandec.te y sin pinta alg.a"
+        },
+        "sbb": {
+          "pdf_page": 248,
+          "folio": "244",
+          "pos": "3_r4",
+          "rom": "Iḿ",
+          "gloss": "Perla resplandeçiente, y sin pinta alguna."
+        }
+      },
+      {
+        "hanzi": "貉",
+        "rom_sim": 0.4,
+        "gloss_sim": 0.909,
+        "leiden": {
+          "pdf_page": 65,
+          "folio": "f.62v-63r",
+          "pos": "recto_col2",
+          "rom": "hǒ",
+          "gloss": "vn animal vt Comadreja."
+        },
+        "sbb": {
+          "pdf_page": 196,
+          "folio": "192",
+          "pos": "2_r1",
+          "rom": "Hŏ ſ Huŏ",
+          "gloss": "Un animal ut comadreja."
+        }
+      },
+      {
+        "hanzi": "挳",
+        "rom_sim": 0.444,
+        "gloss_sim": 0.909,
+        "leiden": {
+          "pdf_page": 97,
+          "folio": "f.94v-95r",
+          "pos": "R2",
+          "rom": "K‘ēng",
+          "gloss": "vn Apellido."
+        },
+        "sbb": {
+          "pdf_page": 293,
+          "folio": "289",
+          "pos": "3_r1",
+          "rom": "Kēmᶜ",
+          "gloss": "Un apellido."
+        }
+      }
+    ],
+    "gloss_divergences_top30": [
+      {
+        "hanzi": "蟄",
+        "rom_sim": 1.0,
+        "gloss_sim": 0.045,
+        "leiden": {
+          "pdf_page": 25,
+          "folio": "f.22v-23r",
+          "pos": "R2",
+          "rom": "chě",
+          "gloss": "韃 ^ nomen cuiusdam Tartarorum § p 9; 蟄 蟲行毒也 c 1; 掣 抽取 yè"
+        },
+        "sbb": {
+          "pdf_page": 81,
+          "folio": "77",
+          "pos": "3_r3",
+          "rom": "Chě̇",
+          "gloss": "Esconderse. desaparecer las savandijas asta el verano."
+        }
+      },
+      {
+        "hanzi": "甡",
+        "rom_sim": 1.0,
+        "gloss_sim": 0.063,
+        "leiden": {
+          "pdf_page": 176,
+          "folio": "172v-173r",
+          "pos": "L1",
+          "rom": "[Sīn]",
+          "gloss": "Andar muchos juntos o estar assi ut Soldados andar en bandada ut ganado de ouejas o vacas &c. [margin: 之鬼 衆多並行 k25 f4]"
+        },
+        "sbb": {
+          "pdf_page": 507,
+          "folio": "501",
+          "pos": "3_r3",
+          "rom": "Sīn",
+          "gloss": "Cafila. | gens vagabunda"
+        }
+      },
+      {
+        "hanzi": "瀟",
+        "rom_sim": 1.0,
+        "gloss_sim": 0.073,
+        "leiden": {
+          "pdf_page": 173,
+          "folio": "169v-170r",
+          "pos": "L1",
+          "rom": "siāo",
+          "gloss": "grande aguacero con vento ~ ~ 條"
+        },
+        "sbb": {
+          "pdf_page": 499,
+          "folio": "493",
+          "pos": "2_r4",
+          "rom": "Siaō",
+          "gloss": "Pŏ siam. No ay para que. Kiùᶜ. 1. Kiên. Irse a desenfadar = Saçiarse. | indigere; recreo; gratus [?]"
+        }
+      },
+      {
+        "hanzi": "漸",
+        "rom_sim": 1.0,
+        "gloss_sim": 0.074,
+        "leiden": {
+          "pdf_page": 9,
+          "folio": "f.6v-7r",
+          "pos": "R1",
+          "rom": "çīen",
+          "gloss": "進 漬 yè k 3 f 49 p 5 長 yè k 3 f 1 l 7."
+        },
+        "sbb": {
+          "pdf_page": 35,
+          "folio": "31",
+          "pos": "2_r2",
+          "rom": "Çién",
+          "gloss": "Poquito a poco reposo como el agua quando se empapa."
+        }
+      },
+      {
+        "hanzi": "篆",
+        "rom_sim": 1.0,
+        "gloss_sim": 0.074,
+        "leiden": {
+          "pdf_page": 39,
+          "folio": "f. 36v-37r",
+          "pos": "L1",
+          "rom": "Chuén",
+          "gloss": "盤曲 書 Species caracterū ~ tchūen [Latin notes: historiographus Sūen vāng Impis ... in sigillis habet usum]"
+        },
+        "sbb": {
+          "pdf_page": 118,
+          "folio": "114",
+          "pos": "3_r3",
+          "rom": "Chuèn",
+          "gloss": "Fû. 1. El sello que da el Rey a los mandarines."
+        }
+      },
+      {
+        "hanzi": "廕",
+        "rom_sim": 1.0,
+        "gloss_sim": 0.082,
+        "leiden": {
+          "pdf_page": 83,
+          "folio": "f.80v-81r",
+          "pos": "R2",
+          "rom": "ýn",
+          "gloss": "id. filij praefectorum qui ob patrum suorum merita Imp.ris gratiam assequi et patrimonio censentur f3. f. 45"
+        },
+        "sbb": {
+          "pdf_page": 252,
+          "folio": "248",
+          "pos": "c2r3",
+          "rom": "Iń",
+          "gloss": "Amparar, cubrir con su sombra, ut arbol con sus ramos . idem ut supra."
+        }
+      },
+      {
+        "hanzi": "轄",
+        "rom_sim": 1.0,
+        "gloss_sim": 0.09,
+        "leiden": {
+          "pdf_page": 58,
+          "folio": "f.55v-56r",
+          "pos": "verso_col2",
+          "rom": "hiǎ",
+          "gloss": "[small above: 輨] 車軸 yě f14 axis"
+        },
+        "sbb": {
+          "pdf_page": 175,
+          "folio": "171",
+          "pos": "2_r1",
+          "rom": "Hiă",
+          "gloss": "Entretenimentos pasa tiempo de el inferior con el superior, o mayor."
+        }
+      },
+      {
+        "hanzi": "甸",
+        "rom_sim": 1.0,
+        "gloss_sim": 0.094,
+        "leiden": {
+          "pdf_page": 191,
+          "folio": "187v-188r",
+          "pos": "R2",
+          "rom": "Tién",
+          "gloss": "Dentro del termino de mil lỳ es ^ fǒ. ^ tû governar las C.as de las sementeras. 治 yè k 26 f 22 [margin: 服 ^ 畿 ^ 土地也]"
+        },
+        "sbb": {
+          "pdf_page": 550,
+          "folio": "544",
+          "pos": "1_r4",
+          "rom": "Tién",
+          "gloss": "Holgarse, caçar. | recreari; venatū ire"
+        }
+      },
+      {
+        "hanzi": "銜",
+        "rom_sim": 1.0,
+        "gloss_sim": 0.095,
+        "leiden": {
+          "pdf_page": 61,
+          "folio": "f.58v-59r",
+          "pos": "verso_col2",
+          "rom": "hiên",
+          "gloss": "馬 ramus. frenū quod ori equorū p. imponitur. g. mord. vel quaelibe alia quae sit ore haeret. 官 ^ vel 職 ^ office d'un M.n. f14 p2. dar m. son"
+        },
+        "sbb": {
+          "pdf_page": 183,
+          "folio": "179",
+          "pos": "2_r2",
+          "rom": "Hiên",
+          "gloss": "Cavallo de buena boca."
+        }
+      },
+      {
+        "hanzi": "鮫",
+        "rom_sim": 1.0,
+        "gloss_sim": 0.095,
+        "leiden": {
+          "pdf_page": 103,
+          "folio": "100v-101r",
+          "pos": "R2",
+          "rom": "Kiāo",
+          "gloss": "vn pescado. muy la Cabeça es deformada ^ lūng ballena o Cayman o dragon q̃ ellos fingen mas este no tiene Cuernos. mà ^ iū Tanguinge."
+        },
+        "sbb": {
+          "pdf_page": 311,
+          "folio": "307",
+          "pos": "3_r2",
+          "rom": "Kiāo",
+          "gloss": "Pescado, cabeça de hombre, y cuerpo de pescado."
+        }
+      },
+      {
+        "hanzi": "詰",
+        "rom_sim": 0.857,
+        "gloss_sim": 0.101,
+        "leiden": {
+          "pdf_page": 105,
+          "folio": "102v-103r",
+          "pos": "L1",
+          "rom": "Kiě",
+          "gloss": "interrogare. reprehendere. regere ^ 朝 mane c 1 f 7 l 1 [also 袺 以衣貯之而執其衽於帶間也]"
+        },
+        "sbb": {
+          "pdf_page": 318,
+          "folio": "314",
+          "pos": "3_r1",
+          "rom": "Kiĕ̇ᶜ",
+          "gloss": "Son sacar, hazer que, apretar, obligar, instar a que lo diga. 1. Vén. Preguntar instantemente."
+        }
+      },
+      {
+        "hanzi": "哂",
+        "rom_sim": 1.0,
+        "gloss_sim": 0.102,
+        "leiden": {
+          "pdf_page": 210,
+          "folio": "206v-207r",
+          "pos": "L1",
+          "rom": "xìn",
+          "gloss": "Sonreirse. risilla dissimulada."
+        },
+        "sbb": {
+          "pdf_page": 597,
+          "folio": "591",
+          "pos": "1_r3",
+          "rom": "Xìn",
+          "gloss": "1. Puònᶜ. El Juizio final jusgar."
+        }
+      },
+      {
+        "hanzi": "緣",
+        "rom_sim": 1.0,
+        "gloss_sim": 0.107,
+        "leiden": {
+          "pdf_page": 79,
+          "folio": "f.76v-77r",
+          "pos": "R1",
+          "rom": "yên",
+          "gloss": "^ Kú causa. origen. dependencia."
+        },
+        "sbb": {
+          "pdf_page": 241,
+          "folio": "237",
+          "pos": "2_r4",
+          "rom": "Yén",
+          "gloss": "Ruedo, aforro al rededor de arriba abaxo. | circulus; [unclear: subduct.?]; circu~ circa; inferius"
+        }
+      },
+      {
+        "hanzi": "奰",
+        "rom_sim": 1.0,
+        "gloss_sim": 0.109,
+        "leiden": {
+          "pdf_page": 159,
+          "folio": "155v-156r",
+          "pos": "L1",
+          "rom": "pý",
+          "gloss": "Ca. grande robusta. enojarse. ~ hý ca. grande y fuerte. 怒 yè K. 24 f. 49"
+        },
+        "sbb": {
+          "pdf_page": 461,
+          "folio": "457",
+          "pos": "c1r1",
+          "rom": "Pí",
+          "gloss": "Asomadillo no del todo borracho ."
+        }
+      },
+      {
+        "hanzi": "掣",
+        "rom_sim": 0.857,
+        "gloss_sim": 0.109,
+        "leiden": {
+          "pdf_page": 25,
+          "folio": "f.22v-23r",
+          "pos": "R2",
+          "rom": "chě",
+          "gloss": "韃 ^ nomen cuiusdam Tartarorum § p 9; 蟄 蟲行毒也 c 1; 掣 抽取 yè"
+        },
+        "sbb": {
+          "pdf_page": 80,
+          "folio": "76",
+          "pos": "2_r4",
+          "rom": "Chěᶜ",
+          "gloss": "Pasar con presteça, o de improviso. ut relampago. l. ave, tirar del codo, moraliter nō dejar obrar."
+        }
+      },
+      {
+        "hanzi": "貲",
+        "rom_sim": 1.0,
+        "gloss_sim": 0.112,
+        "leiden": {
+          "pdf_page": 16,
+          "folio": "f.13v-14r",
+          "pos": "R2",
+          "rom": "çū",
+          "gloss": "Natural ^ chě naleza de la cosa ^ tŷ la essencia y sustª de la cosa ^ sě color nãal ^ Kēn el proprio ingenio ^ Kī alabar ^ pǒ ^ any po he c "
+        },
+        "sbb": {
+          "pdf_page": 53,
+          "folio": "49",
+          "pos": "1_r4",
+          "rom": "Çū˙",
+          "gloss": "Alajas lo necess.º lo devido."
+        }
+      },
+      {
+        "hanzi": "扆",
+        "rom_sim": 1.0,
+        "gloss_sim": 0.113,
+        "leiden": {
+          "pdf_page": 72,
+          "folio": "f.69v-70r",
+          "pos": "recto_col2",
+          "rom": "ȳ",
+          "gloss": "La vestis qua tchung hài id est virus regni administrat tcheou kung describitur sub rege tching vâng cum a regulis salutabatur tcheou Ký L4 "
+        },
+        "sbb": {
+          "pdf_page": 218,
+          "folio": "214",
+          "pos": "3_r4",
+          "rom": "ỳ",
+          "gloss": "Una silla redonda."
+        }
+      },
+      {
+        "hanzi": "仔",
+        "rom_sim": 1.0,
+        "gloss_sim": 0.116,
+        "leiden": {
+          "pdf_page": 17,
+          "folio": "f.14v-15r",
+          "pos": "L2",
+          "rom": "çù",
+          "gloss": "^ sŷ con tiento. con reparo. Sutil y menudamente ^ sŷ pǒ iào siĕ con tiento no lo derrames = particula q se pone en muchos noms ut vuēn çù E"
+        },
+        "sbb": {
+          "pdf_page": 55,
+          "folio": "51.",
+          "pos": "2_r2",
+          "rom": "Çù˙",
+          "gloss": "Part.ª que se pos pone a algunos nombres para ayudar les a su significacion v.g. yàn çù˙, escu=dilla. iten ātep.ta al sí-çù˙ sí quiere dezir"
+        }
+      },
+      {
+        "hanzi": "幾",
+        "rom_sim": 1.0,
+        "gloss_sim": 0.117,
+        "leiden": {
+          "pdf_page": 99,
+          "folio": "f.96v-97r",
+          "pos": "R1",
+          "rom": "Kỳ",
+          "gloss": "Quanto. quando. aliquis. ^ id. phis. ^ yáng quantas maneras. ^ xŷ lây q.do vendra. ^ hô quanto? ^ tō id. ^ Kó algunos. ^ çáo f. çù q.tas vez"
+        },
+        "sbb": {
+          "pdf_page": 297,
+          "folio": "293",
+          "pos": "2_r2",
+          "rom": "Kī",
+          "gloss": "Pò. 1. Cribo, criba = espuerta de basura. xāo. 1. Fuon. 1. Idem."
+        }
+      },
+      {
+        "hanzi": "己",
+        "rom_sim": 1.0,
+        "gloss_sim": 0.118,
+        "leiden": {
+          "pdf_page": 99,
+          "folio": "f.96v-97r",
+          "pos": "R1",
+          "rom": "Kỳ",
+          "gloss": "c.a q. toca a vno mismo. particular de cada vno. Sus annos."
+        },
+        "sbb": {
+          "pdf_page": 298,
+          "folio": "294",
+          "pos": "2_r3",
+          "rom": "Kì",
+          "gloss": "Çù. 1. Ipse. Idem, ipse, ad ipsemet."
+        }
+      },
+      {
+        "hanzi": "耒",
+        "rom_sim": 1.0,
+        "gloss_sim": 0.118,
+        "leiden": {
+          "pdf_page": 137,
+          "folio": "f. 133v-134r",
+          "pos": "L1",
+          "rom": "Lúy",
+          "gloss": "~ Ssú vn trillo p.a allanar las Sementeras. hě ~ despaturar deshormer Tiên trillo p.a las Sementeras. [left margin: 耜柄也 耕以起土 +15f16l10]"
+        },
+        "sbb": {
+          "pdf_page": 404,
+          "folio": "400",
+          "pos": "c3r3",
+          "rom": "Luì",
+          "gloss": "^. Sû. Rogativa, plegaria."
+        }
+      },
+      {
+        "hanzi": "信",
+        "rom_sim": 1.0,
+        "gloss_sim": 0.12,
+        "leiden": {
+          "pdf_page": 176,
+          "folio": "172v-173r",
+          "pos": "L2",
+          "rom": "Sín",
+          "gloss": "Creer. tī ^ creer de todo coraçon. ^ tě la virtud de la fe. ^ xě hě de verdad ^ dě verdad Solida y fiel. sīng ^ fiarse ^ jīn ministro de con"
+        },
+        "sbb": {
+          "pdf_page": 508,
+          "folio": "502.",
+          "pos": "2_r3",
+          "rom": "Sín",
+          "gloss": "Ký. Λ. Embiar nuevas escri=tas en villete &ª. Λ. Creer. Kò. Λ. Tỹ. Cosa creible V.g. palabras &ª. Hombre de verdad, solido, de credibilidad."
+        }
+      },
+      {
+        "hanzi": "找",
+        "rom_sim": 1.0,
+        "gloss_sim": 0.12,
+        "leiden": {
+          "pdf_page": 3,
+          "folio": "f.1r",
+          "pos": "R1",
+          "rom": "çào",
+          "gloss": "Embarcacion pa q vaia adelante ^ rempujarla ^ 望 mittere aliquem ad □ denarios quærere ^ ubi □ □"
+        },
+        "sbb": {
+          "pdf_page": 13,
+          "folio": "9",
+          "pos": "c3r3",
+          "rom": "Çào",
+          "gloss": "Color negra de luto."
+        }
+      },
+      {
+        "hanzi": "巢",
+        "rom_sim": 0.857,
+        "gloss_sim": 0.12,
+        "leiden": {
+          "pdf_page": 4,
+          "folio": "f.1v-2r",
+          "pos": "L1",
+          "rom": "çâo",
+          "gloss": "v. châo; auium nidi"
+        },
+        "sbb": {
+          "pdf_page": 28,
+          "folio": "24",
+          "pos": "1_r1",
+          "rom": "Çiâo",
+          "gloss": "Nido de paxaros, manosear. | tractare"
+        }
+      },
+      {
+        "hanzi": "摧",
+        "rom_sim": 0.857,
+        "gloss_sim": 0.121,
+        "leiden": {
+          "pdf_page": 18,
+          "folio": "f.15v-16r",
+          "pos": "L2",
+          "rom": "çūy",
+          "gloss": "沮 yè p 2 p 15 抑 yè 正 10 f 5"
+        },
+        "sbb": {
+          "pdf_page": 58,
+          "folio": "54.",
+          "pos": "3_r4",
+          "rom": "Çûi‘",
+          "gloss": "Deribar, desgajar, desgar=rar ut arbol, tripas, &ª"
+        }
+      },
+      {
+        "hanzi": "迢",
+        "rom_sim": 0.889,
+        "gloss_sim": 0.129,
+        "leiden": {
+          "pdf_page": 189,
+          "folio": "185v-186r",
+          "pos": "R2",
+          "rom": "Tiáo",
+          "gloss": "遠 yè p. [paired with 窵 遠 yè]"
+        },
+        "sbb": {
+          "pdf_page": 544,
+          "folio": "538",
+          "pos": "3_r2",
+          "rom": "Tiâo‘",
+          "gloss": "Cossa lexos, larga, ut camino . ʌ . Tŷ . Idem. | distans"
+        }
+      },
+      {
+        "hanzi": "杜",
+        "rom_sim": 1.0,
+        "gloss_sim": 0.13,
+        "leiden": {
+          "pdf_page": 195,
+          "folio": "191v-192r",
+          "pos": "L2",
+          "rom": "Tú",
+          "gloss": "^ Sě tapar. Entupir. Cerrar ut la puerta p.a q̃ no Entren. ^ 撰 [unclear] fictum v. g. Enventa c 4 f 15 [margin: 赤棠也 c 1 f 19 p 1]"
+        },
+        "sbb": {
+          "pdf_page": 559,
+          "folio": "553",
+          "pos": "3_r1",
+          "rom": "Tú",
+          "gloss": "^. Sĕ. Evitar, tapar."
+        }
+      },
+      {
+        "hanzi": "后",
+        "rom_sim": 1.0,
+        "gloss_sim": 0.131,
+        "leiden": {
+          "pdf_page": 56,
+          "folio": "f.53v-54r",
+          "pos": "recto_col2",
+          "rom": "heú",
+          "gloss": "id. vt s.a hoâng ^ Reyna. Kiūn ^ Rey. El mayor y cabeça de los Mand.es yuên ^ El mayor y ppal del pueblo. ^ miēn por la parte de atras. ^ de"
+        },
+        "sbb": {
+          "pdf_page": 170,
+          "folio": "166",
+          "pos": "2_r2",
+          "rom": "Heú",
+          "gloss": "Ydem et Reyna. hoâm."
+        }
+      },
+      {
+        "hanzi": "灑",
+        "rom_sim": 1.0,
+        "gloss_sim": 0.133,
+        "leiden": {
+          "pdf_page": 204,
+          "folio": "200v-201r",
+          "pos": "L2",
+          "rom": "xà",
+          "gloss": "regar rociar Esparzir ag.a ^ iùg mear. es hablar castam.te ^ 脫 est elogi.t debarrassé 天 p 8 f 4 灑 t 1"
+        },
+        "sbb": {
+          "pdf_page": 580,
+          "folio": "574",
+          "pos": "1_r3",
+          "rom": "Xà",
+          "gloss": "Ydem, quod infra."
+        }
+      },
+      {
+        "hanzi": "尋",
+        "rom_sim": 0.857,
+        "gloss_sim": 0.133,
+        "leiden": {
+          "pdf_page": 12,
+          "folio": "f.9v-10r",
+          "pos": "R1",
+          "rom": "çîn",
+          "gloss": "buscar ^ mĭ buscar lo perdido. Kān ^ buscar mirando por donde puede esta p Kīen ^ buscar y hallarle ^ sū buscar lo con la ymagination ^ xīn "
+        },
+        "sbb": {
+          "pdf_page": 41,
+          "folio": "37",
+          "pos": "3_r2",
+          "rom": "Çînᶜ",
+          "gloss": "Buscar = una braça."
+        }
+      }
+    ],
+    "leiden_only_hanzi_sample_50": [
+      "㝱",
+      "䁑",
+      "䛂",
+      "䛭",
+      "䯻",
+      "䰞",
+      "丟",
+      "並",
+      "么",
+      "亙",
+      "亞",
+      "什",
+      "仉",
+      "仕",
+      "仡",
+      "伻",
+      "似",
+      "伾",
+      "佔",
+      "佻",
+      "佽",
+      "侄",
+      "侉",
+      "侫",
+      "俐",
+      "俴",
+      "倐",
+      "倘",
+      "倞",
+      "倥",
+      "值",
+      "偄",
+      "偌",
+      "偟",
+      "偯",
+      "傒",
+      "傴",
+      "僩",
+      "僾",
+      "儇",
+      "儵",
+      "児",
+      "党",
+      "兩",
+      "内",
+      "冞",
+      "冩",
+      "冫",
+      "冰",
+      "冱"
+    ],
+    "sbb_only_hanzi_sample_50": [
+      "与",
+      "业",
+      "丢",
+      "乩",
+      "亜",
+      "仂",
+      "仌",
+      "佺",
+      "侊",
+      "俏",
+      "倉",
+      "借",
+      "値",
+      "偊",
+      "僛",
+      "僴",
+      "僺",
+      "儌",
+      "儳",
+      "再",
+      "冦",
+      "决",
+      "凓",
+      "刱",
+      "剥",
+      "劗",
+      "勲",
+      "匀",
+      "匵",
+      "却",
+      "厓",
+      "叅",
+      "吪",
+      "咒",
+      "哉",
+      "喨",
+      "嗟",
+      "噍",
+      "噯",
+      "嚵",
+      "囓",
+      "圝",
+      "圢",
+      "在",
+      "垾",
+      "堔",
+      "堘",
+      "堶",
+      "塩",
+      "壡"
+    ],
+    "wave8_crop_candidates_top40": [
+      {
+        "priority_category": "HANZI_SLIP_SAME_ROM_AND_GLOSS",
+        "score": 2.185,
+        "reason": "Same syllable 'iao' & high gloss match (sim=0.985) but Leiden='窔' vs SBB='宎'",
+        "leiden": {
+          "pdf_page": 77,
+          "folio": "f.74v-75r",
+          "pos": "L1",
+          "hanzi": "窔",
+          "rom": "yào",
+          "gloss": "Lugar obscuro de la Casa. retrete."
+        },
+        "sbb": {
+          "pdf_page": 230,
+          "folio": "226",
+          "pos": "1_r4",
+          "hanzi": "宎",
+          "rom": "Yaò",
+          "gloss": "Lugar obscuro de la cassa, retrete."
+        }
+      },
+      {
+        "priority_category": "HANZI_SLIP_SAME_ROM_AND_GLOSS",
+        "score": 2.138,
+        "reason": "Same syllable 'che' & high gloss match (sim=0.938) but Leiden='懾' vs SBB='慴'",
+        "leiden": {
+          "pdf_page": 25,
+          "folio": "f.22v-23r",
+          "pos": "R2",
+          "hanzi": "懾",
+          "rom": "chě",
+          "gloss": "gran miedo. pauor."
+        },
+        "sbb": {
+          "pdf_page": 79,
+          "folio": "75",
+          "pos": "3_r1",
+          "hanzi": "慴",
+          "rom": "Chě",
+          "gloss": "Gran miedo, pavor."
+        }
+      },
+      {
+        "priority_category": "HANZI_SLIP_SAME_ROM_AND_GLOSS",
+        "score": 2.129,
+        "reason": "Same syllable 'ien' & high gloss match (sim=0.929) but Leiden='灩' vs SBB='灧'",
+        "leiden": {
+          "pdf_page": 80,
+          "folio": "f.77v-78r",
+          "pos": "R1",
+          "hanzi": "灩",
+          "rom": "yén",
+          "gloss": "Resplandores viuos del agua."
+        },
+        "sbb": {
+          "pdf_page": 241,
+          "folio": "237",
+          "pos": "3_r2",
+          "hanzi": "灧",
+          "rom": "Yén",
+          "gloss": "Resplandores, o, visos del agua."
+        }
+      },
+      {
+        "priority_category": "HANZI_SLIP_SAME_ROM_AND_GLOSS",
+        "score": 2.101,
+        "reason": "Same syllable 'kuen' & high gloss match (sim=0.901) but Leiden='褌' vs SBB='裩'",
+        "leiden": {
+          "pdf_page": 122,
+          "folio": "insert tussen 118-119 (side B) + 119r",
+          "pos": "R2",
+          "hanzi": "褌",
+          "rom": "Kuēn",
+          "gloss": "faldas de los vestidos de las mugeres."
+        },
+        "sbb": {
+          "pdf_page": 363,
+          "folio": "359",
+          "pos": "c1r4",
+          "hanzi": "裩",
+          "rom": "Kuēn",
+          "gloss": "Falsas de los vestidos de muge=res."
+        }
+      },
+      {
+        "priority_category": "HANZI_SLIP_SAME_ROM_AND_GLOSS",
+        "score": 2.079,
+        "reason": "Same syllable 'li' & high gloss match (sim=0.879) but Leiden='盠' vs SBB='盭'",
+        "leiden": {
+          "pdf_page": 130,
+          "folio": "f. 126v-127r",
+          "pos": "L2",
+          "hanzi": "盠",
+          "rom": "Lý",
+          "gloss": "Discordes el int.or y el Ext.or"
+        },
+        "sbb": {
+          "pdf_page": 384,
+          "folio": "380",
+          "pos": "3_r2",
+          "hanzi": "盭",
+          "rom": "Lí",
+          "gloss": "Discordes el interior y el exterior."
+        }
+      },
+      {
+        "priority_category": "HANZI_SLIP_SAME_ROM_AND_GLOSS",
+        "score": 2.072,
+        "reason": "Same syllable 'pi' & high gloss match (sim=0.872) but Leiden='鞸' vs SBB='鞁'",
+        "leiden": {
+          "pdf_page": 159,
+          "folio": "155v-156r",
+          "pos": "L2",
+          "hanzi": "鞸",
+          "rom": "pý",
+          "gloss": "Kān ~ El coxinete o simile q. ponen sobre la silla del caballo."
+        },
+        "sbb": {
+          "pdf_page": 462,
+          "folio": "458",
+          "pos": "c2r4",
+          "hanzi": "鞁",
+          "rom": "Pí",
+          "gloss": "El coxin o simile que ponen sobre la silla del cavallo . Kān . ^ ."
+        }
+      },
+      {
+        "priority_category": "HANZI_SLIP_SAME_ROM_AND_GLOSS",
+        "score": 2.05,
+        "reason": "Same syllable 'chin' & high gloss match (sim=0.85) but Leiden='譖' vs SBB='讚'",
+        "leiden": {
+          "pdf_page": 33,
+          "folio": "f. 30v-31r",
+          "pos": "R2",
+          "hanzi": "譖",
+          "rom": "Chín",
+          "gloss": "Levantar falso = deshazer algo acabarlo"
+        },
+        "sbb": {
+          "pdf_page": 104,
+          "folio": "100",
+          "pos": "2_r4",
+          "hanzi": "讚",
+          "rom": "Chín",
+          "gloss": "Levantar falso, deshacer alg.º acabarse assi."
+        }
+      },
+      {
+        "priority_category": "HANZI_SLIP_SAME_ROM_AND_GLOSS",
+        "score": 2.049,
+        "reason": "Same syllable 'kao' & high gloss match (sim=0.849) but Leiden='橰' vs SBB='搞'",
+        "leiden": {
+          "pdf_page": 96,
+          "folio": "f.93v-94r",
+          "pos": "L1",
+          "hanzi": "橰",
+          "rom": "Kāo",
+          "gloss": "Tequin de caña p.a botar la Embarcacion."
+        },
+        "sbb": {
+          "pdf_page": 289,
+          "folio": "285",
+          "pos": "2_r2",
+          "hanzi": "搞",
+          "rom": "Kāo",
+          "gloss": "Tequin, caña para botar enbarcacion"
+        }
+      },
+      {
+        "priority_category": "HANZI_SLIP_SAME_ROM_AND_GLOSS",
+        "score": 2.033,
+        "reason": "Same syllable 'kien' & high gloss match (sim=0.833) but Leiden='譣' vs SBB='謇'",
+        "leiden": {
+          "pdf_page": 106,
+          "folio": "103v-104r",
+          "pos": "R1",
+          "hanzi": "譣",
+          "rom": "Kièn",
+          "gloss": "afligir angustia. Angustiar. [margin: 蹇]"
+        },
+        "sbb": {
+          "pdf_page": 320,
+          "folio": "316",
+          "pos": "3_r2",
+          "hanzi": "謇",
+          "rom": "Kièn",
+          "gloss": "Afligere, angustia, angustiar."
+        }
+      },
+      {
+        "priority_category": "HANZI_SLIP_SAME_ROM_AND_GLOSS",
+        "score": 2.031,
+        "reason": "Same syllable 'kuei' & high gloss match (sim=0.831) but Leiden='䯻' vs SBB='鬠'",
+        "leiden": {
+          "pdf_page": 120,
+          "folio": "117v-118r",
+          "pos": "R1",
+          "hanzi": "䯻",
+          "rom": "Kuéy",
+          "gloss": "vn adereço de Cabellos o tocado de mugeres."
+        },
+        "sbb": {
+          "pdf_page": 359,
+          "folio": "355",
+          "pos": "c3r3",
+          "hanzi": "鬠",
+          "rom": "Kuéi",
+          "gloss": "Un aderezo de cavellera o tocado de las mugeres."
+        }
+      },
+      {
+        "priority_category": "HANZI_SLIP_SAME_ROM_AND_GLOSS",
+        "score": 2.019,
+        "reason": "Same syllable 'iui' & high gloss match (sim=0.819) but Leiden='銳' vs SBB='鋭'",
+        "leiden": {
+          "pdf_page": 93,
+          "folio": "f.90v-91r",
+          "pos": "L1",
+          "hanzi": "銳",
+          "rom": "Júy",
+          "gloss": "Puntiagudo. afilado. agudo. El corte de Espada."
+        },
+        "sbb": {
+          "pdf_page": 281,
+          "folio": "277",
+          "pos": "1_r2",
+          "hanzi": "鋭",
+          "rom": "Juí",
+          "gloss": "Punti agudo. Affilado, agudo. El corte de la espada por ser agudo."
+        }
+      },
+      {
+        "priority_category": "HANZI_SLIP_SAME_ROM_AND_GLOSS",
+        "score": 2.0,
+        "reason": "Same syllable 'iao' & high gloss match (sim=0.8) but Leiden='么' vs SBB='幺'",
+        "leiden": {
+          "pdf_page": 76,
+          "folio": "f.73v-74r",
+          "pos": "R1",
+          "hanzi": "么",
+          "rom": "yāo",
+          "gloss": "Dado de vna pinta. diablillo. El maldicion Suya."
+        },
+        "sbb": {
+          "pdf_page": 228,
+          "folio": "224",
+          "pos": "1_r2",
+          "hanzi": "幺",
+          "rom": "Yaō",
+          "gloss": "Dado de una pinta, diablillo, es maldiçion. | cubus; unius maculae"
+        }
+      },
+      {
+        "priority_category": "HANZI_SLIP_SAME_ROM_AND_GLOSS",
+        "score": 1.997,
+        "reason": "Same syllable 'me' & high gloss match (sim=0.797) but Leiden='默' vs SBB='黙'",
+        "leiden": {
+          "pdf_page": 140,
+          "folio": "f. 136v-137r",
+          "pos": "L1",
+          "hanzi": "默",
+          "rom": "Mě",
+          "gloss": "Callar. pensar. ~ Kàn inspiracion ~ xý reuelacion. ~ Siàng meditar contemplar. [left margin: 簡重也 17f19]"
+        },
+        "sbb": {
+          "pdf_page": 413,
+          "folio": "409",
+          "pos": "c2r2",
+          "hanzi": "黙",
+          "rom": "Mĕ",
+          "gloss": "Callar, pensar = ^. Càn. Inspiracion = ^. Xí. Revelacion ^. Siàm. Contemplar meditar."
+        }
+      },
+      {
+        "priority_category": "HANZI_SLIP_SAME_ROM_AND_GLOSS",
+        "score": 1.993,
+        "reason": "Same syllable 'tien' & high gloss match (sim=0.793) but Leiden='巓' vs SBB='巔'",
+        "leiden": {
+          "pdf_page": 191,
+          "folio": "187v-188r",
+          "pos": "R1",
+          "hanzi": "巓",
+          "rom": "Tiēn",
+          "gloss": "xān ^ la Cumbre del monte."
+        },
+        "sbb": {
+          "pdf_page": 549,
+          "folio": "543",
+          "pos": "2_r2",
+          "hanzi": "巔",
+          "rom": "Tiēn",
+          "gloss": "Principio = Xān . ʌ . La cumbre de el monte."
+        }
+      },
+      {
+        "priority_category": "HANZI_SLIP_SAME_ROM_AND_GLOSS",
+        "score": 1.992,
+        "reason": "Same syllable 'io' & high gloss match (sim=0.792) but Leiden='棫' vs SBB='稢'",
+        "leiden": {
+          "pdf_page": 84,
+          "folio": "f.81v-82r",
+          "pos": "R1",
+          "hanzi": "棫",
+          "rom": "yŏ",
+          "gloss": "vna yerba particular."
+        },
+        "sbb": {
+          "pdf_page": 255,
+          "folio": "251",
+          "pos": "c1r4",
+          "hanzi": "稢",
+          "rom": "Yŏ",
+          "gloss": "Un çacate o yerba particular."
+        }
+      },
+      {
+        "priority_category": "HANZI_SLIP_SAME_ROM_AND_GLOSS",
+        "score": 1.983,
+        "reason": "Same syllable 'kiuen' & high gloss match (sim=0.783) but Leiden='羂' vs SBB='罥'",
+        "leiden": {
+          "pdf_page": 113,
+          "folio": "110v-111r",
+          "pos": "R2",
+          "hanzi": "羂",
+          "rom": "Kiuén",
+          "gloss": "Laço o Laçada coger con laço."
+        },
+        "sbb": {
+          "pdf_page": 342,
+          "folio": "338",
+          "pos": "3_r4",
+          "hanzi": "罥",
+          "rom": "Kiuén",
+          "gloss": "Laço, o laçada, coger assi con lazo. | laqueus"
+        }
+      },
+      {
+        "priority_category": "HANZI_SLIP_SAME_ROM_AND_GLOSS",
+        "score": 1.98,
+        "reason": "Same syllable 'kao' & high gloss match (sim=0.78) but Leiden='槀' vs SBB='稾'",
+        "leiden": {
+          "pdf_page": 96,
+          "folio": "f.93v-94r",
+          "pos": "L2",
+          "hanzi": "槀",
+          "rom": "Kaò",
+          "gloss": "Minuta. Borrador en q. se Escriue o p.a Escriuir en limpio."
+        },
+        "sbb": {
+          "pdf_page": 289,
+          "folio": "285",
+          "pos": "3_r4",
+          "hanzi": "稾",
+          "rom": "Kào",
+          "gloss": "Minuta, borrador, en que se escrive. Chàoᶜ. 1. Escrivir en borrador."
+        }
+      },
+      {
+        "priority_category": "HANZI_SLIP_SAME_ROM_AND_GLOSS",
+        "score": 1.98,
+        "reason": "Same syllable 'lui' & high gloss match (sim=0.78) but Leiden='檑' vs SBB='櫑'",
+        "leiden": {
+          "pdf_page": 137,
+          "folio": "f. 133v-134r",
+          "pos": "L1",
+          "hanzi": "檑",
+          "rom": "Lúy",
+          "gloss": "Kù atambor o Simile p.a Señalar los quartos de la guardia."
+        },
+        "sbb": {
+          "pdf_page": 405,
+          "folio": "401",
+          "pos": "c3r2",
+          "hanzi": "櫑",
+          "rom": "Luí",
+          "gloss": "Un tambor vel simile (señal de los quartos de la guardia) tocarle. ^. Kù."
+        }
+      },
+      {
+        "priority_category": "HANZI_SLIP_SAME_ROM_AND_GLOSS",
+        "score": 1.971,
+        "reason": "Same syllable 'ko' & high gloss match (sim=0.771) but Leiden='鞈' vs SBB='韐'",
+        "leiden": {
+          "pdf_page": 116,
+          "folio": "113v-114r",
+          "pos": "L1",
+          "hanzi": "鞈",
+          "rom": "Kŏ",
+          "gloss": "vn vestido militar. Cuero o Coleto."
+        },
+        "sbb": {
+          "pdf_page": 348,
+          "folio": "344",
+          "pos": "1_r1",
+          "hanzi": "韐",
+          "rom": "Kŏ",
+          "gloss": "Un vestido de soldados cuero o coleto"
+        }
+      },
+      {
+        "priority_category": "HANZI_SLIP_SAME_ROM_AND_GLOSS",
+        "score": 1.968,
+        "reason": "Same syllable 'ma' & high gloss match (sim=0.768) but Leiden='痲' vs SBB='痳'",
+        "leiden": {
+          "pdf_page": 138,
+          "folio": "f. 134v-135r",
+          "pos": "L2",
+          "hanzi": "痲",
+          "rom": "Mâ",
+          "gloss": "Sarampion. ~ tièn pecas pecoso ~ chū salir le Sarampion ~ pý Entumecerse calambre."
+        },
+        "sbb": {
+          "pdf_page": 409,
+          "folio": "405",
+          "pos": "c1r4",
+          "hanzi": "痳",
+          "rom": "Mâ",
+          "gloss": "Sarampion, pecas = ^. Liên. Pecoso, pecas. Chū. ^. Sarampion salir. = ^. Pí. Entomecerse, calambre."
+        }
+      },
+      {
+        "priority_category": "HANZI_SLIP_SAME_ROM_AND_GLOSS",
+        "score": 1.965,
+        "reason": "Same syllable 'keu' & high gloss match (sim=0.765) but Leiden='耇' vs SBB='耉'",
+        "leiden": {
+          "pdf_page": 98,
+          "folio": "f.95v-96r",
+          "pos": "L2",
+          "hanzi": "耇",
+          "rom": "Keù",
+          "gloss": "De mucha Edad. de Edad decrepita vt de 80 años y p.a arriba."
+        },
+        "sbb": {
+          "pdf_page": 295,
+          "folio": "291.",
+          "pos": "1_r2",
+          "hanzi": "耉",
+          "rom": "Keù",
+          "gloss": "De mucha edad, de decrepita. Ut de 80. 100. años."
+        }
+      },
+      {
+        "priority_category": "HANZI_SLIP_SAME_ROM_AND_GLOSS",
+        "score": 1.962,
+        "reason": "Same syllable 'mo' & high gloss match (sim=0.762) but Leiden='麼' vs SBB='麽'",
+        "leiden": {
+          "pdf_page": 143,
+          "folio": "f. 139v-140r",
+          "pos": "R2",
+          "hanzi": "麼",
+          "rom": "Mô",
+          "gloss": "xîn ~ que c.a? que ay? que quieres como. iāo ~ vna nonada"
+        },
+        "sbb": {
+          "pdf_page": 424,
+          "folio": "420",
+          "pos": "c2r4",
+          "hanzi": "麽",
+          "rom": "Mô",
+          "gloss": "Como? Xín mò. Que cossa? que ay? que quieres? Yaō. ^. Una nadada."
+        }
+      },
+      {
+        "priority_category": "HANZI_SLIP_SAME_ROM_AND_GLOSS",
+        "score": 1.947,
+        "reason": "Same syllable 'keu' & high gloss match (sim=0.747) but Leiden='褠' vs SBB='鞲'",
+        "leiden": {
+          "pdf_page": 98,
+          "folio": "f.95v-96r",
+          "pos": "L1",
+          "hanzi": "褠",
+          "rom": "Keū",
+          "gloss": "Linterna de bexuco. Entoldar por el frio la Casa."
+        },
+        "sbb": {
+          "pdf_page": 294,
+          "folio": "290",
+          "pos": "2_r3",
+          "hanzi": "鞲",
+          "rom": "Keū",
+          "gloss": "Entoldar por el frio, la casa."
+        }
+      },
+      {
+        "priority_category": "HANZI_SLIP_SAME_ROM_AND_GLOSS",
+        "score": 1.94,
+        "reason": "Same syllable 'cu' & high gloss match (sim=0.74) but Leiden='眥 / 睚' vs SBB='眦'",
+        "leiden": {
+          "pdf_page": 17,
+          "folio": "f.14v-15r",
+          "pos": "R1",
+          "hanzi": "眥 / 睚",
+          "rom": "çú",
+          "gloss": "Parpago de los ojos. las pestañas; no los pelos le coin de l'œil"
+        },
+        "sbb": {
+          "pdf_page": 56,
+          "folio": "52.",
+          "pos": "1_r4",
+          "hanzi": "眦",
+          "rom": "Çú˙.",
+          "gloss": "Parparo de los ojos las pesta=ñas o pestañas no los pelos. | palpebra"
+        }
+      },
+      {
+        "priority_category": "HANZI_SLIP_SAME_ROM_AND_GLOSS",
+        "score": 1.94,
+        "reason": "Same syllable 'li' & high gloss match (sim=0.74) but Leiden='縭' vs SBB='褵'",
+        "leiden": {
+          "pdf_page": 129,
+          "folio": "f. 125v-126r",
+          "pos": "L2",
+          "hanzi": "縭",
+          "rom": "Lŷ",
+          "gloss": "Kiě ~ vna Cinta q. ata la madre a su hija en Señal del cuydado q. ha de tener de Su casa. 結 ~ c5f2 sponsalia 110f7"
+        },
+        "sbb": {
+          "pdf_page": 380,
+          "folio": "376",
+          "pos": "3_r4",
+          "hanzi": "褵",
+          "rom": "Lî",
+          "gloss": "Una çinta que ata la m.e a la hija, señal del cuidado, que ha de tener de su cassa. Kiĕ. 1. | cingulum"
+        }
+      },
+      {
+        "priority_category": "ROMANIZATION_DIVERGENCE_SAME_HANZI_GLOSS",
+        "score": 1.81,
+        "reason": "Same Hanzi '栱' & gloss (sim=0.955) but divergent rom (Leiden='Kùng' vs SBB='Kùm l. Kuem', sim=0.286)",
+        "leiden": {
+          "pdf_page": 123,
+          "folio": "119v-120r",
+          "pos": "R1",
+          "rom": "Kùng",
+          "gloss": "Capiteles. Los canes a do asientan las llaves"
+        },
+        "sbb": {
+          "pdf_page": 365,
+          "folio": "361",
+          "pos": "c3r3",
+          "rom": "Kùm l. Kuem",
+          "gloss": "Capiteles, los canes a do assentar las llaves."
+        }
+      },
+      {
+        "priority_category": "ROMANIZATION_DIVERGENCE_SAME_HANZI_GLOSS",
+        "score": 1.782,
+        "reason": "Same Hanzi '空' & gloss (sim=1.0) but divergent rom (Leiden='c\\ Kùng' vs SBB='Kùmᶜ', sim=0.364)",
+        "leiden": {
+          "pdf_page": 124,
+          "folio": "120v-121r",
+          "pos": "L1",
+          "rom": "c\\ Kùng",
+          "gloss": "agujeros."
+        },
+        "sbb": {
+          "pdf_page": 366,
+          "folio": "362",
+          "pos": "c3r3",
+          "rom": "Kùmᶜ",
+          "gloss": "Agujeros."
+        }
+      },
+      {
+        "priority_category": "ROMANIZATION_DIVERGENCE_SAME_HANZI_GLOSS",
+        "score": 1.76,
+        "reason": "Same Hanzi '緩' & gloss (sim=1.0) but divergent rom (Leiden='huón' vs SBB='Hoàn f / Hoan', sim=0.4)",
+        "leiden": {
+          "pdf_page": 72,
+          "folio": "f.69v-70r",
+          "pos": "recto_col1",
+          "rom": "huón",
+          "gloss": "Detencion. Dilacion."
+        },
+        "sbb": {
+          "pdf_page": 203,
+          "folio": "199",
+          "pos": "1_r2",
+          "rom": "Hoàn f / Hoan",
+          "gloss": "Detençion, dilaçion."
+        }
+      },
+      {
+        "priority_category": "ROMANIZATION_DIVERGENCE_SAME_HANZI_GLOSS",
+        "score": 1.755,
+        "reason": "Same Hanzi '檠' & gloss (sim=0.987) but divergent rom (Leiden='c^ Kîng' vs SBB='Kîmᶜ', sim=0.4)",
+        "leiden": {
+          "pdf_page": 109,
+          "folio": "106v-107r",
+          "pos": "L2",
+          "rom": "c^ Kîng",
+          "gloss": "asiento del Candil a modo de Candelero."
+        },
+        "sbb": {
+          "pdf_page": 329,
+          "folio": "325",
+          "pos": "2_r1",
+          "rom": "Kîmᶜ",
+          "gloss": "Asiento del candil a modo de can=delero."
+        }
+      },
+      {
+        "priority_category": "ROMANIZATION_DIVERGENCE_SAME_HANZI_GLOSS",
+        "score": 1.742,
+        "reason": "Same Hanzi '鶯' & gloss (sim=0.955) but divergent rom (Leiden='ȳng' vs SBB='Im̄', sim=0.4)",
+        "leiden": {
+          "pdf_page": 82,
+          "folio": "f.79v-80r",
+          "pos": "L1",
+          "rom": "ȳng",
+          "gloss": "vn paxaro muy amarillo"
+        },
+        "sbb": {
+          "pdf_page": 246,
+          "folio": "242",
+          "pos": "3_r1",
+          "rom": "Im̄",
+          "gloss": "Un paxaro muy amarillo."
+        }
+      },
+      {
+        "priority_category": "ROMANIZATION_DIVERGENCE_SAME_HANZI_GLOSS",
+        "score": 1.734,
+        "reason": "Same Hanzi '悾' & gloss (sim=1.0) but divergent rom (Leiden='c/ Kūng' vs SBB='Kūmᶜ l. Kuēmᶜ', sim=0.444)",
+        "leiden": {
+          "pdf_page": 123,
+          "folio": "119v-120r",
+          "pos": "R2",
+          "rom": "c/ Kūng",
+          "gloss": "Lerdo. rudo. ignorante"
+        },
+        "sbb": {
+          "pdf_page": 366,
+          "folio": "362",
+          "pos": "c2r4",
+          "rom": "Kūmᶜ l. Kuēmᶜ",
+          "gloss": "Lerdo, rudo, ignorante."
+        }
+      },
+      {
+        "priority_category": "ROMANIZATION_DIVERGENCE_SAME_HANZI_GLOSS",
+        "score": 1.723,
+        "reason": "Same Hanzi '蟬' & gloss (sim=1.0) but divergent rom (Leiden='xên' vs SBB='Xên ʃ Xiên', sim=0.462)",
+        "leiden": {
+          "pdf_page": 207,
+          "folio": "203v-204r",
+          "pos": "L1",
+          "rom": "xên",
+          "gloss": "^ çù La Cigarra."
+        },
+        "sbb": {
+          "pdf_page": 588,
+          "folio": "582",
+          "pos": "1_r3",
+          "rom": "Xên ʃ Xiên",
+          "gloss": "ʌ. Çù. La cigarra."
+        }
+      },
+      {
+        "priority_category": "ROMANIZATION_DIVERGENCE_SAME_HANZI_GLOSS",
+        "score": 1.7,
+        "reason": "Same Hanzi '僮' & gloss (sim=1.0) but divergent rom (Leiden='[Tûng]' vs SBB='Tûᶜm', sim=0.5)",
+        "leiden": {
+          "pdf_page": 197,
+          "folio": "193v-194r",
+          "pos": "L2",
+          "rom": "[Tûng]",
+          "gloss": "^ pǒ. Esclavo."
+        },
+        "sbb": {
+          "pdf_page": 564,
+          "folio": "558",
+          "pos": "2_r4",
+          "rom": "Tûᶜm",
+          "gloss": "^. Pŏ. Esclavo."
+        }
+      },
+      {
+        "priority_category": "ROMANIZATION_DIVERGENCE_SAME_HANZI_GLOSS",
+        "score": 1.7,
+        "reason": "Same Hanzi '凊' & gloss (sim=1.0) but divergent rom (Leiden='çíng' vs SBB='Çímᶜ', sim=0.5)",
+        "leiden": {
+          "pdf_page": 11,
+          "folio": "f.8v-9r",
+          "pos": "R2",
+          "rom": "çíng",
+          "gloss": "Mucho fresco frio."
+        },
+        "sbb": {
+          "pdf_page": 40,
+          "folio": "36",
+          "pos": "1_r1",
+          "rom": "Çímᶜ",
+          "gloss": "Mucho fresco, frio."
+        }
+      },
+      {
+        "priority_category": "ROMANIZATION_DIVERGENCE_SAME_HANZI_GLOSS",
+        "score": 1.7,
+        "reason": "Same Hanzi '崢' & gloss (sim=1.0) but divergent rom (Leiden='çēng' vs SBB='Çēmᶜ', sim=0.5)",
+        "leiden": {
+          "pdf_page": 5,
+          "folio": "f.2v-3r",
+          "pos": "L2",
+          "rom": "çēng",
+          "gloss": "monte alto"
+        },
+        "sbb": {
+          "pdf_page": 19,
+          "folio": "15",
+          "pos": "c1r4",
+          "rom": "Çēmᶜ",
+          "gloss": "Monte alto."
+        }
+      },
+      {
+        "priority_category": "ROMANIZATION_DIVERGENCE_SAME_HANZI_GLOSS",
+        "score": 1.7,
+        "reason": "Same Hanzi '遒' & gloss (sim=1.0) but divergent rom (Leiden='çîeu' vs SBB='Çiêuᶜ ('t siêu)', sim=0.5)",
+        "leiden": {
+          "pdf_page": 11,
+          "folio": "f.8v-9r",
+          "pos": "L1",
+          "rom": "çîeu",
+          "gloss": "^ de fortaleza valiente"
+        },
+        "sbb": {
+          "pdf_page": 38,
+          "folio": "34",
+          "pos": "1_r3",
+          "rom": "Çiêuᶜ ('t siêu)",
+          "gloss": "De fortaleza valiente."
+        }
+      },
+      {
+        "priority_category": "ROMANIZATION_DIVERGENCE_SAME_HANZI_GLOSS",
+        "score": 1.696,
+        "reason": "Same Hanzi '劻' & gloss (sim=0.99) but divergent rom (Leiden='c/ Kuāng' vs SBB='Kuāmᶜ', sim=0.5)",
+        "leiden": {
+          "pdf_page": 119,
+          "folio": "116v-117r",
+          "pos": "L2",
+          "rom": "c/ Kuāng",
+          "gloss": "hazer las cosas del Rey con diligencia y firmeça."
+        },
+        "sbb": {
+          "pdf_page": 356,
+          "folio": "352",
+          "pos": "c2r1",
+          "rom": "Kuāmᶜ",
+          "gloss": "Hazer las cossas del Rey con diligençia, y firmeça."
+        }
+      },
+      {
+        "priority_category": "ROMANIZATION_DIVERGENCE_SAME_HANZI_GLOSS",
+        "score": 1.686,
+        "reason": "Same Hanzi '恇' & gloss (sim=0.966) but divergent rom (Leiden='c/ Kuāng' vs SBB='Kuāmᶜ', sim=0.5)",
+        "leiden": {
+          "pdf_page": 119,
+          "folio": "116v-117r",
+          "pos": "L2",
+          "rom": "c/ Kuāng",
+          "gloss": "de poco Esfuerço y animo. temeroso. pusilanime."
+        },
+        "sbb": {
+          "pdf_page": 356,
+          "folio": "352",
+          "pos": "c1r4",
+          "rom": "Kuāmᶜ",
+          "gloss": "De poco esfuerzo, y animo, temero=so, pusilanime."
+        }
+      },
+      {
+        "priority_category": "ROMANIZATION_DIVERGENCE_SAME_HANZI_GLOSS",
+        "score": 1.686,
+        "reason": "Same Hanzi '樅' & gloss (sim=0.965) but divergent rom (Leiden='çūng' vs SBB='Çūm‘', sim=0.5)",
+        "leiden": {
+          "pdf_page": 19,
+          "folio": "f.16v-17r",
+          "pos": "R1",
+          "rom": "çūng",
+          "gloss": "Lugar en q ponen sus instrumentos musicos."
+        },
+        "sbb": {
+          "pdf_page": 61,
+          "folio": "57",
+          "pos": "3_r4",
+          "rom": "Çūm‘",
+          "gloss": "Lugar en que ponen sus in=strumentos musicos."
+        }
+      },
+      {
+        "priority_category": "ROMANIZATION_DIVERGENCE_SAME_HANZI_GLOSS",
+        "score": 1.685,
+        "reason": "Same Hanzi '惚' & gloss (sim=0.963) but divergent rom (Leiden='hǒ' vs SBB='°Hŏ Huŏ', sim=0.5)",
+        "leiden": {
+          "pdf_page": 66,
+          "folio": "f.63v-64r",
+          "pos": "verso_col2",
+          "rom": "hǒ",
+          "gloss": "Desconocer hazer sin reparo. Sin tantear lo."
+        },
+        "sbb": {
+          "pdf_page": 197,
+          "folio": "193",
+          "pos": "3_r4",
+          "rom": "°Hŏ Huŏ",
+          "gloss": "Desconoçer, hazer sin reparo sin tantear."
+        }
+      }
+    ]
+  }
+}

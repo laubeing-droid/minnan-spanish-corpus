@@ -1,0 +1,4195 @@
+{
+  "audit_loop": "Loop 3 — Full-Corpus Hokkien Romanization Syllable-Frequency Anomaly Radar",
+  "reference_only_policy": "Campbell Amoy Dictionary (_external_refs/campbell_amoy/main.csv) used STRICTLY as read-only reference; zero diplomatic ink overwritten.",
+  "campbell_reference_stats": {
+    "csv_rows": 24385,
+    "unique_poj_syllables": 1208,
+    "unique_tailo_syllables": 888,
+    "unique_combined_ref_syllables": 1524
+  },
+  "corpus_totals": {
+    "total_alpha_syllable_tokens": 60148,
+    "unique_base_syllables": 4223,
+    "unique_surface_forms": 11485,
+    "campbell_ref_attested_types": 1183,
+    "campbell_ref_attested_type_pct": 28.01,
+    "campbell_ref_attested_tokens": 51797,
+    "campbell_ref_attested_token_pct": 86.12,
+    "total_flagged_anomaly_types": 2160,
+    "high_priority_anomalies_score_ge_90": 927,
+    "medium_priority_anomalies_score_60_89": 1176
+  },
+  "per_source_summary": {
+    "DHS": {
+      "pages": 1103,
+      "entries": 21211,
+      "tokens": 45438,
+      "unique_base_syllables": 3684,
+      "alpha_syllable_tokens": 45426,
+      "singleton_types": 2340,
+      "campbell_ref_token_coverage_pct": 85.65,
+      "top_15_syllables": [
+        [
+          "chu",
+          430
+        ],
+        [
+          "chiu",
+          393
+        ],
+        [
+          "tau",
+          374
+        ],
+        [
+          "chia",
+          372
+        ],
+        [
+          "chy",
+          369
+        ],
+        [
+          "su",
+          361
+        ],
+        [
+          "lang",
+          355
+        ],
+        [
+          "cu",
+          348
+        ],
+        [
+          "ca",
+          339
+        ],
+        [
+          "quy",
+          333
+        ],
+        [
+          "sy",
+          332
+        ],
+        [
+          "che",
+          326
+        ],
+        [
+          "cheng",
+          325
+        ],
+        [
+          "co",
+          303
+        ],
+        [
+          "lo",
+          300
+        ]
+      ]
+    },
+    "02_UB_Ms1027": {
+      "pages": 122,
+      "entries": 1284,
+      "tokens": 3197,
+      "unique_base_syllables": 279,
+      "alpha_syllable_tokens": 3197,
+      "singleton_types": 83,
+      "campbell_ref_token_coverage_pct": 96.37,
+      "top_15_syllables": [
+        [
+          "si",
+          207
+        ],
+        [
+          "pe",
+          183
+        ],
+        [
+          "chap",
+          178
+        ],
+        [
+          "chit",
+          116
+        ],
+        [
+          "cheg",
+          113
+        ],
+        [
+          "xi",
+          94
+        ],
+        [
+          "sy",
+          83
+        ],
+        [
+          "sa",
+          71
+        ],
+        [
+          "cau",
+          68
+        ],
+        [
+          "gou",
+          64
+        ],
+        [
+          "ban",
+          63
+        ],
+        [
+          "gua",
+          59
+        ],
+        [
+          "gue",
+          54
+        ],
+        [
+          "lu",
+          54
+        ],
+        [
+          "no",
+          50
+        ]
+      ]
+    },
+    "HAB_14vols": {
+      "pages": 461,
+      "entries": 0,
+      "tokens": 0,
+      "phonetic_hanzi_entries": 904,
+      "unique_base_syllables": 0,
+      "alpha_syllable_tokens": 0,
+      "singleton_types": 0,
+      "campbell_ref_token_coverage_pct": 0.0,
+      "top_15_syllables": []
+    },
+    "22_AUST_Tomo211": {
+      "pages": 10,
+      "entries": 336,
+      "tokens": 3550,
+      "unique_base_syllables": 374,
+      "alpha_syllable_tokens": 3550,
+      "singleton_types": 103,
+      "campbell_ref_token_coverage_pct": 84.85,
+      "top_15_syllables": [
+        [
+          "si",
+          144
+        ],
+        [
+          "lang",
+          143
+        ],
+        [
+          "r",
+          137
+        ],
+        [
+          "lu",
+          120
+        ],
+        [
+          "ge",
+          98
+        ],
+        [
+          "a",
+          82
+        ],
+        [
+          "chu",
+          78
+        ],
+        [
+          "su",
+          70
+        ],
+        [
+          "y",
+          68
+        ],
+        [
+          "bo",
+          68
+        ],
+        [
+          "sin",
+          66
+        ],
+        [
+          "gua",
+          65
+        ],
+        [
+          "tien",
+          58
+        ],
+        [
+          "chey",
+          56
+        ],
+        [
+          "tey",
+          54
+        ]
+      ]
+    },
+    "B05_AUST_Tomo214Bis": {
+      "pages": 10,
+      "entries": 230,
+      "tokens": 433,
+      "unique_base_syllables": 193,
+      "alpha_syllable_tokens": 433,
+      "singleton_types": 98,
+      "campbell_ref_token_coverage_pct": 89.84,
+      "top_15_syllables": [
+        [
+          "teng",
+          13
+        ],
+        [
+          "chio",
+          11
+        ],
+        [
+          "tay",
+          11
+        ],
+        [
+          "sy",
+          10
+        ],
+        [
+          "vn",
+          9
+        ],
+        [
+          "chuy",
+          9
+        ],
+        [
+          "tung",
+          7
+        ],
+        [
+          "cheng",
+          6
+        ],
+        [
+          "chu",
+          6
+        ],
+        [
+          "cuan",
+          6
+        ],
+        [
+          "hun",
+          5
+        ],
+        [
+          "han",
+          5
+        ],
+        [
+          "lang",
+          5
+        ],
+        [
+          "te",
+          5
+        ],
+        [
+          "gy",
+          5
+        ]
+      ]
+    },
+    "B06_AUST_Tomo216": {
+      "pages": 20,
+      "entries": 988,
+      "tokens": 1895,
+      "unique_base_syllables": 446,
+      "alpha_syllable_tokens": 1895,
+      "singleton_types": 166,
+      "campbell_ref_token_coverage_pct": 87.28,
+      "top_15_syllables": [
+        [
+          "qy",
+          31
+        ],
+        [
+          "chuy",
+          29
+        ],
+        [
+          "chu",
+          29
+        ],
+        [
+          "sy",
+          23
+        ],
+        [
+          "po",
+          23
+        ],
+        [
+          "chia",
+          22
+        ],
+        [
+          "hy",
+          22
+        ],
+        [
+          "cuy",
+          21
+        ],
+        [
+          "chy",
+          21
+        ],
+        [
+          "su",
+          20
+        ],
+        [
+          "lang",
+          19
+        ],
+        [
+          "cua",
+          19
+        ],
+        [
+          "cheng",
+          19
+        ],
+        [
+          "teng",
+          18
+        ],
+        [
+          "tay",
+          18
+        ]
+      ]
+    },
+    "B12_Dyer_1838": {
+      "pages": 81,
+      "entries": 2748,
+      "tokens": 5647,
+      "unique_base_syllables": 549,
+      "alpha_syllable_tokens": 5647,
+      "singleton_types": 60,
+      "campbell_ref_token_coverage_pct": 84.19,
+      "top_15_syllables": [
+        [
+          "thaou",
+          92
+        ],
+        [
+          "se",
+          89
+        ],
+        [
+          "a",
+          81
+        ],
+        [
+          "seo",
+          60
+        ],
+        [
+          "chew",
+          58
+        ],
+        [
+          "tshe",
+          52
+        ],
+        [
+          "tshae",
+          49
+        ],
+        [
+          "bo",
+          49
+        ],
+        [
+          "to",
+          46
+        ],
+        [
+          "lo",
+          45
+        ],
+        [
+          "ka",
+          45
+        ],
+        [
+          "ke",
+          44
+        ],
+        [
+          "aou",
+          41
+        ],
+        [
+          "khe",
+          40
+        ],
+        [
+          "tsheng",
+          39
+        ]
+      ]
+    }
+  },
+  "cross_source_base_syllable_overlap": {
+    "DHS": {
+      "DHS": 3684,
+      "02_UB_Ms1027": 238,
+      "22_AUST_Tomo211": 278,
+      "B05_AUST_Tomo214Bis": 180,
+      "B06_AUST_Tomo216": 389,
+      "B12_Dyer_1838": 197
+    },
+    "02_UB_Ms1027": {
+      "DHS": 238,
+      "02_UB_Ms1027": 279,
+      "22_AUST_Tomo211": 150,
+      "B05_AUST_Tomo214Bis": 90,
+      "B06_AUST_Tomo216": 164,
+      "B12_Dyer_1838": 88
+    },
+    "22_AUST_Tomo211": {
+      "DHS": 278,
+      "02_UB_Ms1027": 150,
+      "22_AUST_Tomo211": 374,
+      "B05_AUST_Tomo214Bis": 99,
+      "B06_AUST_Tomo216": 165,
+      "B12_Dyer_1838": 88
+    },
+    "B05_AUST_Tomo214Bis": {
+      "DHS": 180,
+      "02_UB_Ms1027": 90,
+      "22_AUST_Tomo211": 99,
+      "B05_AUST_Tomo214Bis": 193,
+      "B06_AUST_Tomo216": 156,
+      "B12_Dyer_1838": 67
+    },
+    "B06_AUST_Tomo216": {
+      "DHS": 389,
+      "02_UB_Ms1027": 164,
+      "22_AUST_Tomo211": 165,
+      "B05_AUST_Tomo214Bis": 156,
+      "B06_AUST_Tomo216": 446,
+      "B12_Dyer_1838": 121
+    },
+    "B12_Dyer_1838": {
+      "DHS": 197,
+      "02_UB_Ms1027": 88,
+      "22_AUST_Tomo211": 88,
+      "B05_AUST_Tomo214Bis": 67,
+      "B06_AUST_Tomo216": 121,
+      "B12_Dyer_1838": 549
+    }
+  },
+  "anomaly_counts_by_reason": {
+    "FAILS_HOKKIEN_PHONOTACTICS": 2090,
+    "OVERLONG_TOKEN_LEN": 381,
+    "ILLEGAL_HOKKIEN_CODA": 364,
+    "ILLEGAL_HOKKIEN_INITIAL": 286,
+    "IMPOSSIBLE_CONSONANT_CLUSTER": 143,
+    "NO_VOWEL_NON_NASAL": 42,
+    "MIXED_CJK_LATIN_TOKEN": 11,
+    "SPANISH_LATIN_DOCTRINAL_LOANWORD": 9,
+    "EXPLICIT_UNCLEAR_GLYPH": 7,
+    "STRAY_DIGIT_IN_SYLLABLE": 2
+  },
+  "anomaly_counts_by_source": {
+    "DHS": 2036,
+    "22_AUST_Tomo211": 73,
+    "B06_AUST_Tomo216": 28,
+    "B12_Dyer_1838": 19,
+    "02_UB_Ms1027": 15,
+    "B05_AUST_Tomo214Bis": 10
+  },
+  "top_150_wave8_crop_candidates": [
+    {
+      "base_syllable": "gzg",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 195,
+      "reasons": [
+        "STRAY_DIGIT_IN_SYLLABLE",
+        "NO_VOWEL_NON_NASAL",
+        "IMPOSSIBLE_CONSONANT_CLUSTER:gzg",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 927,
+          "folio": "889",
+          "raw_token": "gzg84",
+          "context": "tañg chim gzg84. [残]"
+        }
+      ]
+    },
+    {
+      "base_syllable": "vmd",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 185,
+      "reasons": [
+        "NO_VOWEL_NON_NASAL",
+        "IMPOSSIBLE_CONSONANT_CLUSTER:vmd",
+        "ILLEGAL_HOKKIEN_CODA:-d",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 867,
+          "folio": "829",
+          "raw_token": "Vmd",
+          "context": "cuy cho :como sta Vmd."
+        }
+      ]
+    },
+    {
+      "base_syllable": "fng",
+      "corpus_freq": 2,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 2
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 175,
+      "reasons": [
+        "NO_VOWEL_NON_NASAL",
+        "IMPOSSIBLE_CONSONANT_CLUSTER:fng",
+        "ILLEGAL_HOKKIEN_INITIAL:f",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 408,
+          "folio": "374",
+          "raw_token": "fng",
+          "context": "fng hōng seguro"
+        },
+        {
+          "source": "DHS",
+          "pdf_page": 408,
+          "folio": "374",
+          "raw_token": "fng",
+          "context": "fng nge ĭg"
+        }
+      ]
+    },
+    {
+      "base_syllable": "d",
+      "corpus_freq": 2,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 2
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 165,
+      "reasons": [
+        "NO_VOWEL_NON_NASAL",
+        "ILLEGAL_HOKKIEN_INITIAL:d",
+        "ILLEGAL_HOKKIEN_CODA:-d",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 497,
+          "folio": "463",
+          "raw_token": "d",
+          "context": "hōe lōu, tyĕ lōu de quiam; con vella d l fuero."
+        },
+        {
+          "source": "DHS",
+          "pdf_page": 1124,
+          "folio": "1086",
+          "raw_token": "d",
+          "context": "hun bey. [残] medio d[残]s Ta:[残]uto:"
+        }
+      ]
+    },
+    {
+      "base_syllable": "spj",
+      "corpus_freq": 3,
+      "n_sources": 1,
+      "source_breakdown": {
+        "22_AUST_Tomo211": 3
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 165,
+      "reasons": [
+        "NO_VOWEL_NON_NASAL",
+        "IMPOSSIBLE_CONSONANT_CLUSTER:spj",
+        "ILLEGAL_HOKKIEN_CODA:-j",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "22_AUST_Tomo211",
+          "pdf_page": 6,
+          "folio": "Folio_35_Catecismo_Baptism_Limbo_Incarnation",
+          "raw_token": "S.P.J",
+          "context": "[L03] cǐ siǎ lāng chěy cuǎ; S.P.J. Jesu Christo chò lāng chǔn, ǔ"
+        },
+        {
+          "source": "22_AUST_Tomo211",
+          "pdf_page": 6,
+          "folio": "Folio_35_Catecismo_Baptism_Limbo_Incarnation",
+          "raw_token": "S.P.J",
+          "context": "[R18] tǎ. S.P.J. Jesu Christo, ý sī chín chǐaⁿ Dios, gǎ sī chín chǐaⁿ"
+        },
+        {
+          "source": "22_AUST_Tomo211",
+          "pdf_page": 6,
+          "folio": "Folio_35_Catecismo_Baptism_Limbo_Incarnation",
+          "raw_token": "S.P.J",
+          "context": "S.P.J. Jesu Christo, ý sī chín chǐaⁿ Dios, gǎ sī chín chǐaⁿ lāng, ý sī Dios, Dios quě, lò lâi tâu tě chǐu sù."
+        }
+      ]
+    },
+    {
+      "base_syllable": "albricias",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "B06_AUST_Tomo216": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 160,
+      "reasons": [
+        "IMPOSSIBLE_CONSONANT_CLUSTER:lbr",
+        "ILLEGAL_HOKKIEN_CODA:-s",
+        "OVERLONG_TOKEN_LEN:9",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "B06_AUST_Tomo216",
+          "pdf_page": 6,
+          "folio": "Fol. 10v-11r",
+          "raw_token": "albricias",
+          "context": "Vý sù + albricias"
+        }
+      ]
+    },
+    {
+      "base_syllable": "cauchavchav",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 160,
+      "reasons": [
+        "IMPOSSIBLE_CONSONANT_CLUSTER:vch",
+        "ILLEGAL_HOKKIEN_CODA:-v",
+        "OVERLONG_TOKEN_LEN:11",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 629,
+          "folio": "595",
+          "raw_token": "cauchaṽchaṽ",
+          "context": "cauchaṽchaṽ"
+        }
+      ]
+    },
+    {
+      "base_syllable": "distribuihe",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 160,
+      "reasons": [
+        "IMPOSSIBLE_CONSONANT_CLUSTER:str",
+        "ILLEGAL_HOKKIEN_INITIAL:d",
+        "OVERLONG_TOKEN_LEN:11",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 1036,
+          "folio": "998",
+          "raw_token": "distribuihe",
+          "context": "chu distribuihe"
+        }
+      ]
+    },
+    {
+      "base_syllable": "schjuras",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 160,
+      "reasons": [
+        "IMPOSSIBLE_CONSONANT_CLUSTER:schj",
+        "ILLEGAL_HOKKIEN_CODA:-s",
+        "OVERLONG_TOKEN_LEN:8",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 698,
+          "folio": "664",
+          "raw_token": "schjūras",
+          "context": "ûa pāy schjūras"
+        }
+      ]
+    },
+    {
+      "base_syllable": "bch",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 155,
+      "reasons": [
+        "NO_VOWEL_NON_NASAL",
+        "IMPOSSIBLE_CONSONANT_CLUSTER:bch",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 131,
+          "folio": "102",
+          "raw_token": "Bch",
+          "context": "cag (Bch)"
+        }
+      ]
+    },
+    {
+      "base_syllable": "ngn",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 155,
+      "reasons": [
+        "NO_VOWEL_NON_NASAL",
+        "IMPOSSIBLE_CONSONANT_CLUSTER:ngn",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 588,
+          "folio": "554",
+          "raw_token": "ngn",
+          "context": "Pōu poun ngn extrait de la le"
+        }
+      ]
+    },
+    {
+      "base_syllable": "th",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "22_AUST_Tomo211": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 155,
+      "reasons": [
+        "STRAY_DIGIT_IN_SYLLABLE",
+        "NO_VOWEL_NON_NASAL",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "22_AUST_Tomo211",
+          "pdf_page": 3,
+          "folio": "Unnumbered_spread_Mandamientos_Sacramentos_ObrasMisericordia_14",
+          "raw_token": "7th",
+          "context": "[R01, 7th Sacrament] Těy chǐt quiǎn Matrimonio, sī Pali cāng lāng, chò hūn."
+        }
+      ]
+    },
+    {
+      "base_syllable": "distapos",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 150,
+      "reasons": [
+        "ILLEGAL_HOKKIEN_INITIAL:d",
+        "ILLEGAL_HOKKIEN_CODA:-s",
+        "OVERLONG_TOKEN_LEN:8",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 391,
+          "folio": "362",
+          "raw_token": "distapos",
+          "context": "li guyax torse. Li huy. di tan se; Li vi xoa huy. distapos"
+        }
+      ]
+    },
+    {
+      "base_syllable": "formidad",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 150,
+      "reasons": [
+        "ILLEGAL_HOKKIEN_INITIAL:f",
+        "ILLEGAL_HOKKIEN_CODA:-d",
+        "OVERLONG_TOKEN_LEN:8",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 712,
+          "folio": "678",
+          "raw_token": "formīdad",
+          "context": "pū̃ hap, ni cam formīdad."
+        }
+      ]
+    },
+    {
+      "base_syllable": "gz",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 145,
+      "reasons": [
+        "NO_VOWEL_NON_NASAL",
+        "ILLEGAL_HOKKIEN_CODA:-z",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 638,
+          "folio": "604",
+          "raw_token": "gz",
+          "context": "Gīm gīm gīm . gz margha ."
+        }
+      ]
+    },
+    {
+      "base_syllable": "rodillas",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 145,
+      "reasons": [
+        "ILLEGAL_HOKKIEN_INITIAL:r",
+        "ILLEGAL_HOKKIEN_CODA:-s",
+        "OVERLONG_TOKEN_LEN:8",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 564,
+          "folio": "530",
+          "raw_token": "rodillas",
+          "context": "cūi siāng cã ambas rodillas"
+        }
+      ]
+    },
+    {
+      "base_syllable": "vf",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 145,
+      "reasons": [
+        "NO_VOWEL_NON_NASAL",
+        "ILLEGAL_HOKKIEN_CODA:-f",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 1040,
+          "folio": "1002",
+          "raw_token": "v.f",
+          "context": "quim v.f. chip"
+        }
+      ]
+    },
+    {
+      "base_syllable": "vz",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 145,
+      "reasons": [
+        "NO_VOWEL_NON_NASAL",
+        "ILLEGAL_HOKKIEN_CODA:-z",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 379,
+          "folio": "350",
+          "raw_token": "v:z",
+          "context": "cǒẏ v:z. cǒh ūn."
+        }
+      ]
+    },
+    {
+      "base_syllable": "spt",
+      "corpus_freq": 2,
+      "n_sources": 1,
+      "source_breakdown": {
+        "22_AUST_Tomo211": 2
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 145,
+      "reasons": [
+        "NO_VOWEL_NON_NASAL",
+        "IMPOSSIBLE_CONSONANT_CLUSTER:spt",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "22_AUST_Tomo211",
+          "pdf_page": 3,
+          "folio": "Unnumbered_spread_Mandamientos_Sacramentos_ObrasMisericordia_14",
+          "raw_token": "S.p.t",
+          "context": "[L07] Těy sā quiǎn, S.p.t. Jesu Xpo, chǒt tǒ quǐ lâi, chěy quǐ, tǐa"
+        },
+        {
+          "source": "22_AUST_Tomo211",
+          "pdf_page": 3,
+          "folio": "Unnumbered_spread_Mandamientos_Sacramentos_ObrasMisericordia_14",
+          "raw_token": "S.p.t",
+          "context": "[L19] Těy sì quiǎn Ocalistia, sī Pali chò missa, liām quêng hòu S.p.t."
+        }
+      ]
+    },
+    {
+      "base_syllable": "chuychau",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 140,
+      "reasons": [
+        "EXPLICIT_UNCLEAR_GLYPH",
+        "OVERLONG_TOKEN_LEN:8",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 316,
+          "folio": "287",
+          "raw_token": "chǔy.?.chàu",
+          "context": "chàu chǔy.?.chàu-caù"
+        }
+      ]
+    },
+    {
+      "base_syllable": "fenfsu",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 140,
+      "reasons": [
+        "IMPOSSIBLE_CONSONANT_CLUSTER:nfs",
+        "ILLEGAL_HOKKIEN_INITIAL:f",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 499,
+          "folio": "465",
+          "raw_token": "feñfsû̃",
+          "context": "feñfsû̃."
+        }
+      ]
+    },
+    {
+      "base_syllable": "fengsit",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 140,
+      "reasons": [
+        "IMPOSSIBLE_CONSONANT_CLUSTER:ngs",
+        "ILLEGAL_HOKKIEN_INITIAL:f",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 316,
+          "folio": "287",
+          "raw_token": "fēng:sīt",
+          "context": "fēng:sīt. [疑:feng/seng]"
+        }
+      ]
+    },
+    {
+      "base_syllable": "fengsu",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 140,
+      "reasons": [
+        "IMPOSSIBLE_CONSONANT_CLUSTER:ngs",
+        "ILLEGAL_HOKKIEN_INITIAL:f",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 499,
+          "folio": "465",
+          "raw_token": "feñgsû̃",
+          "context": "cán im feñgsû̃"
+        }
+      ]
+    },
+    {
+      "base_syllable": "fongcai",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 140,
+      "reasons": [
+        "IMPOSSIBLE_CONSONANT_CLUSTER:ngc",
+        "ILLEGAL_HOKKIEN_INITIAL:f",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 945,
+          "folio": "907",
+          "raw_token": "fongcai",
+          "context": "fongcai perra"
+        }
+      ]
+    },
+    {
+      "base_syllable": "fonggu",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 140,
+      "reasons": [
+        "IMPOSSIBLE_CONSONANT_CLUSTER:ngg",
+        "ILLEGAL_HOKKIEN_INITIAL:f",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 945,
+          "folio": "907",
+          "raw_token": "fonggu",
+          "context": "fonggu buca"
+        }
+      ]
+    },
+    {
+      "base_syllable": "gnros",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 140,
+      "reasons": [
+        "IMPOSSIBLE_CONSONANT_CLUSTER:gnr",
+        "ILLEGAL_HOKKIEN_CODA:-s",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 390,
+          "folio": "361",
+          "raw_token": "gnros",
+          "context": "Biū gnros."
+        }
+      ]
+    },
+    {
+      "base_syllable": "oaths",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "22_AUST_Tomo211": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 140,
+      "reasons": [
+        "IMPOSSIBLE_CONSONANT_CLUSTER:ths",
+        "ILLEGAL_HOKKIEN_CODA:-s",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "22_AUST_Tomo211",
+          "pdf_page": 4,
+          "folio": "Marginal_folio_21_Confesionario_Version1_Mandamientos_1_to_4",
+          "raw_token": "oaths",
+          "context": "Questions 1-7 on swearing oaths ('chǐu chǔa' 咒誓) and testimony before 'Justitia'"
+        }
+      ]
+    },
+    {
+      "base_syllable": "pangs",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 140,
+      "reasons": [
+        "IMPOSSIBLE_CONSONANT_CLUSTER:ngs",
+        "ILLEGAL_HOKKIEN_CODA:-s",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 873,
+          "folio": "835",
+          "raw_token": "pangs",
+          "context": "tai pangs. sau su."
+        }
+      ]
+    },
+    {
+      "base_syllable": "parents",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "22_AUST_Tomo211": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 140,
+      "reasons": [
+        "IMPOSSIBLE_CONSONANT_CLUSTER:nts",
+        "ILLEGAL_HOKKIEN_CODA:-s",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "22_AUST_Tomo211",
+          "pdf_page": 4,
+          "folio": "Marginal_folio_21_Confesionario_Version1_Mandamientos_1_to_4",
+          "raw_token": "parents",
+          "context": "Questions 1-5 on honoring parents ('pě bù' 父母) and elders ('lǎu lāng' 老人)"
+        }
+      ]
+    },
+    {
+      "base_syllable": "encircled",
+      "corpus_freq": 3,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 3
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 140,
+      "reasons": [
+        "IMPOSSIBLE_CONSONANT_CLUSTER:rcl",
+        "ILLEGAL_HOKKIEN_CODA:-d",
+        "OVERLONG_TOKEN_LEN:9",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 349,
+          "folio": "320",
+          "raw_token": "encircled",
+          "context": "lày bīn (encircled)"
+        },
+        {
+          "source": "DHS",
+          "pdf_page": 349,
+          "folio": "320",
+          "raw_token": "encircled",
+          "context": "chỹ lỹ (encircled)"
+        },
+        {
+          "source": "DHS",
+          "pdf_page": 349,
+          "folio": "320",
+          "raw_token": "encircled",
+          "context": "chua siù (encircled)"
+        }
+      ]
+    },
+    {
+      "base_syllable": "taparis",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 135,
+      "reasons": [
+        "MIXED_CJK_LATIN_TOKEN",
+        "ILLEGAL_HOKKIEN_CODA:-s",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 900,
+          "folio": "862",
+          "raw_token": "tapar.is（尾字母帶刪劃）",
+          "context": "pou tâ, tapar.is（尾字母帶刪劃）"
+        }
+      ]
+    },
+    {
+      "base_syllable": "acncuntar",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 130,
+      "reasons": [
+        "IMPOSSIBLE_CONSONANT_CLUSTER:cnc",
+        "OVERLONG_TOKEN_LEN:9",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 746,
+          "folio": "712",
+          "raw_token": "acncuntar",
+          "context": "hīn acncuntar."
+        }
+      ]
+    },
+    {
+      "base_syllable": "aiabentro",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 130,
+      "reasons": [
+        "IMPOSSIBLE_CONSONANT_CLUSTER:ntr",
+        "OVERLONG_TOKEN_LEN:9",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 394,
+          "folio": "365",
+          "raw_token": "aiabentro",
+          "context": "baù aiabentro, baù xip cuì."
+        }
+      ]
+    },
+    {
+      "base_syllable": "alamcangpio",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 130,
+      "reasons": [
+        "IMPOSSIBLE_CONSONANT_CLUSTER:ngp",
+        "OVERLONG_TOKEN_LEN:11",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 561,
+          "folio": "527",
+          "raw_token": "alamcangpio",
+          "context": "pió cho alamcangpio. [残]"
+        }
+      ]
+    },
+    {
+      "base_syllable": "alumbrar",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 130,
+      "reasons": [
+        "IMPOSSIBLE_CONSONANT_CLUSTER:mbr",
+        "OVERLONG_TOKEN_LEN:8",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 671,
+          "folio": "637",
+          "raw_token": "alumbrar",
+          "context": "chiô: ta luz alumbrar mirar de reflejo chiôgia."
+        }
+      ]
+    },
+    {
+      "base_syllable": "anchiosa",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 130,
+      "reasons": [
+        "IMPOSSIBLE_CONSONANT_CLUSTER:nch",
+        "OVERLONG_TOKEN_LEN:8",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 1000,
+          "folio": "962",
+          "raw_token": "anchiosa",
+          "context": "gui xien: guien anchiosa (第二詞有刪劃)"
+        }
+      ]
+    },
+    {
+      "base_syllable": "banglang",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 130,
+      "reasons": [
+        "IMPOSSIBLE_CONSONANT_CLUSTER:ngl",
+        "OVERLONG_TOKEN_LEN:8",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 798,
+          "folio": "760",
+          "raw_token": "bânglâng",
+          "context": "pôa bânglâng"
+        }
+      ]
+    },
+    {
+      "base_syllable": "bongliang",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 130,
+      "reasons": [
+        "IMPOSSIBLE_CONSONANT_CLUSTER:ngl",
+        "OVERLONG_TOKEN_LEN:9",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 553,
+          "folio": "519",
+          "raw_token": "bôngliâng",
+          "context": "bôngliâng."
+        }
+      ]
+    },
+    {
+      "base_syllable": "briempha",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 130,
+      "reasons": [
+        "IMPOSSIBLE_CONSONANT_CLUSTER:mph",
+        "OVERLONG_TOKEN_LEN:8",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 491,
+          "folio": "457",
+          "raw_token": "briempha",
+          "context": "hú chēng hú būn fanfarron pretention gufatar briempha"
+        }
+      ]
+    },
+    {
+      "base_syllable": "bueypinche",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 130,
+      "reasons": [
+        "IMPOSSIBLE_CONSONANT_CLUSTER:nch",
+        "OVERLONG_TOKEN_LEN:10",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 143,
+          "folio": "114",
+          "raw_token": "bueypinche",
+          "context": "chēng sīn. bueypinche."
+        }
+      ]
+    },
+    {
+      "base_syllable": "campleng",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 130,
+      "reasons": [
+        "IMPOSSIBLE_CONSONANT_CLUSTER:mpl",
+        "OVERLONG_TOKEN_LEN:8",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 125,
+          "folio": "96",
+          "raw_token": "campleng",
+          "context": "cheng. [圈:campleng.]"
+        }
+      ]
+    },
+    {
+      "base_syllable": "changlang",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 130,
+      "reasons": [
+        "IMPOSSIBLE_CONSONANT_CLUSTER:ngl",
+        "OVERLONG_TOKEN_LEN:9",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 798,
+          "folio": "760",
+          "raw_token": "chânglâng",
+          "context": "dî chânglâng"
+        }
+      ]
+    },
+    {
+      "base_syllable": "chiangchiu",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 130,
+      "reasons": [
+        "IMPOSSIBLE_CONSONANT_CLUSTER:ngch",
+        "OVERLONG_TOKEN_LEN:10",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 1096,
+          "folio": "1058",
+          "raw_token": "chiangchiù",
+          "context": "ca chiangchiù. yā chiù de coro."
+        }
+      ]
+    },
+    {
+      "base_syllable": "chincheo",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "02_UB_Ms1027": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 130,
+      "reasons": [
+        "IMPOSSIBLE_CONSONANT_CLUSTER:nch",
+        "OVERLONG_TOKEN_LEN:8",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "02_UB_Ms1027",
+          "pdf_page": 25,
+          "folio": "fol. 1r (unnumbered)",
+          "raw_token": "chincheo",
+          "context": "chincheo"
+        }
+      ]
+    },
+    {
+      "base_syllable": "chiunchu",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 130,
+      "reasons": [
+        "IMPOSSIBLE_CONSONANT_CLUSTER:nch",
+        "OVERLONG_TOKEN_LEN:8",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 224,
+          "folio": "195",
+          "raw_token": "chiunchu",
+          "context": "chiunchu."
+        }
+      ]
+    },
+    {
+      "base_syllable": "comprelteca",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 130,
+      "reasons": [
+        "IMPOSSIBLE_CONSONANT_CLUSTER:mpr",
+        "OVERLONG_TOKEN_LEN:11",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 438,
+          "folio": "404",
+          "raw_token": "comprelteca",
+          "context": "gou comprelteca"
+        }
+      ]
+    },
+    {
+      "base_syllable": "congbong",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 130,
+      "reasons": [
+        "IMPOSSIBLE_CONSONANT_CLUSTER:ngb",
+        "OVERLONG_TOKEN_LEN:8",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 259,
+          "folio": "230",
+          "raw_token": "cóng·bōng",
+          "context": "hō cóng·bōng būy"
+        }
+      ]
+    },
+    {
+      "base_syllable": "congcoui",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 130,
+      "reasons": [
+        "IMPOSSIBLE_CONSONANT_CLUSTER:ngc",
+        "OVERLONG_TOKEN_LEN:8",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 834,
+          "folio": "796",
+          "raw_token": "congcoui",
+          "context": "cang congcoui : canggou"
+        }
+      ]
+    },
+    {
+      "base_syllable": "conplang",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 130,
+      "reasons": [
+        "IMPOSSIBLE_CONSONANT_CLUSTER:npl",
+        "OVERLONG_TOKEN_LEN:8",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 491,
+          "folio": "457",
+          "raw_token": "conplang",
+          "context": "chê conplang ony"
+        }
+      ]
+    },
+    {
+      "base_syllable": "contrahaza",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 130,
+      "reasons": [
+        "IMPOSSIBLE_CONSONANT_CLUSTER:ntr",
+        "OVERLONG_TOKEN_LEN:10",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 606,
+          "folio": "572",
+          "raw_token": "contrahaza",
+          "context": "chòng quèng contrahaza bu lasiſſ."
+        }
+      ]
+    },
+    {
+      "base_syllable": "contrario",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 130,
+      "reasons": [
+        "IMPOSSIBLE_CONSONANT_CLUSTER:ntr",
+        "OVERLONG_TOKEN_LEN:9",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 699,
+          "folio": "665",
+          "raw_token": "contrário",
+          "context": "gay hūn. guān chū̃ chía gay og contrário."
+        }
+      ]
+    },
+    {
+      "base_syllable": "costumbre",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 130,
+      "reasons": [
+        "IMPOSSIBLE_CONSONANT_CLUSTER:mbr",
+        "OVERLONG_TOKEN_LEN:9",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 432,
+          "folio": "398",
+          "raw_token": "costumbre",
+          "context": "siú siú [小字插写: la vida la costumbre]"
+        }
+      ]
+    },
+    {
+      "base_syllable": "cuangquim",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 130,
+      "reasons": [
+        "IMPOSSIBLE_CONSONANT_CLUSTER:ngq",
+        "OVERLONG_TOKEN_LEN:9",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 739,
+          "folio": "705",
+          "raw_token": "cuangquīm",
+          "context": "cuangquīm."
+        }
+      ]
+    },
+    {
+      "base_syllable": "cunmplir",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 130,
+      "reasons": [
+        "IMPOSSIBLE_CONSONANT_CLUSTER:nmpl",
+        "OVERLONG_TOKEN_LEN:8",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 720,
+          "folio": "686",
+          "raw_token": "cunmplir",
+          "context": "hâu cunmplir. gīa hâu"
+        }
+      ]
+    },
+    {
+      "base_syllable": "dad",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 130,
+      "reasons": [
+        "ILLEGAL_HOKKIEN_INITIAL:d",
+        "ILLEGAL_HOKKIEN_CODA:-d",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 673,
+          "folio": "639",
+          "raw_token": "dad",
+          "context": "xīn têg cao ton misericordia pie dad ta"
+        }
+      ]
+    },
+    {
+      "base_syllable": "dedos",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 130,
+      "reasons": [
+        "ILLEGAL_HOKKIEN_INITIAL:d",
+        "ILLEGAL_HOKKIEN_CODA:-s",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 1074,
+          "folio": "1036",
+          "raw_token": "dedos",
+          "context": "chîp punctar al çana con caña, con uñinos o dedos [残]"
+        }
+      ]
+    },
+    {
+      "base_syllable": "delos",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 130,
+      "reasons": [
+        "ILLEGAL_HOKKIEN_INITIAL:d",
+        "ILLEGAL_HOKKIEN_CODA:-s",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 901,
+          "folio": "863",
+          "raw_token": "delos",
+          "context": "lê uî lê sāimôlê delos cabellos"
+        }
+      ]
+    },
+    {
+      "base_syllable": "demas",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 130,
+      "reasons": [
+        "ILLEGAL_HOKKIEN_INITIAL:d",
+        "ILLEGAL_HOKKIEN_CODA:-s",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 849,
+          "folio": "811",
+          "raw_token": "demas",
+          "context": "cuy quy: las demas frutos. huân.:. [疑]"
+        }
+      ]
+    },
+    {
+      "base_syllable": "did",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 130,
+      "reasons": [
+        "ILLEGAL_HOKKIEN_INITIAL:d",
+        "ILLEGAL_HOKKIEN_CODA:-d",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 1051,
+          "folio": "1013",
+          "raw_token": "did",
+          "context": "guey bou ar did."
+        }
+      ]
+    },
+    {
+      "base_syllable": "docil",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 130,
+      "reasons": [
+        "ILLEGAL_HOKKIEN_INITIAL:d",
+        "ILLEGAL_HOKKIEN_CODA:-l",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 534,
+          "folio": "500",
+          "raw_token": "doçil",
+          "context": "cuay ca doçil:"
+        }
+      ]
+    },
+    {
+      "base_syllable": "dos",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 130,
+      "reasons": [
+        "ILLEGAL_HOKKIEN_INITIAL:d",
+        "ILLEGAL_HOKKIEN_CODA:-s",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 212,
+          "folio": "183",
+          "raw_token": "dos",
+          "context": "chit nō̃ una. nō Fio chū̃ng dos camas"
+        }
+      ]
+    },
+    {
+      "base_syllable": "enchagon",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 130,
+      "reasons": [
+        "IMPOSSIBLE_CONSONANT_CLUSTER:nch",
+        "OVERLONG_TOKEN_LEN:8",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 758,
+          "folio": "724",
+          "raw_token": "enchagon",
+          "context": "nuy lâa ĝ enchagon"
+        }
+      ]
+    },
+    {
+      "base_syllable": "engdzamir",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 130,
+      "reasons": [
+        "IMPOSSIBLE_CONSONANT_CLUSTER:ngdz",
+        "OVERLONG_TOKEN_LEN:9",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 840,
+          "folio": "802",
+          "raw_token": "engdzamir",
+          "context": "chio cun. engdzamir"
+        }
+      ]
+    },
+    {
+      "base_syllable": "enlointentta",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 130,
+      "reasons": [
+        "IMPOSSIBLE_CONSONANT_CLUSTER:ntt",
+        "OVERLONG_TOKEN_LEN:12",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 493,
+          "folio": "459",
+          "raw_token": "enloſſintentta",
+          "context": "têng guié̃ enloſſintentta."
+        }
+      ]
+    },
+    {
+      "base_syllable": "escribia",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 130,
+      "reasons": [
+        "IMPOSSIBLE_CONSONANT_CLUSTER:scr",
+        "OVERLONG_TOKEN_LEN:8",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 776,
+          "folio": "738",
+          "raw_token": "escribia",
+          "context": "hū queyᵏ. p̃ escribia cartas y consitular."
+        }
+      ]
+    },
+    {
+      "base_syllable": "espresio",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 130,
+      "reasons": [
+        "IMPOSSIBLE_CONSONANT_CLUSTER:spr",
+        "OVERLONG_TOKEN_LEN:8",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 848,
+          "folio": "810",
+          "raw_token": "espresio",
+          "context": "piong dy Hong quey fin py / espresio, privado-"
+        }
+      ]
+    },
+    {
+      "base_syllable": "estranga",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 130,
+      "reasons": [
+        "IMPOSSIBLE_CONSONANT_CLUSTER:str",
+        "OVERLONG_TOKEN_LEN:8",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 535,
+          "folio": "501",
+          "raw_token": "estranga",
+          "context": "gũ cú en tierra estranga."
+        }
+      ]
+    },
+    {
+      "base_syllable": "faldas",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 130,
+      "reasons": [
+        "ILLEGAL_HOKKIEN_INITIAL:f",
+        "ILLEGAL_HOKKIEN_CODA:-s",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 1035,
+          "folio": "997",
+          "raw_token": "faldas",
+          "context": "pẽ: significa tambien recibir algo en las faldas del manto, o panuelo [残]"
+        }
+      ]
+    },
+    {
+      "base_syllable": "feroz",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 130,
+      "reasons": [
+        "ILLEGAL_HOKKIEN_INITIAL:f",
+        "ILLEGAL_HOKKIEN_CODA:-z",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 1114,
+          "folio": "1076",
+          "raw_token": "feroz",
+          "context": "cõlã feroz"
+        }
+      ]
+    },
+    {
+      "base_syllable": "fiev",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 130,
+      "reasons": [
+        "ILLEGAL_HOKKIEN_INITIAL:f",
+        "ILLEGAL_HOKKIEN_CODA:-v",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 1122,
+          "folio": "1084",
+          "raw_token": "fiev",
+          "context": "to fiev."
+        }
+      ]
+    },
+    {
+      "base_syllable": "final",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 130,
+      "reasons": [
+        "ILLEGAL_HOKKIEN_INITIAL:f",
+        "ILLEGAL_HOKKIEN_CODA:-l",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 489,
+          "folio": "455",
+          "raw_token": "final",
+          "context": "quēng. gīt zōng. final m̄."
+        }
+      ]
+    },
+    {
+      "base_syllable": "fioj",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 130,
+      "reasons": [
+        "ILLEGAL_HOKKIEN_INITIAL:f",
+        "ILLEGAL_HOKKIEN_CODA:-j",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 831,
+          "folio": "793",
+          "raw_token": "fioj",
+          "context": "fioj."
+        }
+      ]
+    },
+    {
+      "base_syllable": "fios",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 130,
+      "reasons": [
+        "ILLEGAL_HOKKIEN_INITIAL:f",
+        "ILLEGAL_HOKKIEN_CODA:-s",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 549,
+          "folio": "515",
+          "raw_token": "fios",
+          "context": "fios, siãs in homb̃ recoios quenogüiere camiar̃ ayorios;"
+        }
+      ]
+    },
+    {
+      "base_syllable": "flors",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 130,
+      "reasons": [
+        "ILLEGAL_HOKKIEN_INITIAL:f",
+        "ILLEGAL_HOKKIEN_CODA:-s",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 561,
+          "folio": "527",
+          "raw_token": "flors",
+          "context": "vû vû hoe hoā̃ flors. [残]"
+        }
+      ]
+    },
+    {
+      "base_syllable": "foizlas",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 130,
+      "reasons": [
+        "ILLEGAL_HOKKIEN_INITIAL:f",
+        "ILLEGAL_HOKKIEN_CODA:-s",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 550,
+          "folio": "516",
+          "raw_token": "foizlas",
+          "context": "pôa cùa. tù chiam giū chiam tiã vente foizlas"
+        }
+      ]
+    },
+    {
+      "base_syllable": "frontex",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 130,
+      "reasons": [
+        "ILLEGAL_HOKKIEN_INITIAL:f",
+        "ILLEGAL_HOKKIEN_CODA:-x",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 503,
+          "folio": "469",
+          "raw_token": "frontex",
+          "context": "túy túy bín, túy zit delante del vol. frontex"
+        }
+      ]
+    },
+    {
+      "base_syllable": "frutos",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 130,
+      "reasons": [
+        "ILLEGAL_HOKKIEN_INITIAL:f",
+        "ILLEGAL_HOKKIEN_CODA:-s",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 849,
+          "folio": "811",
+          "raw_token": "frutos",
+          "context": "cuy quy: las demas frutos. huân.:. [疑]"
+        }
+      ]
+    },
+    {
+      "base_syllable": "guionglay",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 130,
+      "reasons": [
+        "IMPOSSIBLE_CONSONANT_CLUSTER:ngl",
+        "OVERLONG_TOKEN_LEN:9",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 897,
+          "folio": "859",
+          "raw_token": "guionglay",
+          "context": "jue guionglay [疑:g/j]"
+        }
+      ]
+    },
+    {
+      "base_syllable": "honrrado",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 130,
+      "reasons": [
+        "IMPOSSIBLE_CONSONANT_CLUSTER:nrr",
+        "OVERLONG_TOKEN_LEN:8",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 662,
+          "folio": "628",
+          "raw_token": "honrrado",
+          "context": "chò que : que quy siang qey coy honrrado so lang qy. buy bey lang"
+        }
+      ]
+    },
+    {
+      "base_syllable": "inclination",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 130,
+      "reasons": [
+        "IMPOSSIBLE_CONSONANT_CLUSTER:ncl",
+        "OVERLONG_TOKEN_LEN:11",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 108,
+          "folio": "79",
+          "raw_token": "inclination",
+          "context": "pia se, inclination"
+        }
+      ]
+    },
+    {
+      "base_syllable": "instancia",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 130,
+      "reasons": [
+        "IMPOSSIBLE_CONSONANT_CLUSTER:nst",
+        "OVERLONG_TOKEN_LEN:9",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 925,
+          "folio": "887",
+          "raw_token": "instancia",
+          "context": "cuún giūn con instancia"
+        }
+      ]
+    },
+    {
+      "base_syllable": "lacspija",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 130,
+      "reasons": [
+        "IMPOSSIBLE_CONSONANT_CLUSTER:csp",
+        "OVERLONG_TOKEN_LEN:8",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 837,
+          "folio": "799",
+          "raw_token": "lacspija",
+          "context": "uy picca de puercar baca et a lacspija / wa esta llenta."
+        }
+      ]
+    },
+    {
+      "base_syllable": "legengcho",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 130,
+      "reasons": [
+        "IMPOSSIBLE_CONSONANT_CLUSTER:ngch",
+        "OVERLONG_TOKEN_LEN:9",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 123,
+          "folio": "94",
+          "raw_token": "lē:gēng:chô",
+          "context": "lē:gēng:chô:"
+        }
+      ]
+    },
+    {
+      "base_syllable": "liangsim",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 130,
+      "reasons": [
+        "IMPOSSIBLE_CONSONANT_CLUSTER:ngs",
+        "OVERLONG_TOKEN_LEN:8",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 115,
+          "folio": "86",
+          "raw_token": "liângsim",
+          "context": "liângsim' hue"
+        }
+      ]
+    },
+    {
+      "base_syllable": "locggose",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 130,
+      "reasons": [
+        "IMPOSSIBLE_CONSONANT_CLUSTER:cgg",
+        "OVERLONG_TOKEN_LEN:8",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 539,
+          "folio": "505",
+          "raw_token": "locggose",
+          "context": "quēng gīng cūi pasora. gēng toān locggose."
+        }
+      ]
+    },
+    {
+      "base_syllable": "mezclada",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 130,
+      "reasons": [
+        "IMPOSSIBLE_CONSONANT_CLUSTER:zcl",
+        "OVERLONG_TOKEN_LEN:8",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 810,
+          "folio": "772",
+          "raw_token": "mezclada",
+          "context": "gay gīñ mezclada:"
+        }
+      ]
+    },
+    {
+      "base_syllable": "mgrdarin",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 130,
+      "reasons": [
+        "IMPOSSIBLE_CONSONANT_CLUSTER:mgrd",
+        "OVERLONG_TOKEN_LEN:8",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 180,
+          "folio": "151",
+          "raw_token": "mgrdarin",
+          "context": "hian huǎn mgrdarin del Pueblo"
+        }
+      ]
+    },
+    {
+      "base_syllable": "minomble",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 130,
+      "reasons": [
+        "IMPOSSIBLE_CONSONANT_CLUSTER:mbl",
+        "OVERLONG_TOKEN_LEN:8",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 492,
+          "folio": "458",
+          "raw_token": "m'inomble",
+          "context": "chià mēā sē. chia guà mēā sē. m'inomble y nga har."
+        }
+      ]
+    },
+    {
+      "base_syllable": "obscureia",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 130,
+      "reasons": [
+        "IMPOSSIBLE_CONSONANT_CLUSTER:bsc",
+        "OVERLONG_TOKEN_LEN:9",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 714,
+          "folio": "680",
+          "raw_token": "obscureia",
+          "context": "âm obscureia âm lō âm liau [疑:obscureia/殘字]"
+        }
+      ]
+    },
+    {
+      "base_syllable": "obscurexecidio",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 130,
+      "reasons": [
+        "IMPOSSIBLE_CONSONANT_CLUSTER:bsc",
+        "OVERLONG_TOKEN_LEN:14",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 1117,
+          "folio": "1079",
+          "raw_token": "obscurexecidio",
+          "context": "hun mue: obscurexecidio en laragon"
+        }
+      ]
+    },
+    {
+      "base_syllable": "pierchiu",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 130,
+      "reasons": [
+        "IMPOSSIBLE_CONSONANT_CLUSTER:rch",
+        "OVERLONG_TOKEN_LEN:8",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 270,
+          "folio": "241",
+          "raw_token": "pierchiù",
+          "context": "pierchiù"
+        }
+      ]
+    },
+    {
+      "base_syllable": "poinchuan",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 130,
+      "reasons": [
+        "IMPOSSIBLE_CONSONANT_CLUSTER:nch",
+        "OVERLONG_TOKEN_LEN:9",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 1054,
+          "folio": "1016",
+          "raw_token": "poinchuan",
+          "context": "poinchuan golo iey."
+        }
+      ]
+    },
+    {
+      "base_syllable": "preamble",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "22_AUST_Tomo211": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 130,
+      "reasons": [
+        "IMPOSSIBLE_CONSONANT_CLUSTER:mbl",
+        "OVERLONG_TOKEN_LEN:8",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "22_AUST_Tomo211",
+          "pdf_page": 4,
+          "folio": "Marginal_folio_21_Confesionario_Version1_Mandamientos_1_to_4",
+          "raw_token": "preamble",
+          "context": "[L-top 3 lines, preamble before Primero Mandamiento] [墨迹不明] chǔa [墨迹不明] sǔ tǎng quǐng. Lù [墨迹不明] / m̌ chǐ cuǎ tǎ lâi. Sī"
+        }
+      ]
+    },
+    {
+      "base_syllable": "quengcho",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 130,
+      "reasons": [
+        "IMPOSSIBLE_CONSONANT_CLUSTER:ngch",
+        "OVERLONG_TOKEN_LEN:8",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 123,
+          "folio": "94",
+          "raw_token": "quēng:chô̂",
+          "context": "quēng:chô̂."
+        }
+      ]
+    },
+    {
+      "base_syllable": "sachcham",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 130,
+      "reasons": [
+        "IMPOSSIBLE_CONSONANT_CLUSTER:chch",
+        "OVERLONG_TOKEN_LEN:8",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 56,
+          "folio": "27",
+          "raw_token": "sachchàm",
+          "context": "Tiàm. sachchàm"
+        }
+      ]
+    },
+    {
+      "base_syllable": "siangchin",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 130,
+      "reasons": [
+        "IMPOSSIBLE_CONSONANT_CLUSTER:ngch",
+        "OVERLONG_TOKEN_LEN:9",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 746,
+          "folio": "712",
+          "raw_token": "siāngchin",
+          "context": "siōng chīn: siāngchin."
+        }
+      ]
+    },
+    {
+      "base_syllable": "soanchia",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 130,
+      "reasons": [
+        "IMPOSSIBLE_CONSONANT_CLUSTER:nch",
+        "OVERLONG_TOKEN_LEN:8",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 270,
+          "folio": "241",
+          "raw_token": "soānchià̃",
+          "context": "soānchià̃."
+        }
+      ]
+    },
+    {
+      "base_syllable": "tionglang",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 130,
+      "reasons": [
+        "IMPOSSIBLE_CONSONANT_CLUSTER:ngl",
+        "OVERLONG_TOKEN_LEN:9",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 1021,
+          "folio": "983",
+          "raw_token": "tîonglang",
+          "context": "cho tîonglang."
+        }
+      ]
+    },
+    {
+      "base_syllable": "vnquante",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 130,
+      "reasons": [
+        "IMPOSSIBLE_CONSONANT_CLUSTER:vnq",
+        "OVERLONG_TOKEN_LEN:8",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 961,
+          "folio": "923",
+          "raw_token": "vnquante",
+          "context": "bou, chy bou chan vnquante"
+        }
+      ]
+    },
+    {
+      "base_syllable": "zes",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 130,
+      "reasons": [
+        "ILLEGAL_HOKKIEN_INITIAL:z",
+        "ILLEGAL_HOKKIEN_CODA:-s",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 105,
+          "folio": "76",
+          "raw_token": "zeṣ",
+          "context": "zeṣ. [疑:zeṣ./chûn.]"
+        }
+      ]
+    },
+    {
+      "base_syllable": "zuj",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 130,
+      "reasons": [
+        "ILLEGAL_HOKKIEN_INITIAL:z",
+        "ILLEGAL_HOKKIEN_CODA:-j",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 803,
+          "folio": "765",
+          "raw_token": "zuj",
+          "context": "can zuj. [圈注: can chuy.]"
+        }
+      ]
+    },
+    {
+      "base_syllable": "recoios",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 125,
+      "reasons": [
+        "ILLEGAL_HOKKIEN_INITIAL:r",
+        "ILLEGAL_HOKKIEN_CODA:-s",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 549,
+          "folio": "515",
+          "raw_token": "recoios",
+          "context": "fios, siãs in homb̃ recoios quenogüiere camiar̃ ayorios;"
+        }
+      ]
+    },
+    {
+      "base_syllable": "res",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 125,
+      "reasons": [
+        "ILLEGAL_HOKKIEN_INITIAL:r",
+        "ILLEGAL_HOKKIEN_CODA:-s",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 1013,
+          "folio": "975",
+          "raw_token": "res",
+          "context": "quy. uy gy uy~ uy cui uy~ qua. con res pal~ [残:尾字難辨]"
+        }
+      ]
+    },
+    {
+      "base_syllable": "ruisos",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 125,
+      "reasons": [
+        "ILLEGAL_HOKKIEN_INITIAL:r",
+        "ILLEGAL_HOKKIEN_CODA:-s",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 458,
+          "folio": "424",
+          "raw_token": "ruisos",
+          "context": "Séng gì sũ pleyson [疑:pleyson/pleytos], ruisos."
+        }
+      ]
+    },
+    {
+      "base_syllable": "ryf",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 125,
+      "reasons": [
+        "ILLEGAL_HOKKIEN_INITIAL:r",
+        "ILLEGAL_HOKKIEN_CODA:-f",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 1051,
+          "folio": "1013",
+          "raw_token": "ryf",
+          "context": "liau ryf."
+        }
+      ]
+    },
+    {
+      "base_syllable": "adivinos",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 120,
+      "reasons": [
+        "ILLEGAL_HOKKIEN_CODA:-s",
+        "OVERLONG_TOKEN_LEN:8",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 459,
+          "folio": "425",
+          "raw_token": "adivinos",
+          "context": "teng-chay. Jugar adivinos."
+        }
+      ]
+    },
+    {
+      "base_syllable": "alponueliol",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 120,
+      "reasons": [
+        "ILLEGAL_HOKKIEN_CODA:-l",
+        "OVERLONG_TOKEN_LEN:11",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 1009,
+          "folio": "971",
+          "raw_token": "alponueliol",
+          "context": "xit sià liàu. alponueliol. [疑:西班牙尾注拼写模糊]"
+        }
+      ]
+    },
+    {
+      "base_syllable": "antepasados",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "B06_AUST_Tomo216": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 120,
+      "reasons": [
+        "ILLEGAL_HOKKIEN_CODA:-s",
+        "OVERLONG_TOKEN_LEN:11",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "B06_AUST_Tomo216",
+          "pdf_page": 6,
+          "folio": "Fol. 10v-11r",
+          "raw_token": "antepasados",
+          "context": "Chòu óng los antepasados"
+        }
+      ]
+    },
+    {
+      "base_syllable": "avobadas",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 120,
+      "reasons": [
+        "ILLEGAL_HOKKIEN_CODA:-s",
+        "OVERLONG_TOKEN_LEN:8",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 185,
+          "folio": "156",
+          "raw_token": "avobadas",
+          "context": "iū hiā. avobadas wnacujto"
+        }
+      ]
+    },
+    {
+      "base_syllable": "bainillas",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 120,
+      "reasons": [
+        "ILLEGAL_HOKKIEN_CODA:-s",
+        "OVERLONG_TOKEN_LEN:9",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 503,
+          "folio": "469",
+          "raw_token": "bainillas",
+          "context": "chāy taũ con bainillas"
+        }
+      ]
+    },
+    {
+      "base_syllable": "bordones",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 120,
+      "reasons": [
+        "ILLEGAL_HOKKIEN_CODA:-s",
+        "OVERLONG_TOKEN_LEN:8",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 170,
+          "folio": "141",
+          "raw_token": "bordones",
+          "context": "Bù hūy. con bordones"
+        }
+      ]
+    },
+    {
+      "base_syllable": "cabellos",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 120,
+      "reasons": [
+        "ILLEGAL_HOKKIEN_CODA:-s",
+        "OVERLONG_TOKEN_LEN:8",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 901,
+          "folio": "863",
+          "raw_token": "cabellos",
+          "context": "lê uî lê sāimôlê delos cabellos"
+        }
+      ]
+    },
+    {
+      "base_syllable": "chichirias",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 120,
+      "reasons": [
+        "ILLEGAL_HOKKIEN_CODA:-s",
+        "OVERLONG_TOKEN_LEN:10",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 553,
+          "folio": "519",
+          "raw_token": "chichiriâs",
+          "context": "siā vē chichiriâs"
+        }
+      ]
+    },
+    {
+      "base_syllable": "cofradias",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 120,
+      "reasons": [
+        "ILLEGAL_HOKKIEN_CODA:-s",
+        "OVERLONG_TOKEN_LEN:9",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 736,
+          "folio": "702",
+          "raw_token": "cofradias",
+          "context": "hūe cuý - ordenanças ut de cofradias, delamilicia &."
+        }
+      ]
+    },
+    {
+      "base_syllable": "colexios",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 120,
+      "reasons": [
+        "ILLEGAL_HOKKIEN_CODA:-s",
+        "OVERLONG_TOKEN_LEN:8",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 1120,
+          "folio": "1082",
+          "raw_token": "colexios",
+          "context": "Bu liang; y colexios. condicion"
+        }
+      ]
+    },
+    {
+      "base_syllable": "comedias",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 120,
+      "reasons": [
+        "ILLEGAL_HOKKIEN_CODA:-s",
+        "OVERLONG_TOKEN_LEN:8",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 459,
+          "folio": "425",
+          "raw_token": "comedias",
+          "context": "cūn huā como en las comedias."
+        }
+      ]
+    },
+    {
+      "base_syllable": "conjuntos",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 120,
+      "reasons": [
+        "ILLEGAL_HOKKIEN_CODA:-s",
+        "OVERLONG_TOKEN_LEN:9",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 436,
+          "folio": "402",
+          "raw_token": "conjuntos",
+          "context": "tō xū conjuntos"
+        }
+      ]
+    },
+    {
+      "base_syllable": "dargonay",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 120,
+      "reasons": [
+        "ILLEGAL_HOKKIEN_INITIAL:d",
+        "OVERLONG_TOKEN_LEN:8",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 91,
+          "folio": "62",
+          "raw_token": "dargonay",
+          "context": "hàng. dargonay voce="
+        }
+      ]
+    },
+    {
+      "base_syllable": "deaquella",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 120,
+      "reasons": [
+        "ILLEGAL_HOKKIEN_INITIAL:d",
+        "OVERLONG_TOKEN_LEN:9",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 138,
+          "folio": "109",
+          "raw_token": "deaquella",
+          "context": "àm chiō sè. deaquella man"
+        }
+      ]
+    },
+    {
+      "base_syllable": "debilitado",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 120,
+      "reasons": [
+        "ILLEGAL_HOKKIEN_INITIAL:d",
+        "OVERLONG_TOKEN_LEN:10",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 158,
+          "folio": "129",
+          "raw_token": "debilitado",
+          "context": "pȳ ǔy hā debilitado"
+        }
+      ]
+    },
+    {
+      "base_syllable": "defigura",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 120,
+      "reasons": [
+        "ILLEGAL_HOKKIEN_INITIAL:d",
+        "OVERLONG_TOKEN_LEN:8",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 686,
+          "folio": "652",
+          "raw_token": "defigüra",
+          "context": "piên iáu defigüra"
+        }
+      ]
+    },
+    {
+      "base_syllable": "delamilicia",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 120,
+      "reasons": [
+        "ILLEGAL_HOKKIEN_INITIAL:d",
+        "OVERLONG_TOKEN_LEN:11",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 736,
+          "folio": "702",
+          "raw_token": "delamilicia",
+          "context": "hūe cuý - ordenanças ut de cofradias, delamilicia &."
+        }
+      ]
+    },
+    {
+      "base_syllable": "delgunte",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 120,
+      "reasons": [
+        "ILLEGAL_HOKKIEN_INITIAL:d",
+        "OVERLONG_TOKEN_LEN:8",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 539,
+          "folio": "505",
+          "raw_token": "delgunte",
+          "context": "cū. cū xūn [疑:xūn/chūn] delgunte simposar."
+        }
+      ]
+    },
+    {
+      "base_syllable": "dernabio",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 120,
+      "reasons": [
+        "ILLEGAL_HOKKIEN_INITIAL:d",
+        "OVERLONG_TOKEN_LEN:8",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 509,
+          "folio": "475",
+          "raw_token": "dernabio",
+          "context": "chūn hué. dernabio"
+        }
+      ]
+    },
+    {
+      "base_syllable": "desamyaza",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 120,
+      "reasons": [
+        "ILLEGAL_HOKKIEN_INITIAL:d",
+        "OVERLONG_TOKEN_LEN:9",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 629,
+          "folio": "595",
+          "raw_token": "desamyaza",
+          "context": "chaṽ. triun tesa ṽỹ. chaṽ desamyaza"
+        }
+      ]
+    },
+    {
+      "base_syllable": "despacio",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 120,
+      "reasons": [
+        "ILLEGAL_HOKKIEN_INITIAL:d",
+        "OVERLONG_TOKEN_LEN:8",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 462,
+          "folio": "428",
+          "raw_token": "despacio",
+          "context": "bān ; despacio"
+        }
+      ]
+    },
+    {
+      "base_syllable": "dichinto",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 120,
+      "reasons": [
+        "ILLEGAL_HOKKIEN_INITIAL:d",
+        "OVERLONG_TOKEN_LEN:8",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 741,
+          "folio": "707",
+          "raw_token": "dichinto",
+          "context": "pat piē̃ dichinto, cōg piē̃"
+        }
+      ]
+    },
+    {
+      "base_syllable": "diparatu",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 120,
+      "reasons": [
+        "ILLEGAL_HOKKIEN_INITIAL:d",
+        "OVERLONG_TOKEN_LEN:8",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 906,
+          "folio": "868",
+          "raw_token": "diparatu",
+          "context": "luan liu. diparatu dam [残]"
+        }
+      ]
+    },
+    {
+      "base_syllable": "discurso",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 120,
+      "reasons": [
+        "ILLEGAL_HOKKIEN_INITIAL:d",
+        "OVERLONG_TOKEN_LEN:8",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 388,
+          "folio": "359",
+          "raw_token": "discurso",
+          "context": "sú discurso"
+        }
+      ]
+    },
+    {
+      "base_syllable": "disfamade",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 120,
+      "reasons": [
+        "ILLEGAL_HOKKIEN_INITIAL:d",
+        "OVERLONG_TOKEN_LEN:9",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 389,
+          "folio": "360",
+          "raw_token": "disfamade",
+          "context": "chôm hūy disfamade"
+        }
+      ]
+    },
+    {
+      "base_syllable": "disfamar",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 120,
+      "reasons": [
+        "ILLEGAL_HOKKIEN_INITIAL:d",
+        "OVERLONG_TOKEN_LEN:8",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 606,
+          "folio": "572",
+          "raw_token": "disfamar",
+          "context": "hū pòng, hūy pòng. disfamar,"
+        }
+      ]
+    },
+    {
+      "base_syllable": "disputar",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 120,
+      "reasons": [
+        "ILLEGAL_HOKKIEN_INITIAL:d",
+        "OVERLONG_TOKEN_LEN:8",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 388,
+          "folio": "359",
+          "raw_token": "disputar",
+          "context": "cāng lū̃ disputar"
+        }
+      ]
+    },
+    {
+      "base_syllable": "dividido",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 120,
+      "reasons": [
+        "ILLEGAL_HOKKIEN_INITIAL:d",
+        "OVERLONG_TOKEN_LEN:8",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 671,
+          "folio": "637",
+          "raw_token": "dividido",
+          "context": "chăy: băy chây chây, con dividido:"
+        }
+      ]
+    },
+    {
+      "base_syllable": "dolciura",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 120,
+      "reasons": [
+        "ILLEGAL_HOKKIEN_INITIAL:d",
+        "OVERLONG_TOKEN_LEN:8",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 549,
+          "folio": "515",
+          "raw_token": "dolcīūra",
+          "context": "gī um dolcīūra quy que gox cūá. poa que: lēng [涂改难辨]"
+        }
+      ]
+    },
+    {
+      "base_syllable": "dominacnunnan",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 120,
+      "reasons": [
+        "ILLEGAL_HOKKIEN_INITIAL:d",
+        "OVERLONG_TOKEN_LEN:13",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 607,
+          "folio": "573",
+          "raw_token": "dominacnunñan",
+          "context": "uỹ cāy. luy cu dominacnunñan ca."
+        }
+      ]
+    },
+    {
+      "base_syllable": "enfermedad",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 120,
+      "reasons": [
+        "ILLEGAL_HOKKIEN_CODA:-d",
+        "OVERLONG_TOKEN_LEN:10",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 951,
+          "folio": "913",
+          "raw_token": "enfermedad",
+          "context": "hu chai ..la enfermedad."
+        }
+      ]
+    },
+    {
+      "base_syllable": "escondel",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 120,
+      "reasons": [
+        "ILLEGAL_HOKKIEN_CODA:-l",
+        "OVERLONG_TOKEN_LEN:8",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 528,
+          "folio": "494",
+          "raw_token": "escondél",
+          "context": "quē: un quē encubrir, como escondél"
+        }
+      ]
+    },
+    {
+      "base_syllable": "espaldas",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 120,
+      "reasons": [
+        "ILLEGAL_HOKKIEN_CODA:-s",
+        "OVERLONG_TOKEN_LEN:8",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 627,
+          "folio": "593",
+          "raw_token": "espaldas",
+          "context": "pàng ca chià en las espaldas"
+        }
+      ]
+    },
+    {
+      "base_syllable": "exulentes",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 120,
+      "reasons": [
+        "ILLEGAL_HOKKIEN_CODA:-s",
+        "OVERLONG_TOKEN_LEN:9",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 558,
+          "folio": "524",
+          "raw_token": "exulentes",
+          "context": "chûn. chiūñ siú. chiunngi exulentes.."
+        }
+      ]
+    },
+    {
+      "base_syllable": "fanfarron",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 120,
+      "reasons": [
+        "ILLEGAL_HOKKIEN_INITIAL:f",
+        "OVERLONG_TOKEN_LEN:9",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 491,
+          "folio": "457",
+          "raw_token": "fanfarron",
+          "context": "hú chēng hú būn fanfarron pretention gufatar briempha"
+        }
+      ]
+    },
+    {
+      "base_syllable": "formalta",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 120,
+      "reasons": [
+        "ILLEGAL_HOKKIEN_INITIAL:f",
+        "OVERLONG_TOKEN_LEN:8",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 1046,
+          "folio": "1008",
+          "raw_token": "formalta",
+          "context": "tay. alta. formalta."
+        }
+      ]
+    },
+    {
+      "base_syllable": "fumponia",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 120,
+      "reasons": [
+        "ILLEGAL_HOKKIEN_INITIAL:f",
+        "OVERLONG_TOKEN_LEN:8",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 617,
+          "folio": "583",
+          "raw_token": "Fumpôniǎ",
+          "context": "xip[疑:xip/quip] tú Fumpôniǎ,"
+        }
+      ]
+    },
+    {
+      "base_syllable": "huesinos",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 120,
+      "reasons": [
+        "ILLEGAL_HOKKIEN_CODA:-s",
+        "OVERLONG_TOKEN_LEN:8",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 513,
+          "folio": "479",
+          "raw_token": "huesinos",
+          "context": "ca. ca co chy toxtar lafuatax huesinos la ca so torcer lasoga ."
+        }
+      ]
+    },
+    {
+      "base_syllable": "indignios",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 120,
+      "reasons": [
+        "ILLEGAL_HOKKIEN_CODA:-s",
+        "OVERLONG_TOKEN_LEN:9",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 544,
+          "folio": "510",
+          "raw_token": "indignios",
+          "context": "sím quí indignios."
+        }
+      ]
+    },
+    {
+      "base_syllable": "interiores",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 120,
+      "reasons": [
+        "ILLEGAL_HOKKIEN_CODA:-s",
+        "OVERLONG_TOKEN_LEN:10",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 995,
+          "folio": "957",
+          "raw_token": "interiores",
+          "context": "ve lay tau : interiores [残]"
+        }
+      ]
+    },
+    {
+      "base_syllable": "labararroz",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 120,
+      "reasons": [
+        "ILLEGAL_HOKKIEN_CODA:-z",
+        "OVERLONG_TOKEN_LEN:10",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 168,
+          "folio": "139",
+          "raw_token": "labararroz",
+          "context": "pūn cẫ gª labararroz"
+        }
+      ]
+    },
+    {
+      "base_syllable": "lafuatax",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 120,
+      "reasons": [
+        "ILLEGAL_HOKKIEN_CODA:-x",
+        "OVERLONG_TOKEN_LEN:8",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 513,
+          "folio": "479",
+          "raw_token": "lafuatax",
+          "context": "ca. ca co chy toxtar lafuatax huesinos la ca so torcer lasoga ."
+        }
+      ]
+    },
+    {
+      "base_syllable": "lanternas",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 120,
+      "reasons": [
+        "ILLEGAL_HOKKIEN_CODA:-s",
+        "OVERLONG_TOKEN_LEN:9",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 596,
+          "folio": "562",
+          "raw_token": "lanternas",
+          "context": "choā numeral de lanternas, chit choā̃ teńg,"
+        }
+      ]
+    },
+    {
+      "base_syllable": "liemun",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 120,
+      "reasons": [
+        "EXPLICIT_UNCLEAR_GLYPH",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 881,
+          "folio": "843",
+          "raw_token": "liem?un",
+          "context": "iu- liem?un: jin- [残]（长行墨迹拖尾，重叠难辨）"
+        }
+      ]
+    },
+    {
+      "base_syllable": "mandatos",
+      "corpus_freq": 1,
+      "n_sources": 1,
+      "source_breakdown": {
+        "DHS": 1
+      },
+      "campbell_ref_attested": false,
+      "severity_score": 120,
+      "reasons": [
+        "ILLEGAL_HOKKIEN_CODA:-s",
+        "OVERLONG_TOKEN_LEN:8",
+        "FAILS_HOKKIEN_PHONOTACTICS"
+      ],
+      "sample_occurrences": [
+        {
+          "source": "DHS",
+          "pdf_page": 607,
+          "folio": "573",
+          "raw_token": "mandatos",
+          "context": "cũ zũ to dou leis y mandatos:"
+        }
+      ]
+    }
+  ],
+  "all_anomalies_count": 2160
+}

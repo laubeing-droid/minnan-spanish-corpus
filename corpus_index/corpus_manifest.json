@@ -1,0 +1,429 @@
+{
+  "schema_version": "1.0.0",
+  "l12_copyright_compliant": true,
+  "read_only_sealed_sources": true,
+  "year_span": "1592-1838",
+  "book_count": 18,
+  "total_source_files": 1129,
+  "total_pages_indexed": 5691,
+  "total_records_indexed": 106756,
+  "overlay_file": null,
+  "overlay_patch_count": 0,
+  "total_overlaid_records": 0,
+  "books": [
+    {
+      "book_id": "01_DHS_Hispanico_Sinicum",
+      "title": "《西班牙—华语辞典》 Dictionario Hispánico Sinicum (UST Manila)",
+      "year": 1626,
+      "year_display": "c. 1626-1642",
+      "language_scope": "Spanish-Hokkien-Mandarin",
+      "aliases": [
+        "DHS",
+        "01_DHS",
+        "AUST_Tomo215"
+      ],
+      "sub_source_ids": [
+        "01_DHS_Hispanico_Sinicum"
+      ],
+      "glob_patterns": [
+        "literature/workspace_m2_dhs834/blind_read_p*.json"
+      ],
+      "file_count": 1103,
+      "pages_indexed": 1103,
+      "records_indexed": 21235,
+      "overlaid_records": 0,
+      "content_sha256": "3e2029497faee8273138b813b503da65199069a7b8fb971810748ccca3bd84d7"
+    },
+    {
+      "book_id": "02_UB_Ms1027",
+      "title": "《漳州话语法》 Arte de la Lengua Chio Chiu (UB Ms. 1027)",
+      "year": 1620,
+      "year_display": "c. 1620",
+      "language_scope": "Spanish-Hokkien",
+      "aliases": [
+        "UB_Ms1027",
+        "Arte_Chio_Chiu"
+      ],
+      "sub_source_ids": [
+        "02_UB_Ms1027"
+      ],
+      "glob_patterns": [
+        "literature/workspace_p2_ub1027/diplomatic_*.jsonl"
+      ],
+      "file_count": 3,
+      "pages_indexed": 122,
+      "records_indexed": 1370,
+      "overlaid_records": 0,
+      "content_sha256": "ea6c10c1926ac2bb8bcd8ea4c27fa6b51ae9a9dde106e539477dffd8c17bf62c"
+    },
+    {
+      "book_id": "22_AUST_Tomo211",
+      "title": "《漳州话天主教教理问答 / 生理人语法》残页 (AUST Folletos Tomo 211)",
+      "year": 1716,
+      "year_display": "c. 1716-1720",
+      "language_scope": "Spanish-Hokkien",
+      "aliases": [
+        "AUST_Tomo211",
+        "22_AUST_Tomo211_fragments"
+      ],
+      "sub_source_ids": [
+        "22_AUST_Tomo211"
+      ],
+      "glob_patterns": [
+        "literature/workspace_p2_aust211/diplomatic_*.jsonl"
+      ],
+      "file_count": 1,
+      "pages_indexed": 10,
+      "records_indexed": 555,
+      "overlaid_records": 0,
+      "content_sha256": "32138f57ff9cf1dac70138ca1809e065a244aab9946a453b5cb07976190682bf"
+    },
+    {
+      "book_id": "20_Angelica_Ms60",
+      "title": "《华语—西班牙语辞典》罗马本 Dictionarium Sino-Hispanicum (Angelica Ms. 60)",
+      "year": 1604,
+      "year_display": "1604",
+      "language_scope": "Hokkien-Spanish",
+      "aliases": [
+        "Angelica_Ms60",
+        "20_Angelica_Ms60_DSH"
+      ],
+      "sub_source_ids": [
+        "20_Angelica_Ms60"
+      ],
+      "glob_patterns": [
+        "literature/workspace_p2_angelica60/diplomatic_*.jsonl"
+      ],
+      "file_count": 3,
+      "pages_indexed": 169,
+      "records_indexed": 1077,
+      "overlaid_records": 0,
+      "content_sha256": "f12d5f9bbe1d24c5257a417d2fb503b6efa240d4965b16a8f6cf94ce5ab1e6c7"
+    },
+    {
+      "book_id": "19_BnF_Chinois9276",
+      "title": "《华语—西班牙语辞典》巴黎平行本 Dictionarium Sino-Hispanicum (BnF Chinois 9276)",
+      "year": 1604,
+      "year_display": "1604",
+      "language_scope": "Hokkien-Spanish",
+      "aliases": [
+        "BnF_Chinois9276",
+        "19_BnF_Chinois9276_Paris"
+      ],
+      "sub_source_ids": [
+        "19_BnF_Chinois9276"
+      ],
+      "glob_patterns": [
+        "literature/workspace_p2_bnf9276/diplomatic_*.jsonl"
+      ],
+      "file_count": 2,
+      "pages_indexed": 178,
+      "records_indexed": 1039,
+      "overlaid_records": 0,
+      "content_sha256": "1cf692123b28240dae05f47c4651eeb7e4823986c084f7a3a823fe52cdd39d71"
+    },
+    {
+      "book_id": "HAB_14vols",
+      "title": "《奥古斯特公爵图书馆菲律宾唐人手稿》14册 (HAB Cod. Guelf. 91.2 Extrav. 01-14)",
+      "year": 1600,
+      "year_display": "c. 1600-1620s",
+      "language_scope": "Hokkien-Chinese-Spanish",
+      "aliases": [
+        "HAB",
+        "90_HAB_group",
+        "HAB_91.2_Extrav"
+      ],
+      "sub_source_ids": [
+        "03_HAB_91.2_Extrav_01",
+        "04_HAB_91.2_Extrav_02",
+        "05_HAB_91.2_Extrav_03",
+        "06_HAB_91.2_Extrav_04",
+        "07_HAB_91.2_Extrav_05",
+        "08_HAB_91.2_Extrav_06",
+        "09_HAB_91.2_Extrav_07",
+        "10_HAB_91.2_Extrav_08",
+        "11_HAB_91.2_Extrav_09",
+        "12_HAB_91.2_Extrav_10",
+        "13_HAB_91.2_Extrav_11",
+        "14_HAB_91.2_Extrav_12",
+        "15_HAB_91.2_Extrav_13",
+        "16_HAB_91.2_Extrav_14"
+      ],
+      "glob_patterns": [
+        "literature/workspace_p2_hab/diplomatic_*.jsonl"
+      ],
+      "file_count": 5,
+      "pages_indexed": 461,
+      "records_indexed": 4885,
+      "overlaid_records": 0,
+      "content_sha256": "09280091fb0ed933f427bf78d79a97d9f8de1c0b6d84a34cdbc022af2b873c8e"
+    },
+    {
+      "book_id": "18_BNE_R33396",
+      "title": "《无极天主正教真传实录》 Bian zhengjiao zhenchuan shilu (Juan Cobo, BNE R/33396)",
+      "year": 1593,
+      "year_display": "1593",
+      "language_scope": "Chinese-Hokkien",
+      "aliases": [
+        "18_BNE_R33396_Shilu",
+        "Shilu",
+        "Cobo_Shilu"
+      ],
+      "sub_source_ids": [
+        "18_BNE_R33396"
+      ],
+      "glob_patterns": [
+        "literature/workspace_p2_cobo_shilu/diplomatic_18_BNE_R33396.jsonl"
+      ],
+      "file_count": 1,
+      "pages_indexed": 164,
+      "records_indexed": 1748,
+      "overlaid_records": 0,
+      "content_sha256": "a0a4039faf3f72b642c6368c484a002a6100efd365067ef9a54e1da030fa574f"
+    },
+    {
+      "book_id": "17_BNE_MSS6040",
+      "title": "《明心宝鉴》汉西对译 Beng Sim Po Cam (Juan Cobo, BNE MSS/6040)",
+      "year": 1592,
+      "year_display": "c. 1592",
+      "language_scope": "Chinese-Spanish",
+      "aliases": [
+        "17_BNE_MSS6040_Mingxin",
+        "Mingxin",
+        "Cobo_Mingxin"
+      ],
+      "sub_source_ids": [
+        "17_BNE_MSS6040"
+      ],
+      "glob_patterns": [
+        "literature/workspace_p2_cobo_mingxin/diplomatic_17_BNE_MSS6040.jsonl"
+      ],
+      "file_count": 1,
+      "pages_indexed": 315,
+      "records_indexed": 4122,
+      "overlaid_records": 0,
+      "content_sha256": "e1e06bbc8635d555f0e9d89bdaee36f9232757f429a0ff890b962e96389293a1"
+    },
+    {
+      "book_id": "21_ONB_Sin282A_131DA152",
+      "title": "《新刊僚氏正教便览》 Memorial de la vida christiana en lengua china (Domingo de Nieva, ONB Sin 282-A)",
+      "year": 1606,
+      "year_display": "1606",
+      "language_scope": "Chinese-Hokkien-Spanish",
+      "aliases": [
+        "21_ONB_Sin282A",
+        "ONB_Sin282A",
+        "Bianlan"
+      ],
+      "sub_source_ids": [
+        "21_ONB_Sin282A_131DA152"
+      ],
+      "glob_patterns": [
+        "literature/workspace_p2_onb_bianlan/diplomatic_21_ONB_Sin282A_131DA152.jsonl"
+      ],
+      "file_count": 1,
+      "pages_indexed": 559,
+      "records_indexed": 5201,
+      "overlaid_records": 0,
+      "content_sha256": "82cfa388b43b77a5db93b4044dc73dd1fd3538abebd796dbe7cea6f5953d77d5"
+    },
+    {
+      "book_id": "B02_ONB_101F7281",
+      "title": "《新刊格物穷理便览》 Símbolo de la fe en lengua y letra china (Tomás Mayor, ONB 101.F.7281)",
+      "year": 1607,
+      "year_display": "1607",
+      "language_scope": "Chinese-Hokkien-Spanish",
+      "aliases": [
+        "B02",
+        "Gewu"
+      ],
+      "sub_source_ids": [
+        "B02_ONB_101F7281"
+      ],
+      "glob_patterns": [
+        "literature/workspace_ext_b02_gewu/diplomatic_B02_ONB_101F7281_677p.jsonl"
+      ],
+      "file_count": 1,
+      "pages_indexed": 677,
+      "records_indexed": 6273,
+      "overlaid_records": 0,
+      "content_sha256": "58d9ef5468b4e2c94b68184066e4f7e78fcf9bb912a997272aec8268a304f9ac"
+    },
+    {
+      "book_id": "B05_AUST_Tomo214Bis",
+      "title": "Vocabulario Español-Chino del dialecto de Emuy con letras romanas (AUST Tomo 214 Bis)",
+      "year": 1650,
+      "year_display": "17th-19th c.",
+      "language_scope": "Spanish-Hokkien",
+      "aliases": [
+        "B05",
+        "AUST_Tomo214Bis"
+      ],
+      "sub_source_ids": [
+        "B05_AUST_Tomo214Bis"
+      ],
+      "glob_patterns": [
+        "literature/workspace_ext_b05_aust214bis/diplomatic_B05_AUST_Tomo214Bis_10p.jsonl"
+      ],
+      "file_count": 1,
+      "pages_indexed": 10,
+      "records_indexed": 476,
+      "overlaid_records": 0,
+      "content_sha256": "f4c31b1c018c7fad9ebcf352b814461734febe923729482f66162eef7aa00f1d"
+    },
+    {
+      "book_id": "B06_AUST_Tomo216",
+      "title": "Vocabulario Chino-Español del dialecto de Emuy (AUST Tomo 216)",
+      "year": 1650,
+      "year_display": "17th-19th c.",
+      "language_scope": "Hokkien-Spanish",
+      "aliases": [
+        "B06",
+        "AUST_Tomo216"
+      ],
+      "sub_source_ids": [
+        "B06_AUST_Tomo216"
+      ],
+      "glob_patterns": [
+        "literature/workspace_ext_b06_aust216/diplomatic_B06_AUST_Tomo216_20p.jsonl"
+      ],
+      "file_count": 1,
+      "pages_indexed": 20,
+      "records_indexed": 2006,
+      "overlaid_records": 0,
+      "content_sha256": "6535d7983331a1bdb5ea78c908b38a969db7e92e6da38744f10d32b35408b6d1"
+    },
+    {
+      "book_id": "B08_Bayer_1730_v1",
+      "title": "Museum Sinicum, Vol. 1 (T. S. Bayer, St. Petersburg)",
+      "year": 1730,
+      "year_display": "1730",
+      "language_scope": "Latin-Chinese-Hokkien",
+      "aliases": [
+        "B08_v1",
+        "Bayer_v1"
+      ],
+      "sub_source_ids": [
+        "B08_Bayer_1730_v1"
+      ],
+      "glob_patterns": [
+        "literature/workspace_ext_b08_bayer1730/diplomatic_B08_Bayer_1730_v1_402p.jsonl"
+      ],
+      "file_count": 1,
+      "pages_indexed": 402,
+      "records_indexed": 11729,
+      "overlaid_records": 0,
+      "content_sha256": "d4672278b6157a4abd1d09eb06e5d32c987d6cf4b9e428c1f0ba8207c4ac36c0"
+    },
+    {
+      "book_id": "B08_Bayer_1730_v2",
+      "title": "Museum Sinicum, Vol. 2 (T. S. Bayer, St. Petersburg)",
+      "year": 1730,
+      "year_display": "1730",
+      "language_scope": "Latin-Chinese-Hokkien",
+      "aliases": [
+        "B08_v2",
+        "Bayer_v2"
+      ],
+      "sub_source_ids": [
+        "B08_Bayer_1730_v2"
+      ],
+      "glob_patterns": [
+        "literature/workspace_ext_b08_bayer1730/diplomatic_B08_Bayer_1730_v2_410p.jsonl"
+      ],
+      "file_count": 1,
+      "pages_indexed": 410,
+      "records_indexed": 11602,
+      "overlaid_records": 0,
+      "content_sha256": "744c7c29286cf0337f61a5ca23097d7942d12341bf8653b28c83eb1262baf8fb"
+    },
+    {
+      "book_id": "B09_Diaz_1643_Leiden",
+      "title": "Vocabulario de letra China con la explicacion Castellana (Francisco Díaz, Leiden Ms.)",
+      "year": 1643,
+      "year_display": "1643",
+      "language_scope": "Mandarin-Spanish",
+      "aliases": [
+        "B09_Leiden",
+        "Diaz_Leiden"
+      ],
+      "sub_source_ids": [
+        "B09_Diaz_1643_Leiden"
+      ],
+      "glob_patterns": [
+        "literature/workspace_ext_b09_diaz_leiden/diplomatic_B09_Diaz_1643_Leiden_251p.jsonl"
+      ],
+      "file_count": 1,
+      "pages_indexed": 251,
+      "records_indexed": 14582,
+      "overlaid_records": 0,
+      "content_sha256": "6f242c668c324a52d6bc3a2bad9d673339af14efd98ebea6d517d3745ed5230d"
+    },
+    {
+      "book_id": "B09_Diaz_1643_SBB",
+      "title": "Vocabulario de letra China con la explicacion Castellana (Francisco Díaz, SBB Berlin Ms.)",
+      "year": 1643,
+      "year_display": "1643",
+      "language_scope": "Mandarin-Spanish-Latin",
+      "aliases": [
+        "B09_SBB",
+        "Diaz_SBB"
+      ],
+      "sub_source_ids": [
+        "B09_Diaz_1643_SBB"
+      ],
+      "glob_patterns": [
+        "literature/workspace_ext_b09_diaz_sbb/diplomatic_B09_Diaz_1643_SBB_612p.jsonl"
+      ],
+      "file_count": 1,
+      "pages_indexed": 612,
+      "records_indexed": 7179,
+      "overlaid_records": 0,
+      "content_sha256": "5ec3e01adba62b4c3054c1f21f9c51c2885a44123d2ecee1f73d8edccfa6505a"
+    },
+    {
+      "book_id": "B10_Varo_1703",
+      "title": "Arte de la lengua Mandarina (Francisco Varo, Canton)",
+      "year": 1703,
+      "year_display": "1703",
+      "language_scope": "Spanish-Mandarin",
+      "aliases": [
+        "B10",
+        "Varo_1703"
+      ],
+      "sub_source_ids": [
+        "B10_Varo_1703"
+      ],
+      "glob_patterns": [
+        "literature/workspace_ext_b10_varo1703/diplomatic_B10_Varo_1703_147p.jsonl"
+      ],
+      "file_count": 1,
+      "pages_indexed": 147,
+      "records_indexed": 7110,
+      "overlaid_records": 0,
+      "content_sha256": "e14d128406fd0621863ebcbbea73293950da2e9eafeca9c9931faa94b1241549"
+    },
+    {
+      "book_id": "B12_Dyer_1838",
+      "title": "A Vocabulary of the Hok-këèn Dialect & Treatise on the Hok-këèn Tones (Samuel Dyer, Malacca)",
+      "year": 1838,
+      "year_display": "1838",
+      "language_scope": "English-Hokkien",
+      "aliases": [
+        "B12",
+        "Dyer_1838"
+      ],
+      "sub_source_ids": [
+        "B12_Dyer_1838"
+      ],
+      "glob_patterns": [
+        "literature/workspace_ext_b12_dyer1838/diplomatic_B12_Dyer_1838_81p.jsonl"
+      ],
+      "file_count": 1,
+      "pages_indexed": 81,
+      "records_indexed": 4567,
+      "overlaid_records": 0,
+      "content_sha256": "4326e75ae9eb0fa2fc1f452ed21db1f8600f96181eaebc9a86fb300f4b2c1e3f"
+    }
+  ]
+}

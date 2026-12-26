@@ -1,0 +1,3290 @@
+{
+  "audit_id": "W7_LOOP2_MANILA_TRILOGY",
+  "sources": {
+    "1593_Shilu": {
+      "file": "literature\\workspace_p2_cobo_shilu\\diplomatic_18_BNE_R33396.jsonl",
+      "total_pages": 164,
+      "total_cjk_chars": 24699
+    },
+    "1606_Bianlan": {
+      "file": "literature\\workspace_p2_onb_bianlan\\diplomatic_21_ONB_Sin282A_131DA152.jsonl",
+      "total_pages": 559,
+      "total_cjk_chars": 67086
+    },
+    "1607_Gewu": {
+      "file": "literature\\workspace_ext_b02_gewu\\diplomatic_B02_ONB_101F7281_677p.jsonl",
+      "total_pages": 677,
+      "total_cjk_chars": 118462
+    }
+  },
+  "global_character_stats": {
+    "unique_cjk_chars": 3368,
+    "hapax_legomena_count": 672,
+    "hapax_rare_extension_glyphs_count": 4
+  },
+  "shilu_explicit_loanword_terms_top30": [
+    [
+      "天主",
+      63
+    ],
+    [
+      "僧",
+      31
+    ],
+    [
+      "無極",
+      29
+    ],
+    [
+      "太極",
+      13
+    ],
+    [
+      "尊僧",
+      7
+    ],
+    [
+      "僧師",
+      6
+    ],
+    [
+      "佛郎機",
+      6
+    ],
+    [
+      "無極天主",
+      3
+    ],
+    [
+      "蟳",
+      3
+    ],
+    [
+      "蚶",
+      3
+    ],
+    [
+      "鱷魚",
+      3
+    ],
+    [
+      "西土",
+      2
+    ],
+    [
+      "西士",
+      2
+    ],
+    [
+      "唐字",
+      2
+    ],
+    [
+      "唐人",
+      2
+    ],
+    [
+      "太虛",
+      2
+    ],
+    [
+      "大僧",
+      2
+    ],
+    [
+      "大明學者",
+      2
+    ],
+    [
+      "天堂",
+      2
+    ],
+    [
+      "寮氏",
+      2
+    ],
+    [
+      "天神",
+      2
+    ],
+    [
+      "天主無極",
+      2
+    ],
+    [
+      "貉",
+      2
+    ],
+    [
+      "虼蚤",
+      2
+    ],
+    [
+      "嗃呣𠵸",
+      1
+    ],
+    [
+      "和尚王",
+      1
+    ],
+    [
+      "民希蠟",
+      1
+    ],
+    [
+      "唐民",
+      1
+    ],
+    [
+      "僧廟",
+      1
+    ],
+    [
+      "閩南",
+      1
+    ]
+  ],
+  "phonetic_clusters": {
+    "DIOS": {
+      "etymon": "Dios",
+      "category": "religious",
+      "total_occurrences": 1662,
+      "per_work_totals": {
+        "1593_Shilu": 1,
+        "1606_Bianlan": 901,
+        "1607_Gewu": 760
+      },
+      "forms_ranked": [
+        {
+          "form": "僚氏",
+          "total": 1661,
+          "by_work": {
+            "1606_Bianlan": 901,
+            "1607_Gewu": 760
+          }
+        },
+        {
+          "form": "礼音氏",
+          "total": 1,
+          "by_work": {
+            "1593_Shilu": 1
+          }
+        }
+      ],
+      "rare_or_singleton_variants": [
+        {
+          "form": "礼音氏",
+          "count": 1,
+          "dominant_form": "僚氏",
+          "dominant_count": 1661,
+          "per_work": {
+            "1593_Shilu": 1
+          },
+          "occurrences": [
+            {
+              "work": "1593_Shilu",
+              "pdf_page": 58,
+              "folio": "章之二・廿二a",
+              "chapter": "章之二",
+              "snippet": "則由寮 / 氏音則與礼音氏。其則因遙而稱揚",
+              "page_has_unclear": false
+            }
+          ]
+        }
+      ]
+    },
+    "JESU": {
+      "etymon": "Jesús / Jesú",
+      "category": "religious",
+      "total_occurrences": 668,
+      "per_work_totals": {
+        "1593_Shilu": 3,
+        "1606_Bianlan": 302,
+        "1607_Gewu": 363
+      },
+      "forms_ranked": [
+        {
+          "form": "西士",
+          "total": 486,
+          "by_work": {
+            "1593_Shilu": 3,
+            "1606_Bianlan": 164,
+            "1607_Gewu": 319
+          }
+        },
+        {
+          "form": "西士氏",
+          "total": 182,
+          "by_work": {
+            "1606_Bianlan": 138,
+            "1607_Gewu": 44
+          }
+        }
+      ],
+      "rare_or_singleton_variants": []
+    },
+    "CRISTO": {
+      "etymon": "Cristo",
+      "category": "religious",
+      "total_occurrences": 43,
+      "per_work_totals": {
+        "1593_Shilu": 0,
+        "1606_Bianlan": 24,
+        "1607_Gewu": 19
+      },
+      "forms_ranked": [
+        {
+          "form": "奇厘实道",
+          "total": 24,
+          "by_work": {
+            "1606_Bianlan": 24
+          }
+        },
+        {
+          "form": "奇尼实道",
+          "total": 19,
+          "by_work": {
+            "1607_Gewu": 19
+          }
+        }
+      ],
+      "rare_or_singleton_variants": []
+    },
+    "ESPIRITU_SANTO": {
+      "etymon": "Espíritu Santo",
+      "category": "religious",
+      "total_occurrences": 20,
+      "per_work_totals": {
+        "1593_Shilu": 0,
+        "1606_Bianlan": 2,
+        "1607_Gewu": 18
+      },
+      "forms_ranked": [
+        {
+          "form": "挨氏卑兀厨山道",
+          "total": 10,
+          "by_work": {
+            "1607_Gewu": 10
+          }
+        },
+        {
+          "form": "挨氏卑元厨",
+          "total": 3,
+          "by_work": {
+            "1607_Gewu": 3
+          }
+        },
+        {
+          "form": "挨氏卑兀除山道",
+          "total": 2,
+          "by_work": {
+            "1606_Bianlan": 1,
+            "1607_Gewu": 1
+          }
+        },
+        {
+          "form": "挨氏卑兀厨",
+          "total": 2,
+          "by_work": {
+            "1607_Gewu": 2
+          }
+        },
+        {
+          "form": "挨氏卑闌",
+          "total": 1,
+          "by_work": {
+            "1606_Bianlan": 1
+          }
+        },
+        {
+          "form": "挨氏卑兀",
+          "total": 1,
+          "by_work": {
+            "1607_Gewu": 1
+          }
+        },
+        {
+          "form": "挨氏卑兀厨山厨",
+          "total": 1,
+          "by_work": {
+            "1607_Gewu": 1
+          }
+        }
+      ],
+      "rare_or_singleton_variants": [
+        {
+          "form": "挨氏卑兀除山道",
+          "count": 2,
+          "dominant_form": "挨氏卑兀厨山道",
+          "dominant_count": 10,
+          "per_work": {
+            "1606_Bianlan": 1,
+            "1607_Gewu": 1
+          },
+          "occurrences": [
+            {
+              "work": "1606_Bianlan",
+              "pdf_page": 21,
+              "folio": "下一百三十（右下铅笔6）",
+              "chapter": "送數珠道理",
+              "snippet": "氏父僚氏子、僚氏挨氏卑兀除山道 / 封汝為太后賜女",
+              "page_has_unclear": false
+            },
+            {
+              "work": "1607_Gewu",
+              "pdf_page": 177,
+              "folio": "82v",
+              "chapter": "",
+              "snippet": "别孫耶。名曰僚氏挨氏卑兀除山道。 / 他不在第二别",
+              "page_has_unclear": false
+            }
+          ]
+        },
+        {
+          "form": "挨氏卑闌",
+          "count": 1,
+          "dominant_form": "挨氏卑兀厨山道",
+          "dominant_count": 10,
+          "per_work": {
+            "1606_Bianlan": 1
+          },
+          "occurrences": [
+            {
+              "work": "1606_Bianlan",
+              "pdf_page": 290,
+              "folio": "上乙百乙十七a (140))",
+              "chapter": "",
+              "snippet": "交兀力之手足名曰挨氏卑闌 / 舍解釋看怙僚氏",
+              "page_has_unclear": false
+            }
+          ]
+        },
+        {
+          "form": "挨氏卑兀厨",
+          "count": 2,
+          "dominant_form": "挨氏卑兀厨山道",
+          "dominant_count": 10,
+          "per_work": {
+            "1607_Gewu": 2
+          },
+          "occurrences": [
+            {
+              "work": "1607_Gewu",
+              "pdf_page": 183,
+              "folio": "85v",
+              "chapter": "",
+              "snippet": "别孫耶。名為僚氏挨氏卑兀厨山 / 道。实與第一",
+              "page_has_unclear": false
+            },
+            {
+              "work": "1607_Gewu",
+              "pdf_page": 194,
+              "folio": "91r (woodblock 八十三)",
+              "chapter": "",
+              "snippet": "子。第三名曰僚氏挨氏卑兀厨山 / 道。大力智慧",
+              "page_has_unclear": false
+            }
+          ]
+        },
+        {
+          "form": "挨氏卑兀",
+          "count": 1,
+          "dominant_form": "挨氏卑兀厨山道",
+          "dominant_count": 10,
+          "per_work": {
+            "1607_Gewu": 1
+          },
+          "occurrences": [
+            {
+              "work": "1607_Gewu",
+              "pdf_page": 184,
+              "folio": "86r (woodblock 七十八)",
+              "chapter": "",
+              "snippet": "别孫耶。名為僚氏挨氏卑兀 / 厨山道。实與第",
+              "page_has_unclear": false
+            }
+          ]
+        },
+        {
+          "form": "挨氏卑兀厨山厨",
+          "count": 1,
+          "dominant_form": "挨氏卑兀厨山道",
+          "dominant_count": 10,
+          "per_work": {
+            "1607_Gewu": 1
+          },
+          "occurrences": [
+            {
+              "work": "1607_Gewu",
+              "pdf_page": 510,
+              "folio": "249r (woodblock 二百四十一)",
+              "chapter": "",
+              "snippet": "也。又此本頭僚氏挨氏卑兀厨山厨。亦賜彼众唖 / 褒",
+              "page_has_unclear": false
+            }
+          ]
+        }
+      ]
+    },
+    "SANTA_MARIA": {
+      "etymon": "Santa María / María",
+      "category": "religious",
+      "total_occurrences": 214,
+      "per_work_totals": {
+        "1593_Shilu": 0,
+        "1606_Bianlan": 169,
+        "1607_Gewu": 45
+      },
+      "forms_ranked": [
+        {
+          "form": "山礁媽厘啞",
+          "total": 37,
+          "by_work": {
+            "1606_Bianlan": 36,
+            "1607_Gewu": 1
+          }
+        },
+        {
+          "form": "媽厘唖",
+          "total": 37,
+          "by_work": {
+            "1606_Bianlan": 37
+          }
+        },
+        {
+          "form": "山礁媽尼啞",
+          "total": 33,
+          "by_work": {
+            "1606_Bianlan": 29,
+            "1607_Gewu": 4
+          }
+        },
+        {
+          "form": "媽厘啞",
+          "total": 32,
+          "by_work": {
+            "1606_Bianlan": 32
+          }
+        },
+        {
+          "form": "媽尼啞",
+          "total": 32,
+          "by_work": {
+            "1606_Bianlan": 21,
+            "1607_Gewu": 11
+          }
+        },
+        {
+          "form": "山礁媽尼唖",
+          "total": 23,
+          "by_work": {
+            "1607_Gewu": 23
+          }
+        },
+        {
+          "form": "麻厘啞",
+          "total": 5,
+          "by_work": {
+            "1606_Bianlan": 5
+          }
+        },
+        {
+          "form": "山礁麻厘亜",
+          "total": 4,
+          "by_work": {
+            "1606_Bianlan": 4
+          }
+        },
+        {
+          "form": "媽尼唖",
+          "total": 4,
+          "by_work": {
+            "1607_Gewu": 4
+          }
+        },
+        {
+          "form": "山礁媽厘唖",
+          "total": 3,
+          "by_work": {
+            "1606_Bianlan": 2,
+            "1607_Gewu": 1
+          }
+        },
+        {
+          "form": "山礁麻厘啞",
+          "total": 2,
+          "by_work": {
+            "1606_Bianlan": 2
+          }
+        },
+        {
+          "form": "山礁媽里唖",
+          "total": 1,
+          "by_work": {
+            "1606_Bianlan": 1
+          }
+        },
+        {
+          "form": "山礁媽石唖",
+          "total": 1,
+          "by_work": {
+            "1607_Gewu": 1
+          }
+        }
+      ],
+      "rare_or_singleton_variants": [
+        {
+          "form": "山礁媽里唖",
+          "count": 1,
+          "dominant_form": "山礁媽厘啞",
+          "dominant_count": 37,
+          "per_work": {
+            "1606_Bianlan": 1
+          },
+          "occurrences": [
+            {
+              "work": "1606_Bianlan",
+              "pdf_page": 126,
+              "folio": "下七十八（左下铅笔58)）",
+              "chapter": "第二章乃解明上五件事理",
+              "snippet": "共汝所求之言 / 唖山礁媽里唖僚氏聖母汝極標致",
+              "page_has_unclear": false
+            }
+          ]
+        },
+        {
+          "form": "山礁麻厘啞",
+          "count": 2,
+          "dominant_form": "山礁媽厘啞",
+          "dominant_count": 37,
+          "per_work": {
+            "1606_Bianlan": 2
+          },
+          "occurrences": [
+            {
+              "work": "1606_Bianlan",
+              "pdf_page": 185,
+              "folio": "下四十八 (88r)",
+              "chapter": "",
+              "snippet": "山礁麻厘啞、我感謝汝々與山",
+              "page_has_unclear": true
+            },
+            {
+              "work": "1606_Bianlan",
+              "pdf_page": 186,
+              "folio": "下四十八 (88v)",
+              "chapter": "〇第二经中道理",
+              "snippet": "使惡鬼来迷我、 / 山礁麻厘啞、我感謝汝々既受",
+              "page_has_unclear": false
+            }
+          ]
+        },
+        {
+          "form": "山礁媽石唖",
+          "count": 1,
+          "dominant_form": "山礁媽厘啞",
+          "dominant_count": 37,
+          "per_work": {
+            "1607_Gewu": 1
+          },
+          "occurrences": [
+            {
+              "work": "1607_Gewu",
+              "pdf_page": 16,
+              "folio": "序2a (二 / 2)",
+              "chapter": "巴礼 哆媽氏新刊格物窮理録便覧 序",
+              "snippet": "乃我伏 / 郎人称曰山礁媽石唖甚尊敬他汝等若讀",
+              "page_has_unclear": false
+            }
+          ]
+        }
+      ]
+    },
+    "GRACIA": {
+      "etymon": "Gracia",
+      "category": "religious",
+      "total_occurrences": 107,
+      "per_work_totals": {
+        "1593_Shilu": 0,
+        "1606_Bianlan": 97,
+        "1607_Gewu": 10
+      },
+      "forms_ranked": [
+        {
+          "form": "呀膀舍",
+          "total": 92,
+          "by_work": {
+            "1606_Bianlan": 83,
+            "1607_Gewu": 9
+          }
+        },
+        {
+          "form": "呀勝舍",
+          "total": 9,
+          "by_work": {
+            "1606_Bianlan": 9
+          }
+        },
+        {
+          "form": "牙膀舍",
+          "total": 5,
+          "by_work": {
+            "1606_Bianlan": 5
+          }
+        },
+        {
+          "form": "牙勝舍",
+          "total": 1,
+          "by_work": {
+            "1607_Gewu": 1
+          }
+        }
+      ],
+      "rare_or_singleton_variants": [
+        {
+          "form": "牙勝舍",
+          "count": 1,
+          "dominant_form": "呀膀舍",
+          "dominant_count": 92,
+          "per_work": {
+            "1607_Gewu": 1
+          },
+          "occurrences": [
+            {
+              "work": "1607_Gewu",
+              "pdf_page": 418,
+              "folio": "203r (乙百九十五)",
+              "chapter": "三節天下太平西士將出",
+              "snippet": "尼啞。汝有 / 大福牙勝舍盈滿。僚氏在汝心",
+              "page_has_unclear": false
+            }
+          ]
+        }
+      ]
+    },
+    "SAN_GABRIEL": {
+      "etymon": "San Gabriel",
+      "category": "religious",
+      "total_occurrences": 3,
+      "per_work_totals": {
+        "1593_Shilu": 0,
+        "1606_Bianlan": 3,
+        "1607_Gewu": 0
+      },
+      "forms_ranked": [
+        {
+          "form": "山呀膀𤼭降",
+          "total": 1,
+          "by_work": {
+            "1606_Bianlan": 1
+          }
+        },
+        {
+          "form": "山呀膀滅降",
+          "total": 1,
+          "by_work": {
+            "1606_Bianlan": 1
+          }
+        },
+        {
+          "form": "山呀膀滅奉",
+          "total": 1,
+          "by_work": {
+            "1606_Bianlan": 1
+          }
+        }
+      ],
+      "rare_or_singleton_variants": []
+    },
+    "SACRAMENTO": {
+      "etymon": "Sacramento",
+      "category": "religious",
+      "total_occurrences": 34,
+      "per_work_totals": {
+        "1593_Shilu": 0,
+        "1606_Bianlan": 23,
+        "1607_Gewu": 11
+      },
+      "forms_ranked": [
+        {
+          "form": "沙交覧民厨",
+          "total": 17,
+          "by_work": {
+            "1606_Bianlan": 17
+          }
+        },
+        {
+          "form": "沙膠覽民厨",
+          "total": 6,
+          "by_work": {
+            "1607_Gewu": 6
+          }
+        },
+        {
+          "form": "沙膠覧民厨",
+          "total": 4,
+          "by_work": {
+            "1606_Bianlan": 2,
+            "1607_Gewu": 2
+          }
+        },
+        {
+          "form": "沙交覧民",
+          "total": 3,
+          "by_work": {
+            "1606_Bianlan": 3
+          }
+        },
+        {
+          "form": "沙交覽民尉",
+          "total": 2,
+          "by_work": {
+            "1607_Gewu": 2
+          }
+        },
+        {
+          "form": "沙膠覧民除之",
+          "total": 1,
+          "by_work": {
+            "1606_Bianlan": 1
+          }
+        },
+        {
+          "form": "沙膠覧民",
+          "total": 1,
+          "by_work": {
+            "1607_Gewu": 1
+          }
+        }
+      ],
+      "rare_or_singleton_variants": [
+        {
+          "form": "沙膠覧民除之",
+          "count": 1,
+          "dominant_form": "沙交覧民厨",
+          "dominant_count": 17,
+          "per_work": {
+            "1606_Bianlan": 1
+          },
+          "occurrences": [
+            {
+              "work": "1606_Bianlan",
+              "pdf_page": 505,
+              "folio": "上十七（右下铅笔248）",
+              "chapter": "第二篇解释哀悔解罪道理（凡十章）序",
+              "snippet": "志守此事知是 / 冒沙膠覧民除之呀膀舍藏於心中至",
+              "page_has_unclear": false
+            }
+          ]
+        },
+        {
+          "form": "沙交覽民尉",
+          "count": 2,
+          "dominant_form": "沙交覧民厨",
+          "dominant_count": 17,
+          "per_work": {
+            "1607_Gewu": 2
+          },
+          "occurrences": [
+            {
+              "work": "1607_Gewu",
+              "pdf_page": 216,
+              "folio": "f.94a (九十四 / 102)",
+              "chapter": "〇三節解地中有地獄四處",
+              "snippet": "未受一大事。名曰沙交覽民尉。與之 / 淨水洗潔",
+              "page_has_unclear": false
+            },
+            {
+              "work": "1607_Gewu",
+              "pdf_page": 219,
+              "folio": "f.95b (103')",
+              "chapter": "〇三節解地中有地獄四處",
+              "snippet": "兒 / 女未受淨水之沙交覽民尉 / 因被始祖之累故",
+              "page_has_unclear": false
+            }
+          ]
+        },
+        {
+          "form": "沙膠覧民",
+          "count": 1,
+          "dominant_form": "沙交覧民厨",
+          "dominant_count": 17,
+          "per_work": {
+            "1607_Gewu": 1
+          },
+          "occurrences": [
+            {
+              "work": "1607_Gewu",
+              "pdf_page": 547,
+              "folio": "267v",
+              "chapter": "第三卷第一章 第四件",
+              "snippet": "言。名曰。淨水之沙膠覧民 / 厨。解釋為大微",
+              "page_has_unclear": false
+            }
+          ]
+        }
+      ]
+    },
+    "IGLESIA": {
+      "etymon": "Iglesia",
+      "category": "religious",
+      "total_occurrences": 38,
+      "per_work_totals": {
+        "1593_Shilu": 0,
+        "1606_Bianlan": 8,
+        "1607_Gewu": 30
+      },
+      "forms_ranked": [
+        {
+          "form": "益礼社",
+          "total": 38,
+          "by_work": {
+            "1606_Bianlan": 8,
+            "1607_Gewu": 30
+          }
+        }
+      ],
+      "rare_or_singleton_variants": []
+    },
+    "PERSONA": {
+      "etymon": "Persona",
+      "category": "religious",
+      "total_occurrences": 144,
+      "per_work_totals": {
+        "1593_Shilu": 0,
+        "1606_Bianlan": 1,
+        "1607_Gewu": 143
+      },
+      "forms_ranked": [
+        {
+          "form": "别孫",
+          "total": 100,
+          "by_work": {
+            "1606_Bianlan": 1,
+            "1607_Gewu": 99
+          }
+        },
+        {
+          "form": "別孫",
+          "total": 43,
+          "by_work": {
+            "1607_Gewu": 43
+          }
+        },
+        {
+          "form": "別孫那",
+          "total": 1,
+          "by_work": {
+            "1607_Gewu": 1
+          }
+        }
+      ],
+      "rare_or_singleton_variants": [
+        {
+          "form": "別孫那",
+          "count": 1,
+          "dominant_form": "别孫",
+          "dominant_count": 100,
+          "per_work": {
+            "1607_Gewu": 1
+          },
+          "occurrences": [
+            {
+              "work": "1607_Gewu",
+              "pdf_page": 618,
+              "folio": "二百九十五r (pencil 303)",
+              "chapter": "第二章釋真変化法見之事",
+              "snippet": "卑尼厨山道雖此三別孫那合止一位僚氏又曰",
+              "page_has_unclear": false
+            }
+          ]
+        }
+      ]
+    },
+    "PADRE": {
+      "etymon": "Padre",
+      "category": "religious",
+      "total_occurrences": 103,
+      "per_work_totals": {
+        "1593_Shilu": 0,
+        "1606_Bianlan": 85,
+        "1607_Gewu": 18
+      },
+      "forms_ranked": [
+        {
+          "form": "巴礼",
+          "total": 103,
+          "by_work": {
+            "1606_Bianlan": 85,
+            "1607_Gewu": 18
+          }
+        }
+      ],
+      "rare_or_singleton_variants": []
+    },
+    "SANTO_SANTA": {
+      "etymon": "Santo / Santa",
+      "category": "religious",
+      "total_occurrences": 341,
+      "per_work_totals": {
+        "1593_Shilu": 0,
+        "1606_Bianlan": 229,
+        "1607_Gewu": 112
+      },
+      "forms_ranked": [
+        {
+          "form": "山礁",
+          "total": 181,
+          "by_work": {
+            "1606_Bianlan": 112,
+            "1607_Gewu": 69
+          }
+        },
+        {
+          "form": "山厨",
+          "total": 137,
+          "by_work": {
+            "1606_Bianlan": 111,
+            "1607_Gewu": 26
+          }
+        },
+        {
+          "form": "山道",
+          "total": 23,
+          "by_work": {
+            "1606_Bianlan": 6,
+            "1607_Gewu": 17
+          }
+        }
+      ],
+      "rare_or_singleton_variants": []
+    },
+    "AMEN": {
+      "etymon": "Amén",
+      "category": "religious",
+      "total_occurrences": 22,
+      "per_work_totals": {
+        "1593_Shilu": 0,
+        "1606_Bianlan": 21,
+        "1607_Gewu": 1
+      },
+      "forms_ranked": [
+        {
+          "form": "啞民",
+          "total": 17,
+          "by_work": {
+            "1606_Bianlan": 17
+          }
+        },
+        {
+          "form": "唖民",
+          "total": 5,
+          "by_work": {
+            "1606_Bianlan": 4,
+            "1607_Gewu": 1
+          }
+        }
+      ],
+      "rare_or_singleton_variants": []
+    },
+    "ROSARIO": {
+      "etymon": "Rosario",
+      "category": "religious",
+      "total_occurrences": 0,
+      "per_work_totals": {
+        "1593_Shilu": 0,
+        "1606_Bianlan": 0,
+        "1607_Gewu": 0
+      },
+      "forms_ranked": [],
+      "rare_or_singleton_variants": []
+    },
+    "ANIMA_ALMA": {
+      "etymon": "Ánima / Alma",
+      "category": "religious",
+      "total_occurrences": 0,
+      "per_work_totals": {
+        "1593_Shilu": 0,
+        "1606_Bianlan": 0,
+        "1607_Gewu": 0
+      },
+      "forms_ranked": [],
+      "rare_or_singleton_variants": []
+    },
+    "ANGEL": {
+      "etymon": "Ángel",
+      "category": "religious",
+      "total_occurrences": 3,
+      "per_work_totals": {
+        "1593_Shilu": 0,
+        "1606_Bianlan": 1,
+        "1607_Gewu": 2
+      },
+      "forms_ranked": [
+        {
+          "form": "安歇",
+          "total": 3,
+          "by_work": {
+            "1606_Bianlan": 1,
+            "1607_Gewu": 2
+          }
+        }
+      ],
+      "rare_or_singleton_variants": []
+    },
+    "INFIERNO": {
+      "etymon": "Infierno",
+      "category": "religious",
+      "total_occurrences": 0,
+      "per_work_totals": {
+        "1593_Shilu": 0,
+        "1606_Bianlan": 0,
+        "1607_Gewu": 0
+      },
+      "forms_ranked": [],
+      "rare_or_singleton_variants": []
+    },
+    "GLORIA": {
+      "etymon": "Gloria",
+      "category": "religious",
+      "total_occurrences": 0,
+      "per_work_totals": {
+        "1593_Shilu": 0,
+        "1606_Bianlan": 0,
+        "1607_Gewu": 0
+      },
+      "forms_ranked": [],
+      "rare_or_singleton_variants": []
+    },
+    "CRUZ": {
+      "etymon": "Cruz",
+      "category": "religious",
+      "total_occurrences": 0,
+      "per_work_totals": {
+        "1593_Shilu": 0,
+        "1606_Bianlan": 0,
+        "1607_Gewu": 0
+      },
+      "forms_ranked": [],
+      "rare_or_singleton_variants": []
+    },
+    "BAUTISMO": {
+      "etymon": "Bautismo",
+      "category": "religious",
+      "total_occurrences": 0,
+      "per_work_totals": {
+        "1593_Shilu": 0,
+        "1606_Bianlan": 0,
+        "1607_Gewu": 0
+      },
+      "forms_ranked": [],
+      "rare_or_singleton_variants": []
+    },
+    "TRINIDAD": {
+      "etymon": "Trinidad",
+      "category": "religious",
+      "total_occurrences": 0,
+      "per_work_totals": {
+        "1593_Shilu": 0,
+        "1606_Bianlan": 0,
+        "1607_Gewu": 0
+      },
+      "forms_ranked": [],
+      "rare_or_singleton_variants": []
+    },
+    "APOSTOL": {
+      "etymon": "Apóstol",
+      "category": "religious",
+      "total_occurrences": 0,
+      "per_work_totals": {
+        "1593_Shilu": 0,
+        "1606_Bianlan": 0,
+        "1607_Gewu": 0
+      },
+      "forms_ranked": [],
+      "rare_or_singleton_variants": []
+    },
+    "PAPA": {
+      "etymon": "Papa",
+      "category": "religious",
+      "total_occurrences": 0,
+      "per_work_totals": {
+        "1593_Shilu": 0,
+        "1606_Bianlan": 0,
+        "1607_Gewu": 0
+      },
+      "forms_ranked": [],
+      "rare_or_singleton_variants": []
+    },
+    "CONFESAR": {
+      "etymon": "Confesar / Confesión",
+      "category": "religious",
+      "total_occurrences": 0,
+      "per_work_totals": {
+        "1593_Shilu": 0,
+        "1606_Bianlan": 0,
+        "1607_Gewu": 0
+      },
+      "forms_ranked": [],
+      "rare_or_singleton_variants": []
+    },
+    "ROMA": {
+      "etymon": "Roma",
+      "category": "geographic",
+      "total_occurrences": 31,
+      "per_work_totals": {
+        "1593_Shilu": 0,
+        "1606_Bianlan": 2,
+        "1607_Gewu": 29
+      },
+      "forms_ranked": [
+        {
+          "form": "罗瑪",
+          "total": 14,
+          "by_work": {
+            "1606_Bianlan": 2,
+            "1607_Gewu": 12
+          }
+        },
+        {
+          "form": "羅瑪",
+          "total": 14,
+          "by_work": {
+            "1607_Gewu": 14
+          }
+        },
+        {
+          "form": "罗馬",
+          "total": 3,
+          "by_work": {
+            "1607_Gewu": 3
+          }
+        }
+      ],
+      "rare_or_singleton_variants": []
+    },
+    "CASTILLA_FRANKS": {
+      "etymon": "Castilla / Francos (Spaniards)",
+      "category": "geographic",
+      "total_occurrences": 9,
+      "per_work_totals": {
+        "1593_Shilu": 6,
+        "1606_Bianlan": 0,
+        "1607_Gewu": 3
+      },
+      "forms_ranked": [
+        {
+          "form": "佛郎機",
+          "total": 6,
+          "by_work": {
+            "1593_Shilu": 6
+          }
+        },
+        {
+          "form": "佛郎国",
+          "total": 2,
+          "by_work": {
+            "1607_Gewu": 2
+          }
+        },
+        {
+          "form": "佛郎人",
+          "total": 1,
+          "by_work": {
+            "1607_Gewu": 1
+          }
+        }
+      ],
+      "rare_or_singleton_variants": [
+        {
+          "form": "佛郎国",
+          "count": 2,
+          "dominant_form": "佛郎機",
+          "dominant_count": 6,
+          "per_work": {
+            "1607_Gewu": 2
+          },
+          "occurrences": [
+            {
+              "work": "1607_Gewu",
+              "pdf_page": 15,
+              "folio": "序1b (1')",
+              "chapter": "巴礼 哆媽氏新刊格物窮理録便覧 序",
+              "snippet": "去歳始 / 到此土與佛郎国遺界甚遠眼見諸众",
+              "page_has_unclear": false
+            },
+            {
+              "work": "1607_Gewu",
+              "pdf_page": 16,
+              "folio": "序2a (二 / 2)",
+              "chapter": "巴礼 哆媽氏新刊格物窮理録便覧 序",
+              "snippet": "看汝鑑断暨覧 / 我佛郎国鑑録讀多々事曾瞭",
+              "page_has_unclear": false
+            }
+          ]
+        },
+        {
+          "form": "佛郎人",
+          "count": 1,
+          "dominant_form": "佛郎機",
+          "dominant_count": 6,
+          "per_work": {
+            "1607_Gewu": 1
+          },
+          "occurrences": [
+            {
+              "work": "1607_Gewu",
+              "pdf_page": 16,
+              "folio": "序2a (二 / 2)",
+              "chapter": "巴礼 哆媽氏新刊格物窮理録便覧 序",
+              "snippet": "于昔者亦有撥遺此佛郎人之主宰極",
+              "page_has_unclear": false
+            }
+          ]
+        }
+      ]
+    },
+    "MANILA_LUZON": {
+      "etymon": "Manila / Luzón",
+      "category": "geographic",
+      "total_occurrences": 3,
+      "per_work_totals": {
+        "1593_Shilu": 1,
+        "1606_Bianlan": 0,
+        "1607_Gewu": 2
+      },
+      "forms_ranked": [
+        {
+          "form": "呂宋",
+          "total": 2,
+          "by_work": {
+            "1593_Shilu": 1,
+            "1607_Gewu": 1
+          }
+        },
+        {
+          "form": "吕宋",
+          "total": 1,
+          "by_work": {
+            "1607_Gewu": 1
+          }
+        }
+      ],
+      "rare_or_singleton_variants": []
+    },
+    "EUROPA_ESPANA": {
+      "etymon": "Europa / España / Judea",
+      "category": "geographic",
+      "total_occurrences": 10,
+      "per_work_totals": {
+        "1593_Shilu": 1,
+        "1606_Bianlan": 4,
+        "1607_Gewu": 5
+      },
+      "forms_ranked": [
+        {
+          "form": "如大",
+          "total": 6,
+          "by_work": {
+            "1606_Bianlan": 4,
+            "1607_Gewu": 2
+          }
+        },
+        {
+          "form": "如太",
+          "total": 3,
+          "by_work": {
+            "1607_Gewu": 3
+          }
+        },
+        {
+          "form": "猶太",
+          "total": 1,
+          "by_work": {
+            "1593_Shilu": 1
+          }
+        }
+      ],
+      "rare_or_singleton_variants": [
+        {
+          "form": "猶太",
+          "count": 1,
+          "dominant_form": "如大",
+          "dominant_count": 6,
+          "per_work": {
+            "1593_Shilu": 1
+          },
+          "occurrences": [
+            {
+              "work": "1593_Shilu",
+              "pdf_page": 96,
+              "folio": "叶三十五a（版心章之五／三十五）",
+              "chapter": "論世界萬物之事實章之五",
+              "snippet": "々於斯世斯民○亦猶太陽之光照 / 臨天下",
+              "page_has_unclear": false
+            }
+          ]
+        }
+      ]
+    },
+    "BIBLICAL_NAMES": {
+      "etymon": "Adán / Eva / Pilato / Pedro / Pablo / Moisés",
+      "category": "religious",
+      "total_occurrences": 0,
+      "per_work_totals": {
+        "1593_Shilu": 0,
+        "1606_Bianlan": 0,
+        "1607_Gewu": 0
+      },
+      "forms_ranked": [],
+      "rare_or_singleton_variants": []
+    }
+  },
+  "suspicious_1off_variants_top50": [
+    {
+      "cluster": "SACRAMENTO",
+      "anchor": "沙膠覽民厨",
+      "variant": "沙膠覓民厨",
+      "count": 1,
+      "diff": "pos 2: '覽' -> '覓' (global_freq=1)",
+      "score": 3.25,
+      "occurrences": [
+        {
+          "work": "1607_Gewu",
+          "pdf_page": 631,
+          "folio": "301b (309')",
+          "snippet": "果受浄水微妙沙膠覓民厨及見山敝罗并",
+          "page_has_unclear": true
+        }
+      ]
+    },
+    {
+      "cluster": "SACRAMENTO",
+      "anchor": "沙膠覧民厨",
+      "variant": "沙膠覓民厨",
+      "count": 1,
+      "diff": "pos 2: '覧' -> '覓' (global_freq=1)",
+      "score": 3.25,
+      "occurrences": [
+        {
+          "work": "1607_Gewu",
+          "pdf_page": 631,
+          "folio": "301b (309')",
+          "snippet": "果受浄水微妙沙膠覓民厨及見山敝罗并",
+          "page_has_unclear": true
+        }
+      ]
+    },
+    {
+      "cluster": "SANTA_MARIA",
+      "anchor": "山礁媽厘啞",
+      "variant": "山碓媽厘啞",
+      "count": 1,
+      "diff": "pos 1: '礁' -> '碓' (global_freq=11)",
+      "score": 2.95,
+      "occurrences": [
+        {
+          "work": "1606_Bianlan",
+          "pdf_page": 21,
+          "folio": "下一百三十（右下铅笔6）",
+          "snippet": "登天堂受福啞山碓媽厘啞汝乃亦寺恩人",
+          "page_has_unclear": false
+        }
+      ]
+    },
+    {
+      "cluster": "SANTA_MARIA",
+      "anchor": "山礁媽厘唖",
+      "variant": "山碓媽厘唖",
+      "count": 2,
+      "diff": "pos 1: '礁' -> '碓' (global_freq=11)",
+      "score": 2.85,
+      "occurrences": [
+        {
+          "work": "1606_Bianlan",
+          "pdf_page": 134,
+          "folio": "下七十四（左下铅笔62)）",
+          "snippet": "僚氏相合又託山碓媽厘唖及众山厨氏與",
+          "page_has_unclear": true
+        },
+        {
+          "work": "1606_Bianlan",
+          "pdf_page": 135,
+          "folio": "下七十三（右下铅笔63）",
+          "snippet": "情念及西士氏山碓媽厘唖并众山厨氏之",
+          "page_has_unclear": false
+        }
+      ]
+    },
+    {
+      "cluster": "GRACIA",
+      "anchor": "呀膀舍",
+      "variant": "呀膀𤼭",
+      "count": 1,
+      "diff": "pos 2: '舍' -> '𤼭' (global_freq=1)",
+      "score": 2.75,
+      "occurrences": [
+        {
+          "work": "1606_Bianlan",
+          "pdf_page": 36,
+          "folio": "下一百廿三a (pencil 13v)",
+          "snippet": "最謹細天人山呀膀𤼭降下典汝报喜",
+          "page_has_unclear": true
+        }
+      ]
+    },
+    {
+      "cluster": "MANILA_LUZON",
+      "anchor": "民希蠟",
+      "variant": "民希版",
+      "count": 1,
+      "diff": "pos 2: '蠟' -> '版' (global_freq=4)",
+      "score": 2.75,
+      "occurrences": [
+        {
+          "work": "1593_Shilu",
+          "pdf_page": 16,
+          "folio": "卷首頁／章之一葉一正面（一a）",
+          "snippet": "尚王國王始就民希版框左外牌記行",
+          "page_has_unclear": true
+        }
+      ]
+    },
+    {
+      "cluster": "SANTA_MARIA",
+      "anchor": "山礁媽尼啞",
+      "variant": "仙礁媽尼啞",
+      "count": 2,
+      "diff": "pos 0: '山' -> '仙' (global_freq=3)",
+      "score": 2.55,
+      "occurrences": [
+        {
+          "work": "1607_Gewu",
+          "pdf_page": 422,
+          "folio": "205r (乙百九十七)",
+          "snippet": "真人之本性乃仙礁媽尼啞微里矧生之有",
+          "page_has_unclear": false
+        },
+        {
+          "work": "1607_Gewu",
+          "pdf_page": 425,
+          "folio": "206v",
+          "snippet": "而為之父故此仙礁媽尼啞雖有嫁夫但他",
+          "page_has_unclear": false
+        }
+      ]
+    },
+    {
+      "cluster": "ESPIRITU_SANTO",
+      "anchor": "挨氏卑兀厨山道",
+      "variant": "挨氏卑兀厨山厨",
+      "count": 1,
+      "diff": "pos 6: '道' -> '厨' (global_freq=288)",
+      "score": 2.45,
+      "occurrences": [
+        {
+          "work": "1607_Gewu",
+          "pdf_page": 510,
+          "folio": "249r (woodblock 二百四十一)",
+          "snippet": "又此本頭僚氏挨氏卑兀厨山厨亦賜彼众唖褒",
+          "page_has_unclear": false
+        }
+      ]
+    },
+    {
+      "cluster": "SANTA_MARIA",
+      "anchor": "山礁媽厘啞",
+      "variant": "山礁媽厘即",
+      "count": 1,
+      "diff": "pos 4: '啞' -> '即' (global_freq=82)",
+      "score": 2.45,
+      "occurrences": [
+        {
+          "work": "1606_Bianlan",
+          "pdf_page": 477,
+          "folio": "上卅一 (234r)",
+          "snippet": "無物可加帶念山礁媽厘即美理矧貞潔照",
+          "page_has_unclear": false
+        }
+      ]
+    },
+    {
+      "cluster": "SANTA_MARIA",
+      "anchor": "山礁媽厘啞",
+      "variant": "山礁媽兀啞",
+      "count": 1,
+      "diff": "pos 3: '厘' -> '兀' (global_freq=320)",
+      "score": 2.45,
+      "occurrences": [
+        {
+          "work": "1606_Bianlan",
+          "pdf_page": 540,
+          "folio": "目錄 (265))",
+          "snippet": "又教人尊敬山礁媽兀啞道理又教人黄",
+          "page_has_unclear": false
+        }
+      ]
+    },
+    {
+      "cluster": "SANTA_MARIA",
+      "anchor": "山礁媽尼啞",
+      "variant": "山礁媽兀啞",
+      "count": 1,
+      "diff": "pos 3: '尼' -> '兀' (global_freq=320)",
+      "score": 2.45,
+      "occurrences": [
+        {
+          "work": "1606_Bianlan",
+          "pdf_page": 540,
+          "folio": "目錄 (265))",
+          "snippet": "又教人尊敬山礁媽兀啞道理又教人黄",
+          "page_has_unclear": false
+        }
+      ]
+    },
+    {
+      "cluster": "SANTA_MARIA",
+      "anchor": "山礁媽尼唖",
+      "variant": "山礁媽里唖",
+      "count": 1,
+      "diff": "pos 3: '尼' -> '里' (global_freq=97)",
+      "score": 2.45,
+      "occurrences": [
+        {
+          "work": "1606_Bianlan",
+          "pdf_page": 126,
+          "folio": "下七十八（左下铅笔58)）",
+          "snippet": "汝所求之言唖山礁媽里唖僚氏聖母汝極",
+          "page_has_unclear": false
+        }
+      ]
+    },
+    {
+      "cluster": "SANTA_MARIA",
+      "anchor": "山礁媽尼唖",
+      "variant": "山礁媽石唖",
+      "count": 1,
+      "diff": "pos 3: '尼' -> '石' (global_freq=91)",
+      "score": 2.45,
+      "occurrences": [
+        {
+          "work": "1607_Gewu",
+          "pdf_page": 16,
+          "folio": "序2a (二 / 2)",
+          "snippet": "我伏郎人称曰山礁媽石唖甚尊敬他汝等",
+          "page_has_unclear": false
+        }
+      ]
+    },
+    {
+      "cluster": "SANTA_MARIA",
+      "anchor": "山礁媽厘唖",
+      "variant": "山礁媽里唖",
+      "count": 1,
+      "diff": "pos 3: '厘' -> '里' (global_freq=97)",
+      "score": 2.45,
+      "occurrences": [
+        {
+          "work": "1606_Bianlan",
+          "pdf_page": 126,
+          "folio": "下七十八（左下铅笔58)）",
+          "snippet": "汝所求之言唖山礁媽里唖僚氏聖母汝極",
+          "page_has_unclear": false
+        }
+      ]
+    },
+    {
+      "cluster": "SANTA_MARIA",
+      "anchor": "山礁媽厘唖",
+      "variant": "山礁媽厘即",
+      "count": 1,
+      "diff": "pos 4: '唖' -> '即' (global_freq=82)",
+      "score": 2.45,
+      "occurrences": [
+        {
+          "work": "1606_Bianlan",
+          "pdf_page": 477,
+          "folio": "上卅一 (234r)",
+          "snippet": "無物可加帶念山礁媽厘即美理矧貞潔照",
+          "page_has_unclear": false
+        }
+      ]
+    },
+    {
+      "cluster": "SANTA_MARIA",
+      "anchor": "山礁媽厘唖",
+      "variant": "山礁媽石唖",
+      "count": 1,
+      "diff": "pos 3: '厘' -> '石' (global_freq=91)",
+      "score": 2.45,
+      "occurrences": [
+        {
+          "work": "1607_Gewu",
+          "pdf_page": 16,
+          "folio": "序2a (二 / 2)",
+          "snippet": "我伏郎人称曰山礁媽石唖甚尊敬他汝等",
+          "page_has_unclear": false
+        }
+      ]
+    },
+    {
+      "cluster": "SACRAMENTO",
+      "anchor": "沙膠覧民厨",
+      "variant": "沙膠覧民除",
+      "count": 1,
+      "diff": "pos 4: '厨' -> '除' (global_freq=38)",
+      "score": 2.45,
+      "occurrences": [
+        {
+          "work": "1606_Bianlan",
+          "pdf_page": 505,
+          "folio": "上十七（右下铅笔248）",
+          "snippet": "守此事知是冒沙膠覧民除之呀膀舍藏於",
+          "page_has_unclear": false
+        }
+      ]
+    },
+    {
+      "cluster": "JESU",
+      "anchor": "西士氏",
+      "variant": "西士迆",
+      "count": 1,
+      "diff": "pos 2: '氏' -> '迆' (global_freq=1)",
+      "score": 2.45,
+      "occurrences": [
+        {
+          "work": "1607_Gewu",
+          "pdf_page": 471,
+          "folio": "f.221v (pencil 229v)",
+          "snippet": "咱本頭西士將西士迆往於西呂沙陵",
+          "page_has_unclear": false
+        }
+      ]
+    },
+    {
+      "cluster": "JESU",
+      "anchor": "西士氏",
+      "variant": "西士唾",
+      "count": 1,
+      "diff": "pos 2: '氏' -> '唾' (global_freq=6)",
+      "score": 2.45,
+      "occurrences": [
+        {
+          "work": "1607_Gewu",
+          "pdf_page": 472,
+          "folio": "f.222r (二百二十二 / pencil 230r)",
+          "snippet": "殺彼時兵人將西士唾面打嘴凌辱及",
+          "page_has_unclear": false
+        }
+      ]
+    },
+    {
+      "cluster": "GRACIA",
+      "anchor": "呀膀舍",
+      "variant": "呀澇舍",
+      "count": 1,
+      "diff": "pos 1: '膀' -> '澇' (global_freq=1)",
+      "score": 2.45,
+      "occurrences": [
+        {
+          "work": "1606_Bianlan",
+          "pdf_page": 20,
+          "folio": "下一百卅一（左下铅笔5)）",
+          "snippet": "求人情賜我有呀澇舍能為好事死后",
+          "page_has_unclear": false
+        }
+      ]
+    },
+    {
+      "cluster": "GRACIA",
+      "anchor": "呀勝舍",
+      "variant": "呀澇舍",
+      "count": 1,
+      "diff": "pos 1: '勝' -> '澇' (global_freq=1)",
+      "score": 2.45,
+      "occurrences": [
+        {
+          "work": "1606_Bianlan",
+          "pdf_page": 20,
+          "folio": "下一百卅一（左下铅笔5)）",
+          "snippet": "求人情賜我有呀澇舍能為好事死后",
+          "page_has_unclear": false
+        }
+      ]
+    },
+    {
+      "cluster": "CASTILLA_FRANKS",
+      "anchor": "干絲蠟",
+      "variant": "干系蠟",
+      "count": 1,
+      "diff": "pos 1: '絲' -> '系' (global_freq=6)",
+      "score": 2.45,
+      "occurrences": [
+        {
+          "work": "1607_Gewu",
+          "pdf_page": 417,
+          "folio": "202v",
+          "snippet": "有受玷男人我干系蠟人名之曰微里",
+          "page_has_unclear": false
+        }
+      ]
+    },
+    {
+      "cluster": "SANTA_MARIA",
+      "anchor": "山礁媽厘啞",
+      "variant": "山礁麻厘啞",
+      "count": 2,
+      "diff": "pos 2: '媽' -> '麻' (global_freq=24)",
+      "score": 2.35,
+      "occurrences": [
+        {
+          "work": "1606_Bianlan",
+          "pdf_page": 185,
+          "folio": "下四十八 (88r)",
+          "snippet": "山礁麻厘啞我感謝汝與山",
+          "page_has_unclear": true
+        },
+        {
+          "work": "1606_Bianlan",
+          "pdf_page": 186,
+          "folio": "下四十八 (88v)",
+          "snippet": "使惡鬼来迷我山礁麻厘啞我感謝汝既受",
+          "page_has_unclear": false
+        }
+      ]
+    },
+    {
+      "cluster": "JESU",
+      "anchor": "西士氏",
+      "variant": "西士聖",
+      "count": 1,
+      "diff": "pos 2: '氏' -> '聖' (global_freq=99)",
+      "score": 2.25,
+      "occurrences": [
+        {
+          "work": "1593_Shilu",
+          "pdf_page": 21,
+          "folio": "章之一・第三葉背面（鉛筆68）",
+          "snippet": "教而私譏議於西士聖道夫",
+          "page_has_unclear": true
+        }
+      ]
+    },
+    {
+      "cluster": "JESU",
+      "anchor": "西士氏",
+      "variant": "西啞氏",
+      "count": 1,
+      "diff": "pos 1: '士' -> '啞' (global_freq=353)",
+      "score": 2.25,
+      "occurrences": [
+        {
+          "work": "1606_Bianlan",
+          "pdf_page": 401,
+          "folio": "上六十九b",
+          "snippet": "知道者名曰阿西啞氏嘗言人若忍心",
+          "page_has_unclear": true
+        }
+      ]
+    },
+    {
+      "cluster": "CASTILLA_FRANKS",
+      "anchor": "干絲蠟",
+      "variant": "干施蠟",
+      "count": 1,
+      "diff": "pos 1: '絲' -> '施' (global_freq=91)",
+      "score": 2.25,
+      "occurrences": [
+        {
+          "work": "1607_Gewu",
+          "pdf_page": 122,
+          "folio": "f.47r (四十七 / pencil 55r)",
+          "snippet": "可得而稱惟貢干施蠟稱之僚氏以是",
+          "page_has_unclear": true
+        }
+      ]
+    },
+    {
+      "cluster": "CRISTO",
+      "anchor": "奇厘实道",
+      "variant": "奇厘实典",
+      "count": 1,
+      "diff": "pos 3: '道' -> '典' (global_freq=195)",
+      "score": 2.2,
+      "occurrences": [
+        {
+          "work": "1606_Bianlan",
+          "pdf_page": 173,
+          "folio": "下五十四（右下铅笔82）",
+          "snippet": "力看顧天下众奇厘实典儒汝名為最好",
+          "page_has_unclear": false
+        }
+      ]
+    },
+    {
+      "cluster": "ESPIRITU_SANTO",
+      "anchor": "挨氏卑兀厨山道",
+      "variant": "挨氏卑兀除山道",
+      "count": 2,
+      "diff": "pos 4: '厨' -> '除' (global_freq=38)",
+      "score": 2.05,
+      "occurrences": [
+        {
+          "work": "1606_Bianlan",
+          "pdf_page": 21,
+          "folio": "下一百三十（右下铅笔6）",
+          "snippet": "父僚氏子僚氏挨氏卑兀除山道封汝為太后賜",
+          "page_has_unclear": false
+        },
+        {
+          "work": "1607_Gewu",
+          "pdf_page": 177,
+          "folio": "82v",
+          "snippet": "孫耶名曰僚氏挨氏卑兀除山道他不在第二别",
+          "page_has_unclear": false
+        }
+      ]
+    },
+    {
+      "cluster": "ESPIRITU_SANTO",
+      "anchor": "挨氏卑尼厨",
+      "variant": "一氏卑尼厨",
+      "count": 2,
+      "diff": "pos 0: '挨' -> '一' (global_freq=1965)",
+      "score": 2.05,
+      "occurrences": [
+        {
+          "work": "1607_Gewu",
+          "pdf_page": 615,
+          "folio": "二百九十三v (pencil 301')",
+          "snippet": "孫仔名父子并一氏卑尼厨山道雖三別孫",
+          "page_has_unclear": false
+        },
+        {
+          "work": "1607_Gewu",
+          "pdf_page": 618,
+          "folio": "二百九十五r (pencil 303)",
+          "snippet": "曰僚氏父子并一氏卑尼厨山道雖此三別",
+          "page_has_unclear": false
+        }
+      ]
+    },
+    {
+      "cluster": "JESU",
+      "anchor": "西士氏",
+      "variant": "西士部",
+      "count": 2,
+      "diff": "pos 2: '氏' -> '部' (global_freq=5)",
+      "score": 2.05,
+      "occurrences": [
+        {
+          "work": "1607_Gewu",
+          "pdf_page": 524,
+          "folio": "256r (woodblock 二百四十八)",
+          "snippet": "西士部兀实道曰我等",
+          "page_has_unclear": false
+        },
+        {
+          "work": "1607_Gewu",
+          "pdf_page": 524,
+          "folio": "256r (woodblock 二百四十八)",
+          "snippet": "寒渴者咱本頭西士部兀实道答曰汝",
+          "page_has_unclear": false
+        }
+      ]
+    },
+    {
+      "cluster": "JESU",
+      "anchor": "西士氏",
+      "variant": "西二氏",
+      "count": 1,
+      "diff": "pos 1: '士' -> '二' (global_freq=597)",
+      "score": 1.95,
+      "occurrences": [
+        {
+          "work": "1606_Bianlan",
+          "pdf_page": 20,
+          "folio": "下一百卅一（左下铅笔5)）",
+          "snippet": "敖罗里呀啞民西二氏",
+          "page_has_unclear": false
+        }
+      ]
+    },
+    {
+      "cluster": "JESU",
+      "anchor": "西士氏",
+      "variant": "西士上",
+      "count": 1,
+      "diff": "pos 2: '氏' -> '上' (global_freq=643)",
+      "score": 1.95,
+      "occurrences": [
+        {
+          "work": "1606_Bianlan",
+          "pdf_page": 24,
+          "folio": "下一百廿九（左下铅笔7)）",
+          "snippet": "與汝因為汝子西士上天去後第十日",
+          "page_has_unclear": false
+        }
+      ]
+    },
+    {
+      "cluster": "JESU",
+      "anchor": "西士氏",
+      "variant": "西士乃",
+      "count": 1,
+      "diff": "pos 2: '氏' -> '乃' (global_freq=1764)",
+      "score": 1.95,
+      "occurrences": [
+        {
+          "work": "1606_Bianlan",
+          "pdf_page": 369,
+          "folio": "上八十五b (pencil 180)",
+          "snippet": "西士乃人之大父有多",
+          "page_has_unclear": false
+        }
+      ]
+    },
+    {
+      "cluster": "JESU",
+      "anchor": "西士氏",
+      "variant": "西士人",
+      "count": 1,
+      "diff": "pos 2: '氏' -> '人' (global_freq=5058)",
+      "score": 1.95,
+      "occurrences": [
+        {
+          "work": "1606_Bianlan",
+          "pdf_page": 477,
+          "folio": "上卅一 (234r)",
+          "snippet": "实說我罪啞民西士人至巴礼前將改",
+          "page_has_unclear": false
+        }
+      ]
+    },
+    {
+      "cluster": "JESU",
+      "anchor": "西士氏",
+      "variant": "西士共",
+      "count": 1,
+      "diff": "pos 2: '氏' -> '共' (global_freq=76)",
+      "score": 1.95,
+      "occurrences": [
+        {
+          "work": "1606_Bianlan",
+          "pdf_page": 525,
+          "folio": "上七（右下铅笔258）",
+          "snippet": "必淂升天而與西士共享無窮之福矣",
+          "page_has_unclear": false
+        }
+      ]
+    },
+    {
+      "cluster": "JESU",
+      "anchor": "西士氏",
+      "variant": "西僚氏",
+      "count": 1,
+      "diff": "pos 1: '士' -> '僚' (global_freq=1776)",
+      "score": 1.95,
+      "occurrences": [
+        {
+          "work": "1607_Gewu",
+          "pdf_page": 399,
+          "folio": "193v",
+          "snippet": "一次众人辱罵西僚氏復降火燒死一",
+          "page_has_unclear": false
+        }
+      ]
+    },
+    {
+      "cluster": "JESU",
+      "anchor": "西士氏",
+      "variant": "西士雖",
+      "count": 1,
+      "diff": "pos 2: '氏' -> '雖' (global_freq=737)",
+      "score": 1.95,
+      "occurrences": [
+        {
+          "work": "1607_Gewu",
+          "pdf_page": 435,
+          "folio": "211v",
+          "snippet": "累之罪如此彼西士雖受此割皮之教",
+          "page_has_unclear": false
+        }
+      ]
+    },
+    {
+      "cluster": "JESU",
+      "anchor": "西士氏",
+      "variant": "西士令",
+      "count": 1,
+      "diff": "pos 2: '氏' -> '令' (global_freq=200)",
+      "score": 1.95,
+      "occurrences": [
+        {
+          "work": "1607_Gewu",
+          "pdf_page": 445,
+          "folio": "216v",
+          "snippet": "既得飽饅頭矣西士令徒弟收拾还剩",
+          "page_has_unclear": false
+        }
+      ]
+    },
+    {
+      "cluster": "JESU",
+      "anchor": "西士氏",
+      "variant": "西士者",
+      "count": 1,
+      "diff": "pos 2: '氏' -> '者' (global_freq=1548)",
+      "score": 1.95,
+      "occurrences": [
+        {
+          "work": "1607_Gewu",
+          "pdf_page": 446,
+          "folio": "217r (woodblock 二百零九)",
+          "snippet": "番氏之官長怒西士者為此事之為第",
+          "page_has_unclear": false
+        }
+      ]
+    },
+    {
+      "cluster": "JESU",
+      "anchor": "西士氏",
+      "variant": "西士各",
+      "count": 1,
+      "diff": "pos 2: '氏' -> '各' (global_freq=141)",
+      "score": 1.95,
+      "occurrences": [
+        {
+          "work": "1607_Gewu",
+          "pdf_page": 458,
+          "folio": "f.215r (二百一十五 / pencil 223r)",
+          "snippet": "所授之前言而西士各一身完全有在",
+          "page_has_unclear": false
+        }
+      ]
+    },
+    {
+      "cluster": "JESU",
+      "anchor": "西士氏",
+      "variant": "西士代",
+      "count": 1,
+      "diff": "pos 2: '氏' -> '代' (global_freq=95)",
+      "score": 1.95,
+      "occurrences": [
+        {
+          "work": "1607_Gewu",
+          "pdf_page": 462,
+          "folio": "f.217r (二百一十七 / pencil 225r)",
+          "snippet": "時須信認之乃西士代饅頭本性在於",
+          "page_has_unclear": false
+        }
+      ]
+    },
+    {
+      "cluster": "JESU",
+      "anchor": "西士氏",
+      "variant": "西士如",
+      "count": 1,
+      "diff": "pos 2: '氏' -> '如' (global_freq=1360)",
+      "score": 1.95,
+      "occurrences": [
+        {
+          "work": "1607_Gewu",
+          "pdf_page": 467,
+          "folio": "f.219v (pencil 227v)",
+          "snippet": "之役使五節釋西士如何舍身急贖普",
+          "page_has_unclear": false
+        }
+      ]
+    },
+    {
+      "cluster": "JESU",
+      "anchor": "西士氏",
+      "variant": "西士常",
+      "count": 1,
+      "diff": "pos 2: '氏' -> '常' (global_freq=287)",
+      "score": 1.95,
+      "occurrences": [
+        {
+          "work": "1607_Gewu",
+          "pdf_page": 468,
+          "folio": "f.220r (二百二十 / pencil 228r)",
+          "snippet": "西媽哖此處乃西士常往念经之所他",
+          "page_has_unclear": false
+        }
+      ]
+    },
+    {
+      "cluster": "JESU",
+      "anchor": "西士氏",
+      "variant": "西士封",
+      "count": 1,
+      "diff": "pos 2: '氏' -> '封' (global_freq=21)",
+      "score": 1.95,
+      "occurrences": [
+        {
+          "work": "1607_Gewu",
+          "pdf_page": 468,
+          "folio": "f.220r (二百二十 / pencil 228r)",
+          "snippet": "士之徒弟已受西士封迁賜之為和尚",
+          "page_has_unclear": false
+        }
+      ]
+    },
+    {
+      "cluster": "JESU",
+      "anchor": "西士氏",
+      "variant": "西士見",
+      "count": 1,
+      "diff": "pos 2: '氏' -> '見' (global_freq=937)",
+      "score": 1.95,
+      "occurrences": [
+        {
+          "work": "1607_Gewu",
+          "pdf_page": 469,
+          "folio": "f.220v (pencil 228v)",
+          "snippet": "士汝可擒之時西士見兵人将至自往",
+          "page_has_unclear": false
+        }
+      ]
+    },
+    {
+      "cluster": "JESU",
+      "anchor": "西士氏",
+      "variant": "西士並",
+      "count": 1,
+      "diff": "pos 2: '氏' -> '並' (global_freq=47)",
+      "score": 1.95,
+      "occurrences": [
+        {
+          "work": "1607_Gewu",
+          "pdf_page": 470,
+          "folio": "f.221r (二百二十一 / pencil 229r)",
+          "snippet": "士氏乃斉擒之西士並不動手於先時",
+          "page_has_unclear": false
+        }
+      ]
+    },
+    {
+      "cluster": "JESU",
+      "anchor": "西士氏",
+      "variant": "西士曰",
+      "count": 1,
+      "diff": "pos 2: '氏' -> '曰' (global_freq=1110)",
+      "score": 1.95,
+      "occurrences": [
+        {
+          "work": "1607_Gewu",
+          "pdf_page": 473,
+          "folio": "f.222v (pencil 230v)",
+          "snippet": "之卑膀厨復謂西士曰汝独不見此众",
+          "page_has_unclear": false
+        }
+      ]
+    },
+    {
+      "cluster": "JESU",
+      "anchor": "西士氏",
+      "variant": "西士有",
+      "count": 1,
+      "diff": "pos 2: '氏' -> '有' (global_freq=3378)",
+      "score": 1.95,
+      "occurrences": [
+        {
+          "work": "1607_Gewu",
+          "pdf_page": 479,
+          "folio": "二百二十五 (233v)",
+          "snippet": "鍾尽咱本頭西士有言曰我今終期",
+          "page_has_unclear": false
+        }
+      ]
+    },
+    {
+      "cluster": "JESU",
+      "anchor": "西士氏",
+      "variant": "西士死",
+      "count": 1,
+      "diff": "pos 2: '氏' -> '死' (global_freq=500)",
+      "score": 1.95,
+      "occurrences": [
+        {
+          "work": "1607_Gewu",
+          "pdf_page": 488,
+          "folio": "二百三十 (238r)",
+          "snippet": "讚之也六節釋西士死後如何今当書",
+          "page_has_unclear": false
+        }
+      ]
+    },
+    {
+      "cluster": "JESU",
+      "anchor": "西士氏",
+      "variant": "西士第",
+      "count": 1,
+      "diff": "pos 2: '氏' -> '第' (global_freq=778)",
+      "score": 1.95,
+      "occurrences": [
+        {
+          "work": "1607_Gewu",
+          "pdf_page": 534,
+          "folio": "261r (woodblock 二百五十三)",
+          "snippet": "永世無了唖民西士第二卷終第三卷",
+          "page_has_unclear": false
+        }
+      ]
+    }
+  ],
+  "hapax_extension_glyphs_sample_40": [
+    {
+      "char": "𠵸",
+      "codepoint": "U+20D78",
+      "block": "CJK_Ext_B_plus",
+      "work": "1593_Shilu",
+      "pdf_page": 16,
+      "folio": "卷首頁／章之一葉一正面（一a）"
+    },
+    {
+      "char": "𤼭",
+      "codepoint": "U+24F2D",
+      "block": "CJK_Ext_B_plus",
+      "work": "1606_Bianlan",
+      "pdf_page": 36,
+      "folio": "下一百廿三a (pencil 13v)"
+    },
+    {
+      "char": "𠽋",
+      "codepoint": "U+20F4B",
+      "block": "CJK_Ext_B_plus",
+      "work": "1606_Bianlan",
+      "pdf_page": 129,
+      "folio": "下七十六（右下铅笔60）"
+    },
+    {
+      "char": "𥆁",
+      "codepoint": "U+25181",
+      "block": "CJK_Ext_B_plus",
+      "work": "1606_Bianlan",
+      "pdf_page": 360,
+      "folio": "上九十a (pencil 175v)"
+    }
+  ],
+  "wave8_crop_candidates_top40": [
+    {
+      "priority_category": "SUSPICIOUS_1OFF_PHONETIC_VARIANT",
+      "score": 3.25,
+      "cluster": "SACRAMENTO",
+      "anchor": "沙膠覽民厨",
+      "variant": "沙膠覓民厨",
+      "count": 1,
+      "diff": "pos 2: '覽' -> '覓' (global_freq=1)",
+      "primary_location": {
+        "work": "1607_Gewu",
+        "pdf_page": 631,
+        "folio": "301b (309')",
+        "snippet": "果受浄水微妙沙膠覓民厨及見山敝罗并",
+        "page_has_unclear": true
+      },
+      "all_occurrences": [
+        {
+          "work": "1607_Gewu",
+          "pdf_page": 631,
+          "folio": "301b (309')",
+          "snippet": "果受浄水微妙沙膠覓民厨及見山敝罗并",
+          "page_has_unclear": true
+        }
+      ]
+    },
+    {
+      "priority_category": "SUSPICIOUS_1OFF_PHONETIC_VARIANT",
+      "score": 2.95,
+      "cluster": "SANTA_MARIA",
+      "anchor": "山礁媽厘啞",
+      "variant": "山碓媽厘啞",
+      "count": 1,
+      "diff": "pos 1: '礁' -> '碓' (global_freq=11)",
+      "primary_location": {
+        "work": "1606_Bianlan",
+        "pdf_page": 21,
+        "folio": "下一百三十（右下铅笔6）",
+        "snippet": "登天堂受福啞山碓媽厘啞汝乃亦寺恩人",
+        "page_has_unclear": false
+      },
+      "all_occurrences": [
+        {
+          "work": "1606_Bianlan",
+          "pdf_page": 21,
+          "folio": "下一百三十（右下铅笔6）",
+          "snippet": "登天堂受福啞山碓媽厘啞汝乃亦寺恩人",
+          "page_has_unclear": false
+        }
+      ]
+    },
+    {
+      "priority_category": "SUSPICIOUS_1OFF_PHONETIC_VARIANT",
+      "score": 2.85,
+      "cluster": "SANTA_MARIA",
+      "anchor": "山礁媽厘唖",
+      "variant": "山碓媽厘唖",
+      "count": 2,
+      "diff": "pos 1: '礁' -> '碓' (global_freq=11)",
+      "primary_location": {
+        "work": "1606_Bianlan",
+        "pdf_page": 134,
+        "folio": "下七十四（左下铅笔62)）",
+        "snippet": "僚氏相合又託山碓媽厘唖及众山厨氏與",
+        "page_has_unclear": true
+      },
+      "all_occurrences": [
+        {
+          "work": "1606_Bianlan",
+          "pdf_page": 134,
+          "folio": "下七十四（左下铅笔62)）",
+          "snippet": "僚氏相合又託山碓媽厘唖及众山厨氏與",
+          "page_has_unclear": true
+        },
+        {
+          "work": "1606_Bianlan",
+          "pdf_page": 135,
+          "folio": "下七十三（右下铅笔63）",
+          "snippet": "情念及西士氏山碓媽厘唖并众山厨氏之",
+          "page_has_unclear": false
+        }
+      ]
+    },
+    {
+      "priority_category": "SUSPICIOUS_1OFF_PHONETIC_VARIANT",
+      "score": 2.75,
+      "cluster": "GRACIA",
+      "anchor": "呀膀舍",
+      "variant": "呀膀𤼭",
+      "count": 1,
+      "diff": "pos 2: '舍' -> '𤼭' (global_freq=1)",
+      "primary_location": {
+        "work": "1606_Bianlan",
+        "pdf_page": 36,
+        "folio": "下一百廿三a (pencil 13v)",
+        "snippet": "最謹細天人山呀膀𤼭降下典汝报喜",
+        "page_has_unclear": true
+      },
+      "all_occurrences": [
+        {
+          "work": "1606_Bianlan",
+          "pdf_page": 36,
+          "folio": "下一百廿三a (pencil 13v)",
+          "snippet": "最謹細天人山呀膀𤼭降下典汝报喜",
+          "page_has_unclear": true
+        }
+      ]
+    },
+    {
+      "priority_category": "SUSPICIOUS_1OFF_PHONETIC_VARIANT",
+      "score": 2.75,
+      "cluster": "MANILA_LUZON",
+      "anchor": "民希蠟",
+      "variant": "民希版",
+      "count": 1,
+      "diff": "pos 2: '蠟' -> '版' (global_freq=4)",
+      "primary_location": {
+        "work": "1593_Shilu",
+        "pdf_page": 16,
+        "folio": "卷首頁／章之一葉一正面（一a）",
+        "snippet": "尚王國王始就民希版框左外牌記行",
+        "page_has_unclear": true
+      },
+      "all_occurrences": [
+        {
+          "work": "1593_Shilu",
+          "pdf_page": 16,
+          "folio": "卷首頁／章之一葉一正面（一a）",
+          "snippet": "尚王國王始就民希版框左外牌記行",
+          "page_has_unclear": true
+        }
+      ]
+    },
+    {
+      "priority_category": "SUSPICIOUS_1OFF_PHONETIC_VARIANT",
+      "score": 2.55,
+      "cluster": "SANTA_MARIA",
+      "anchor": "山礁媽尼啞",
+      "variant": "仙礁媽尼啞",
+      "count": 2,
+      "diff": "pos 0: '山' -> '仙' (global_freq=3)",
+      "primary_location": {
+        "work": "1607_Gewu",
+        "pdf_page": 422,
+        "folio": "205r (乙百九十七)",
+        "snippet": "真人之本性乃仙礁媽尼啞微里矧生之有",
+        "page_has_unclear": false
+      },
+      "all_occurrences": [
+        {
+          "work": "1607_Gewu",
+          "pdf_page": 422,
+          "folio": "205r (乙百九十七)",
+          "snippet": "真人之本性乃仙礁媽尼啞微里矧生之有",
+          "page_has_unclear": false
+        },
+        {
+          "work": "1607_Gewu",
+          "pdf_page": 425,
+          "folio": "206v",
+          "snippet": "而為之父故此仙礁媽尼啞雖有嫁夫但他",
+          "page_has_unclear": false
+        }
+      ]
+    },
+    {
+      "priority_category": "SUSPICIOUS_1OFF_PHONETIC_VARIANT",
+      "score": 2.45,
+      "cluster": "ESPIRITU_SANTO",
+      "anchor": "挨氏卑兀厨山道",
+      "variant": "挨氏卑兀厨山厨",
+      "count": 1,
+      "diff": "pos 6: '道' -> '厨' (global_freq=288)",
+      "primary_location": {
+        "work": "1607_Gewu",
+        "pdf_page": 510,
+        "folio": "249r (woodblock 二百四十一)",
+        "snippet": "又此本頭僚氏挨氏卑兀厨山厨亦賜彼众唖褒",
+        "page_has_unclear": false
+      },
+      "all_occurrences": [
+        {
+          "work": "1607_Gewu",
+          "pdf_page": 510,
+          "folio": "249r (woodblock 二百四十一)",
+          "snippet": "又此本頭僚氏挨氏卑兀厨山厨亦賜彼众唖褒",
+          "page_has_unclear": false
+        }
+      ]
+    },
+    {
+      "priority_category": "SUSPICIOUS_1OFF_PHONETIC_VARIANT",
+      "score": 2.45,
+      "cluster": "SANTA_MARIA",
+      "anchor": "山礁媽厘啞",
+      "variant": "山礁媽厘即",
+      "count": 1,
+      "diff": "pos 4: '啞' -> '即' (global_freq=82)",
+      "primary_location": {
+        "work": "1606_Bianlan",
+        "pdf_page": 477,
+        "folio": "上卅一 (234r)",
+        "snippet": "無物可加帶念山礁媽厘即美理矧貞潔照",
+        "page_has_unclear": false
+      },
+      "all_occurrences": [
+        {
+          "work": "1606_Bianlan",
+          "pdf_page": 477,
+          "folio": "上卅一 (234r)",
+          "snippet": "無物可加帶念山礁媽厘即美理矧貞潔照",
+          "page_has_unclear": false
+        }
+      ]
+    },
+    {
+      "priority_category": "SUSPICIOUS_1OFF_PHONETIC_VARIANT",
+      "score": 2.45,
+      "cluster": "SANTA_MARIA",
+      "anchor": "山礁媽厘啞",
+      "variant": "山礁媽兀啞",
+      "count": 1,
+      "diff": "pos 3: '厘' -> '兀' (global_freq=320)",
+      "primary_location": {
+        "work": "1606_Bianlan",
+        "pdf_page": 540,
+        "folio": "目錄 (265))",
+        "snippet": "又教人尊敬山礁媽兀啞道理又教人黄",
+        "page_has_unclear": false
+      },
+      "all_occurrences": [
+        {
+          "work": "1606_Bianlan",
+          "pdf_page": 540,
+          "folio": "目錄 (265))",
+          "snippet": "又教人尊敬山礁媽兀啞道理又教人黄",
+          "page_has_unclear": false
+        }
+      ]
+    },
+    {
+      "priority_category": "SUSPICIOUS_1OFF_PHONETIC_VARIANT",
+      "score": 2.45,
+      "cluster": "SANTA_MARIA",
+      "anchor": "山礁媽尼唖",
+      "variant": "山礁媽里唖",
+      "count": 1,
+      "diff": "pos 3: '尼' -> '里' (global_freq=97)",
+      "primary_location": {
+        "work": "1606_Bianlan",
+        "pdf_page": 126,
+        "folio": "下七十八（左下铅笔58)）",
+        "snippet": "汝所求之言唖山礁媽里唖僚氏聖母汝極",
+        "page_has_unclear": false
+      },
+      "all_occurrences": [
+        {
+          "work": "1606_Bianlan",
+          "pdf_page": 126,
+          "folio": "下七十八（左下铅笔58)）",
+          "snippet": "汝所求之言唖山礁媽里唖僚氏聖母汝極",
+          "page_has_unclear": false
+        }
+      ]
+    },
+    {
+      "priority_category": "SUSPICIOUS_1OFF_PHONETIC_VARIANT",
+      "score": 2.45,
+      "cluster": "SANTA_MARIA",
+      "anchor": "山礁媽尼唖",
+      "variant": "山礁媽石唖",
+      "count": 1,
+      "diff": "pos 3: '尼' -> '石' (global_freq=91)",
+      "primary_location": {
+        "work": "1607_Gewu",
+        "pdf_page": 16,
+        "folio": "序2a (二 / 2)",
+        "snippet": "我伏郎人称曰山礁媽石唖甚尊敬他汝等",
+        "page_has_unclear": false
+      },
+      "all_occurrences": [
+        {
+          "work": "1607_Gewu",
+          "pdf_page": 16,
+          "folio": "序2a (二 / 2)",
+          "snippet": "我伏郎人称曰山礁媽石唖甚尊敬他汝等",
+          "page_has_unclear": false
+        }
+      ]
+    },
+    {
+      "priority_category": "SUSPICIOUS_1OFF_PHONETIC_VARIANT",
+      "score": 2.45,
+      "cluster": "SACRAMENTO",
+      "anchor": "沙膠覧民厨",
+      "variant": "沙膠覧民除",
+      "count": 1,
+      "diff": "pos 4: '厨' -> '除' (global_freq=38)",
+      "primary_location": {
+        "work": "1606_Bianlan",
+        "pdf_page": 505,
+        "folio": "上十七（右下铅笔248）",
+        "snippet": "守此事知是冒沙膠覧民除之呀膀舍藏於",
+        "page_has_unclear": false
+      },
+      "all_occurrences": [
+        {
+          "work": "1606_Bianlan",
+          "pdf_page": 505,
+          "folio": "上十七（右下铅笔248）",
+          "snippet": "守此事知是冒沙膠覧民除之呀膀舍藏於",
+          "page_has_unclear": false
+        }
+      ]
+    },
+    {
+      "priority_category": "SUSPICIOUS_1OFF_PHONETIC_VARIANT",
+      "score": 2.45,
+      "cluster": "JESU",
+      "anchor": "西士氏",
+      "variant": "西士迆",
+      "count": 1,
+      "diff": "pos 2: '氏' -> '迆' (global_freq=1)",
+      "primary_location": {
+        "work": "1607_Gewu",
+        "pdf_page": 471,
+        "folio": "f.221v (pencil 229v)",
+        "snippet": "咱本頭西士將西士迆往於西呂沙陵",
+        "page_has_unclear": false
+      },
+      "all_occurrences": [
+        {
+          "work": "1607_Gewu",
+          "pdf_page": 471,
+          "folio": "f.221v (pencil 229v)",
+          "snippet": "咱本頭西士將西士迆往於西呂沙陵",
+          "page_has_unclear": false
+        }
+      ]
+    },
+    {
+      "priority_category": "SUSPICIOUS_1OFF_PHONETIC_VARIANT",
+      "score": 2.45,
+      "cluster": "JESU",
+      "anchor": "西士氏",
+      "variant": "西士唾",
+      "count": 1,
+      "diff": "pos 2: '氏' -> '唾' (global_freq=6)",
+      "primary_location": {
+        "work": "1607_Gewu",
+        "pdf_page": 472,
+        "folio": "f.222r (二百二十二 / pencil 230r)",
+        "snippet": "殺彼時兵人將西士唾面打嘴凌辱及",
+        "page_has_unclear": false
+      },
+      "all_occurrences": [
+        {
+          "work": "1607_Gewu",
+          "pdf_page": 472,
+          "folio": "f.222r (二百二十二 / pencil 230r)",
+          "snippet": "殺彼時兵人將西士唾面打嘴凌辱及",
+          "page_has_unclear": false
+        }
+      ]
+    },
+    {
+      "priority_category": "SUSPICIOUS_1OFF_PHONETIC_VARIANT",
+      "score": 2.45,
+      "cluster": "GRACIA",
+      "anchor": "呀膀舍",
+      "variant": "呀澇舍",
+      "count": 1,
+      "diff": "pos 1: '膀' -> '澇' (global_freq=1)",
+      "primary_location": {
+        "work": "1606_Bianlan",
+        "pdf_page": 20,
+        "folio": "下一百卅一（左下铅笔5)）",
+        "snippet": "求人情賜我有呀澇舍能為好事死后",
+        "page_has_unclear": false
+      },
+      "all_occurrences": [
+        {
+          "work": "1606_Bianlan",
+          "pdf_page": 20,
+          "folio": "下一百卅一（左下铅笔5)）",
+          "snippet": "求人情賜我有呀澇舍能為好事死后",
+          "page_has_unclear": false
+        }
+      ]
+    },
+    {
+      "priority_category": "SUSPICIOUS_1OFF_PHONETIC_VARIANT",
+      "score": 2.45,
+      "cluster": "CASTILLA_FRANKS",
+      "anchor": "干絲蠟",
+      "variant": "干系蠟",
+      "count": 1,
+      "diff": "pos 1: '絲' -> '系' (global_freq=6)",
+      "primary_location": {
+        "work": "1607_Gewu",
+        "pdf_page": 417,
+        "folio": "202v",
+        "snippet": "有受玷男人我干系蠟人名之曰微里",
+        "page_has_unclear": false
+      },
+      "all_occurrences": [
+        {
+          "work": "1607_Gewu",
+          "pdf_page": 417,
+          "folio": "202v",
+          "snippet": "有受玷男人我干系蠟人名之曰微里",
+          "page_has_unclear": false
+        }
+      ]
+    },
+    {
+      "priority_category": "SUSPICIOUS_1OFF_PHONETIC_VARIANT",
+      "score": 2.35,
+      "cluster": "SANTA_MARIA",
+      "anchor": "山礁媽厘啞",
+      "variant": "山礁麻厘啞",
+      "count": 2,
+      "diff": "pos 2: '媽' -> '麻' (global_freq=24)",
+      "primary_location": {
+        "work": "1606_Bianlan",
+        "pdf_page": 185,
+        "folio": "下四十八 (88r)",
+        "snippet": "山礁麻厘啞我感謝汝與山",
+        "page_has_unclear": true
+      },
+      "all_occurrences": [
+        {
+          "work": "1606_Bianlan",
+          "pdf_page": 185,
+          "folio": "下四十八 (88r)",
+          "snippet": "山礁麻厘啞我感謝汝與山",
+          "page_has_unclear": true
+        },
+        {
+          "work": "1606_Bianlan",
+          "pdf_page": 186,
+          "folio": "下四十八 (88v)",
+          "snippet": "使惡鬼来迷我山礁麻厘啞我感謝汝既受",
+          "page_has_unclear": false
+        }
+      ]
+    },
+    {
+      "priority_category": "SUSPICIOUS_1OFF_PHONETIC_VARIANT",
+      "score": 2.25,
+      "cluster": "JESU",
+      "anchor": "西士氏",
+      "variant": "西士聖",
+      "count": 1,
+      "diff": "pos 2: '氏' -> '聖' (global_freq=99)",
+      "primary_location": {
+        "work": "1593_Shilu",
+        "pdf_page": 21,
+        "folio": "章之一・第三葉背面（鉛筆68）",
+        "snippet": "教而私譏議於西士聖道夫",
+        "page_has_unclear": true
+      },
+      "all_occurrences": [
+        {
+          "work": "1593_Shilu",
+          "pdf_page": 21,
+          "folio": "章之一・第三葉背面（鉛筆68）",
+          "snippet": "教而私譏議於西士聖道夫",
+          "page_has_unclear": true
+        }
+      ]
+    },
+    {
+      "priority_category": "SUSPICIOUS_1OFF_PHONETIC_VARIANT",
+      "score": 2.25,
+      "cluster": "JESU",
+      "anchor": "西士氏",
+      "variant": "西啞氏",
+      "count": 1,
+      "diff": "pos 1: '士' -> '啞' (global_freq=353)",
+      "primary_location": {
+        "work": "1606_Bianlan",
+        "pdf_page": 401,
+        "folio": "上六十九b",
+        "snippet": "知道者名曰阿西啞氏嘗言人若忍心",
+        "page_has_unclear": true
+      },
+      "all_occurrences": [
+        {
+          "work": "1606_Bianlan",
+          "pdf_page": 401,
+          "folio": "上六十九b",
+          "snippet": "知道者名曰阿西啞氏嘗言人若忍心",
+          "page_has_unclear": true
+        }
+      ]
+    },
+    {
+      "priority_category": "SUSPICIOUS_1OFF_PHONETIC_VARIANT",
+      "score": 2.25,
+      "cluster": "CASTILLA_FRANKS",
+      "anchor": "干絲蠟",
+      "variant": "干施蠟",
+      "count": 1,
+      "diff": "pos 1: '絲' -> '施' (global_freq=91)",
+      "primary_location": {
+        "work": "1607_Gewu",
+        "pdf_page": 122,
+        "folio": "f.47r (四十七 / pencil 55r)",
+        "snippet": "可得而稱惟貢干施蠟稱之僚氏以是",
+        "page_has_unclear": true
+      },
+      "all_occurrences": [
+        {
+          "work": "1607_Gewu",
+          "pdf_page": 122,
+          "folio": "f.47r (四十七 / pencil 55r)",
+          "snippet": "可得而稱惟貢干施蠟稱之僚氏以是",
+          "page_has_unclear": true
+        }
+      ]
+    },
+    {
+      "priority_category": "SUSPICIOUS_1OFF_PHONETIC_VARIANT",
+      "score": 2.2,
+      "cluster": "CRISTO",
+      "anchor": "奇厘实道",
+      "variant": "奇厘实典",
+      "count": 1,
+      "diff": "pos 3: '道' -> '典' (global_freq=195)",
+      "primary_location": {
+        "work": "1606_Bianlan",
+        "pdf_page": 173,
+        "folio": "下五十四（右下铅笔82）",
+        "snippet": "力看顧天下众奇厘实典儒汝名為最好",
+        "page_has_unclear": false
+      },
+      "all_occurrences": [
+        {
+          "work": "1606_Bianlan",
+          "pdf_page": 173,
+          "folio": "下五十四（右下铅笔82）",
+          "snippet": "力看顧天下众奇厘实典儒汝名為最好",
+          "page_has_unclear": false
+        }
+      ]
+    },
+    {
+      "priority_category": "SUSPICIOUS_1OFF_PHONETIC_VARIANT",
+      "score": 2.05,
+      "cluster": "ESPIRITU_SANTO",
+      "anchor": "挨氏卑兀厨山道",
+      "variant": "挨氏卑兀除山道",
+      "count": 2,
+      "diff": "pos 4: '厨' -> '除' (global_freq=38)",
+      "primary_location": {
+        "work": "1606_Bianlan",
+        "pdf_page": 21,
+        "folio": "下一百三十（右下铅笔6）",
+        "snippet": "父僚氏子僚氏挨氏卑兀除山道封汝為太后賜",
+        "page_has_unclear": false
+      },
+      "all_occurrences": [
+        {
+          "work": "1606_Bianlan",
+          "pdf_page": 21,
+          "folio": "下一百三十（右下铅笔6）",
+          "snippet": "父僚氏子僚氏挨氏卑兀除山道封汝為太后賜",
+          "page_has_unclear": false
+        },
+        {
+          "work": "1607_Gewu",
+          "pdf_page": 177,
+          "folio": "82v",
+          "snippet": "孫耶名曰僚氏挨氏卑兀除山道他不在第二别",
+          "page_has_unclear": false
+        }
+      ]
+    },
+    {
+      "priority_category": "SUSPICIOUS_1OFF_PHONETIC_VARIANT",
+      "score": 2.05,
+      "cluster": "ESPIRITU_SANTO",
+      "anchor": "挨氏卑尼厨",
+      "variant": "一氏卑尼厨",
+      "count": 2,
+      "diff": "pos 0: '挨' -> '一' (global_freq=1965)",
+      "primary_location": {
+        "work": "1607_Gewu",
+        "pdf_page": 615,
+        "folio": "二百九十三v (pencil 301')",
+        "snippet": "孫仔名父子并一氏卑尼厨山道雖三別孫",
+        "page_has_unclear": false
+      },
+      "all_occurrences": [
+        {
+          "work": "1607_Gewu",
+          "pdf_page": 615,
+          "folio": "二百九十三v (pencil 301')",
+          "snippet": "孫仔名父子并一氏卑尼厨山道雖三別孫",
+          "page_has_unclear": false
+        },
+        {
+          "work": "1607_Gewu",
+          "pdf_page": 618,
+          "folio": "二百九十五r (pencil 303)",
+          "snippet": "曰僚氏父子并一氏卑尼厨山道雖此三別",
+          "page_has_unclear": false
+        }
+      ]
+    },
+    {
+      "priority_category": "SUSPICIOUS_1OFF_PHONETIC_VARIANT",
+      "score": 2.05,
+      "cluster": "JESU",
+      "anchor": "西士氏",
+      "variant": "西士部",
+      "count": 2,
+      "diff": "pos 2: '氏' -> '部' (global_freq=5)",
+      "primary_location": {
+        "work": "1607_Gewu",
+        "pdf_page": 524,
+        "folio": "256r (woodblock 二百四十八)",
+        "snippet": "西士部兀实道曰我等",
+        "page_has_unclear": false
+      },
+      "all_occurrences": [
+        {
+          "work": "1607_Gewu",
+          "pdf_page": 524,
+          "folio": "256r (woodblock 二百四十八)",
+          "snippet": "西士部兀实道曰我等",
+          "page_has_unclear": false
+        },
+        {
+          "work": "1607_Gewu",
+          "pdf_page": 524,
+          "folio": "256r (woodblock 二百四十八)",
+          "snippet": "寒渴者咱本頭西士部兀实道答曰汝",
+          "page_has_unclear": false
+        }
+      ]
+    },
+    {
+      "priority_category": "SUSPICIOUS_1OFF_PHONETIC_VARIANT",
+      "score": 1.95,
+      "cluster": "JESU",
+      "anchor": "西士氏",
+      "variant": "西二氏",
+      "count": 1,
+      "diff": "pos 1: '士' -> '二' (global_freq=597)",
+      "primary_location": {
+        "work": "1606_Bianlan",
+        "pdf_page": 20,
+        "folio": "下一百卅一（左下铅笔5)）",
+        "snippet": "敖罗里呀啞民西二氏",
+        "page_has_unclear": false
+      },
+      "all_occurrences": [
+        {
+          "work": "1606_Bianlan",
+          "pdf_page": 20,
+          "folio": "下一百卅一（左下铅笔5)）",
+          "snippet": "敖罗里呀啞民西二氏",
+          "page_has_unclear": false
+        }
+      ]
+    },
+    {
+      "priority_category": "SUSPICIOUS_1OFF_PHONETIC_VARIANT",
+      "score": 1.95,
+      "cluster": "JESU",
+      "anchor": "西士氏",
+      "variant": "西士上",
+      "count": 1,
+      "diff": "pos 2: '氏' -> '上' (global_freq=643)",
+      "primary_location": {
+        "work": "1606_Bianlan",
+        "pdf_page": 24,
+        "folio": "下一百廿九（左下铅笔7)）",
+        "snippet": "與汝因為汝子西士上天去後第十日",
+        "page_has_unclear": false
+      },
+      "all_occurrences": [
+        {
+          "work": "1606_Bianlan",
+          "pdf_page": 24,
+          "folio": "下一百廿九（左下铅笔7)）",
+          "snippet": "與汝因為汝子西士上天去後第十日",
+          "page_has_unclear": false
+        }
+      ]
+    },
+    {
+      "priority_category": "SUSPICIOUS_1OFF_PHONETIC_VARIANT",
+      "score": 1.95,
+      "cluster": "JESU",
+      "anchor": "西士氏",
+      "variant": "西士乃",
+      "count": 1,
+      "diff": "pos 2: '氏' -> '乃' (global_freq=1764)",
+      "primary_location": {
+        "work": "1606_Bianlan",
+        "pdf_page": 369,
+        "folio": "上八十五b (pencil 180)",
+        "snippet": "西士乃人之大父有多",
+        "page_has_unclear": false
+      },
+      "all_occurrences": [
+        {
+          "work": "1606_Bianlan",
+          "pdf_page": 369,
+          "folio": "上八十五b (pencil 180)",
+          "snippet": "西士乃人之大父有多",
+          "page_has_unclear": false
+        }
+      ]
+    },
+    {
+      "priority_category": "SUSPICIOUS_1OFF_PHONETIC_VARIANT",
+      "score": 1.95,
+      "cluster": "JESU",
+      "anchor": "西士氏",
+      "variant": "西士人",
+      "count": 1,
+      "diff": "pos 2: '氏' -> '人' (global_freq=5058)",
+      "primary_location": {
+        "work": "1606_Bianlan",
+        "pdf_page": 477,
+        "folio": "上卅一 (234r)",
+        "snippet": "实說我罪啞民西士人至巴礼前將改",
+        "page_has_unclear": false
+      },
+      "all_occurrences": [
+        {
+          "work": "1606_Bianlan",
+          "pdf_page": 477,
+          "folio": "上卅一 (234r)",
+          "snippet": "实說我罪啞民西士人至巴礼前將改",
+          "page_has_unclear": false
+        }
+      ]
+    },
+    {
+      "priority_category": "SUSPICIOUS_1OFF_PHONETIC_VARIANT",
+      "score": 1.95,
+      "cluster": "JESU",
+      "anchor": "西士氏",
+      "variant": "西士共",
+      "count": 1,
+      "diff": "pos 2: '氏' -> '共' (global_freq=76)",
+      "primary_location": {
+        "work": "1606_Bianlan",
+        "pdf_page": 525,
+        "folio": "上七（右下铅笔258）",
+        "snippet": "必淂升天而與西士共享無窮之福矣",
+        "page_has_unclear": false
+      },
+      "all_occurrences": [
+        {
+          "work": "1606_Bianlan",
+          "pdf_page": 525,
+          "folio": "上七（右下铅笔258）",
+          "snippet": "必淂升天而與西士共享無窮之福矣",
+          "page_has_unclear": false
+        }
+      ]
+    },
+    {
+      "priority_category": "SUSPICIOUS_1OFF_PHONETIC_VARIANT",
+      "score": 1.95,
+      "cluster": "JESU",
+      "anchor": "西士氏",
+      "variant": "西僚氏",
+      "count": 1,
+      "diff": "pos 1: '士' -> '僚' (global_freq=1776)",
+      "primary_location": {
+        "work": "1607_Gewu",
+        "pdf_page": 399,
+        "folio": "193v",
+        "snippet": "一次众人辱罵西僚氏復降火燒死一",
+        "page_has_unclear": false
+      },
+      "all_occurrences": [
+        {
+          "work": "1607_Gewu",
+          "pdf_page": 399,
+          "folio": "193v",
+          "snippet": "一次众人辱罵西僚氏復降火燒死一",
+          "page_has_unclear": false
+        }
+      ]
+    },
+    {
+      "priority_category": "SUSPICIOUS_1OFF_PHONETIC_VARIANT",
+      "score": 1.95,
+      "cluster": "JESU",
+      "anchor": "西士氏",
+      "variant": "西士雖",
+      "count": 1,
+      "diff": "pos 2: '氏' -> '雖' (global_freq=737)",
+      "primary_location": {
+        "work": "1607_Gewu",
+        "pdf_page": 435,
+        "folio": "211v",
+        "snippet": "累之罪如此彼西士雖受此割皮之教",
+        "page_has_unclear": false
+      },
+      "all_occurrences": [
+        {
+          "work": "1607_Gewu",
+          "pdf_page": 435,
+          "folio": "211v",
+          "snippet": "累之罪如此彼西士雖受此割皮之教",
+          "page_has_unclear": false
+        }
+      ]
+    },
+    {
+      "priority_category": "SUSPICIOUS_1OFF_PHONETIC_VARIANT",
+      "score": 1.95,
+      "cluster": "JESU",
+      "anchor": "西士氏",
+      "variant": "西士令",
+      "count": 1,
+      "diff": "pos 2: '氏' -> '令' (global_freq=200)",
+      "primary_location": {
+        "work": "1607_Gewu",
+        "pdf_page": 445,
+        "folio": "216v",
+        "snippet": "既得飽饅頭矣西士令徒弟收拾还剩",
+        "page_has_unclear": false
+      },
+      "all_occurrences": [
+        {
+          "work": "1607_Gewu",
+          "pdf_page": 445,
+          "folio": "216v",
+          "snippet": "既得飽饅頭矣西士令徒弟收拾还剩",
+          "page_has_unclear": false
+        }
+      ]
+    },
+    {
+      "priority_category": "SUSPICIOUS_1OFF_PHONETIC_VARIANT",
+      "score": 1.95,
+      "cluster": "JESU",
+      "anchor": "西士氏",
+      "variant": "西士者",
+      "count": 1,
+      "diff": "pos 2: '氏' -> '者' (global_freq=1548)",
+      "primary_location": {
+        "work": "1607_Gewu",
+        "pdf_page": 446,
+        "folio": "217r (woodblock 二百零九)",
+        "snippet": "番氏之官長怒西士者為此事之為第",
+        "page_has_unclear": false
+      },
+      "all_occurrences": [
+        {
+          "work": "1607_Gewu",
+          "pdf_page": 446,
+          "folio": "217r (woodblock 二百零九)",
+          "snippet": "番氏之官長怒西士者為此事之為第",
+          "page_has_unclear": false
+        }
+      ]
+    },
+    {
+      "priority_category": "SUSPICIOUS_1OFF_PHONETIC_VARIANT",
+      "score": 1.95,
+      "cluster": "JESU",
+      "anchor": "西士氏",
+      "variant": "西士各",
+      "count": 1,
+      "diff": "pos 2: '氏' -> '各' (global_freq=141)",
+      "primary_location": {
+        "work": "1607_Gewu",
+        "pdf_page": 458,
+        "folio": "f.215r (二百一十五 / pencil 223r)",
+        "snippet": "所授之前言而西士各一身完全有在",
+        "page_has_unclear": false
+      },
+      "all_occurrences": [
+        {
+          "work": "1607_Gewu",
+          "pdf_page": 458,
+          "folio": "f.215r (二百一十五 / pencil 223r)",
+          "snippet": "所授之前言而西士各一身完全有在",
+          "page_has_unclear": false
+        }
+      ]
+    },
+    {
+      "priority_category": "SUSPICIOUS_1OFF_PHONETIC_VARIANT",
+      "score": 1.95,
+      "cluster": "JESU",
+      "anchor": "西士氏",
+      "variant": "西士代",
+      "count": 1,
+      "diff": "pos 2: '氏' -> '代' (global_freq=95)",
+      "primary_location": {
+        "work": "1607_Gewu",
+        "pdf_page": 462,
+        "folio": "f.217r (二百一十七 / pencil 225r)",
+        "snippet": "時須信認之乃西士代饅頭本性在於",
+        "page_has_unclear": false
+      },
+      "all_occurrences": [
+        {
+          "work": "1607_Gewu",
+          "pdf_page": 462,
+          "folio": "f.217r (二百一十七 / pencil 225r)",
+          "snippet": "時須信認之乃西士代饅頭本性在於",
+          "page_has_unclear": false
+        }
+      ]
+    },
+    {
+      "priority_category": "SUSPICIOUS_1OFF_PHONETIC_VARIANT",
+      "score": 1.95,
+      "cluster": "JESU",
+      "anchor": "西士氏",
+      "variant": "西士如",
+      "count": 1,
+      "diff": "pos 2: '氏' -> '如' (global_freq=1360)",
+      "primary_location": {
+        "work": "1607_Gewu",
+        "pdf_page": 467,
+        "folio": "f.219v (pencil 227v)",
+        "snippet": "之役使五節釋西士如何舍身急贖普",
+        "page_has_unclear": false
+      },
+      "all_occurrences": [
+        {
+          "work": "1607_Gewu",
+          "pdf_page": 467,
+          "folio": "f.219v (pencil 227v)",
+          "snippet": "之役使五節釋西士如何舍身急贖普",
+          "page_has_unclear": false
+        }
+      ]
+    },
+    {
+      "priority_category": "SUSPICIOUS_1OFF_PHONETIC_VARIANT",
+      "score": 1.95,
+      "cluster": "JESU",
+      "anchor": "西士氏",
+      "variant": "西士常",
+      "count": 1,
+      "diff": "pos 2: '氏' -> '常' (global_freq=287)",
+      "primary_location": {
+        "work": "1607_Gewu",
+        "pdf_page": 468,
+        "folio": "f.220r (二百二十 / pencil 228r)",
+        "snippet": "西媽哖此處乃西士常往念经之所他",
+        "page_has_unclear": false
+      },
+      "all_occurrences": [
+        {
+          "work": "1607_Gewu",
+          "pdf_page": 468,
+          "folio": "f.220r (二百二十 / pencil 228r)",
+          "snippet": "西媽哖此處乃西士常往念经之所他",
+          "page_has_unclear": false
+        }
+      ]
+    },
+    {
+      "priority_category": "SUSPICIOUS_1OFF_PHONETIC_VARIANT",
+      "score": 1.95,
+      "cluster": "JESU",
+      "anchor": "西士氏",
+      "variant": "西士封",
+      "count": 1,
+      "diff": "pos 2: '氏' -> '封' (global_freq=21)",
+      "primary_location": {
+        "work": "1607_Gewu",
+        "pdf_page": 468,
+        "folio": "f.220r (二百二十 / pencil 228r)",
+        "snippet": "士之徒弟已受西士封迁賜之為和尚",
+        "page_has_unclear": false
+      },
+      "all_occurrences": [
+        {
+          "work": "1607_Gewu",
+          "pdf_page": 468,
+          "folio": "f.220r (二百二十 / pencil 228r)",
+          "snippet": "士之徒弟已受西士封迁賜之為和尚",
+          "page_has_unclear": false
+        }
+      ]
+    },
+    {
+      "priority_category": "SUSPICIOUS_1OFF_PHONETIC_VARIANT",
+      "score": 1.95,
+      "cluster": "JESU",
+      "anchor": "西士氏",
+      "variant": "西士見",
+      "count": 1,
+      "diff": "pos 2: '氏' -> '見' (global_freq=937)",
+      "primary_location": {
+        "work": "1607_Gewu",
+        "pdf_page": 469,
+        "folio": "f.220v (pencil 228v)",
+        "snippet": "士汝可擒之時西士見兵人将至自往",
+        "page_has_unclear": false
+      },
+      "all_occurrences": [
+        {
+          "work": "1607_Gewu",
+          "pdf_page": 469,
+          "folio": "f.220v (pencil 228v)",
+          "snippet": "士汝可擒之時西士見兵人将至自往",
+          "page_has_unclear": false
+        }
+      ]
+    }
+  ]
+}

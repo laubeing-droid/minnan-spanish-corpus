@@ -1,0 +1,1010 @@
+{
+  "audit_id": "W7_LOOP4_MINGXIN_BILINGUAL",
+  "source": {
+    "file": "literature\\workspace_p2_cobo_mingxin\\diplomatic_17_BNE_MSS6040.jsonl",
+    "total_pages": 315
+  },
+  "summary_counts": {
+    "total_pages": 315,
+    "bilingual_folio_pairs": 150,
+    "missing_folio_numbers": 0,
+    "unpaired_folio_numbers": 0,
+    "duplicate_folio_sides": 0,
+    "chapters_detected_of_20": 20,
+    "spanish_capitulo_headers_found": 10,
+    "length_or_structure_anomalies": 9,
+    "proper_noun_multi_sage_mismatches": 10,
+    "pages_with_unclear_spans": 11,
+    "total_unclear_spans": 22
+  },
+  "pairing_phase_verification": {
+    "same_folio_Nr_vs_Nv": {
+      "both_hits": 115,
+      "hz_only": 106,
+      "sp_only": 22
+    },
+    "prev_verso_Nr_vs_Nminus1v": {
+      "both_hits": 43,
+      "hz_only": 178,
+      "sp_only": 94
+    },
+    "next_verso_Nr_vs_Nplus1v": {
+      "both_hits": 48,
+      "hz_only": 173,
+      "sp_only": 89
+    },
+    "verdict": "SAME_FOLIO_Nr_Nv"
+  },
+  "length_ratio_stats": {
+    "mean_sp_words_per_hz": 1.647,
+    "median_sp_words_per_hz": 1.647,
+    "stdev_sp_words_per_hz": 0.245
+  },
+  "folio_integrity": {
+    "min_folio": 1,
+    "max_folio": 153,
+    "missing_folios": [],
+    "unpaired_folios": [],
+    "duplicate_folio_anomalies": []
+  },
+  "chapter_alignment_20": [
+    {
+      "chapter_num": 1,
+      "canonical_title": "繼善篇第一",
+      "matched_heading": "継善篇第一",
+      "is_variant_title": true,
+      "found_in_hanzi": true,
+      "primary_folio": 7,
+      "v_pdf_page": 18,
+      "r_pdf_page": 17,
+      "hz_snippet": "自然言行相顧貫串無疑所為焉從差誤 / 矣 / 新刋圖相校訛音釋明心寶鑑上卷 / 武林後學范立本從道謹集 / 継善篇第一凡四十四條 / 子曰為善者天報之以福為不善者天報之以",
+      "sp_snippet": "En este libro van como encadenadas o ensartadas todas las / buenas sentencias que siruen para encaminar los hombres en / tod"
+    },
+    {
+      "chapter_num": 2,
+      "canonical_title": "天理篇第二",
+      "matched_heading": "天理篇第二",
+      "is_variant_title": false,
+      "found_in_hanzi": true,
+      "primary_folio": 20,
+      "v_pdf_page": 44,
+      "r_pdf_page": 43,
+      "hz_snippet": "爲凶人乎 楚書曰楚国無以爲寶惟善以爲 / 寶 子曰見善如不及見不善如探湯 見 / 賢思斉焉見不賢而內自省也 / 天理篇第二凡十九條 / 孟子云順天者存逆天者亡 近思錄云循 / 天理",
+      "sp_snippet": "Chousu DiZe en vn Reyno llamado choucoc no hauia cosa / preciosa sino sola la virtud era su riqueZa y tesoro. / Conchu DiZe "
+    },
+    {
+      "chapter_num": 3,
+      "canonical_title": "順命篇第三",
+      "matched_heading": "順命篇第三",
+      "is_variant_title": false,
+      "found_in_hanzi": true,
+      "primary_folio": 24,
+      "v_pdf_page": 52,
+      "r_pdf_page": 51,
+      "hz_snippet": "罪於天無所禱也 / 順命篇第三凡十五條 / 子夏曰死生有命富貴在天 孟子曰行或死之止 / 或尼之行止非人所能也 一飲一啄事皆前定萬 / 事分以定浮生空自忙 萬事不由人計較一生都",
+      "sp_snippet": "al cielo no tiene que andar pidiendo mercedes. / Cap. 3º. De la predestinacion y preffiniciõ / De las cosas. / Chuhe DiZe la m"
+    },
+    {
+      "chapter_num": 4,
+      "canonical_title": "孝行篇第四",
+      "matched_heading": "孝行篇第四",
+      "is_variant_title": false,
+      "found_in_hanzi": true,
+      "primary_folio": 26,
+      "v_pdf_page": 56,
+      "r_pdf_page": 55,
+      "hz_snippet": "聰明却受貧年月日時該載定算來由命不由人 / 孝行篇第四凡十九條 / 詩曰父兮生我母兮鞠我哀哀父母生我劬労欲報 / 深恩昊天罔極 子曰身体髮膚受之父母不敢毀 / 傷孝之始也立身行",
+      "sp_snippet": "y de agudos Yngenios estan pobres el año y el mes el dia / y la hora señalados vendran por su quenta segun esta / preffinido"
+    },
+    {
+      "chapter_num": 5,
+      "canonical_title": "正己篇第五",
+      "matched_heading": "正己篇第五",
+      "is_variant_title": false,
+      "found_in_hanzi": true,
+      "primary_folio": 30,
+      "v_pdf_page": 64,
+      "r_pdf_page": 63,
+      "hz_snippet": "百行之先莫過於孝孝至於天則風雨順時孝至於 / 地則萬物化盛孝至於人則衆福來臻 / 正己篇第五 / 性理書云見人之善而尋己之善見人之惡而尋己之 / 惡如此方是有益 景行錄云不自重",
+      "sp_snippet": "es entre cien bienes el primero no ay cosa mejor que la obediencia / delos padres quien en todo cumple con la obligacion q"
+    },
+    {
+      "chapter_num": 6,
+      "canonical_title": "安分篇第六",
+      "matched_heading": "安分篇第六",
+      "is_variant_title": false,
+      "found_in_hanzi": true,
+      "primary_folio": 42,
+      "v_pdf_page": 88,
+      "r_pdf_page": 87,
+      "hz_snippet": "以地祇明有正法相継暗有鬼神相隨惟正可守心不可欺 / 戒之戒之 孟子曰世俗所謂不孝者五惰其四肢不顧父 / 母之養一不孝也博奕好飲酒不顧父母之養二不孝也 / 好貨財思妻子不顧父",
+      "sp_snippet": "No seas amigo del hombre que no fuere bueno no recibas / cosa que no sea muy Justa con colera no publiques los males / ageno"
+    },
+    {
+      "chapter_num": 7,
+      "canonical_title": "存心篇第七",
+      "matched_heading": "存心篇第七",
+      "is_variant_title": false,
+      "found_in_hanzi": true,
+      "primary_folio": 51,
+      "v_pdf_page": 106,
+      "r_pdf_page": 105,
+      "hz_snippet": "其所出 子曰君子固窮小人窮思濫矣 省喫省用 / 省求人 汪信民常言人常咬得菜根則百事可為 中 / 庸曰素富貴行乎富貴素貧賤行乎貧賤素夷狄 / 行乎夷狄素患难行乎患难 子曰不",
+      "sp_snippet": "y lo que es menester gastar. / Conchu DiZe el hombre virtuoso aunque sea pobre no / haZe vileZa, los hombres ruines en siend"
+    },
+    {
+      "chapter_num": 8,
+      "canonical_title": "戒性篇第八",
+      "matched_heading": "戒性篇第八",
+      "is_variant_title": false,
+      "found_in_hanzi": true,
+      "primary_folio": 65,
+      "v_pdf_page": 134,
+      "r_pdf_page": 133,
+      "hz_snippet": "戒性篇第八凡十三條 / 景行録云人性如水水一傾則不可復性一縱則不可反 / 制水者必以堤防制性者必以禮法 忍一時之氣免百 / 日之憂 得忍且忍得戒且戒不忍不戒小事成大 / 一切皆",
+      "sp_snippet": "Cap. 8. De como deuen los hombres refre / nar sus condiciones naturales. / El libro Kenhen Dize la condicion del hombre es c"
+    },
+    {
+      "chapter_num": 9,
+      "canonical_title": "勤學篇第九",
+      "matched_heading": "博學篇第九",
+      "is_variant_title": true,
+      "found_in_hanzi": true,
+      "primary_folio": 69,
+      "v_pdf_page": 142,
+      "r_pdf_page": 141,
+      "hz_snippet": "分說譬如火燒空不救自然滅嗔火亦如是有物遭他 / 藝我心等虛空聽你翻启舌 老子曰上事無争下 / 好争 凡事留人情後來好相見 或問悔庵曰如何 / 是命先生曰性是也凡性格不通不近",
+      "sp_snippet": "le respondiere sera como el fuego que arde en vacio que si no / le ceban el mismo se acaua , desta suerte es el fuego de l"
+    },
+    {
+      "chapter_num": 10,
+      "canonical_title": "訓子篇第十",
+      "matched_heading": "訓子篇第十",
+      "is_variant_title": false,
+      "found_in_hanzi": true,
+      "primary_folio": 75,
+      "v_pdf_page": 154,
+      "r_pdf_page": 153,
+      "hz_snippet": "訓子篇第十凡十七條 / 司馬溫公曰養子不教父之過訓道〔寸〕不嚴師之惰父教師 / 嚴兩無外学問無成子之罪煖衣飽食居人倫視我笑談 / 如土塊攀高不及下品流稍遇賢才無語對勉後生力",
+      "sp_snippet": "Cap. 10. De la doctrina que se deue dar / ala familia. / Sumauncon. Dize culpa es delos padres que crian hijos / sin enseñarlo"
+    },
+    {
+      "chapter_num": 11,
+      "canonical_title": "省心篇第十一",
+      "matched_heading": "省心篇第十一",
+      "is_variant_title": false,
+      "found_in_hanzi": true,
+      "primary_folio": 81,
+      "v_pdf_page": 166,
+      "r_pdf_page": 165,
+      "hz_snippet": "龍王常在世得時休笑失時人大家忍耐和同過知他 / 誰是百年人 瘦地開花〔滿〕晚貧窮發福遲莫道 / 蛇無角成龍也未知但看天上月團圓有缺時 / 省心篇第十一凡一百五十二條 / 資世通",
+      "sp_snippet": "el gouernador delas mangas de agua delamar siempre esta / en el mundo por tanto quando sete escondiere la prospe- / ridad no"
+    },
+    {
+      "chapter_num": 12,
+      "canonical_title": "立教篇第十二",
+      "matched_heading": "立教篇第十二",
+      "is_variant_title": false,
+      "found_in_hanzi": true,
+      "primary_folio": 122,
+      "v_pdf_page": 248,
+      "r_pdf_page": 247,
+      "hz_snippet": "立教篇第十二 / 子曰立身有義而孝為本喪其有礼而哀為本戰陣有烈而 / 勇為本治政有理而農為本居国有道而嗣為本生財有時 / 而力為本 景行云為政之要曰公與清成家之要曰儉與勤 / ",
+      "sp_snippet": "Cap. 12. Dela doctrina que se deue / de enseñar. / Conchu Dize la Raiz que haze alos hombres ser hombres / es la obediencia pa"
+    },
+    {
+      "chapter_num": 13,
+      "canonical_title": "治政篇第十三",
+      "matched_heading": "治政篇第十三",
+      "is_variant_title": false,
+      "found_in_hanzi": true,
+      "primary_folio": 130,
+      "v_pdf_page": 264,
+      "r_pdf_page": 263,
+      "hz_snippet": "治政篇第十三 / 明道先生曰一命之士苟存心於愛物於人必有所濟 唐太宗 / 御製衣上有麾之中有乘之下有附之幣帛衣之倉廩食之爾 / 俸爾祿民膏民指下民易虐上蒼難欺 童蒙訓曰當官",
+      "sp_snippet": "Cap. 13. Dela rectitud que se a de / tener en el gouierno. / El maestro bengt Dize, el hombre sabio de todo coraçon / ade amar"
+    },
+    {
+      "chapter_num": 14,
+      "canonical_title": "治家篇第十四",
+      "matched_heading": "治家篇第十四",
+      "is_variant_title": false,
+      "found_in_hanzi": true,
+      "primary_folio": 134,
+      "v_pdf_page": 272,
+      "r_pdf_page": 271,
+      "hz_snippet": "足以使人 子曰君子惠而不費勞而不怨慾而不貪泰而 / 不驕威而不猛 孟子曰責難於君謂之恭陳善閉邪謂 / 之敬吾君不能謂之賊 書云木以繩直君以諫正 抱朴 / 子云迎斧鉞而政諫據",
+      "sp_snippet": "mandar aotros. / Conchu DiZe el hombre perfecto haciendo bien aotros no mi / ra lo que gasta en el trabaJo no se enoJa lo qu"
+    },
+    {
+      "chapter_num": 15,
+      "canonical_title": "安義篇第十五",
+      "matched_heading": "安義篇第十五",
+      "is_variant_title": false,
+      "found_in_hanzi": true,
+      "primary_folio": 138,
+      "v_pdf_page": 280,
+      "r_pdf_page": 279,
+      "hz_snippet": "食及吉凶之費皆有品節而莫不均一裁省冗費禁止奢華 / 常須稍存贏餘以備不虞 / 安義篇第十五 / 顏氏家訓曰夫有人民而後有夫婦有夫婦而後有父子有父子而後 / 有兄弟一家之親此三者",
+      "sp_snippet": "y comida y lo bien y mal gastado en lo qual todo ade auer / orden y no ade auer cossa que no se haga cosa con ygualdad / cer"
+    },
+    {
+      "chapter_num": 16,
+      "canonical_title": "遵禮篇第十六",
+      "matched_heading": "遵禮篇第十六",
+      "is_variant_title": false,
+      "found_in_hanzi": true,
+      "primary_folio": 139,
+      "v_pdf_page": 282,
+      "r_pdf_page": 281,
+      "hz_snippet": "為親以恩為合欲行楚撻義欲何義濁罵叱喧恩欲何恩 / 恩義既絕鮮不離矣 莊子云兄弟為手足夫婦為衣 / 服衣服破時更得新手足斷時難再續 東坡云富不親 / 兮貧不疎此是人間大丈夫富",
+      "sp_snippet": "los haZe parientes y el bien que se haZe vno aotro los haZe / vna misma cosa y si viuieren discordes acoçeandose lo q̃ / se "
+    },
+    {
+      "chapter_num": 17,
+      "canonical_title": "存信篇第十七",
+      "matched_heading": "存心篇第十七",
+      "is_variant_title": true,
+      "found_in_hanzi": true,
+      "primary_folio": 143,
+      "v_pdf_page": 290,
+      "r_pdf_page": 289,
+      "hz_snippet": "存心篇第十七 / 子曰人而無信不知其可也大車無輗小車無軏其何以行之 / 哉 老子曰人之有信如車有輪 君子一言快馬一鞭一言既 / 出駟馬難追 子路無宿諾 司馬溫公曰誠之道固難",
+      "sp_snippet": "Cap. 17. / Conchu DiZe el hombre que no trata verdad no saue / lo que conuiene, el coche y el carro sin yugo como podra / cami"
+    },
+    {
+      "chapter_num": 18,
+      "canonical_title": "言語篇第十八",
+      "matched_heading": "言語篇第十八",
+      "is_variant_title": false,
+      "found_in_hanzi": true,
+      "primary_folio": 144,
+      "v_pdf_page": 292,
+      "r_pdf_page": 291,
+      "hz_snippet": "言語篇第十八 / 子曰中人以上可以語上也中人以下不可以語上也 可與言 / 而不與之言失人不可與言而與之言失言智者不失人亦不失言 / 士相見禮曰與君言言使臣與大夫言言事君與老",
+      "sp_snippet": "Cap. 18. Delas palabras. / Conchu DiZe elque fuere mas quelos hombres deme / diano estado sea dedeZir superior, quien no hab"
+    },
+    {
+      "chapter_num": 19,
+      "canonical_title": "交友篇第十九",
+      "matched_heading": "交友篇第十九",
+      "is_variant_title": false,
+      "found_in_hanzi": true,
+      "primary_folio": 147,
+      "v_pdf_page": 298,
+      "r_pdf_page": 297,
+      "hz_snippet": "而途說德之棄也 / 交友篇第十九 / 子曰與善人居如入芝蘭之室久而不聞其香則與之化矣與不 / 善人居如入鮑魚之肆久而不聞其臭亦與之化矣 丹之所 / 藏者赤漆之所藏者黑是以君子必",
+      "sp_snippet": "destruir la virtud. / Cap. 19. Delos amigos que sean de / tener. / Conchu DiZe viuir con los buenos es como quien entra / en la "
+    },
+    {
+      "chapter_num": 20,
+      "canonical_title": "婦行篇第二十",
+      "matched_heading": "婦行篇第二十",
+      "is_variant_title": false,
+      "found_in_hanzi": true,
+      "primary_folio": 151,
+      "v_pdf_page": 306,
+      "r_pdf_page": 305,
+      "hz_snippet": "婦行篇第二十 子曰婦人伏於人也是故無專制之義有三從之道在家從父適 / 人從夫夫死從子無所敢自遂也教令不出閨門事在饋人之間而已矣是故女 / 及笄乎閨門之內不百里而奔喪事無",
+      "sp_snippet": "Cap. 20. De las cosas que requiere / tener vna muoer / Conchu DiZe la muger ade sustentarse en el hombre y no / ade haZer cosa"
+    }
+  ],
+  "spanish_chapter_headers": [
+    {
+      "folio_num": 24,
+      "r_pdf_page": 51,
+      "v_pdf_page": 52,
+      "sp_header_line": "Cap. 3º. De la predestinacion y preffiniciõ",
+      "hz_first_line": "罪於天無所禱也"
+    },
+    {
+      "folio_num": 26,
+      "r_pdf_page": 55,
+      "v_pdf_page": 56,
+      "sp_header_line": "Cap. 4º. De la honrra que se deue",
+      "hz_first_line": "聰明却受貧年月日時該載定算來由命不由人"
+    },
+    {
+      "folio_num": 65,
+      "r_pdf_page": 133,
+      "v_pdf_page": 134,
+      "sp_header_line": "Cap. 8. De como deuen los hombres refre",
+      "hz_first_line": "戒性篇第八凡十三條"
+    },
+    {
+      "folio_num": 75,
+      "r_pdf_page": 153,
+      "v_pdf_page": 154,
+      "sp_header_line": "Cap. 10. De la doctrina que se deue dar",
+      "hz_first_line": "訓子篇第十凡十七條"
+    },
+    {
+      "folio_num": 122,
+      "r_pdf_page": 247,
+      "v_pdf_page": 248,
+      "sp_header_line": "Cap. 12. Dela doctrina que se deue",
+      "hz_first_line": "立教篇第十二"
+    },
+    {
+      "folio_num": 130,
+      "r_pdf_page": 263,
+      "v_pdf_page": 264,
+      "sp_header_line": "Cap. 13. Dela rectitud que se a de",
+      "hz_first_line": "治政篇第十三"
+    },
+    {
+      "folio_num": 143,
+      "r_pdf_page": 289,
+      "v_pdf_page": 290,
+      "sp_header_line": "Cap. 17.",
+      "hz_first_line": "存心篇第十七"
+    },
+    {
+      "folio_num": 144,
+      "r_pdf_page": 291,
+      "v_pdf_page": 292,
+      "sp_header_line": "Cap. 18. Delas palabras.",
+      "hz_first_line": "言語篇第十八"
+    },
+    {
+      "folio_num": 147,
+      "r_pdf_page": 297,
+      "v_pdf_page": 298,
+      "sp_header_line": "Cap. 19. Delos amigos que sean de",
+      "hz_first_line": "而途說德之棄也"
+    },
+    {
+      "folio_num": 151,
+      "r_pdf_page": 305,
+      "v_pdf_page": 306,
+      "sp_header_line": "Cap. 20. De las cosas que requiere",
+      "hz_first_line": "婦行篇第二十 子曰婦人伏於人也是故無專制之義有三從之道在家從父適"
+    }
+  ],
+  "sage_proper_noun_alignment": {
+    "Confucius": {
+      "both_aligned": 56,
+      "hanzi_only": 21,
+      "spanish_only": 4
+    },
+    "Mencius": {
+      "both_aligned": 15,
+      "hanzi_only": 3,
+      "spanish_only": 2
+    },
+    "Laozi": {
+      "both_aligned": 9,
+      "hanzi_only": 6,
+      "spanish_only": 4
+    },
+    "Zhuangzi": {
+      "both_aligned": 2,
+      "hanzi_only": 4,
+      "spanish_only": 4
+    },
+    "Zisi": {
+      "both_aligned": 0,
+      "hanzi_only": 0,
+      "spanish_only": 1
+    },
+    "Zengzi": {
+      "both_aligned": 2,
+      "hanzi_only": 0,
+      "spanish_only": 0
+    },
+    "Yanzi": {
+      "both_aligned": 3,
+      "hanzi_only": 0,
+      "spanish_only": 0
+    },
+    "Taigong": {
+      "both_aligned": 22,
+      "hanzi_only": 3,
+      "spanish_only": 3
+    },
+    "Sima_Guang": {
+      "both_aligned": 0,
+      "hanzi_only": 5,
+      "spanish_only": 1
+    },
+    "Shao_Kangjie": {
+      "both_aligned": 1,
+      "hanzi_only": 5,
+      "spanish_only": 0
+    },
+    "Zhu_Xi": {
+      "both_aligned": 0,
+      "hanzi_only": 2,
+      "spanish_only": 0
+    },
+    "Yijing": {
+      "both_aligned": 0,
+      "hanzi_only": 4,
+      "spanish_only": 0
+    },
+    "Shujing": {
+      "both_aligned": 3,
+      "hanzi_only": 22,
+      "spanish_only": 2
+    },
+    "Liji": {
+      "both_aligned": 1,
+      "hanzi_only": 5,
+      "spanish_only": 1
+    },
+    "Xiaojing": {
+      "both_aligned": 0,
+      "hanzi_only": 0,
+      "spanish_only": 0
+    },
+    "Jingxinglu": {
+      "both_aligned": 0,
+      "hanzi_only": 23,
+      "spanish_only": 0
+    },
+    "Yishishu": {
+      "both_aligned": 1,
+      "hanzi_only": 3,
+      "spanish_only": 0
+    }
+  },
+  "length_anomalies": [
+    {
+      "folio_num": 4,
+      "r_pdf_page": 11,
+      "v_pdf_page": 12,
+      "hz_chars": 103,
+      "sp_words": 238,
+      "sp_words_per_hz": 2.311,
+      "reasons": [
+        "EXTREME_RATIO (ratio=2.311, z=+2.71, hz=103, sp=238)"
+      ],
+      "r_unclear_count": 1,
+      "v_unclear_count": 0,
+      "hz_preview": "夫為人在世生居中國稟三才之德為萬物之靈 / 感天地覆載日月照臨皇上水土父母生身 / 聖賢垂教而從教者達道為先非傳學無 / 以廣知不明",
+      "sp_preview": "Libro □ intitulado Beng. sim pocam en el qual / se contienen muchas sentencias collegidas de"
+    },
+    {
+      "folio_num": 5,
+      "r_pdf_page": 13,
+      "v_pdf_page": 14,
+      "hz_chars": 101,
+      "sp_words": 267,
+      "sp_words_per_hz": 2.644,
+      "reasons": [
+        "EXTREME_RATIO (ratio=2.644, z=+4.07, hz=101, sp=267)"
+      ],
+      "r_unclear_count": 0,
+      "v_unclear_count": 0,
+      "hz_preview": "教人為善所以立仁義禮智信之法分君子 / 小人之品引賢愚之階辨善惡之異盖為 / 經書嘉言善行甚多所以今人懶觀習行者 / 少况今學者不過",
+      "sp_preview": "de viuir en este tiempo los hombres gastan la vida vagamunda / mente. y los que estudian com"
+    },
+    {
+      "folio_num": 6,
+      "r_pdf_page": 15,
+      "v_pdf_page": 16,
+      "hz_chars": 102,
+      "sp_words": 64,
+      "sp_words_per_hz": 0.627,
+      "reasons": [
+        "EXTREME_RATIO (ratio=0.627, z=-4.16, hz=102, sp=64)"
+      ],
+      "r_unclear_count": 0,
+      "v_unclear_count": 0,
+      "hz_preview": "流傳今之好聽善言君子觀以為奇罔知古 / 今之要語是以使人迷感其心少欲聞聖賢日 / 用常行之要道以致不肯存心守分強為亂 / 作胡行夫為",
+      "sp_preview": "noche ade estar como el que pisa sobre el yelo muy delgado con mi / edo de hundirse pensando"
+    },
+    {
+      "folio_num": 28,
+      "r_pdf_page": 59,
+      "v_pdf_page": 60,
+      "hz_chars": 114,
+      "sp_words": 245,
+      "sp_words_per_hz": 2.149,
+      "reasons": [
+        "EXTREME_RATIO (ratio=2.149, z=+2.05, hz=114, sp=245)"
+      ],
+      "r_unclear_count": 0,
+      "v_unclear_count": 0,
+      "hz_preview": "事之五年以長則肩随之 父母在不遠遊遊必有方 / 父母之年不可不知也一則以喜一則以懼 父在觀其 / 志父没觀其行三年無改於父之道可",
+      "sp_preview": "con el que tuuiere cinco años mas que el podra haZer amistad / y pasar a las iguales con el,"
+    },
+    {
+      "folio_num": 56,
+      "r_pdf_page": 115,
+      "v_pdf_page": 116,
+      "hz_chars": 118,
+      "sp_words": 253,
+      "sp_words_per_hz": 2.144,
+      "reasons": [
+        "EXTREME_RATIO (ratio=2.144, z=+2.03, hz=118, sp=253)"
+      ],
+      "r_unclear_count": 0,
+      "v_unclear_count": 0,
+      "hz_preview": "人須求大丈夫濟人須濟急時無 施恩勿求報與人 / 勿追悔寸心不昧萬法皆明 孫思邈云膽欲大而心 / 欲小智欲員而行欲方 念念有如臨敵",
+      "sp_preview": "fauoreçe aqual y qual hombre como fauorecieras a hombres / muy principales da limosna aqualq"
+    },
+    {
+      "folio_num": 81,
+      "r_pdf_page": 165,
+      "v_pdf_page": 166,
+      "hz_chars": 111,
+      "sp_words": 252,
+      "sp_words_per_hz": 2.27,
+      "reasons": [
+        "EXTREME_RATIO (ratio=2.27, z=+2.54, hz=111, sp=252)"
+      ],
+      "r_unclear_count": 0,
+      "v_unclear_count": 0,
+      "hz_preview": "龍王常在世得時休笑失時人大家忍耐和同過知他 / 誰是百年人 瘦地開花〔滿〕晚貧窮發福遲莫道 / 蛇無角成龍也未知但看天上月團圓有",
+      "sp_preview": "el gouernador delas mangas de agua delamar siempre esta / en el mundo por tanto quando sete "
+    },
+    {
+      "folio_num": 96,
+      "r_pdf_page": 195,
+      "v_pdf_page": 196,
+      "hz_chars": 0,
+      "sp_words": 0,
+      "sp_words_per_hz": null,
+      "reasons": [
+        "EMPTY_SIDE (hz=0, sp=0)"
+      ],
+      "r_unclear_count": 0,
+      "v_unclear_count": 0,
+      "hz_preview": "",
+      "sp_preview": ""
+    },
+    {
+      "folio_num": 127,
+      "r_pdf_page": 257,
+      "v_pdf_page": 258,
+      "hz_chars": 136,
+      "sp_words": 152,
+      "sp_words_per_hz": 1.118,
+      "reasons": [
+        "EXTREME_RATIO (ratio=1.118, z=-2.16, hz=136, sp=152)"
+      ],
+      "r_unclear_count": 0,
+      "v_unclear_count": 0,
+      "hz_preview": "人富貴不可歎羨抵毀凡此数事有犯之者足以見用意之 / 不肖於存心修身大有所害固書以自警 武王問大王曰 / 人居世上何得荣華賤貧富貴",
+      "sp_preview": "alos hombres prosperos y ricos, ni los loes ni los vituperes qual / quiera que hiziere lo co"
+    },
+    {
+      "folio_num": 136,
+      "r_pdf_page": 275,
+      "v_pdf_page": 276,
+      "hz_chars": 135,
+      "sp_words": 153,
+      "sp_words_per_hz": 1.133,
+      "reasons": [
+        "EXTREME_RATIO (ratio=1.133, z=-2.10, hz=135, sp=153)"
+      ],
+      "r_unclear_count": 0,
+      "v_unclear_count": 0,
+      "hz_preview": "公曰凡議婚姻當先察其婿與婦之性行及家法何如勿苟 / 慕其富貴 婿苟賢矣今雖貧賤安知異時不富貴乎苟 / 為不肖今雖富盛安知異時不貧",
+      "sp_preview": "DiZe los que trataren de casamientos primero an de menes- / ter examinar la condicion del hi"
+    }
+  ],
+  "proper_noun_mismatches": [
+    {
+      "folio_num": 14,
+      "r_pdf_page": 31,
+      "v_pdf_page": 32,
+      "hz_sages": [
+        "Confucius",
+        "Laozi",
+        "Jingxinglu"
+      ],
+      "sp_sages": [
+        "Sima_Guang"
+      ],
+      "hz_chars": 99,
+      "sp_words": 159
+    },
+    {
+      "folio_num": 35,
+      "r_pdf_page": 73,
+      "v_pdf_page": 74,
+      "hz_sages": [
+        "Liji",
+        "Jingxinglu"
+      ],
+      "sp_sages": [
+        "Zhuangzi",
+        "Taigong"
+      ],
+      "hz_chars": 121,
+      "sp_words": 171
+    },
+    {
+      "folio_num": 42,
+      "r_pdf_page": 87,
+      "v_pdf_page": 88,
+      "hz_sages": [
+        "Confucius",
+        "Mencius"
+      ],
+      "sp_sages": [],
+      "hz_chars": 118,
+      "sp_words": 212
+    },
+    {
+      "folio_num": 47,
+      "r_pdf_page": 97,
+      "v_pdf_page": 98,
+      "hz_sages": [
+        "Confucius",
+        "Laozi",
+        "Taigong"
+      ],
+      "sp_sages": [],
+      "hz_chars": 119,
+      "sp_words": 215
+    },
+    {
+      "folio_num": 52,
+      "r_pdf_page": 107,
+      "v_pdf_page": 108,
+      "hz_sages": [
+        "Confucius",
+        "Shujing"
+      ],
+      "sp_sages": [],
+      "hz_chars": 124,
+      "sp_words": 181
+    },
+    {
+      "folio_num": 53,
+      "r_pdf_page": 109,
+      "v_pdf_page": 110,
+      "hz_sages": [
+        "Shao_Kangjie",
+        "Shujing"
+      ],
+      "sp_sages": [
+        "Confucius"
+      ],
+      "hz_chars": 130,
+      "sp_words": 225
+    },
+    {
+      "folio_num": 56,
+      "r_pdf_page": 115,
+      "v_pdf_page": 116,
+      "hz_sages": [
+        "Confucius",
+        "Zhu_Xi",
+        "Jingxinglu"
+      ],
+      "sp_sages": [],
+      "hz_chars": 118,
+      "sp_words": 253
+    },
+    {
+      "folio_num": 59,
+      "r_pdf_page": 121,
+      "v_pdf_page": 122,
+      "hz_sages": [
+        "Shujing",
+        "Yishishu"
+      ],
+      "sp_sages": [],
+      "hz_chars": 124,
+      "sp_words": 228
+    },
+    {
+      "folio_num": 135,
+      "r_pdf_page": 273,
+      "v_pdf_page": 274,
+      "hz_sages": [
+        "Taigong",
+        "Sima_Guang"
+      ],
+      "sp_sages": [],
+      "hz_chars": 132,
+      "sp_words": 226
+    },
+    {
+      "folio_num": 137,
+      "r_pdf_page": 277,
+      "v_pdf_page": 278,
+      "hz_sages": [
+        "Confucius",
+        "Sima_Guang"
+      ],
+      "sp_sages": [],
+      "hz_chars": 136,
+      "sp_words": 204
+    }
+  ],
+  "top_unclear_pages": [
+    {
+      "pdf_page": 17,
+      "folio": "fol. 7r",
+      "section": "chapter_1_spanish",
+      "unclear_count": 9,
+      "unclear_spans": [
+        "[margen] line 1: Conch□ (cropped at right edge)",
+        "[margen] line 2: gran □ (cropped at right edge)",
+        "[margen] line 3: y □ (cropped at right edge)",
+        "[margen] line 4: maes□ (cropped at right edge)",
+        "[margen] line 5: Ch□ (cropped at right edge)",
+        "[margen] line 6: much□ (cropped at right edge)",
+        "[margen] line 7: antes □ (cropped at right edge)",
+        "[margen] line 8: d□ (cropped at right edge)",
+        "[margen] line 9: Jes□ (cropped at right edge)"
+      ]
+    },
+    {
+      "pdf_page": 235,
+      "folio": "116r",
+      "section": "spanish_translation",
+      "unclear_count": 3,
+      "unclear_spans": [
+        "s□",
+        "h□",
+        "muge□"
+      ]
+    },
+    {
+      "pdf_page": 239,
+      "folio": "118r",
+      "section": "spanish_translation",
+      "unclear_count": 2,
+      "unclear_spans": [
+        "los □",
+        "adquieren □"
+      ]
+    },
+    {
+      "pdf_page": 11,
+      "folio": "fol. 4r",
+      "section": "preface_spanish",
+      "unclear_count": 1,
+      "unclear_spans": [
+        "□ (line 1: word completely obliterated by dark ink bar between 'Libro' and 'intitulado')"
+      ]
+    },
+    {
+      "pdf_page": 86,
+      "folio": "41v",
+      "section": "hanzi_text",
+      "unclear_count": 1,
+      "unclear_spans": [
+        "col 5 char 16 after 寡慾: heavily overwritten/blotted character (者/為?) before 與"
+      ]
+    },
+    {
+      "pdf_page": 161,
+      "folio": "79r",
+      "section": "spanish_translation",
+      "unclear_count": 1,
+      "unclear_spans": [
+        "line 20: crossed-out/blotted word after 'como se an de'"
+      ]
+    },
+    {
+      "pdf_page": 164,
+      "folio": "80v",
+      "section": "hanzi_text",
+      "unclear_count": 1,
+      "unclear_spans": [
+        "col 4: crossed-out character between 輕 and 敗"
+      ]
+    },
+    {
+      "pdf_page": 168,
+      "folio": "82v",
+      "section": "hanzi_text",
+      "unclear_count": 1,
+      "unclear_spans": [
+        "col 5: unclear/cancelled character between 害 and 深"
+      ]
+    },
+    {
+      "pdf_page": 187,
+      "folio": "92r",
+      "section": "spanish_translation",
+      "unclear_count": 1,
+      "unclear_spans": [
+        "line 16: □ (unclear word between 'entremeten' and 'lo que', resembling 'efaz'/'esaz')"
+      ]
+    },
+    {
+      "pdf_page": 227,
+      "folio": "112r",
+      "section": "spanish_translation",
+      "unclear_count": 1,
+      "unclear_spans": [
+        "si□"
+      ]
+    },
+    {
+      "pdf_page": 268,
+      "folio": "132v",
+      "section": "hanzi_text",
+      "unclear_count": 1,
+      "unclear_spans": [
+        "□□"
+      ]
+    }
+  ],
+  "wave8_crop_candidates_top35": [
+    {
+      "priority_category": "LENGTH_OR_STRUCTURE_ANOMALY",
+      "score": 2.0,
+      "folio_num": 96,
+      "r_pdf_page": 195,
+      "v_pdf_page": 196,
+      "reason": "EMPTY_SIDE (hz=0, sp=0)"
+    },
+    {
+      "priority_category": "LENGTH_OR_STRUCTURE_ANOMALY",
+      "score": 1.9,
+      "folio_num": 4,
+      "r_pdf_page": 11,
+      "v_pdf_page": 12,
+      "reason": "EXTREME_RATIO (ratio=2.311, z=+2.71, hz=103, sp=238)"
+    },
+    {
+      "priority_category": "LENGTH_OR_STRUCTURE_ANOMALY",
+      "score": 1.6,
+      "folio_num": 5,
+      "r_pdf_page": 13,
+      "v_pdf_page": 14,
+      "reason": "EXTREME_RATIO (ratio=2.644, z=+4.07, hz=101, sp=267)"
+    },
+    {
+      "priority_category": "LENGTH_OR_STRUCTURE_ANOMALY",
+      "score": 1.6,
+      "folio_num": 6,
+      "r_pdf_page": 15,
+      "v_pdf_page": 16,
+      "reason": "EXTREME_RATIO (ratio=0.627, z=-4.16, hz=102, sp=64)"
+    },
+    {
+      "priority_category": "LENGTH_OR_STRUCTURE_ANOMALY",
+      "score": 1.6,
+      "folio_num": 28,
+      "r_pdf_page": 59,
+      "v_pdf_page": 60,
+      "reason": "EXTREME_RATIO (ratio=2.149, z=+2.05, hz=114, sp=245)"
+    },
+    {
+      "priority_category": "LENGTH_OR_STRUCTURE_ANOMALY",
+      "score": 1.6,
+      "folio_num": 56,
+      "r_pdf_page": 115,
+      "v_pdf_page": 116,
+      "reason": "EXTREME_RATIO (ratio=2.144, z=+2.03, hz=118, sp=253)"
+    },
+    {
+      "priority_category": "LENGTH_OR_STRUCTURE_ANOMALY",
+      "score": 1.6,
+      "folio_num": 81,
+      "r_pdf_page": 165,
+      "v_pdf_page": 166,
+      "reason": "EXTREME_RATIO (ratio=2.27, z=+2.54, hz=111, sp=252)"
+    },
+    {
+      "priority_category": "LENGTH_OR_STRUCTURE_ANOMALY",
+      "score": 1.6,
+      "folio_num": 127,
+      "r_pdf_page": 257,
+      "v_pdf_page": 258,
+      "reason": "EXTREME_RATIO (ratio=1.118, z=-2.16, hz=136, sp=152)"
+    },
+    {
+      "priority_category": "LENGTH_OR_STRUCTURE_ANOMALY",
+      "score": 1.6,
+      "folio_num": 136,
+      "r_pdf_page": 275,
+      "v_pdf_page": 276,
+      "reason": "EXTREME_RATIO (ratio=1.133, z=-2.10, hz=135, sp=153)"
+    },
+    {
+      "priority_category": "HIGH_UNCLEAR_SPANS_DENSITY",
+      "score": 1.5,
+      "folio_num": 7,
+      "pdf_page": 17,
+      "folio_label": "fol. 7r",
+      "reason": "9 unclear_spans on fol. 7r (chapter_1_spanish): ['[margen] line 1: Conch□ (cropped at right edge)', '[margen] line 2: gran □ (cropped at right edge)']"
+    },
+    {
+      "priority_category": "PROPER_NOUN_ALIGNMENT_GAP",
+      "score": 1.25,
+      "folio_num": 14,
+      "r_pdf_page": 31,
+      "v_pdf_page": 32,
+      "reason": "Hanzi cites ['Confucius', 'Laozi', 'Jingxinglu'] but Spanish recto cites ['Sima_Guang'] (check for folio shift or paraphrase)"
+    },
+    {
+      "priority_category": "PROPER_NOUN_ALIGNMENT_GAP",
+      "score": 1.25,
+      "folio_num": 35,
+      "r_pdf_page": 73,
+      "v_pdf_page": 74,
+      "reason": "Hanzi cites ['Liji', 'Jingxinglu'] but Spanish recto cites ['Zhuangzi', 'Taigong'] (check for folio shift or paraphrase)"
+    },
+    {
+      "priority_category": "PROPER_NOUN_ALIGNMENT_GAP",
+      "score": 1.25,
+      "folio_num": 42,
+      "r_pdf_page": 87,
+      "v_pdf_page": 88,
+      "reason": "Hanzi cites ['Confucius', 'Mencius'] but Spanish recto cites [] (check for folio shift or paraphrase)"
+    },
+    {
+      "priority_category": "PROPER_NOUN_ALIGNMENT_GAP",
+      "score": 1.25,
+      "folio_num": 47,
+      "r_pdf_page": 97,
+      "v_pdf_page": 98,
+      "reason": "Hanzi cites ['Confucius', 'Laozi', 'Taigong'] but Spanish recto cites [] (check for folio shift or paraphrase)"
+    },
+    {
+      "priority_category": "PROPER_NOUN_ALIGNMENT_GAP",
+      "score": 1.25,
+      "folio_num": 52,
+      "r_pdf_page": 107,
+      "v_pdf_page": 108,
+      "reason": "Hanzi cites ['Confucius', 'Shujing'] but Spanish recto cites [] (check for folio shift or paraphrase)"
+    },
+    {
+      "priority_category": "PROPER_NOUN_ALIGNMENT_GAP",
+      "score": 1.25,
+      "folio_num": 53,
+      "r_pdf_page": 109,
+      "v_pdf_page": 110,
+      "reason": "Hanzi cites ['Shao_Kangjie', 'Shujing'] but Spanish recto cites ['Confucius'] (check for folio shift or paraphrase)"
+    },
+    {
+      "priority_category": "PROPER_NOUN_ALIGNMENT_GAP",
+      "score": 1.25,
+      "folio_num": 56,
+      "r_pdf_page": 115,
+      "v_pdf_page": 116,
+      "reason": "Hanzi cites ['Confucius', 'Zhu_Xi', 'Jingxinglu'] but Spanish recto cites [] (check for folio shift or paraphrase)"
+    },
+    {
+      "priority_category": "PROPER_NOUN_ALIGNMENT_GAP",
+      "score": 1.25,
+      "folio_num": 59,
+      "r_pdf_page": 121,
+      "v_pdf_page": 122,
+      "reason": "Hanzi cites ['Shujing', 'Yishishu'] but Spanish recto cites [] (check for folio shift or paraphrase)"
+    },
+    {
+      "priority_category": "PROPER_NOUN_ALIGNMENT_GAP",
+      "score": 1.25,
+      "folio_num": 135,
+      "r_pdf_page": 273,
+      "v_pdf_page": 274,
+      "reason": "Hanzi cites ['Taigong', 'Sima_Guang'] but Spanish recto cites [] (check for folio shift or paraphrase)"
+    },
+    {
+      "priority_category": "PROPER_NOUN_ALIGNMENT_GAP",
+      "score": 1.25,
+      "folio_num": 137,
+      "r_pdf_page": 277,
+      "v_pdf_page": 278,
+      "reason": "Hanzi cites ['Confucius', 'Sima_Guang'] but Spanish recto cites [] (check for folio shift or paraphrase)"
+    },
+    {
+      "priority_category": "HIGH_UNCLEAR_SPANS_DENSITY",
+      "score": 1.2,
+      "folio_num": 116,
+      "pdf_page": 235,
+      "folio_label": "116r",
+      "reason": "3 unclear_spans on 116r (spanish_translation): ['s□', 'h□']"
+    },
+    {
+      "priority_category": "HIGH_UNCLEAR_SPANS_DENSITY",
+      "score": 1.1,
+      "folio_num": 118,
+      "pdf_page": 239,
+      "folio_label": "118r",
+      "reason": "2 unclear_spans on 118r (spanish_translation): ['los □', 'adquieren □']"
+    }
+  ]
+}

@@ -1,0 +1,1081 @@
+{
+  "schema_version": "1.0",
+  "generated_utc": "2026-12-26T10:24:56Z",
+  "method": {
+    "zero_visual_tokens": true,
+    "pipeline": "PyMuPDF (fitz) + Pillow + OpenCV SIFT (nfeatures=350, CLAHE, 480px) + RANSAC estimateAffinePartial2D + Needleman-Wunsch monotonic DP + global cross-scan and self-duplicate SIFT verification + RGB/ink/edge/saturation profiling",
+    "source_a": {
+      "id": "10353A27",
+      "path": "literature/original_sources/06_新刊僚氏正教便览_ONB_Sin282-A.pdf",
+      "total_pages": 580
+    },
+    "source_b": {
+      "id": "131DA152",
+      "path": "literature/original_sources/ext_missing_books/ONB_131DA152_Xinkan_Liaoshi_Zhengjiao_Bianlan_highres_559p.pdf",
+      "total_pages": 559,
+      "diplomatic_jsonl": "literature/workspace_p2_onb_bianlan/diplomatic_21_ONB_Sin282A_131DA152.jsonl"
+    }
+  },
+  "summary": {
+    "page_count_diff_a_minus_b": 21,
+    "monotonic_matched_pairs": 553,
+    "out_of_order_matched_pairs": 1,
+    "total_shared_physical_pages": 554,
+    "monotonic_unmatched_in_10353A27": 27,
+    "monotonic_unmatched_in_131DA152": 6,
+    "classification_counts_10353A27": {
+      "DUPLICATE_SCAN": 24,
+      "BLANK_OR_FLYLEAF": 2,
+      "BINDING_OR_COLORBAR": 1,
+      "CANDIDATE_UNIQUE_TEXT_PAGE": 0
+    },
+    "candidate_unique_text_pages_in_10353A27": [],
+    "unique_text_pages_in_131DA152_missing_from_10353A27": [
+      380,
+      381
+    ],
+    "alignment_inlier_stats": {
+      "min": 6,
+      "p05": 124,
+      "median": 162,
+      "max": 208,
+      "pairs_with_gte_50_inliers": 550,
+      "pairs_below_50_inliers": [
+        {
+          "a_page": 5,
+          "b_page": 9,
+          "inliers": 6,
+          "b_folio": "flyleaf_2r"
+        },
+        {
+          "a_page": 575,
+          "b_page": 555,
+          "inliers": 15,
+          "b_folio": "blank_flyleaf"
+        },
+        {
+          "a_page": 576,
+          "b_page": 556,
+          "inliers": 41,
+          "b_folio": "blank_flyleaf"
+        }
+      ]
+    },
+    "reconciliation_formula": "580 - 559 = +21 = +24 (DUPLICATE_SCAN in 10353A27) + 2 (blank blue separator slips A141-A142) - 3 (calibration charts B1-B2 + spine B5 only in 131DA152) - 2 (skipped text opening B380-B381 missing in 10353A27)",
+    "verdict": "ZERO unique text pages exist in 10353A27 (580p) beyond 131DA152 (559p). Wave 8 visual inspection queue for 10353A27 is EMPTY (0 pages). Conversely, 131DA152 is strictly MORE complete: 10353A27 skipped one physical opening (B380 上八十v + B381 上七十九r), which is already transcribed in diplomatic_21_ONB_Sin282A_131DA152.jsonl."
+  },
+  "contiguous_aligned_segments": [
+    {
+      "a_range": [
+        1,
+        1
+      ],
+      "b_range": [
+        3,
+        3
+      ],
+      "page_count": 1,
+      "offset_a_minus_b": -2,
+      "b_start_folio": "front_cover",
+      "b_end_folio": "front_cover"
+    },
+    {
+      "a_range": [
+        2,
+        130
+      ],
+      "b_range": [
+        6,
+        134
+      ],
+      "page_count": 129,
+      "offset_a_minus_b": -4,
+      "b_start_folio": "front_pastedown",
+      "b_end_folio": "下七十四（左下铅笔62)）"
+    },
+    {
+      "a_range": [
+        149,
+        231
+      ],
+      "b_range": [
+        135,
+        217
+      ],
+      "page_count": 83,
+      "offset_a_minus_b": 14,
+      "b_start_folio": "下七十三（右下铅笔63）",
+      "b_end_folio": "下卅二b (104)"
+    },
+    {
+      "a_range": [
+        236,
+        243
+      ],
+      "b_range": [
+        218,
+        225
+      ],
+      "page_count": 8,
+      "offset_a_minus_b": 18,
+      "b_start_folio": "下卅二a (104))",
+      "b_end_folio": "下廿八b (108)"
+    },
+    {
+      "a_range": [
+        248,
+        401
+      ],
+      "b_range": [
+        226,
+        379
+      ],
+      "page_count": 154,
+      "offset_a_minus_b": 22,
+      "b_start_folio": "下廿八b (pencil 108v)",
+      "b_end_folio": "上八十（右下铅笔185）"
+    },
+    {
+      "a_range": [
+        402,
+        579
+      ],
+      "b_range": [
+        382,
+        559
+      ],
+      "page_count": 178,
+      "offset_a_minus_b": 20,
+      "b_start_folio": "上七十九（左下铅笔186)）",
+      "b_end_folio": "back_pastedown"
+    }
+  ],
+  "unmatched_pages_10353A27": [
+    {
+      "a_page": 131,
+      "classification": "DUPLICATE_SCAN",
+      "block": "DUP_BLOCK_1 (A131-A148)",
+      "between_b_pages": [
+        134,
+        135
+      ],
+      "between_b_folios": [
+        "下七十四（左下铅笔62)）",
+        "下七十三（右下铅笔63）"
+      ],
+      "duplicate_of_a_page": 149,
+      "duplicate_of_a_inliers": 218,
+      "matched_b_page_global": 135,
+      "matched_b_folio_global": "下七十三（右下铅笔63）",
+      "matched_b_inliers_global": 160,
+      "metrics": {
+        "width_pt": 606.4,
+        "height_pt": 842.0,
+        "ink_density": 0.1916,
+        "edge_energy": 20.06,
+        "dark_frac": 0.1405,
+        "mean_sat": 0.4094,
+        "mean_rgb": [
+          138.9,
+          115.7,
+          82.6
+        ]
+      },
+      "reason": "Duplicate scan of 10353A27 p.149 (SIFT RANSAC inliers=218) and 131DA152 p.135 (下七十三（右下铅笔63）, SIFT RANSAC inliers=160)."
+    },
+    {
+      "a_page": 132,
+      "classification": "DUPLICATE_SCAN",
+      "block": "DUP_BLOCK_1 (A131-A148)",
+      "between_b_pages": [
+        134,
+        135
+      ],
+      "between_b_folios": [
+        "下七十四（左下铅笔62)）",
+        "下七十三（右下铅笔63）"
+      ],
+      "duplicate_of_a_page": 116,
+      "duplicate_of_a_inliers": 242,
+      "matched_b_page_global": 120,
+      "matched_b_folio_global": "下八十一a",
+      "matched_b_inliers_global": 154,
+      "metrics": {
+        "width_pt": 634.5,
+        "height_pt": 842.0,
+        "ink_density": 0.2623,
+        "edge_energy": 24.06,
+        "dark_frac": 0.191,
+        "mean_sat": 0.4294,
+        "mean_rgb": [
+          138.5,
+          115.3,
+          80.8
+        ]
+      },
+      "reason": "Duplicate scan of 10353A27 p.116 (SIFT RANSAC inliers=242) and 131DA152 p.120 (下八十一a, SIFT RANSAC inliers=154)."
+    },
+    {
+      "a_page": 133,
+      "classification": "DUPLICATE_SCAN",
+      "block": "DUP_BLOCK_1 (A131-A148)",
+      "between_b_pages": [
+        134,
+        135
+      ],
+      "between_b_folios": [
+        "下七十四（左下铅笔62)）",
+        "下七十三（右下铅笔63）"
+      ],
+      "duplicate_of_a_page": 117,
+      "duplicate_of_a_inliers": 212,
+      "matched_b_page_global": 121,
+      "matched_b_folio_global": "下八十b",
+      "matched_b_inliers_global": 146,
+      "metrics": {
+        "width_pt": 652.6,
+        "height_pt": 842.0,
+        "ink_density": 0.2498,
+        "edge_energy": 22.38,
+        "dark_frac": 0.186,
+        "mean_sat": 0.4294,
+        "mean_rgb": [
+          138.7,
+          115.4,
+          80.9
+        ]
+      },
+      "reason": "Duplicate scan of 10353A27 p.117 (SIFT RANSAC inliers=212) and 131DA152 p.121 (下八十b, SIFT RANSAC inliers=146)."
+    },
+    {
+      "a_page": 134,
+      "classification": "DUPLICATE_SCAN",
+      "block": "DUP_BLOCK_1 (A131-A148)",
+      "between_b_pages": [
+        134,
+        135
+      ],
+      "between_b_folios": [
+        "下七十四（左下铅笔62)）",
+        "下七十三（右下铅笔63）"
+      ],
+      "duplicate_of_a_page": 118,
+      "duplicate_of_a_inliers": 227,
+      "matched_b_page_global": 122,
+      "matched_b_folio_global": "下八十a",
+      "matched_b_inliers_global": 156,
+      "metrics": {
+        "width_pt": 665.4,
+        "height_pt": 842.0,
+        "ink_density": 0.2151,
+        "edge_energy": 21.0,
+        "dark_frac": 0.1958,
+        "mean_sat": 0.4284,
+        "mean_rgb": [
+          133.2,
+          110.6,
+          77.7
+        ]
+      },
+      "reason": "Duplicate scan of 10353A27 p.118 (SIFT RANSAC inliers=227) and 131DA152 p.122 (下八十a, SIFT RANSAC inliers=156)."
+    },
+    {
+      "a_page": 135,
+      "classification": "DUPLICATE_SCAN",
+      "block": "DUP_BLOCK_1 (A131-A148)",
+      "between_b_pages": [
+        134,
+        135
+      ],
+      "between_b_folios": [
+        "下七十四（左下铅笔62)）",
+        "下七十三（右下铅笔63）"
+      ],
+      "duplicate_of_a_page": 119,
+      "duplicate_of_a_inliers": 218,
+      "matched_b_page_global": 123,
+      "matched_b_folio_global": "下七十九b",
+      "matched_b_inliers_global": 123,
+      "metrics": {
+        "width_pt": 658.4,
+        "height_pt": 842.0,
+        "ink_density": 0.1606,
+        "edge_energy": 16.5,
+        "dark_frac": 0.185,
+        "mean_sat": 0.4194,
+        "mean_rgb": [
+          130.1,
+          107.8,
+          76.4
+        ]
+      },
+      "reason": "Duplicate scan of 10353A27 p.119 (SIFT RANSAC inliers=218) and 131DA152 p.123 (下七十九b, SIFT RANSAC inliers=123)."
+    },
+    {
+      "a_page": 136,
+      "classification": "DUPLICATE_SCAN",
+      "block": "DUP_BLOCK_1 (A131-A148)",
+      "between_b_pages": [
+        134,
+        135
+      ],
+      "between_b_folios": [
+        "下七十四（左下铅笔62)）",
+        "下七十三（右下铅笔63）"
+      ],
+      "duplicate_of_a_page": 120,
+      "duplicate_of_a_inliers": 236,
+      "matched_b_page_global": 124,
+      "matched_b_folio_global": "下七十九a",
+      "matched_b_inliers_global": 177,
+      "metrics": {
+        "width_pt": 662.4,
+        "height_pt": 842.0,
+        "ink_density": 0.236,
+        "edge_energy": 21.95,
+        "dark_frac": 0.235,
+        "mean_sat": 0.4239,
+        "mean_rgb": [
+          125.6,
+          104.4,
+          73.4
+        ]
+      },
+      "reason": "Duplicate scan of 10353A27 p.120 (SIFT RANSAC inliers=236) and 131DA152 p.124 (下七十九a, SIFT RANSAC inliers=177)."
+    },
+    {
+      "a_page": 137,
+      "classification": "DUPLICATE_SCAN",
+      "block": "DUP_BLOCK_1 (A131-A148)",
+      "between_b_pages": [
+        134,
+        135
+      ],
+      "between_b_folios": [
+        "下七十四（左下铅笔62)）",
+        "下七十三（右下铅笔63）"
+      ],
+      "duplicate_of_a_page": 121,
+      "duplicate_of_a_inliers": 236,
+      "matched_b_page_global": 125,
+      "matched_b_folio_global": "下七十八b",
+      "matched_b_inliers_global": 155,
+      "metrics": {
+        "width_pt": 636.0,
+        "height_pt": 842.0,
+        "ink_density": 0.2072,
+        "edge_energy": 19.28,
+        "dark_frac": 0.175,
+        "mean_sat": 0.4272,
+        "mean_rgb": [
+          134.0,
+          110.9,
+          77.5
+        ]
+      },
+      "reason": "Duplicate scan of 10353A27 p.121 (SIFT RANSAC inliers=236) and 131DA152 p.125 (下七十八b, SIFT RANSAC inliers=155)."
+    },
+    {
+      "a_page": 138,
+      "classification": "DUPLICATE_SCAN",
+      "block": "DUP_BLOCK_1 (A131-A148)",
+      "between_b_pages": [
+        134,
+        135
+      ],
+      "between_b_folios": [
+        "下七十四（左下铅笔62)）",
+        "下七十三（右下铅笔63）"
+      ],
+      "duplicate_of_a_page": 122,
+      "duplicate_of_a_inliers": 213,
+      "matched_b_page_global": 126,
+      "matched_b_folio_global": "下七十八（左下铅笔58)）",
+      "matched_b_inliers_global": 154,
+      "metrics": {
+        "width_pt": 660.1,
+        "height_pt": 842.0,
+        "ink_density": 0.2147,
+        "edge_energy": 20.81,
+        "dark_frac": 0.2609,
+        "mean_sat": 0.4147,
+        "mean_rgb": [
+          120.1,
+          100.2,
+          71.2
+        ]
+      },
+      "reason": "Duplicate scan of 10353A27 p.122 (SIFT RANSAC inliers=213) and 131DA152 p.126 (下七十八（左下铅笔58)）, SIFT RANSAC inliers=154)."
+    },
+    {
+      "a_page": 139,
+      "classification": "DUPLICATE_SCAN",
+      "block": "DUP_BLOCK_1 (A131-A148)",
+      "between_b_pages": [
+        134,
+        135
+      ],
+      "between_b_folios": [
+        "下七十四（左下铅笔62)）",
+        "下七十三（右下铅笔63）"
+      ],
+      "duplicate_of_a_page": 123,
+      "duplicate_of_a_inliers": 224,
+      "matched_b_page_global": 127,
+      "matched_b_folio_global": "下七十七（右下铅笔59）",
+      "matched_b_inliers_global": 158,
+      "metrics": {
+        "width_pt": 649.7,
+        "height_pt": 842.0,
+        "ink_density": 0.2066,
+        "edge_energy": 20.28,
+        "dark_frac": 0.2593,
+        "mean_sat": 0.4195,
+        "mean_rgb": [
+          119.7,
+          99.6,
+          70.5
+        ]
+      },
+      "reason": "Duplicate scan of 10353A27 p.123 (SIFT RANSAC inliers=224) and 131DA152 p.127 (下七十七（右下铅笔59）, SIFT RANSAC inliers=158)."
+    },
+    {
+      "a_page": 140,
+      "classification": "DUPLICATE_SCAN",
+      "block": "DUP_BLOCK_1 (A131-A148)",
+      "between_b_pages": [
+        134,
+        135
+      ],
+      "between_b_folios": [
+        "下七十四（左下铅笔62)）",
+        "下七十三（右下铅笔63）"
+      ],
+      "duplicate_of_a_page": 124,
+      "duplicate_of_a_inliers": 207,
+      "matched_b_page_global": 128,
+      "matched_b_folio_global": "下七十七（左下铅笔59)）",
+      "matched_b_inliers_global": 138,
+      "metrics": {
+        "width_pt": 643.4,
+        "height_pt": 842.0,
+        "ink_density": 0.1889,
+        "edge_energy": 19.52,
+        "dark_frac": 0.2653,
+        "mean_sat": 0.3657,
+        "mean_rgb": [
+          104.2,
+          99.2,
+          77.4
+        ]
+      },
+      "reason": "Duplicate scan of 10353A27 p.124 (SIFT RANSAC inliers=207) and 131DA152 p.128 (下七十七（左下铅笔59)）, SIFT RANSAC inliers=138)."
+    },
+    {
+      "a_page": 141,
+      "classification": "BLANK_OR_FLYLEAF",
+      "block": "DUP_BLOCK_1 (A131-A148)",
+      "between_b_pages": [
+        134,
+        135
+      ],
+      "between_b_folios": [
+        "下七十四（左下铅笔62)）",
+        "下七十三（右下铅笔63）"
+      ],
+      "duplicate_of_a_page": null,
+      "duplicate_of_a_inliers": null,
+      "matched_b_page_global": null,
+      "matched_b_folio_global": null,
+      "matched_b_inliers_global": null,
+      "metrics": {
+        "width_pt": 620.1,
+        "height_pt": 842.0,
+        "ink_density": 0.0,
+        "edge_energy": 0.82,
+        "dark_frac": 0.1179,
+        "mean_sat": 0.9004,
+        "mean_rgb": [
+          14.9,
+          114.6,
+          157.3
+        ]
+      },
+      "reason": "Blank solid cyan-blue archival separator slip (recto (left gutter); RGB mean [14.9, 114.6, 157.3], sat=0.9004, ink_density=0.000, edge_energy=0.82); zero text."
+    },
+    {
+      "a_page": 142,
+      "classification": "BLANK_OR_FLYLEAF",
+      "block": "DUP_BLOCK_1 (A131-A148)",
+      "between_b_pages": [
+        134,
+        135
+      ],
+      "between_b_folios": [
+        "下七十四（左下铅笔62)）",
+        "下七十三（右下铅笔63）"
+      ],
+      "duplicate_of_a_page": null,
+      "duplicate_of_a_inliers": null,
+      "matched_b_page_global": null,
+      "matched_b_folio_global": null,
+      "matched_b_inliers_global": null,
+      "metrics": {
+        "width_pt": 615.3,
+        "height_pt": 842.0,
+        "ink_density": 0.0,
+        "edge_energy": 0.74,
+        "dark_frac": 0.1824,
+        "mean_sat": 0.9067,
+        "mean_rgb": [
+          15.2,
+          112.5,
+          157.8
+        ]
+      },
+      "reason": "Blank solid cyan-blue archival separator slip (verso (right gutter); RGB mean [15.2, 112.5, 157.8], sat=0.9067, ink_density=0.000, edge_energy=0.74); zero text."
+    },
+    {
+      "a_page": 143,
+      "classification": "DUPLICATE_SCAN",
+      "block": "DUP_BLOCK_1 (A131-A148)",
+      "between_b_pages": [
+        134,
+        135
+      ],
+      "between_b_folios": [
+        "下七十四（左下铅笔62)）",
+        "下七十三（右下铅笔63）"
+      ],
+      "duplicate_of_a_page": 125,
+      "duplicate_of_a_inliers": 225,
+      "matched_b_page_global": 129,
+      "matched_b_folio_global": "下七十六（右下铅笔60）",
+      "matched_b_inliers_global": 163,
+      "metrics": {
+        "width_pt": 596.0,
+        "height_pt": 842.0,
+        "ink_density": 0.2184,
+        "edge_energy": 20.26,
+        "dark_frac": 0.2535,
+        "mean_sat": 0.3283,
+        "mean_rgb": [
+          114.5,
+          102.0,
+          77.2
+        ]
+      },
+      "reason": "Duplicate scan of 10353A27 p.125 (SIFT RANSAC inliers=225) and 131DA152 p.129 (下七十六（右下铅笔60）, SIFT RANSAC inliers=163)."
+    },
+    {
+      "a_page": 144,
+      "classification": "DUPLICATE_SCAN",
+      "block": "DUP_BLOCK_1 (A131-A148)",
+      "between_b_pages": [
+        134,
+        135
+      ],
+      "between_b_folios": [
+        "下七十四（左下铅笔62)）",
+        "下七十三（右下铅笔63）"
+      ],
+      "duplicate_of_a_page": 126,
+      "duplicate_of_a_inliers": 216,
+      "matched_b_page_global": 130,
+      "matched_b_folio_global": "下七十六（左下铅笔60)）",
+      "matched_b_inliers_global": 126,
+      "metrics": {
+        "width_pt": 674.4,
+        "height_pt": 842.0,
+        "ink_density": 0.1553,
+        "edge_energy": 18.26,
+        "dark_frac": 0.2024,
+        "mean_sat": 0.4089,
+        "mean_rgb": [
+          125.9,
+          103.9,
+          74.6
+        ]
+      },
+      "reason": "Duplicate scan of 10353A27 p.126 (SIFT RANSAC inliers=216) and 131DA152 p.130 (下七十六（左下铅笔60)）, SIFT RANSAC inliers=126)."
+    },
+    {
+      "a_page": 145,
+      "classification": "DUPLICATE_SCAN",
+      "block": "DUP_BLOCK_1 (A131-A148)",
+      "between_b_pages": [
+        134,
+        135
+      ],
+      "between_b_folios": [
+        "下七十四（左下铅笔62)）",
+        "下七十三（右下铅笔63）"
+      ],
+      "duplicate_of_a_page": 127,
+      "duplicate_of_a_inliers": 238,
+      "matched_b_page_global": 131,
+      "matched_b_folio_global": "下七十五（右下铅笔61）",
+      "matched_b_inliers_global": 179,
+      "metrics": {
+        "width_pt": 593.5,
+        "height_pt": 842.0,
+        "ink_density": 0.2034,
+        "edge_energy": 20.24,
+        "dark_frac": 0.2145,
+        "mean_sat": 0.404,
+        "mean_rgb": [
+          127.7,
+          107.0,
+          76.7
+        ]
+      },
+      "reason": "Duplicate scan of 10353A27 p.127 (SIFT RANSAC inliers=238) and 131DA152 p.131 (下七十五（右下铅笔61）, SIFT RANSAC inliers=179)."
+    },
+    {
+      "a_page": 146,
+      "classification": "DUPLICATE_SCAN",
+      "block": "DUP_BLOCK_1 (A131-A148)",
+      "between_b_pages": [
+        134,
+        135
+      ],
+      "between_b_folios": [
+        "下七十四（左下铅笔62)）",
+        "下七十三（右下铅笔63）"
+      ],
+      "duplicate_of_a_page": 128,
+      "duplicate_of_a_inliers": 209,
+      "matched_b_page_global": 132,
+      "matched_b_folio_global": "下七十五（左下铅笔61)）",
+      "matched_b_inliers_global": 160,
+      "metrics": {
+        "width_pt": 636.6,
+        "height_pt": 842.0,
+        "ink_density": 0.2165,
+        "edge_energy": 20.13,
+        "dark_frac": 0.2413,
+        "mean_sat": 0.4177,
+        "mean_rgb": [
+          122.9,
+          103.1,
+          72.2
+        ]
+      },
+      "reason": "Duplicate scan of 10353A27 p.128 (SIFT RANSAC inliers=209) and 131DA152 p.132 (下七十五（左下铅笔61)）, SIFT RANSAC inliers=160)."
+    },
+    {
+      "a_page": 147,
+      "classification": "DUPLICATE_SCAN",
+      "block": "DUP_BLOCK_1 (A131-A148)",
+      "between_b_pages": [
+        134,
+        135
+      ],
+      "between_b_folios": [
+        "下七十四（左下铅笔62)）",
+        "下七十三（右下铅笔63）"
+      ],
+      "duplicate_of_a_page": 129,
+      "duplicate_of_a_inliers": 208,
+      "matched_b_page_global": 133,
+      "matched_b_folio_global": "下七十四（右下铅笔62）",
+      "matched_b_inliers_global": 128,
+      "metrics": {
+        "width_pt": 681.5,
+        "height_pt": 842.0,
+        "ink_density": 0.2412,
+        "edge_energy": 21.94,
+        "dark_frac": 0.2563,
+        "mean_sat": 0.4359,
+        "mean_rgb": [
+          124.5,
+          102.8,
+          70.7
+        ]
+      },
+      "reason": "Duplicate scan of 10353A27 p.129 (SIFT RANSAC inliers=208) and 131DA152 p.133 (下七十四（右下铅笔62）, SIFT RANSAC inliers=128)."
+    },
+    {
+      "a_page": 148,
+      "classification": "DUPLICATE_SCAN",
+      "block": "DUP_BLOCK_1 (A131-A148)",
+      "between_b_pages": [
+        134,
+        135
+      ],
+      "between_b_folios": [
+        "下七十四（左下铅笔62)）",
+        "下七十三（右下铅笔63）"
+      ],
+      "duplicate_of_a_page": 130,
+      "duplicate_of_a_inliers": 230,
+      "matched_b_page_global": 134,
+      "matched_b_folio_global": "下七十四（左下铅笔62)）",
+      "matched_b_inliers_global": 132,
+      "metrics": {
+        "width_pt": 676.0,
+        "height_pt": 842.0,
+        "ink_density": 0.2079,
+        "edge_energy": 22.14,
+        "dark_frac": 0.2529,
+        "mean_sat": 0.411,
+        "mean_rgb": [
+          122.6,
+          101.3,
+          72.3
+        ]
+      },
+      "reason": "Duplicate scan of 10353A27 p.130 (SIFT RANSAC inliers=230) and 131DA152 p.134 (下七十四（左下铅笔62)）, SIFT RANSAC inliers=132)."
+    },
+    {
+      "a_page": 232,
+      "classification": "DUPLICATE_SCAN",
+      "block": "DUP_BLOCK_2 (A232-A235)",
+      "between_b_pages": [
+        217,
+        218
+      ],
+      "between_b_folios": [
+        "下卅二b (104)",
+        "下卅二a (104))"
+      ],
+      "duplicate_of_a_page": 236,
+      "duplicate_of_a_inliers": 212,
+      "matched_b_page_global": 218,
+      "matched_b_folio_global": "下卅二a (104))",
+      "matched_b_inliers_global": 155,
+      "metrics": {
+        "width_pt": 567.4,
+        "height_pt": 842.0,
+        "ink_density": 0.2474,
+        "edge_energy": 20.65,
+        "dark_frac": 0.1752,
+        "mean_sat": 0.389,
+        "mean_rgb": [
+          137.0,
+          117.1,
+          85.3
+        ]
+      },
+      "reason": "Duplicate scan of 10353A27 p.236 (SIFT RANSAC inliers=212) and 131DA152 p.218 (下卅二a (104)), SIFT RANSAC inliers=155)."
+    },
+    {
+      "a_page": 233,
+      "classification": "DUPLICATE_SCAN",
+      "block": "DUP_BLOCK_2 (A232-A235)",
+      "between_b_pages": [
+        217,
+        218
+      ],
+      "between_b_folios": [
+        "下卅二b (104)",
+        "下卅二a (104))"
+      ],
+      "duplicate_of_a_page": 237,
+      "duplicate_of_a_inliers": 219,
+      "matched_b_page_global": 219,
+      "matched_b_folio_global": "下卅一b (105)",
+      "matched_b_inliers_global": 161,
+      "metrics": {
+        "width_pt": 532.1,
+        "height_pt": 842.0,
+        "ink_density": 0.1978,
+        "edge_energy": 17.82,
+        "dark_frac": 0.087,
+        "mean_sat": 0.385,
+        "mean_rgb": [
+          151.3,
+          128.2,
+          94.1
+        ]
+      },
+      "reason": "Duplicate scan of 10353A27 p.237 (SIFT RANSAC inliers=219) and 131DA152 p.219 (下卅一b (105), SIFT RANSAC inliers=161)."
+    },
+    {
+      "a_page": 234,
+      "classification": "DUPLICATE_SCAN",
+      "block": "DUP_BLOCK_2 (A232-A235)",
+      "between_b_pages": [
+        217,
+        218
+      ],
+      "between_b_folios": [
+        "下卅二b (104)",
+        "下卅二a (104))"
+      ],
+      "duplicate_of_a_page": 230,
+      "duplicate_of_a_inliers": 190,
+      "matched_b_page_global": 216,
+      "matched_b_folio_global": "下卅三a (103))",
+      "matched_b_inliers_global": 157,
+      "metrics": {
+        "width_pt": 558.5,
+        "height_pt": 842.0,
+        "ink_density": 0.2263,
+        "edge_energy": 22.98,
+        "dark_frac": 0.1866,
+        "mean_sat": 0.3958,
+        "mean_rgb": [
+          133.1,
+          113.1,
+          81.0
+        ]
+      },
+      "reason": "Duplicate scan of 10353A27 p.230 (SIFT RANSAC inliers=190) and 131DA152 p.216 (下卅三a (103)), SIFT RANSAC inliers=157)."
+    },
+    {
+      "a_page": 235,
+      "classification": "DUPLICATE_SCAN",
+      "block": "DUP_BLOCK_2 (A232-A235)",
+      "between_b_pages": [
+        217,
+        218
+      ],
+      "between_b_folios": [
+        "下卅二b (104)",
+        "下卅二a (104))"
+      ],
+      "duplicate_of_a_page": 231,
+      "duplicate_of_a_inliers": 208,
+      "matched_b_page_global": 217,
+      "matched_b_folio_global": "下卅二b (104)",
+      "matched_b_inliers_global": 133,
+      "metrics": {
+        "width_pt": 553.4,
+        "height_pt": 842.0,
+        "ink_density": 0.1722,
+        "edge_energy": 19.09,
+        "dark_frac": 0.1455,
+        "mean_sat": 0.3958,
+        "mean_rgb": [
+          131.1,
+          111.4,
+          80.0
+        ]
+      },
+      "reason": "Duplicate scan of 10353A27 p.231 (SIFT RANSAC inliers=208) and 131DA152 p.217 (下卅二b (104), SIFT RANSAC inliers=133)."
+    },
+    {
+      "a_page": 244,
+      "classification": "DUPLICATE_SCAN",
+      "block": "DUP_BLOCK_3 (A244-A247)",
+      "between_b_pages": [
+        225,
+        226
+      ],
+      "between_b_folios": [
+        "下廿八b (108)",
+        "下廿八b (pencil 108v)"
+      ],
+      "duplicate_of_a_page": 248,
+      "duplicate_of_a_inliers": 193,
+      "matched_b_page_global": 226,
+      "matched_b_folio_global": "下廿八b (pencil 108v)",
+      "matched_b_inliers_global": 173,
+      "metrics": {
+        "width_pt": 555.6,
+        "height_pt": 842.0,
+        "ink_density": 0.2134,
+        "edge_energy": 20.02,
+        "dark_frac": 0.1038,
+        "mean_sat": 0.3796,
+        "mean_rgb": [
+          151.4,
+          129.5,
+          95.3
+        ]
+      },
+      "reason": "Duplicate scan of 10353A27 p.248 (SIFT RANSAC inliers=193) and 131DA152 p.226 (下廿八b (pencil 108v), SIFT RANSAC inliers=173)."
+    },
+    {
+      "a_page": 245,
+      "classification": "DUPLICATE_SCAN",
+      "block": "DUP_BLOCK_3 (A244-A247)",
+      "between_b_pages": [
+        225,
+        226
+      ],
+      "between_b_folios": [
+        "下廿八b (108)",
+        "下廿八b (pencil 108v)"
+      ],
+      "duplicate_of_a_page": 249,
+      "duplicate_of_a_inliers": 221,
+      "matched_b_page_global": 227,
+      "matched_b_folio_global": "下廿七a (pencil 109)",
+      "matched_b_inliers_global": 158,
+      "metrics": {
+        "width_pt": 659.4,
+        "height_pt": 842.0,
+        "ink_density": 0.2442,
+        "edge_energy": 22.53,
+        "dark_frac": 0.1217,
+        "mean_sat": 0.3932,
+        "mean_rgb": [
+          145.4,
+          123.5,
+          89.4
+        ]
+      },
+      "reason": "Duplicate scan of 10353A27 p.249 (SIFT RANSAC inliers=221) and 131DA152 p.227 (下廿七a (pencil 109), SIFT RANSAC inliers=158)."
+    },
+    {
+      "a_page": 246,
+      "classification": "DUPLICATE_SCAN",
+      "block": "DUP_BLOCK_3 (A244-A247)",
+      "between_b_pages": [
+        225,
+        226
+      ],
+      "between_b_folios": [
+        "下廿八b (108)",
+        "下廿八b (pencil 108v)"
+      ],
+      "duplicate_of_a_page": 250,
+      "duplicate_of_a_inliers": 234,
+      "matched_b_page_global": 228,
+      "matched_b_folio_global": "下廿七b (pencil 109v)",
+      "matched_b_inliers_global": 196,
+      "metrics": {
+        "width_pt": 649.4,
+        "height_pt": 842.0,
+        "ink_density": 0.2397,
+        "edge_energy": 20.13,
+        "dark_frac": 0.0921,
+        "mean_sat": 0.3914,
+        "mean_rgb": [
+          152.8,
+          131.0,
+          94.2
+        ]
+      },
+      "reason": "Duplicate scan of 10353A27 p.250 (SIFT RANSAC inliers=234) and 131DA152 p.228 (下廿七b (pencil 109v), SIFT RANSAC inliers=196)."
+    },
+    {
+      "a_page": 247,
+      "classification": "DUPLICATE_SCAN",
+      "block": "DUP_BLOCK_3 (A244-A247)",
+      "between_b_pages": [
+        225,
+        226
+      ],
+      "between_b_folios": [
+        "下廿八b (108)",
+        "下廿八b (pencil 108v)"
+      ],
+      "duplicate_of_a_page": 251,
+      "duplicate_of_a_inliers": 220,
+      "matched_b_page_global": 229,
+      "matched_b_folio_global": "下廿六a (pencil 110)",
+      "matched_b_inliers_global": 176,
+      "metrics": {
+        "width_pt": 613.6,
+        "height_pt": 842.0,
+        "ink_density": 0.2565,
+        "edge_energy": 20.8,
+        "dark_frac": 0.1079,
+        "mean_sat": 0.3854,
+        "mean_rgb": [
+          152.1,
+          129.8,
+          94.6
+        ]
+      },
+      "reason": "Duplicate scan of 10353A27 p.251 (SIFT RANSAC inliers=220) and 131DA152 p.229 (下廿六a (pencil 110), SIFT RANSAC inliers=176)."
+    },
+    {
+      "a_page": 580,
+      "classification": "BINDING_OR_COLORBAR",
+      "block": "BACK_COVER_REORDERED",
+      "between_b_pages": [
+        559,
+        null
+      ],
+      "between_b_folios": [
+        "back_pastedown",
+        "END"
+      ],
+      "duplicate_of_a_page": null,
+      "duplicate_of_a_inliers": null,
+      "matched_b_page_global": 4,
+      "matched_b_folio_global": "back_cover",
+      "matched_b_inliers_global": 24,
+      "metrics": {
+        "width_pt": 590.3,
+        "height_pt": 842.0,
+        "ink_density": 0.0,
+        "edge_energy": 2.56,
+        "dark_frac": 0.9914,
+        "mean_sat": 0.8564,
+        "mean_rgb": [
+          33.7,
+          16.9,
+          5.0
+        ]
+      },
+      "reason": "Western marbled brown leather back cover (RGB mean 33.7/16.9/5.0, dark_frac=0.991, ink=0.000, edge=2.56); out-of-order 1:1 counterpart of 131DA152 p.4 (back_cover, SIFT inliers=24)."
+    }
+  ],
+  "unmatched_pages_131DA152": [
+    {
+      "b_page": 1,
+      "classification": "BINDING_OR_COLORBAR",
+      "folio_label": "上廿四（校准尺拍摄页，左下铅笔241）",
+      "section_type": "calibration_color_chart",
+      "hanzi_line_count": 6,
+      "first_line": "啞蘭姨媽食一禁菓獲罪累至于今及",
+      "out_of_order_a_page": null,
+      "note": "ÖNB TE263 scan calibration color chart placed over folio; absent from 10353A27."
+    },
+    {
+      "b_page": 2,
+      "classification": "BINDING_OR_COLORBAR",
+      "folio_label": "上廿三（校准尺拍摄页，右下铅笔242）",
+      "section_type": "calibration_color_chart",
+      "hanzi_line_count": 6,
+      "first_line": "宥也",
+      "out_of_order_a_page": null,
+      "note": "ÖNB TE263 scan calibration color chart placed over folio; absent from 10353A27."
+    },
+    {
+      "b_page": 4,
+      "classification": "BINDING_OR_COLORBAR",
+      "folio_label": "back_cover",
+      "section_type": "back_cover",
+      "hanzi_line_count": 0,
+      "first_line": "",
+      "out_of_order_a_page": 580,
+      "note": "Back cover placed at front of 131DA152; corresponds out-of-order to 10353A27 p.580."
+    },
+    {
+      "b_page": 5,
+      "classification": "BINDING_OR_COLORBAR",
+      "folio_label": "spine",
+      "section_type": "spine",
+      "hanzi_line_count": 0,
+      "first_line": "",
+      "out_of_order_a_page": null,
+      "note": "Gilt-tooled leather spine; not scanned in 10353A27."
+    },
+    {
+      "b_page": 380,
+      "classification": "UNIQUE_TEXT_IN_131DA152_MISSING_FROM_10353A27",
+      "folio_label": "上八十（左下铅笔185)）",
+      "section_type": "hanzi_woodblock_body",
+      "hanzi_line_count": 9,
+      "first_line": "交覧民厨乃饅頭與葡萄酒為之有所",
+      "out_of_order_a_page": null,
+      "note": "Full woodblock text page present in 131DA152 (上八十（左下铅笔185)）, 9 cols) but SKIPPED during 10353A27 scanning (10353A27 jumps directly from p.401=B379 to p.402=B382; high-res SIFT max inliers anywhere in 10353A27 <= 6)."
+    },
+    {
+      "b_page": 381,
+      "classification": "UNIQUE_TEXT_IN_131DA152_MISSING_FROM_10353A27",
+      "folio_label": "上七十九（右下铅笔186）",
+      "section_type": "hanzi_woodblock_body",
+      "hanzi_line_count": 9,
+      "first_line": "不合、慈心與残賊者不合、人有大罪凶",
+      "out_of_order_a_page": null,
+      "note": "Full woodblock text page present in 131DA152 (上七十九（右下铅笔186）, 9 cols) but SKIPPED during 10353A27 scanning (10353A27 jumps directly from p.401=B379 to p.402=B382; high-res SIFT max inliers anywhere in 10353A27 <= 6)."
+    }
+  ]
+}

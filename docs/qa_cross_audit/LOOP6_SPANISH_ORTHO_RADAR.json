@@ -1,0 +1,3423 @@
+{
+  "audit_loop": "Loop 6 — 16th–17th-Century Spanish Orthography & Abbreviation Anomaly Radar",
+  "corpus_totals": {
+    "books_scanned": 8,
+    "total_pages_scanned": 1702,
+    "pages_with_spanish": 1121,
+    "total_spanish_tokens": 197651,
+    "unique_normalized_types": 24794,
+    "long_s_tokens_preserved": 0,
+    "tilde_macron_abbrev_tokens": 8058,
+    "total_flagged_anomalies": 523,
+    "high_priority_score_ge_90": 27
+  },
+  "per_book_summary": {
+    "17_BNE_MSS6040": {
+      "pages": 315,
+      "spanish_pages": 154,
+      "total_tokens": 29084,
+      "long_s_tokens": 0,
+      "tilde_abbrev_tokens": 367,
+      "flagged_anomalies": 85
+    },
+    "20_Angelica_Ms60": {
+      "pages": 169,
+      "spanish_pages": 82,
+      "total_tokens": 1498,
+      "long_s_tokens": 0,
+      "tilde_abbrev_tokens": 54,
+      "flagged_anomalies": 5
+    },
+    "19_BnF_Chinois9276": {
+      "pages": 178,
+      "spanish_pages": 82,
+      "total_tokens": 1514,
+      "long_s_tokens": 0,
+      "tilde_abbrev_tokens": 50,
+      "flagged_anomalies": 12
+    },
+    "B05_AUST_Tomo214Bis": {
+      "pages": 10,
+      "spanish_pages": 9,
+      "total_tokens": 1310,
+      "long_s_tokens": 0,
+      "tilde_abbrev_tokens": 5,
+      "flagged_anomalies": 0
+    },
+    "B06_AUST_Tomo216": {
+      "pages": 20,
+      "spanish_pages": 19,
+      "total_tokens": 2819,
+      "long_s_tokens": 0,
+      "tilde_abbrev_tokens": 47,
+      "flagged_anomalies": 0
+    },
+    "B10_Varo_1703": {
+      "pages": 147,
+      "spanish_pages": 107,
+      "total_tokens": 33484,
+      "long_s_tokens": 0,
+      "tilde_abbrev_tokens": 1401,
+      "flagged_anomalies": 153
+    },
+    "B09_Diaz_1643_Leiden": {
+      "pages": 251,
+      "spanish_pages": 220,
+      "total_tokens": 81456,
+      "long_s_tokens": 0,
+      "tilde_abbrev_tokens": 4471,
+      "flagged_anomalies": 188
+    },
+    "B09_Diaz_1643_SBB": {
+      "pages": 612,
+      "spanish_pages": 448,
+      "total_tokens": 46486,
+      "long_s_tokens": 0,
+      "tilde_abbrev_tokens": 1663,
+      "flagged_anomalies": 80
+    }
+  },
+  "anomaly_counts_by_category": {
+    "IMPOSSIBLE_CONSONANT_CLUSTER": 258,
+    "RARE_OR_MALFORMED_ABBREV": 245,
+    "LONG_S_F_CONFUSION": 18,
+    "U_N_MINIM_CONFUSION": 5
+  },
+  "top_30_paleographic_abbreviations": [
+    {
+      "token": "q̃",
+      "count": 415,
+      "sample": [
+        "17_BNE_MSS6040",
+        5,
+        "fol. 1r",
+        "intitulado Beng Sim Po Cam. q̃"
+      ]
+    },
+    {
+      "token": "años",
+      "count": 130,
+      "sample": [
+        "17_BNE_MSS6040",
+        17,
+        "fol. 7r",
+        "[margen] años antes □"
+      ]
+    },
+    {
+      "token": "sīn",
+      "count": 119,
+      "sample": [
+        "B10_Varo_1703",
+        91,
+        "59.",
+        "tūng kién leào iĕ sīn sīng."
+      ]
+    },
+    {
+      "token": "kūng",
+      "count": 111,
+      "sample": [
+        "B10_Varo_1703",
+        31,
+        "ms_c",
+        "viento. kūng, kons, justo. mūng, mons, agradecer. nûng, nôns,"
+      ]
+    },
+    {
+      "token": "tā",
+      "count": 107,
+      "sample": [
+        "B10_Varo_1703",
+        52,
+        "20",
+        "tā, aquel. Gen. tā tiĕ, de aquel; &c. Plur. Nominat."
+      ]
+    },
+    {
+      "token": "año",
+      "count": 95,
+      "sample": [
+        "17_BNE_MSS6040",
+        55,
+        "26r",
+        "y de agudos Yngenios estan pobres el año y el mes el dia"
+      ]
+    },
+    {
+      "token": "kīn",
+      "count": 91,
+      "sample": [
+        "B10_Varo_1703",
+        55,
+        "23",
+        "vg, de madera, mŏ tiĕ; de oro, kīn tiĕ: estas son re-"
+      ]
+    },
+    {
+      "token": "tiēn",
+      "count": 76,
+      "sample": [
+        "B10_Varo_1703",
+        34,
+        "2",
+        "2.º modo; iǒ xīng tiēn chè, kǒ hîng chīn xén lú, jǒ pǒ jên"
+      ]
+    },
+    {
+      "token": "sēng",
+      "count": 74,
+      "sample": [
+        "B10_Varo_1703",
+        52,
+        "20",
+        "Singular. Nom. sīen sēng: el maestro, Gen. sīen sēng"
+      ]
+    },
+    {
+      "token": "xīn",
+      "count": 74,
+      "sample": [
+        "B10_Varo_1703",
+        66,
+        "34",
+        "pĕ tiĕ. profundissimo, xīn xīn tiĕ. En algunas partes"
+      ]
+    },
+    {
+      "token": "kiā",
+      "count": 72,
+      "sample": [
+        "B10_Varo_1703",
+        54,
+        "22",
+        "particula tiĕ, vg. señor de casa, kiā chù; mandarin"
+      ]
+    },
+    {
+      "token": "kīng",
+      "count": 71,
+      "sample": [
+        "B10_Varo_1703",
+        40,
+        "8",
+        "de la Provª. de Nân kīng; y los de otras, donde se ha-"
+      ]
+    },
+    {
+      "token": "chū",
+      "count": 69,
+      "sample": [
+        "B10_Varo_1703",
+        70,
+        "38",
+        "chū kù; puerca, chū mù &c."
+      ]
+    },
+    {
+      "token": "tō",
+      "count": 65,
+      "sample": [
+        "B10_Varo_1703",
+        59,
+        "27",
+        "tō, muchos. chúng, l chù, todos. iĕ lúi, los de una espe"
+      ]
+    },
+    {
+      "token": "mañana",
+      "count": 64,
+      "sample": [
+        "17_BNE_MSS6040",
+        13,
+        "fol. 5r",
+        "co o necesitado por lo qual de la mañana a la noche"
+      ]
+    },
+    {
+      "token": "fūng",
+      "count": 64,
+      "sample": [
+        "B10_Varo_1703",
+        31,
+        "ms_c",
+        "çsūng, tsons principal, chūng, tchons. medio. fūng, fons,"
+      ]
+    },
+    {
+      "token": "kān",
+      "count": 59,
+      "sample": [
+        "B10_Varo_1703",
+        56,
+        "24",
+        "ché iĕ kién çú iù gò vû kān. dizeselo à el, iù tā xŭe."
+      ]
+    },
+    {
+      "token": "chūng",
+      "count": 56,
+      "sample": [
+        "B10_Varo_1703",
+        31,
+        "ms_c",
+        "çsūng, tsons principal, chūng, tchons. medio. fūng, fons,"
+      ]
+    },
+    {
+      "token": "xān",
+      "count": 53,
+      "sample": [
+        "B10_Varo_1703",
+        31,
+        "ms_c",
+        "pàn, pane, tabla. pînᶜ, pineᶜ pobre. xān chane, monte. xén."
+      ]
+    },
+    {
+      "token": "sū",
+      "count": 51,
+      "sample": [
+        "B09_Diaz_1643_Leiden",
+        3,
+        "f.1r",
+        "Andar sin tiento. apresuradamente. xīn sū. kiē. xèi^ ut yēn gòli vel ^ verbis cinati prunarii si^ □ "
+      ]
+    },
+    {
+      "token": "xū",
+      "count": 49,
+      "sample": [
+        "B10_Varo_1703",
+        71,
+        "39",
+        "Este libro es mio, ché iĕ pùen xū xí gò tiĕ; aquel vestido es"
+      ]
+    },
+    {
+      "token": "caña",
+      "count": 48,
+      "sample": [
+        "20_Angelica_Ms60",
+        5,
+        "p. 4",
+        "Caña duce."
+      ]
+    },
+    {
+      "token": "siāng",
+      "count": 48,
+      "sample": [
+        "B10_Varo_1703",
+        73,
+        "41",
+        "El reciproco se forma con las particulas siguientes: siāng,"
+      ]
+    },
+    {
+      "token": "kiēn",
+      "count": 48,
+      "sample": [
+        "B10_Varo_1703",
+        91,
+        "59.",
+        "Contra, kĕ, vel túi. Contra sobervia humildad: kiēn jáng"
+      ]
+    },
+    {
+      "token": "señor",
+      "count": 47,
+      "sample": [
+        "17_BNE_MSS6040",
+        5,
+        "fol. 1r",
+        "pe Nrõ Señor."
+      ]
+    },
+    {
+      "token": "cañas",
+      "count": 45,
+      "sample": [
+        "B10_Varo_1703",
+        105,
+        "73 (MS 73)",
+        "te paneçillos de tinta, çhiĕ hŏ mĕ. ocho palos largos, cañas, ò ar-"
+      ]
+    },
+    {
+      "token": "niño",
+      "count": 45,
+      "sample": [
+        "B09_Diaz_1643_Leiden",
+        28,
+        "f. 25v-26r",
+        "buelta. Circuitear en Contorno. cercar. rodear. = numl de bueltas y años. ~ lóu el niño cumplir vn a"
+      ]
+    },
+    {
+      "token": "tūng",
+      "count": 43,
+      "sample": [
+        "B10_Varo_1703",
+        31,
+        "ms_c",
+        "labrador. tūng, tons, oriente. kiûngᶜ, se dice kivônsᶜ; otras"
+      ]
+    },
+    {
+      "token": "siēn",
+      "count": 43,
+      "sample": [
+        "B10_Varo_1703",
+        89,
+        "57.",
+        "maestro, nì pí siēn sēng sò kiáo tiĕ xî çhiĕ. Preterito perfe-"
+      ]
+    },
+    {
+      "token": "tū",
+      "count": 42,
+      "sample": [
+        "B10_Varo_1703",
+        58,
+        "26",
+        "comer, kīn jĕ mŏ ièu chāi, jŏ, iû, tèng vŭe tū ch‘ĕ. en"
+      ]
+    }
+  ],
+  "top_150_wave8_crop_candidates": [
+    {
+      "book": "B09_Diaz_1643_Leiden",
+      "raw_token": "postquã",
+      "normalized_base": "postqua",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 130,
+      "suggested_check": "",
+      "reasons": [
+        "RARE_TILDE_ABBREV:postquã",
+        "IMPOSSIBLE_ES_BIGRAM:tq"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 82,
+          "folio": "f.79v-80r",
+          "raw": "postquã",
+          "context": "nomen Regnatis fam.ae chāng quoè postquã Imp.or huŷn fam. pouan keng novè transtulit sedes ad regionem ȳn C8 "
+        }
+      ]
+    },
+    {
+      "book": "17_BNE_MSS6040",
+      "raw_token": "xp̃na",
+      "normalized_base": "xpna",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 115,
+      "suggested_check": "",
+      "reasons": [
+        "RARE_TILDE_ABBREV:xp̃na",
+        "ILLEGAL_3_CONSONANTS:xpn"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 9,
+          "folio": "fol. 3r",
+          "raw": "xp̃na",
+          "context": "y tambien la traduccion primera de la doctrina xp̃na"
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_Leiden",
+      "raw_token": "maf",
+      "normalized_base": "maf",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 115,
+      "suggested_check": "mas",
+      "reasons": [
+        "F_FOR_LONG_S:maf->mas(ref_freq=525)"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 27,
+          "folio": "f. 24v-25r",
+          "raw": "maf",
+          "context": "hasta tuerta de Bandera. 之 yè p 3 p 21 maf [left margin: 通帛 yè +25 f 22 l 9]"
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_Leiden",
+      "raw_token": "p̃gtando",
+      "normalized_base": "pgtando",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 115,
+      "suggested_check": "",
+      "reasons": [
+        "RARE_TILDE_ABBREV:p̃gtando",
+        "ILLEGAL_3_CONSONANTS:pgt"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 210,
+          "folio": "206v-207r",
+          "raw": "p̃gtando",
+          "context": "Averiguar. examinar. Inquerir por menudo ut el pleito ^ xīn la ultima averiguacion ^ pùon Sentenciar. chām ^ e"
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_Leiden",
+      "raw_token": "fer",
+      "normalized_base": "fer",
+      "book_freq": 2,
+      "corpus_freq": 2,
+      "severity_score": 100,
+      "suggested_check": "ser",
+      "reasons": [
+        "F_FOR_LONG_S:fer->ser(ref_freq=353)"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 15,
+          "folio": "f.12v-13r",
+          "raw": "fer",
+          "context": "Regaton de la saeta ^ çīen ^ id. le fer qui est au bout de la fleche pour blesser. k 2 f 17 l 13"
+        },
+        {
+          "pdf_page": 91,
+          "folio": "f.88v-89r",
+          "raw": "fer",
+          "context": "^ náy paciencia. hân ^ id. ^ chú soportar ^ xú sufrir soportar. Roys fer Sufrido felix sufrir. 殘忍 yě crudelis "
+        }
+      ]
+    },
+    {
+      "book": "17_BNE_MSS6040",
+      "raw_token": "fie",
+      "normalized_base": "fie",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 97,
+      "suggested_check": "sie",
+      "reasons": [
+        "F_FOR_LONG_S:fie->sie(ref_freq=122)"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 255,
+          "folio": "126r",
+          "raw": "fie",
+          "context": "coßa que se fie deti por ningun caso la abras ni rompas"
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_SBB",
+      "raw_token": "fol",
+      "normalized_base": "fol",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 96,
+      "suggested_check": "sol",
+      "reasons": [
+        "F_FOR_LONG_S:fol->sol(ref_freq=117)"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 273,
+          "folio": "269",
+          "raw": "fol",
+          "context": "Vino famoso, acabado . iún jang . haçer vino vide . xíng tỹ yaò lý . fol . 2 . in fine."
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_Leiden",
+      "raw_token": "def",
+      "normalized_base": "def",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 93,
+      "suggested_check": "des",
+      "reasons": [
+        "F_FOR_LONG_S:def->des(ref_freq=84)"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 90,
+          "folio": "f.87v-88r",
+          "raw": "def",
+          "context": "de Sabiduria. def Ciencia. ^ ^ Estar pendiente = lugar vazio. Lugar sosegado. Lugar quieto = Sacar Seco."
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_Leiden",
+      "raw_token": "fiēn",
+      "normalized_base": "fien",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 92,
+      "suggested_check": "sien",
+      "reasons": [
+        "F_FOR_LONG_S:fiēn->sien(ref_freq=77)"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 176,
+          "folio": "172v-173r",
+          "raw": "fiēn",
+          "context": "çú ^ por orden. tíao ^ ordenar assi. udoc ^ orden de sucession y decendencia. Kiē ^ meterlo ordenado. ^ tēu ^ "
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_Leiden",
+      "raw_token": "fíng",
+      "normalized_base": "fing",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 92,
+      "suggested_check": "sing",
+      "reasons": [
+        "F_FOR_LONG_S:fíng->sing(ref_freq=70)"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 192,
+          "folio": "188v-189r",
+          "raw": "fíng",
+          "context": "fixar determinar Estatuir &c. iě ^ fixam.te pǐ ^ finalm.te necesariam.te ^ míng denominadam.te ^ fíng lo que t"
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_Leiden",
+      "raw_token": "Empldr",
+      "normalized_base": "empldr",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 90,
+      "suggested_check": "",
+      "reasons": [
+        "IMPOSSIBLE_4_CONSONANTS:mpldr"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 160,
+          "folio": "156v-157r",
+          "raw": "Empldr",
+          "context": "(left margin: 外也 C. 1 f. 2 p. 11) afuera. ~ hièn manifestar ~ ý mostrar su intento o amor. ~ çǒ carta q. dan a"
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_Leiden",
+      "raw_token": "Sepulchra",
+      "normalized_base": "sepulchra",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 90,
+      "suggested_check": "",
+      "reasons": [
+        "IMPOSSIBLE_4_CONSONANTS:lchr"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 47,
+          "folio": "f. 44v-45r",
+          "raw": "Sepulchra",
+          "context": "~ mù Sepulchro. çāng ~ Sepulchra. coram cita sepulchrū. 壟 ~ 大防也 封土為壠 p 2 p 4 [below: 坟]"
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_Leiden",
+      "raw_token": "camphre",
+      "normalized_base": "camphre",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 90,
+      "suggested_check": "",
+      "reasons": [
+        "IMPOSSIBLE_4_CONSONANTS:mphr"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 250,
+          "folio": "245v-246r",
+          "raw": "camphre",
+          "context": "飛 pour les oiseaux / 曰 on dit / 雌 le masle [unclear] / 雄 hiûng [unclear] / 犬 日 牡 牝 牛 / pīng 冰 pién 片 camphre"
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_Leiden",
+      "raw_token": "enclluase",
+      "normalized_base": "enclluase",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 90,
+      "suggested_check": "",
+      "reasons": [
+        "IMPOSSIBLE_4_CONSONANTS:ncll"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 97,
+          "folio": "f.94v-95r",
+          "raw": "enclluase",
+          "context": "Caldo generice. ^ tāy id. o enclluase viño. ^ tiâo cuchara"
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_Leiden",
+      "raw_token": "escnt",
+      "normalized_base": "escnt",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 90,
+      "suggested_check": "",
+      "reasons": [
+        "IMPOSSIBLE_4_CONSONANTS:scnt"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 211,
+          "folio": "207v-208r",
+          "raw": "escnt",
+          "context": "muchos. todos. Generac. escnt.to ^ jîn ^ mîn la plebe. ^ jîn id. por ventura adicha. acercarse. llegarse ^ kỳ "
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_Leiden",
+      "raw_token": "instrs",
+      "normalized_base": "instrs",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 90,
+      "suggested_check": "",
+      "reasons": [
+        "IMPOSSIBLE_4_CONSONANTS:nstrs"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 40,
+          "folio": "f. 37v-38r",
+          "raw": "instrs",
+          "context": "Soplar. ~ miě ~ xě apagar soplando ~ tūen ~ tífano. ~ liēu ~ xèu tropetas ~ sìao flautas tocarlas. ~ hò soplar"
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_Leiden",
+      "raw_token": "pulchrum",
+      "normalized_base": "pulchrum",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 90,
+      "suggested_check": "",
+      "reasons": [
+        "IMPOSSIBLE_4_CONSONANTS:lchr"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 125,
+          "folio": "121v-122r",
+          "raw": "pulchrum",
+          "context": "ver. mirar &c. condes. oculis. mào ^ pulchrum visu. hermoso de ver o a la vista ^ fā mirar el modo y regla e y"
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_Leiden",
+      "raw_token": "sepulchrum",
+      "normalized_base": "sepulchrum",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 90,
+      "suggested_check": "",
+      "reasons": [
+        "IMPOSSIBLE_4_CONSONANTS:lchr"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 4,
+          "folio": "f.1v-2r",
+          "raw": "sepulchrum",
+          "context": "Abitacion. 居也 habitar C1 f 6 p 6 室 yè. 10 p 90 墓 yè sepulchrum."
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_Leiden",
+      "raw_token": "vrbs",
+      "normalized_base": "vrbs",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 90,
+      "suggested_check": "",
+      "reasons": [
+        "IMPOSSIBLE_4_CONSONANTS:vrbs"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 79,
+          "folio": "f.76v-77r",
+          "raw": "vrbs",
+          "context": "nombre de vna Tierra. ^ Kcheōu fòu vrbs prov.ae chān tōg f1.4"
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_SBB",
+      "raw_token": "dr̃cho",
+      "normalized_base": "drcho",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 90,
+      "suggested_check": "",
+      "reasons": [
+        "IMPOSSIBLE_4_CONSONANTS:drch"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 470,
+          "folio": "464",
+          "raw": "dr̃cho",
+          "context": "Fù . ^ . Los grandes de los lados del Rey . Piě . El del dr̃cho . = Fù . Del de ysquirdo ."
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_SBB",
+      "raw_token": "ingnre",
+      "normalized_base": "ingnre",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 90,
+      "suggested_check": "",
+      "reasons": [
+        "IMPOSSIBLE_4_CONSONANTS:ngnr"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 176,
+          "folio": "172",
+          "raw": "ingnre",
+          "context": "1. Çù. Cangrejo marisco ingnre."
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_SBB",
+      "raw_token": "instrmento",
+      "normalized_base": "instrmento",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 90,
+      "suggested_check": "",
+      "reasons": [
+        "IMPOSSIBLE_4_CONSONANTS:nstrm"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 51,
+          "folio": "47",
+          "raw": "instrmento",
+          "context": "Un instrmento con que ha=cen señal en los templos para que pare musica."
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_SBB",
+      "raw_token": "satisffho",
+      "normalized_base": "satisffho",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 90,
+      "suggested_check": "",
+      "reasons": [
+        "IMPOSSIBLE_4_CONSONANTS:sffh"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 454,
+          "folio": "450",
+          "raw": "satisffho",
+          "context": "Estar harto, suficiente, satisffho, el vientre, o la barriga . Chěᶜ . ^ . Comer harto, hartar ."
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_SBB",
+      "raw_token": "supulchros",
+      "normalized_base": "supulchros",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 90,
+      "suggested_check": "",
+      "reasons": [
+        "IMPOSSIBLE_4_CONSONANTS:lchr"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 119,
+          "folio": "115",
+          "raw": "supulchros",
+          "context": "Ojo de aguja rotura, o avertura, en ebrar, vestirse, calçarse. ir tras minando. abrir a sos layo pared o tierr"
+        }
+      ]
+    },
+    {
+      "book": "B10_Varo_1703",
+      "raw_token": "Marktflecken",
+      "normalized_base": "marktflecken",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 90,
+      "suggested_check": "",
+      "reasons": [
+        "IMPOSSIBLE_4_CONSONANTS:rktfl"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 23,
+          "folio": "ms_provenance_VII_r",
+          "raw": "Marktflecken",
+          "context": "Tojal, einem Marktflecken der portugiesischen"
+        }
+      ]
+    },
+    {
+      "book": "B10_Varo_1703",
+      "raw_token": "Wunsch",
+      "normalized_base": "wunsch",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 90,
+      "suggested_check": "",
+      "reasons": [
+        "IMPOSSIBLE_4_CONSONANTS:nsch"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 23,
+          "folio": "ms_provenance_VII_r",
+          "raw": "Wunsch",
+          "context": "sie zu Kanton, auf den ausdrücklichen Wunsch des"
+        }
+      ]
+    },
+    {
+      "book": "B10_Varo_1703",
+      "raw_token": "verschiedenen",
+      "normalized_base": "verschiedenen",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 90,
+      "suggested_check": "",
+      "reasons": [
+        "IMPOSSIBLE_4_CONSONANTS:rsch"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 23,
+          "folio": "ms_provenance_VII_r",
+          "raw": "verschiedenen",
+          "context": "verschiedenen, theils in lateinischer theils in portu="
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_SBB",
+      "raw_token": "afir",
+      "normalized_base": "afir",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 89,
+      "suggested_check": "asir",
+      "reasons": [
+        "F_FOR_LONG_S:afir->asir(ref_freq=40)"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 104,
+          "folio": "100",
+          "raw": "afir",
+          "context": "Afirmar lo, asentar algo afir,marlo front.ʳᵃ ençerra."
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_Leiden",
+      "raw_token": "fiú",
+      "normalized_base": "fiu",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 87,
+      "suggested_check": "siu",
+      "reasons": [
+        "F_FOR_LONG_S:fiú->siu(ref_freq=22)"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 172,
+          "folio": "168v-169r",
+          "raw": "fiú",
+          "context": "~ mào aparencia fisonomia. Kán ~ mirar la ventura por la fisonomia. ~ fù id. ~ fiú ayudar en el govo. ~ çày di"
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_Leiden",
+      "raw_token": "fur",
+      "normalized_base": "fur",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 87,
+      "suggested_check": "sur",
+      "reasons": [
+        "F_FOR_LONG_S:fur->sur(ref_freq=23)"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 21,
+          "folio": "f.18v-19r",
+          "raw": "fur",
+          "context": "[margin:] 莊敬也 c 2 f 26 l 9; Aiuno. Abstinencia de carnes. sù ^ el ajuno del fur con arroz y legumbres ^ Kīay c"
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_Leiden",
+      "raw_token": "TAf",
+      "normalized_base": "taf",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 86,
+      "suggested_check": "tas",
+      "reasons": [
+        "F_FOR_LONG_S:taf->tas(ref_freq=17)"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 150,
+          "folio": "f. 146v-147r",
+          "raw": "TAf",
+          "context": "法 yè TAf46 事 ~ 事 yè J10p36"
+        }
+      ]
+    },
+    {
+      "book": "17_BNE_MSS6040",
+      "raw_token": "Szúnchu",
+      "normalized_base": "szunchu",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 85,
+      "suggested_check": "",
+      "reasons": [
+        "IMPOSSIBLE_ES_BIGRAM:sz"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 233,
+          "folio": "115r",
+          "raw": "Szúnchu",
+          "context": "Szúnchu Dize los que gouiernan an de velar sobre"
+        }
+      ]
+    },
+    {
+      "book": "17_BNE_MSS6040",
+      "raw_token": "adquirirlo",
+      "normalized_base": "adquirirlo",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 85,
+      "suggested_check": "",
+      "reasons": [
+        "IMPOSSIBLE_ES_BIGRAM:dq"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 119,
+          "folio": "58r",
+          "raw": "adquirirlo",
+          "context": "los por bueyes que no an de sauerlo adquirirlo en todo el"
+        }
+      ]
+    },
+    {
+      "book": "19_BnF_Chinois9276",
+      "raw_token": "Conqte",
+      "normalized_base": "conqte",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 85,
+      "suggested_check": "",
+      "reasons": [
+        "IMPOSSIBLE_ES_BIGRAM:qt"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 172,
+          "folio": "p. 81",
+          "raw": "Conqte",
+          "context": "Conqte dio."
+        }
+      ]
+    },
+    {
+      "book": "19_BnF_Chinois9276",
+      "raw_token": "qtos",
+      "normalized_base": "qtos",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 85,
+      "suggested_check": "",
+      "reasons": [
+        "IMPOSSIBLE_ES_BIGRAM:qt"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 100,
+          "folio": "p. 45",
+          "raw": "qtos",
+          "context": "Tu qeres qtos días menester. Que dias lo abra menester?"
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_Leiden",
+      "raw_token": "Obviar",
+      "normalized_base": "obviar",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 85,
+      "suggested_check": "",
+      "reasons": [
+        "IMPOSSIBLE_ES_BIGRAM:bv"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 183,
+          "folio": "179v-180r",
+          "raw": "Obviar",
+          "context": "Convenir. ^ Jên cosa deuida. Oportet. hallar. topar suceder. amortajar ^ p.o de calle resistir. recibir. derec"
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_Leiden",
+      "raw_token": "advers",
+      "normalized_base": "advers",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 85,
+      "suggested_check": "",
+      "reasons": [
+        "IMPOSSIBLE_ES_BIGRAM:dv"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 94,
+          "folio": "f.91v-92r",
+          "raw": "advers",
+          "context": "Desobedecer. contrauenir. rebeldia. gáo ^ Altiuez Soberuia. methe en gardes quelqu. chon. c'est vn ladron 拒 ^ "
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_Leiden",
+      "raw_token": "advertirse",
+      "normalized_base": "advertirse",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 85,
+      "suggested_check": "",
+      "reasons": [
+        "IMPOSSIBLE_ES_BIGRAM:dv"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 109,
+          "folio": "106v-107r",
+          "raw": "advertirse",
+          "context": "diligencia. tiento. cuidado ^ sīn atencion menuda. advertir a lo q̃ se haze ^ Ký advertirse en si mismo. repar"
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_Leiden",
+      "raw_token": "aliqd",
+      "normalized_base": "aliqd",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 85,
+      "suggested_check": "",
+      "reasons": [
+        "IMPOSSIBLE_ES_BIGRAM:qd"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 23,
+          "folio": "f.20v-21r",
+          "raw": "aliqd",
+          "context": "Dexar burlado. Engañar assi vsar de trampas, dando mal por bien. Entretener la cosa dilatarlo de vndia pa otro"
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_Leiden",
+      "raw_token": "aqlla",
+      "normalized_base": "aqlla",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 85,
+      "suggested_check": "",
+      "reasons": [
+        "IMPOSSIBLE_ES_BIGRAM:ql"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 40,
+          "folio": "f. 37v-38r",
+          "raw": "aqlla",
+          "context": "Genero. seminario ~ çù semilla gūnci = Sembrar. çāy ~ toda Especie de semillas de ortaliça y legumbres. nà ~ k"
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_Leiden",
+      "raw_token": "mtpu",
+      "normalized_base": "mtpu",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 85,
+      "suggested_check": "",
+      "reasons": [
+        "IMPOSSIBLE_ES_BIGRAM:tp"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 21,
+          "folio": "f.18v-19r",
+          "raw": "mtpu",
+          "context": "Puncon de la Cabeça v. mtpu rutrue quo tellus clauditur v. lyaouia g. hoyau. beche"
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_Leiden",
+      "raw_token": "porqria",
+      "normalized_base": "porqria",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 85,
+      "suggested_check": "",
+      "reasons": [
+        "IMPOSSIBLE_ES_BIGRAM:qr"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 47,
+          "folio": "f. 44v-45r",
+          "raw": "porqria",
+          "context": "~ cāy Estiercol vasura Suciedad. ~ tù porqria propqria ~ Kāng mierda ~ tùng El baul de la mierda ~ xang tomar "
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_Leiden",
+      "raw_token": "propqria",
+      "normalized_base": "propqria",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 85,
+      "suggested_check": "",
+      "reasons": [
+        "IMPOSSIBLE_ES_BIGRAM:pq"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 47,
+          "folio": "f. 44v-45r",
+          "raw": "propqria",
+          "context": "~ cāy Estiercol vasura Suciedad. ~ tù porqria propqria ~ Kāng mierda ~ tùng El baul de la mierda ~ xang tomar "
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_Leiden",
+      "raw_token": "qtas",
+      "normalized_base": "qtas",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 85,
+      "suggested_check": "",
+      "reasons": [
+        "IMPOSSIBLE_ES_BIGRAM:qt"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 168,
+          "folio": "164v-165r",
+          "raw": "qtas",
+          "context": "~ çù t. ~ têu t. ~ hâng tienda botica in gne. Kāy ~ tĕ tendero. botiquero táng ~ casa de usuras. ~ legua. Kỹ q"
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_Leiden",
+      "raw_token": "qtiebra",
+      "normalized_base": "qtiebra",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 85,
+      "suggested_check": "",
+      "reasons": [
+        "IMPOSSIBLE_ES_BIGRAM:qt"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 42,
+          "folio": "f. 39v-40r",
+          "raw": "qtiebra",
+          "context": "Regla y arte. y al punto. Esquina quadrada 桴 ~ qtiebra. lugar. por eso. sù ~ las 4 ptes del mdo ~ çāy en El pu"
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_Leiden",
+      "raw_token": "quodvis",
+      "normalized_base": "quodvis",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 85,
+      "suggested_check": "",
+      "reasons": [
+        "IMPOSSIBLE_ES_BIGRAM:dv"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 121,
+          "folio": "118v + insert tussen 118-119 (side A)",
+          "raw": "quodvis",
+          "context": "presentar algo de comidas ut S.a presente de Comida p.a el Camino ^ Súng idem. quodvis munere etiam auri"
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_Leiden",
+      "raw_token": "remetponas",
+      "normalized_base": "remetponas",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 85,
+      "suggested_check": "",
+      "reasons": [
+        "IMPOSSIBLE_ES_BIGRAM:tp"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 188,
+          "folio": "184v-185r",
+          "raw": "remetponas",
+          "context": "arrojar. Tirar. Echar ut en el rio o agua = parar el perro en el fuego ^ chîng Sujetarse. rendirse. proposito."
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_Leiden",
+      "raw_token": "riqza",
+      "normalized_base": "riqza",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 85,
+      "suggested_check": "",
+      "reasons": [
+        "IMPOSSIBLE_ES_BIGRAM:qz"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 40,
+          "folio": "f. 37v-38r",
+          "raw": "riqza",
+          "context": "Cª pesada. cûy ~ muy pesado o grave. ~ mîng de gde fama y nomre = pesar Estima ~ sú negocio grande piedra cª p"
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_Leiden",
+      "raw_token": "tplos",
+      "normalized_base": "tplos",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 85,
+      "suggested_check": "",
+      "reasons": [
+        "IMPOSSIBLE_ES_BIGRAM:tp"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 154,
+          "folio": "150v-151r",
+          "raw": "tplos",
+          "context": "voz de los q. idolatran en los tplos"
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_Leiden",
+      "raw_token": "vxor",
+      "normalized_base": "vxor",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 85,
+      "suggested_check": "",
+      "reasons": [
+        "IMPOSSIBLE_ES_BIGRAM:vx"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 91,
+          "folio": "f.88v-89r",
+          "raw": "vxor",
+          "context": "hombre. nân ^ varon. niù ^ muger. fú ^ vxor casada. ^ pìn grado de h.es chāng ^ h.e ord.o Kiūn ^ h.e de prenda"
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_Leiden",
+      "raw_token": "vxoran",
+      "normalized_base": "vxoran",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 85,
+      "suggested_check": "",
+      "reasons": [
+        "IMPOSSIBLE_ES_BIGRAM:vx"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 94,
+          "folio": "f.91v-92r",
+          "raw": "vxoran",
+          "context": "De vna autoridad y off.o Cada vno en lo q. toca. 高 mào p5 f9 r. 儷 monogamie. lit. matrim. Somb.es id. q. no vn"
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_Leiden",
+      "raw_token": "vxorem",
+      "normalized_base": "vxorem",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 85,
+      "suggested_check": "",
+      "reasons": [
+        "IMPOSSIBLE_ES_BIGRAM:vx"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 39,
+          "folio": "f. 36v-37r",
+          "raw": "vxorem",
+          "context": "Enfadoso en ablar. demasiado en palabras ~ hìbanillo 2 iom. 屬 yè K 25 f 7 ~ 危 gě h. 入 in alienam domū duce eju"
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_Leiden",
+      "raw_token": "vxoris",
+      "normalized_base": "vxoris",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 85,
+      "suggested_check": "",
+      "reasons": [
+        "IMPOSSIBLE_ES_BIGRAM:vx"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 188,
+          "folio": "184v-185r",
+          "raw": "vxoris",
+          "context": "nombre de las 8 Concubinas del Rey. Sorores vxoris K 1 f 46 婦 yè 正 14 f 17"
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_SBB",
+      "raw_token": "Jtem",
+      "normalized_base": "jtem",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 85,
+      "suggested_check": "",
+      "reasons": [
+        "IMPOSSIBLE_ES_BIGRAM:jt"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 475,
+          "folio": "469",
+          "raw": "Jtem",
+          "context": "Engañar encubriendo . Muôn . ^ . Jtem . Engañar en hazienda, con palabras ."
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_SBB",
+      "raw_token": "Jten",
+      "normalized_base": "jten",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 85,
+      "suggested_check": "",
+      "reasons": [
+        "IMPOSSIBLE_ES_BIGRAM:jt"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 471,
+          "folio": "465",
+          "raw": "Jten",
+          "context": "Pò . ^ . Cojo, cojear, cojera : Jten patear de rabia ."
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_SBB",
+      "raw_token": "adversarius",
+      "normalized_base": "adversarius",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 85,
+      "suggested_check": "",
+      "reasons": [
+        "IMPOSSIBLE_ES_BIGRAM:dv"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 265,
+          "folio": "261",
+          "raw": "adversarius",
+          "context": "Reconçentrado rancor, enemistad . iuēn kiā . adversarius . 1 . vuàng . enemigo que busca con testimonios falso"
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_SBB",
+      "raw_token": "advierte",
+      "normalized_base": "advierte",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 85,
+      "suggested_check": "",
+      "reasons": [
+        "IMPOSSIBLE_ES_BIGRAM:dv"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 288,
+          "folio": "284.",
+          "raw": "advierte",
+          "context": "Mirar, veer, pensar, piensalo, pareçer a la vista, advertir, atender, reparar. Kánᶜ chŭ lâi. Echa se de veer c"
+        }
+      ]
+    },
+    {
+      "book": "B10_Varo_1703",
+      "raw_token": "Adviertasse",
+      "normalized_base": "adviertasse",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 85,
+      "suggested_check": "",
+      "reasons": [
+        "IMPOSSIBLE_ES_BIGRAM:dv"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 124,
+          "folio": "90",
+          "raw": "Adviertasse",
+          "context": "Adviertasse qᵉ todos tienen dos letras que llaman haó, pueden-"
+        }
+      ]
+    },
+    {
+      "book": "B10_Varo_1703",
+      "raw_token": "Ludwig",
+      "normalized_base": "ludwig",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 85,
+      "suggested_check": "",
+      "reasons": [
+        "IMPOSSIBLE_ES_BIGRAM:dw"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 24,
+          "folio": "ms_provenance_VII_v",
+          "raw": "Ludwig",
+          "context": "an der Ludwig-Maximilians Universität"
+        }
+      ]
+    },
+    {
+      "book": "B10_Varo_1703",
+      "raw_token": "Schätzen",
+      "normalized_base": "schatzen",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 85,
+      "suggested_check": "",
+      "reasons": [
+        "IMPOSSIBLE_ES_BIGRAM:tz"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 24,
+          "folio": "ms_provenance_VII_v",
+          "raw": "Schätzen",
+          "context": "literarischen Schätzen ich so Vieles verdanke,"
+        }
+      ]
+    },
+    {
+      "book": "B10_Varo_1703",
+      "raw_token": "adverbi",
+      "normalized_base": "adverbi",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 85,
+      "suggested_check": "",
+      "reasons": [
+        "IMPOSSIBLE_ES_BIGRAM:dv"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 51,
+          "folio": "19",
+          "raw": "adverbi",
+          "context": "ficaçion de nombre, otras de verbo, otras de adverbi"
+        }
+      ]
+    },
+    {
+      "book": "B10_Varo_1703",
+      "raw_token": "advertirlas",
+      "normalized_base": "advertirlas",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 85,
+      "suggested_check": "",
+      "reasons": [
+        "IMPOSSIBLE_ES_BIGRAM:dv"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 125,
+          "folio": "91",
+          "raw": "advertirlas",
+          "context": "ai que advertirlas, que ellas se vienen; solo digo, que la letra con"
+        }
+      ]
+    },
+    {
+      "book": "B10_Varo_1703",
+      "raw_token": "advier",
+      "normalized_base": "advier",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 85,
+      "suggested_check": "",
+      "reasons": [
+        "IMPOSSIBLE_ES_BIGRAM:dv"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 125,
+          "folio": "91",
+          "raw": "advier",
+          "context": "son mui buenas, en lugar de las otras dos. Tambien se advier-"
+        }
+      ]
+    },
+    {
+      "book": "B10_Varo_1703",
+      "raw_token": "adviertan",
+      "normalized_base": "adviertan",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 85,
+      "suggested_check": "",
+      "reasons": [
+        "IMPOSSIBLE_ES_BIGRAM:dv"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 90,
+          "folio": "58.",
+          "raw": "adviertan",
+          "context": "3. Por fin de este cap°. y §°. se adviertan dos cosas: la"
+        }
+      ]
+    },
+    {
+      "book": "B10_Varo_1703",
+      "raw_token": "advierto",
+      "normalized_base": "advierto",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 85,
+      "suggested_check": "",
+      "reasons": [
+        "IMPOSSIBLE_ES_BIGRAM:dv"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 38,
+          "folio": "6",
+          "raw": "advierto",
+          "context": "mente, advierto, que en este idioma se usa mucho, el"
+        }
+      ]
+    },
+    {
+      "book": "B10_Varo_1703",
+      "raw_token": "animadvertere",
+      "normalized_base": "animadvertere",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 85,
+      "suggested_check": "",
+      "reasons": [
+        "IMPOSSIBLE_ES_BIGRAM:dv"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 30,
+          "folio": "ms_b_verso",
+          "raw": "animadvertere",
+          "context": "fú, foús, arrimar. gú, goús, animadvertere. hú, hoús, amparar."
+        }
+      ]
+    },
+    {
+      "book": "B10_Varo_1703",
+      "raw_token": "quidq",
+      "normalized_base": "quidq",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 85,
+      "suggested_check": "",
+      "reasons": [
+        "IMPOSSIBLE_ES_BIGRAM:dq"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 71,
+          "folio": "39",
+          "raw": "quidq",
+          "context": "quodq;, vel quidq;; por no ser mas dilatado. El quis, se haze"
+        }
+      ]
+    },
+    {
+      "book": "B10_Varo_1703",
+      "raw_token": "rückweisung",
+      "normalized_base": "ruckweisung",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 85,
+      "suggested_check": "",
+      "reasons": [
+        "IMPOSSIBLE_ES_BIGRAM:kw"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 23,
+          "folio": "ms_provenance_VII_r",
+          "raw": "rückweisung",
+          "context": "rückweisung und Widerlegung dieser Anklage"
+        }
+      ]
+    },
+    {
+      "book": "B10_Varo_1703",
+      "raw_token": "setzung",
+      "normalized_base": "setzung",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 85,
+      "suggested_check": "",
+      "reasons": [
+        "IMPOSSIBLE_ES_BIGRAM:tz"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 23,
+          "folio": "ms_provenance_VII_r",
+          "raw": "setzung",
+          "context": "setzung des vorliegenden kostbaren Werkes von"
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_Leiden",
+      "raw_token": "poúen",
+      "normalized_base": "pouen",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 84,
+      "suggested_check": "ponen",
+      "reasons": [
+        "U_N_MINIM_CONFUSION:poúen->ponen(ref_freq=64)"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 155,
+          "folio": "151v-152r",
+          "raw": "poúen",
+          "context": "(with 攽 below) aequipartitio, in ordine pari comestui. 丹 yè K. 2 f. 24 reparticion gral. vel simile. ~ hîng di"
+        }
+      ]
+    },
+    {
+      "book": "B10_Varo_1703",
+      "raw_token": "uino",
+      "normalized_base": "uino",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 83,
+      "suggested_check": "nino",
+      "reasons": [
+        "U_N_MINIM_CONFUSION:uino->nino(ref_freq=45)"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 49,
+          "folio": "17",
+          "raw": "uino",
+          "context": "ganta, téu frigoles. No assi empero çhièu uino,"
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_Leiden",
+      "raw_token": "aute",
+      "normalized_base": "aute",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 82,
+      "suggested_check": "ante",
+      "reasons": [
+        "U_N_MINIM_CONFUSION:aute->ante(ref_freq=42)"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 204,
+          "folio": "200v-201r",
+          "raw": "aute",
+          "context": "kē ^ mercader. mercadear fuera de su casa o P.a ^ liâng a consejarse consultar y id. ^ lēng hô quēt t 4 f 29 l"
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_Leiden",
+      "raw_token": "signe",
+      "normalized_base": "signe",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 81,
+      "suggested_check": "sigue",
+      "reasons": [
+        "U_N_MINIM_CONFUSION:signe->sigue(ref_freq=22)"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 148,
+          "folio": "f. 144v-145r",
+          "raw": "signe",
+          "context": "~ nào griteria confusion de vozes. appeller d'un signe de bouche 42"
+        }
+      ]
+    },
+    {
+      "book": "B10_Varo_1703",
+      "raw_token": "vine",
+      "normalized_base": "vine",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 81,
+      "suggested_check": "viue",
+      "reasons": [
+        "U_N_MINIM_CONFUSION:vine->viue(ref_freq=24)"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 102,
+          "folio": "70",
+          "raw": "vine",
+          "context": "los al verbo. vg. realmente vine, kuŏ jên lâi leāo: puede se ver esto"
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_Leiden",
+      "raw_token": "fea",
+      "normalized_base": "fea",
+      "book_freq": 2,
+      "corpus_freq": 3,
+      "severity_score": 80,
+      "suggested_check": "sea",
+      "reasons": [
+        "F_FOR_LONG_S:fea->sea(ref_freq=106)"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 29,
+          "folio": "f. 26v-27r",
+          "raw": "fea",
+          "context": "feo cª fea y ruin ~ mào ~ xáy de rostro feo ~ leù feo abominable de malas costumbres ~ sīn hº de ruin intencio"
+        },
+        {
+          "pdf_page": 145,
+          "folio": "f. 141v-142r",
+          "raw": "fea",
+          "context": "~ mù muger fea."
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_SBB",
+      "raw_token": "fea",
+      "normalized_base": "fea",
+      "book_freq": 1,
+      "corpus_freq": 3,
+      "severity_score": 80,
+      "suggested_check": "sea",
+      "reasons": [
+        "F_FOR_LONG_S:fea->sea(ref_freq=106)"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 89,
+          "folio": "85",
+          "raw": "fea",
+          "context": "Feo, cossa ruin fea &ª."
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_Leiden",
+      "raw_token": "Instto",
+      "normalized_base": "instto",
+      "book_freq": 2,
+      "corpus_freq": 2,
+      "severity_score": 75,
+      "suggested_check": "",
+      "reasons": [
+        "IMPOSSIBLE_4_CONSONANTS:nstt"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 35,
+          "folio": "f. 32v-33r",
+          "raw": "Instto",
+          "context": "Instto musico."
+        },
+        {
+          "pdf_page": 46,
+          "folio": "f. 43v-44r",
+          "raw": "instto",
+          "context": "vn Canasto quadrado. ~ Kuèy cierto vaso o instto del Rey pª en el Sacrifº a sus Ascendientes. o aquelos."
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_SBB",
+      "raw_token": "Jnclinacion",
+      "normalized_base": "jnclinacion",
+      "book_freq": 2,
+      "corpus_freq": 2,
+      "severity_score": 75,
+      "suggested_check": "",
+      "reasons": [
+        "IMPOSSIBLE_4_CONSONANTS:jncl"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 462,
+          "folio": "458",
+          "raw": "Jnclinacion",
+          "context": "Jnclinacion, y apetitto natural malo, y torçido ."
+        },
+        {
+          "pdf_page": 474,
+          "folio": "468",
+          "raw": "Jnclinacion",
+          "context": "Jnclinacion, naãl . apetito, inclinar naturalmente . ^ . Piěᶜ = ^ Gáŷ . Amor desigual = l . Gaò . Mal natural,"
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_SBB",
+      "raw_token": "sepulchros",
+      "normalized_base": "sepulchros",
+      "book_freq": 1,
+      "corpus_freq": 2,
+      "severity_score": 75,
+      "suggested_check": "",
+      "reasons": [
+        "IMPOSSIBLE_4_CONSONANTS:lchr"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 257,
+          "folio": "253",
+          "raw": "sepulchros",
+          "context": "Carroza o litera . kān . 1 . mirar los montes para abrir sepulchros . 1 . tù . asi llaman a la tierra porque n"
+        }
+      ]
+    },
+    {
+      "book": "B10_Varo_1703",
+      "raw_token": "Sepulchros",
+      "normalized_base": "sepulchros",
+      "book_freq": 1,
+      "corpus_freq": 2,
+      "severity_score": 75,
+      "suggested_check": "",
+      "reasons": [
+        "IMPOSSIBLE_4_CONSONANTS:lchr"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 91,
+          "folio": "59.",
+          "raw": "Sepulchros",
+          "context": "Extra, vái. En el Reyno de China los Sepulchros todos e-"
+        }
+      ]
+    },
+    {
+      "book": "17_BNE_MSS6040",
+      "raw_token": "fal",
+      "normalized_base": "fal",
+      "book_freq": 1,
+      "corpus_freq": 2,
+      "severity_score": 72,
+      "suggested_check": "sal",
+      "reasons": [
+        "F_FOR_LONG_S:fal->sal(ref_freq=20)"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 113,
+          "folio": "55r",
+          "raw": "fal",
+          "context": "do tuuieres dinero acuerdate del dia que te ha de fal"
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_SBB",
+      "raw_token": "Fīm",
+      "normalized_base": "fim",
+      "book_freq": 2,
+      "corpus_freq": 2,
+      "severity_score": 72,
+      "suggested_check": "sim",
+      "reasons": [
+        "F_FOR_LONG_S:fīm->sim(ref_freq=23)"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 451,
+          "folio": "447",
+          "raw": "Fīm",
+          "context": "Dividirse, partir, reparticion, señalar a cada uno &ᵃ . Fuēn . ^ . Repartirse, dividirse la pr̃al cosa en much"
+        },
+        {
+          "pdf_page": 455,
+          "folio": "451",
+          "raw": "Fīm",
+          "context": "^ . Kýᶜ . Arojar tirando . Xín nâm = Como piedras a Fīm . Echar las anclas = ^ . Piěᶜ . Dar de mano a las cosa"
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_SBB",
+      "raw_token": "fal",
+      "normalized_base": "fal",
+      "book_freq": 1,
+      "corpus_freq": 2,
+      "severity_score": 72,
+      "suggested_check": "sal",
+      "reasons": [
+        "F_FOR_LONG_S:fal->sal(ref_freq=20)"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 360,
+          "folio": "356",
+          "raw": "fal",
+          "context": "Hazer mala obra, agraviar, fal,tar, menguar ut luna."
+        }
+      ]
+    },
+    {
+      "book": "17_BNE_MSS6040",
+      "raw_token": "fun",
+      "normalized_base": "fun",
+      "book_freq": 1,
+      "corpus_freq": 3,
+      "severity_score": 72,
+      "suggested_check": "sun",
+      "reasons": [
+        "F_FOR_LONG_S:fun->sun(ref_freq=27)"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 9,
+          "folio": "fol. 3r",
+          "raw": "fun",
+          "context": "de nr̃a S.ª del rosario en cuyo titulo y nombre fun-"
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_SBB",
+      "raw_token": "Fún",
+      "normalized_base": "fun",
+      "book_freq": 1,
+      "corpus_freq": 3,
+      "severity_score": 72,
+      "suggested_check": "sun",
+      "reasons": [
+        "F_FOR_LONG_S:fún->sun(ref_freq=27)"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 365,
+          "folio": "361",
+          "raw": "Fún",
+          "context": "Alimentos, alimentar, dar de co=mer a los obreros, servir al superi=or. 1. Fún. Adorar."
+        }
+      ]
+    },
+    {
+      "book": "17_BNE_MSS6040",
+      "raw_token": "Doctrinaba",
+      "normalized_base": "doctrinaba",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 70,
+      "suggested_check": "",
+      "reasons": [
+        "ILLEGAL_3_CONSONANTS:ctr"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 25,
+          "folio": "11r",
+          "raw": "Doctrinaba",
+          "context": "VMaoncon. Doctrinaba assi su casa"
+        }
+      ]
+    },
+    {
+      "book": "17_BNE_MSS6040",
+      "raw_token": "Doctrinando",
+      "normalized_base": "doctrinando",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 70,
+      "suggested_check": "",
+      "reasons": [
+        "ILLEGAL_3_CONSONANTS:ctr"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 151,
+          "folio": "74r",
+          "raw": "Doctrinando",
+          "context": "Chuquar busuo Doctrinando asus hijos Dize los"
+        }
+      ]
+    },
+    {
+      "book": "17_BNE_MSS6040",
+      "raw_token": "Oncsinbin",
+      "normalized_base": "oncsinbin",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 70,
+      "suggested_check": "",
+      "reasons": [
+        "ILLEGAL_3_CONSONANTS:ncs"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 105,
+          "folio": "51r",
+          "raw": "Oncsinbin",
+          "context": "Oncsinbin solia deZir quien siempre come rayZes"
+        }
+      ]
+    },
+    {
+      "book": "17_BNE_MSS6040",
+      "raw_token": "Onglian",
+      "normalized_base": "onglian",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 70,
+      "suggested_check": "",
+      "reasons": [
+        "ILLEGAL_3_CONSONANTS:ngl"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 215,
+          "folio": "106r",
+          "raw": "Onglian",
+          "context": "Onglian DiZe quien quisiere conocer quien es el Rey"
+        }
+      ]
+    },
+    {
+      "book": "17_BNE_MSS6040",
+      "raw_token": "Sanctissima",
+      "normalized_base": "sanctissima",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 70,
+      "suggested_check": "",
+      "reasons": [
+        "ILLEGAL_3_CONSONANTS:nct"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 9,
+          "folio": "fol. 3r",
+          "raw": "Sanctissima",
+          "context": "ranZas en Dios y en su madre Sanctissima que dara"
+        }
+      ]
+    },
+    {
+      "book": "17_BNE_MSS6040",
+      "raw_token": "admizcle",
+      "normalized_base": "admizcle",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 70,
+      "suggested_check": "",
+      "reasons": [
+        "ILLEGAL_3_CONSONANTS:zcl"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 183,
+          "folio": "90r",
+          "raw": "admizcle",
+          "context": "en la boca de los caminantes, quien trahe admizcle consigo"
+        }
+      ]
+    },
+    {
+      "book": "17_BNE_MSS6040",
+      "raw_token": "bengt",
+      "normalized_base": "bengt",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 70,
+      "suggested_check": "",
+      "reasons": [
+        "ILLEGAL_3_CONSONANTS:ngt"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 263,
+          "folio": "130r",
+          "raw": "bengt",
+          "context": "El maestro bengt Dize, el hombre sabio de todo coraçon"
+        }
+      ]
+    },
+    {
+      "book": "17_BNE_MSS6040",
+      "raw_token": "doctrinados",
+      "normalized_base": "doctrinados",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 70,
+      "suggested_check": "",
+      "reasons": [
+        "ILLEGAL_3_CONSONANTS:ctr"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 153,
+          "folio": "75r",
+          "raw": "doctrinados",
+          "context": "diligencia deuen ser enseñados y doctrinados an de aprẽ-"
+        }
+      ]
+    },
+    {
+      "book": "17_BNE_MSS6040",
+      "raw_token": "doctrinan",
+      "normalized_base": "doctrinan",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 70,
+      "suggested_check": "",
+      "reasons": [
+        "ILLEGAL_3_CONSONANTS:ctr"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 155,
+          "folio": "76r",
+          "raw": "doctrinan",
+          "context": "Diziendo los padres que crian los hijos y no los doctrinan no"
+        }
+      ]
+    },
+    {
+      "book": "17_BNE_MSS6040",
+      "raw_token": "doctrinare",
+      "normalized_base": "doctrinare",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 70,
+      "suggested_check": "",
+      "reasons": [
+        "ILLEGAL_3_CONSONANTS:ctr"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 153,
+          "folio": "75r",
+          "raw": "doctrinare",
+          "context": "nen rigor alos discipulos. si el padre doctrinare y el maestro"
+        }
+      ]
+    },
+    {
+      "book": "17_BNE_MSS6040",
+      "raw_token": "doctrinas",
+      "normalized_base": "doctrinas",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 70,
+      "suggested_check": "",
+      "reasons": [
+        "ILLEGAL_3_CONSONANTS:ctr"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 33,
+          "folio": "15r",
+          "raw": "doctrinas",
+          "context": "llegaren tus fuerças entre mil doctrinas y diez mil libros los"
+        }
+      ]
+    },
+    {
+      "book": "17_BNE_MSS6040",
+      "raw_token": "doctrinaua",
+      "normalized_base": "doctrinaua",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 70,
+      "suggested_check": "",
+      "reasons": [
+        "ILLEGAL_3_CONSONANTS:ctr"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 107,
+          "folio": "52r",
+          "raw": "doctrinaua",
+          "context": "Huantion sancon doctrinaua asus hijos por muy igno"
+        }
+      ]
+    },
+    {
+      "book": "17_BNE_MSS6040",
+      "raw_token": "doctrinen",
+      "normalized_base": "doctrinen",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 70,
+      "suggested_check": "",
+      "reasons": [
+        "ILLEGAL_3_CONSONANTS:ctr"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 155,
+          "folio": "76r",
+          "raw": "doctrinen",
+          "context": "quieren bien asus hijos y aunque los doctrinen sino los tratã"
+        }
+      ]
+    },
+    {
+      "book": "17_BNE_MSS6040",
+      "raw_token": "puncto",
+      "normalized_base": "puncto",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 70,
+      "suggested_check": "",
+      "reasons": [
+        "ILLEGAL_3_CONSONANTS:nct"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 135,
+          "folio": "66r",
+          "raw": "puncto",
+          "context": "passa en vn puncto despues sufrira por largos años dias"
+        }
+      ]
+    },
+    {
+      "book": "17_BNE_MSS6040",
+      "raw_token": "siangsi",
+      "normalized_base": "siangsi",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 70,
+      "suggested_check": "",
+      "reasons": [
+        "ILLEGAL_3_CONSONANTS:ngs"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 107,
+          "folio": "52r",
+          "raw": "siangsi",
+          "context": "Hec siangsi Dize si las prosperidades vinieran alos"
+        }
+      ]
+    },
+    {
+      "book": "17_BNE_MSS6040",
+      "raw_token": "tonctaychon",
+      "normalized_base": "tonctaychon",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 70,
+      "suggested_check": "",
+      "reasons": [
+        "ILLEGAL_3_CONSONANTS:nct"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 263,
+          "folio": "130r",
+          "raw": "tonctaychon",
+          "context": "El Rey tonctaychon Dixo los supremos juezes mandã"
+        }
+      ]
+    },
+    {
+      "book": "17_BNE_MSS6040",
+      "raw_token": "uangley",
+      "normalized_base": "uangley",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 70,
+      "suggested_check": "",
+      "reasons": [
+        "ILLEGAL_3_CONSONANTS:ngl"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 267,
+          "folio": "132r",
+          "raw": "uangley",
+          "context": "li uangley Pregunto como se abria con sus subditos"
+        }
+      ]
+    },
+    {
+      "book": "17_BNE_MSS6040",
+      "raw_token": "vmbrales",
+      "normalized_base": "vmbrales",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 70,
+      "suggested_check": "",
+      "reasons": [
+        "ILLEGAL_3_CONSONANTS:vmb"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 229,
+          "folio": "113r",
+          "raw": "vmbrales",
+          "context": "puerta aunque se quiebre quedan alli los vmbrales el"
+        }
+      ]
+    },
+    {
+      "book": "19_BnF_Chinois9276",
+      "raw_token": "Desgradecido",
+      "normalized_base": "desgradecido",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 70,
+      "suggested_check": "",
+      "reasons": [
+        "ILLEGAL_3_CONSONANTS:sgr"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 150,
+          "folio": "p. 70",
+          "raw": "Desgradecido",
+          "context": "Desgradecido."
+        }
+      ]
+    },
+    {
+      "book": "19_BnF_Chinois9276",
+      "raw_token": "Sonbrerero",
+      "normalized_base": "sonbrerero",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 70,
+      "suggested_check": "",
+      "reasons": [
+        "ILLEGAL_3_CONSONANTS:nbr"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 70,
+          "folio": "p. 30",
+          "raw": "Sonbrerero",
+          "context": "Sonbrerero."
+        }
+      ]
+    },
+    {
+      "book": "19_BnF_Chinois9276",
+      "raw_token": "dartormto",
+      "normalized_base": "dartormto",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 70,
+      "suggested_check": "",
+      "reasons": [
+        "ILLEGAL_3_CONSONANTS:rmt"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 114,
+          "folio": "p. 52",
+          "raw": "dartormto",
+          "context": "tu si niegas y ombre no dartormto."
+        }
+      ]
+    },
+    {
+      "book": "19_BnF_Chinois9276",
+      "raw_token": "enprego",
+      "normalized_base": "enprego",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 70,
+      "suggested_check": "",
+      "reasons": [
+        "ILLEGAL_3_CONSONANTS:npr"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 128,
+          "folio": "p. 59",
+          "raw": "enprego",
+          "context": "Par Barato enprego."
+        }
+      ]
+    },
+    {
+      "book": "19_BnF_Chinois9276",
+      "raw_token": "vgti",
+      "normalized_base": "vgti",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 70,
+      "suggested_check": "",
+      "reasons": [
+        "ILLEGAL_3_CONSONANTS:vgt"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 170,
+          "folio": "p. 80",
+          "raw": "vgti",
+          "context": "Dize no aí dín.o p.a pagar la pena ir vender *vgti do"
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_Leiden",
+      "raw_token": "Apelldo",
+      "normalized_base": "apelldo",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 70,
+      "suggested_check": "",
+      "reasons": [
+        "ILLEGAL_3_CONSONANTS:lld"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 40,
+          "folio": "f. 37v-38r",
+          "raw": "Apelldo",
+          "context": "Apelldo de otro q fue mal hº = vn animal."
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_Leiden",
+      "raw_token": "Apesntar",
+      "normalized_base": "apesntar",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 70,
+      "suggested_check": "",
+      "reasons": [
+        "ILLEGAL_3_CONSONANTS:snt"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 52,
+          "folio": "f.49v-50r",
+          "raw": "Apesntar",
+          "context": "Sustentar. Apesntar a los bueyes cauallos dar de comer a los anim.es vt puerco perro ^ particulares. [variants"
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_Leiden",
+      "raw_token": "Conjunctio",
+      "normalized_base": "conjunctio",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 70,
+      "suggested_check": "",
+      "reasons": [
+        "ILLEGAL_3_CONSONANTS:nct"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 202,
+          "folio": "198v-199r",
+          "raw": "Conjunctio",
+          "context": "Conjunctio et item para. ^ Kīn aora. agora. ^ hēu despues."
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_Leiden",
+      "raw_token": "Contemptionem",
+      "normalized_base": "contemptionem",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 70,
+      "suggested_check": "",
+      "reasons": [
+        "ILLEGAL_3_CONSONANTS:mpt"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 30,
+          "folio": "f. 27v-28r",
+          "raw": "Contemptionem",
+          "context": "Ignorante. per Contemptionem dº [right margin: 兒 p 1 f 5; ~ ~ 無知]"
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_Leiden",
+      "raw_token": "Costmes",
+      "normalized_base": "costmes",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 70,
+      "suggested_check": "",
+      "reasons": [
+        "ILLEGAL_3_CONSONANTS:stm"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 35,
+          "folio": "f. 32v-33r",
+          "raw": "Costmes",
+          "context": "Cañas. bambus. ~ pîāy Costmes en orden pª defensa. ~ Kìen Ceñido en las rasones. declararse sucintamte"
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_Leiden",
+      "raw_token": "Enlcuet",
+      "normalized_base": "enlcuet",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 70,
+      "suggested_check": "",
+      "reasons": [
+        "ILLEGAL_3_CONSONANTS:nlc"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 94,
+          "folio": "f.91v-92r",
+          "raw": "Enlcuet",
+          "context": "^ tǒ Enlcuet"
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_Leiden",
+      "raw_token": "Esercitarsse",
+      "normalized_base": "esercitarsse",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 70,
+      "suggested_check": "",
+      "reasons": [
+        "ILLEGAL_3_CONSONANTS:rss"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 207,
+          "folio": "203v-204r",
+          "raw": "Esercitarsse",
+          "context": "sīeu ^ Esercitarsse en alg.a buena obra. perficionarse. 步 progres.r Cop.a bonus vel bonus. 補 yè 完 yè optimum d"
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_Leiden",
+      "raw_token": "Esfriño",
+      "normalized_base": "esfrino",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 70,
+      "suggested_check": "",
+      "reasons": [
+        "ILLEGAL_3_CONSONANTS:sfr"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 211,
+          "folio": "207v-208r",
+          "raw": "Esfriño",
+          "context": "^ kô los cenc.s del Esfriño."
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_Leiden",
+      "raw_token": "Exscisio",
+      "normalized_base": "exscisio",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 70,
+      "suggested_check": "",
+      "reasons": [
+        "ILLEGAL_3_CONSONANTS:xsc"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 34,
+          "folio": "f. 31v-32r",
+          "raw": "Exscisio",
+          "context": "~ mǒ labrar madera. tiāo ~ mǒ id. ~ tiāo id. ~ siō raspar. = acepillar. alisar. ~ sàng dañar. perder. Exscisio"
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_Leiden",
+      "raw_token": "Intellg",
+      "normalized_base": "intellg",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 70,
+      "suggested_check": "",
+      "reasons": [
+        "ILLEGAL_3_CONSONANTS:llg"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 73,
+          "folio": "f.70v-71r",
+          "raw": "Intellg",
+          "context": "voluntad. ^ sú Intento. inuento. Intellg.a f. tē ^ Sā Sentido. chù ^ voluntad c.a q. p.pio = parecer ^ sú Expl"
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_Leiden",
+      "raw_token": "Jnscrutable",
+      "normalized_base": "jnscrutable",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 70,
+      "suggested_check": "",
+      "reasons": [
+        "ILLEGAL_3_CONSONANTS:jns"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 64,
+          "folio": "f.61v-62r",
+          "raw": "Jnscrutable",
+          "context": "^ yuèn C.a rara Jnscrutable C.a inaprehe.sible ^ Sutil f. = Color Escuro = Enclusion ^ y nom. Imp.ris cuius im"
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_Leiden",
+      "raw_token": "Kuangsy",
+      "normalized_base": "kuangsy",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 70,
+      "suggested_check": "",
+      "reasons": [
+        "ILLEGAL_3_CONSONANTS:ngs"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 87,
+          "folio": "f.84v-85r",
+          "raw": "Kuangsy",
+          "context": "^ tūng ^ Sŷ las prouincias de Canton y Kuangsy. = Començar. principio. = vna tierra."
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_Leiden",
+      "raw_token": "Mandnes",
+      "normalized_base": "mandnes",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 70,
+      "suggested_check": "",
+      "reasons": [
+        "ILLEGAL_3_CONSONANTS:ndn"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 166,
+          "folio": "162v-163r",
+          "raw": "Mandnes",
+          "context": "~ têu un genero de gorras de Mandnes. vestido rico"
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_Leiden",
+      "raw_token": "Sainct",
+      "normalized_base": "sainct",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 70,
+      "suggested_check": "",
+      "reasons": [
+        "ILLEGAL_3_CONSONANTS:nct"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 209,
+          "folio": "205v-206r",
+          "raw": "Sainct",
+          "context": "Santo. ^ tỳ la Eucharistia. ^ jîn h.e Santo o los S.tos ^ ciě milagros. Sabio virtuoso. ^ chỳ la voluntad real"
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_Leiden",
+      "raw_token": "Soncnete",
+      "normalized_base": "soncnete",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 70,
+      "suggested_check": "",
+      "reasons": [
+        "ILLEGAL_3_CONSONANTS:ncn"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 103,
+          "folio": "100v-101r",
+          "raw": "Soncnete",
+          "context": "ventanas o el vaçio del Coraçon. Costillas del Coraçon. Soncnete o tonada de la lengua. 裝 ^ faire le brave. c "
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_Leiden",
+      "raw_token": "Sumptus",
+      "normalized_base": "sumptus",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 70,
+      "suggested_check": "",
+      "reasons": [
+        "ILLEGAL_3_CONSONANTS:mpt"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 87,
+          "folio": "f.84v-85r",
+          "raw": "Sumptus",
+          "context": "rejicere. contradicere 去 yě f22 f5 l6? Sumptus facere."
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_Leiden",
+      "raw_token": "Vrgente",
+      "normalized_base": "vrgente",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 70,
+      "suggested_check": "",
+      "reasons": [
+        "ILLEGAL_3_CONSONANTS:vrg"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 105,
+          "folio": "102v-103r",
+          "raw": "Vrgente",
+          "context": "^ máng Aceleradam.te apresuradam.te apresurar por trabajar ^ fú neg.o de consideracion ^ pē Angustiar. apretar"
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_Leiden",
+      "raw_token": "absq",
+      "normalized_base": "absq",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 70,
+      "suggested_check": "",
+      "reasons": [
+        "ILLEGAL_3_CONSONANTS:bsq"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 141,
+          "folio": "f. 137v-138r",
+          "raw": "absq",
+          "context": "~ pǒ absq. Sin. ~ Kiûng Sin fin 無 yè n2p16 不 yè n2p32 [left margin: 散也 毀也]"
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_Leiden",
+      "raw_token": "aposthema",
+      "normalized_base": "aposthema",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 70,
+      "suggested_check": "",
+      "reasons": [
+        "ILLEGAL_3_CONSONANTS:sth"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 69,
+          "folio": "f.66v-67r",
+          "raw": "aposthema",
+          "context": "Los valladares lleuar el impetu y corr.te del agua. 遂 yě K26 p56 爛 yě 正 15 f37 putrescere vt aposthema. clades"
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_Leiden",
+      "raw_token": "argto",
+      "normalized_base": "argto",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 70,
+      "suggested_check": "",
+      "reasons": [
+        "ILLEGAL_3_CONSONANTS:rgt"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 165,
+          "folio": "161v-162r",
+          "raw": "argto",
+          "context": "pién ~ Contradecir. replicar. poner objeccion. o argto. ~ ca. mixta de ca. no pura ut de mala doctrina. 雜色 yè "
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_Leiden",
+      "raw_token": "arithmetica",
+      "normalized_base": "arithmetica",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 70,
+      "suggested_check": "",
+      "reasons": [
+        "ILLEGAL_3_CONSONANTS:thm"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 135,
+          "folio": "f. 131v-132r",
+          "raw": "arithmetica",
+          "context": "El num.o Seis. ~ ý 6 artes liberales politica, musica, milicia, gouierno. letras y arithmetica. 禮樂射御書數"
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_Leiden",
+      "raw_token": "blasphemar",
+      "normalized_base": "blasphemar",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 70,
+      "suggested_check": "",
+      "reasons": [
+        "ILLEGAL_3_CONSONANTS:sph"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 16,
+          "folio": "f.13v-14r",
+          "raw": "blasphemar",
+          "context": "[margin:] 盟誓于鬼神也; Jurar perjurar. blasphemar. ^ gūi non herhmin cui lyemple d'un mechant prince k 29 p 41 咒 ^ "
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_Leiden",
+      "raw_token": "blasphemare",
+      "normalized_base": "blasphemare",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 70,
+      "suggested_check": "",
+      "reasons": [
+        "ILLEGAL_3_CONSONANTS:sph"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 196,
+          "folio": "192v-193r",
+          "raw": "blasphemare",
+          "context": "[paired with 譈] 讎 blasphemare 怨也 慙也"
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_Leiden",
+      "raw_token": "constammt",
+      "normalized_base": "constammt",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 70,
+      "suggested_check": "",
+      "reasons": [
+        "ILLEGAL_3_CONSONANTS:mmt"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 26,
+          "folio": "f. 23v-24r",
+          "raw": "constammt",
+          "context": "pě ~ asir de Algo. prender. Kū~ aferrado. azido vt a su parescer. ~ tenir ferme constammt ~ yèu Amico patris I"
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_Leiden",
+      "raw_token": "contemptibilis",
+      "normalized_base": "contemptibilis",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 70,
+      "suggested_check": "",
+      "reasons": [
+        "ILLEGAL_3_CONSONANTS:mpt"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 212,
+          "folio": "208v-209r",
+          "raw": "contemptibilis",
+          "context": "gān ^ vna aue q̃ los Mand.es traen pintada en la ropa en la de 8.o grado. ^ 服 vestis contemptibilis k 1. s 4. "
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_Leiden",
+      "raw_token": "ctrio",
+      "normalized_base": "ctrio",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 70,
+      "suggested_check": "",
+      "reasons": [
+        "ILLEGAL_3_CONSONANTS:ctr"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 43,
+          "folio": "f. 40v-41r",
+          "raw": "ctrio",
+          "context": "Cometer. quebrantar ~ çúy pecar gūnci ~ çúy jîn hº peccador. ~ mán contrastar con rason. ~ y rason se con raso"
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_Leiden",
+      "raw_token": "defuncti",
+      "normalized_base": "defuncti",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 70,
+      "suggested_check": "",
+      "reasons": [
+        "ILLEGAL_3_CONSONANTS:nct"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 48,
+          "folio": "f. 45v-46r",
+          "raw": "defuncti",
+          "context": "defuncti dare [right note: 贈死之物 p.]"
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_Leiden",
+      "raw_token": "defunctus",
+      "normalized_base": "defunctus",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 70,
+      "suggested_check": "",
+      "reasons": [
+        "ILLEGAL_3_CONSONANTS:nct"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 66,
+          "folio": "f.63v-64r",
+          "raw": "defunctus",
+          "context": "Deslizar. resbalar. deleznable Enundio = Suave vt tripas o Cabello con aseyte aceyte. ^ 稽 defunctus ad lascive"
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_Leiden",
+      "raw_token": "difuncto",
+      "normalized_base": "difuncto",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 70,
+      "suggested_check": "",
+      "reasons": [
+        "ILLEGAL_3_CONSONANTS:nct"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 53,
+          "folio": "f.50v-51r",
+          "raw": "difuncto",
+          "context": "El registrador de las heridas del difuncto."
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_Leiden",
+      "raw_token": "distincte",
+      "normalized_base": "distincte",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 70,
+      "suggested_check": "",
+      "reasons": [
+        "ILLEGAL_3_CONSONANTS:nct"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 137,
+          "folio": "f. 133v-134r",
+          "raw": "distincte",
+          "context": "ý ~ tratar consultar. Kiàng tratar de pal.a algo. Sû ~ tratado Exemplar Kûng ~ En comun. ~ çùng hablando por j"
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_Leiden",
+      "raw_token": "distinctiss",
+      "normalized_base": "distinctiss",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 70,
+      "suggested_check": "",
+      "reasons": [
+        "ILLEGAL_3_CONSONANTS:nct"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 144,
+          "folio": "f. 140v-141r",
+          "raw": "distinctiss",
+          "context": "~ mǒ Estar atisf.o distinctiss.o o profundiss.o claro puro ut cristalino. ~ ~ concordare 敬 yè J8f5l4 [left mar"
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_Leiden",
+      "raw_token": "distingdo",
+      "normalized_base": "distingdo",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 70,
+      "suggested_check": "",
+      "reasons": [
+        "ILLEGAL_3_CONSONANTS:ngd"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 161,
+          "folio": "157v-158r",
+          "raw": "distingdo",
+          "context": "Alter. diferenciar. fuēn ~ distinguir uno de otro. uno como galapago. pién ~ averiguar distingdo. ~ Jîn otro h"
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_Leiden",
+      "raw_token": "doctmo",
+      "normalized_base": "doctmo",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 70,
+      "suggested_check": "",
+      "reasons": [
+        "ILLEGAL_3_CONSONANTS:ctm"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 43,
+          "folio": "f. 40v-41r",
+          "raw": "doctmo",
+          "context": "Modelo. Molde. Dechado = Encerrar lo todo vt el Cielo y tierra lo contienen todo sūn maestro doctmo 法 yè +19 f"
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_Leiden",
+      "raw_token": "exellte",
+      "normalized_base": "exellte",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 70,
+      "suggested_check": "",
+      "reasons": [
+        "ILLEGAL_3_CONSONANTS:llt"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 18,
+          "folio": "f.15v-16r",
+          "raw": "exellte",
+          "context": "muy. valde ^ Kāo muy alto ^ tŷ muy baxo ^ mīao muy exellte ^ tày muy maluado ^ hào muy bueno ^ muy façil et si"
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_Leiden",
+      "raw_token": "fonds",
+      "normalized_base": "fonds",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 70,
+      "suggested_check": "",
+      "reasons": [
+        "ILLEGAL_3_CONSONANTS:nds"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 194,
+          "folio": "190v-191r",
+          "raw": "fonds",
+          "context": "C.a que tiene ondon ut ondon ut talega. voû tỳ iuēn yèu tỳ yuēn náng c 5 f 14 p 13 un sac sans fonds qu'on por"
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_Leiden",
+      "raw_token": "fundto",
+      "normalized_base": "fundto",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 70,
+      "suggested_check": "",
+      "reasons": [
+        "ILLEGAL_3_CONSONANTS:ndt"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 36,
+          "folio": "f. 33v-34r",
+          "raw": "fundto",
+          "context": "basa. fundto de la columna."
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_Leiden",
+      "raw_token": "grands",
+      "normalized_base": "grands",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 70,
+      "suggested_check": "",
+      "reasons": [
+        "ILLEGAL_3_CONSONANTS:nds"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 157,
+          "folio": "153v-154r",
+          "raw": "grands",
+          "context": "de grands vaisaus. p. navires."
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_Leiden",
+      "raw_token": "herhmin",
+      "normalized_base": "herhmin",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 70,
+      "suggested_check": "",
+      "reasons": [
+        "ILLEGAL_3_CONSONANTS:rhm"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 16,
+          "folio": "f.13v-14r",
+          "raw": "herhmin",
+          "context": "[margin:] 盟誓于鬼神也; Jurar perjurar. blasphemar. ^ gūi non herhmin cui lyemple d'un mechant prince k 29 p 41 咒 ^ "
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_Leiden",
+      "raw_token": "imptori",
+      "normalized_base": "imptori",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 70,
+      "suggested_check": "",
+      "reasons": [
+        "ILLEGAL_3_CONSONANTS:mpt"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 9,
+          "folio": "f.6v-7r",
+          "raw": "imptori",
+          "context": "papel muy gruesso. v. literæ litteræ quas scribunt reges imptori bumut 39 l 29"
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_Leiden",
+      "raw_token": "inprouiso",
+      "normalized_base": "inprouiso",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 70,
+      "suggested_check": "",
+      "reasons": [
+        "ILLEGAL_3_CONSONANTS:npr"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 146,
+          "folio": "f. 142v-143r",
+          "raw": "inprouiso",
+          "context": "vista dañada. no ver abiertos los ojos ~ jên de inprouiso sin pensar."
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_Leiden",
+      "raw_token": "juncta",
+      "normalized_base": "juncta",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 70,
+      "suggested_check": "",
+      "reasons": [
+        "ILLEGAL_3_CONSONANTS:nct"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 48,
+          "folio": "f. 45v-46r",
+          "raw": "juncta",
+          "context": "~ 哉 quo velis simul juncta magnam vim et energiam habent ad commovendū animum L 29 f 23 l 1. ~ hūng tener gran"
+        }
+      ]
+    },
+    {
+      "book": "B09_Diaz_1643_Leiden",
+      "raw_token": "kungfu",
+      "normalized_base": "kungfu",
+      "book_freq": 1,
+      "corpus_freq": 1,
+      "severity_score": 70,
+      "suggested_check": "",
+      "reasons": [
+        "ILLEGAL_3_CONSONANTS:ngf"
+      ],
+      "sample_occurrences": [
+        {
+          "pdf_page": 17,
+          "folio": "f.14v-15r",
+          "raw": "kungfu",
+          "context": "vŷ ^ hijo. ^ sūn hijos y nietos ^ gày ^ amar como a hijo ^ sīe descanso ^ pepita ut de melon ^ xî des de la on"
+        }
+      ]
+    }
+  ]
+}
