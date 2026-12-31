@@ -6,11 +6,11 @@ corpus files committed in this repository (1592–1838).
 ## Summary
 
 - **Schema version**: `2.0.0`
-- **Books indexed**: `18`
+- **Books indexed**: `19`
 - **Year span**: `1592-1838`
-- **Source files**: `1129`
-- **Total pages indexed**: `5691`
-- **Total searchable records**: `106756`
+- **Source files**: `1130`
+- **Total pages indexed**: `5753`
+- **Total searchable records**: `107308`
 - **Wave 8 overlay patches active**: `339` (`342` overlaid records)
 - **Canonical section taxonomy**: `docs/qa_cross_audit/section_type_taxonomy.json` (8 canonical categories)
 - **DHS v2 M4 & Tone-Lock**: `3957` matched DHS records, `44` specialist-adjudicated records, `20373` tone-decoded DHS records (`APPROVED_LOCKED_20261223`)
@@ -31,6 +31,7 @@ corpus files committed in this repository (1592–1838).
 | `17_BNE_MSS6040` | c. 1592 | Chinese-Spanish | 1 | 315 | 4122 | 《明心宝鉴》汉西对译 Beng Sim Po Cam (Juan Cobo, BNE MSS/6040) |
 | `21_ONB_Sin282A_131DA152` | 1606 | Chinese-Hokkien-Spanish | 1 | 559 | 5201 | 《新刊僚氏正教便览》 Memorial de la vida christiana en lengua china (Domingo de Nieva, ONB Sin 282-A) |
 | `B02_ONB_101F7281` | 1607 | Chinese-Hokkien-Spanish | 1 | 677 | 6273 | 《新刊格物穷理便览》 Símbolo de la fe en lengua y letra china (Tomás Mayor, ONB 101.F.7281) |
+| `B03_BAV_RiservaV73_1593` | 1593 | Chinese-Hokkien-Spanish | 1 | 62 | 552 | 1593 汉文《基督教教義》(Doctrina Christiana en letra y lengua China, BAV Riserva.V.73) |
 | `B05_AUST_Tomo214Bis` | 17th-19th c. | Spanish-Hokkien | 1 | 10 | 476 | Vocabulario Español-Chino del dialecto de Emuy con letras romanas (AUST Tomo 214 Bis) |
 | `B06_AUST_Tomo216` | 17th-19th c. | Hokkien-Spanish | 1 | 20 | 2006 | Vocabulario Chino-Español del dialecto de Emuy (AUST Tomo 216) |
 | `B08_Bayer_1730_v1` | 1730 | Latin-Chinese-Hokkien | 1 | 402 | 11729 | Museum Sinicum, Vol. 1 (T. S. Bayer, St. Petersburg) |

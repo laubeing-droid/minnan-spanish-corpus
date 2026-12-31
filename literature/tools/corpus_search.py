@@ -251,6 +251,15 @@ CORPUS_REGISTRY: Tuple[BookSpec, ...] = (
         aliases=("B02", "Gewu"),
     ),
     BookSpec(
+        book_id="B03_BAV_RiservaV73_1593",
+        title="1593 汉文《基督教教義》(Doctrina Christiana en letra y lengua China, BAV Riserva.V.73)",
+        year=1593,
+        year_display="1593",
+        language_scope="Chinese-Hokkien-Spanish",
+        glob_patterns=("literature/workspace_ext_b03_doctrina1593/B03_Doctrina_1593_full.jsonl",),
+        aliases=("B03", "Doctrina_1593", "BAV_RiservaV73"),
+    ),
+    BookSpec(
         book_id="B05_AUST_Tomo214Bis",
         title="Vocabulario Español-Chino del dialecto de Emuy con letras romanas (AUST Tomo 214 Bis)",
         year=1650,
@@ -866,6 +875,23 @@ BOOK_BIBLIO_META: Dict[str, Dict[str, Any]] = {
         "chicago_place": "Binondo, Manila",
         "institution": "Österreichische Nationalbibliothek (ÖNB), Vienna",
         "shelfmark": "101.F.7281",
+        "is_print": True,
+    },
+    "B03_BAV_RiservaV73_1593": {
+        "bib_key": "doctrina1593",
+        "entry_type": "book",
+        "bib_author": "{Dominican Missionaries in Manila (Keng Yong press)}",
+        "bib_title": "{Doctrina Christiana en letra y lengua China (1593 汉文《基督教教義》)}",
+        "bib_year": "1593",
+        "bib_address": "Manila (Pari\\'an)",
+        "bib_howpublished": "Biblioteca Apostolica Vaticana (via 1951 UST Press facsimile); Shelfmark: BAV Riserva.V.73",
+        "bib_note": "Biblioteca Apostolica Vaticana Riserva.V.73 (via 1951 UST Press facsimile); earliest surviving Hokkien vernacular Catholic catechism woodblock print (62 pages). Shelfmark: BAV Riserva.V.73.",
+        "chicago_author": "Dominican Missionaries in Manila (Keng Yong press)",
+        "chicago_title": "Doctrina Christiana en letra y lengua China (1593 汉文《基督教教義》)",
+        "chicago_year": "1593",
+        "chicago_place": "Manila (Parián)",
+        "institution": "Biblioteca Apostolica Vaticana (via 1951 UST Press facsimile)",
+        "shelfmark": "BAV Riserva.V.73",
         "is_print": True,
     },
     "B05_AUST_Tomo214Bis": {
@@ -2107,6 +2133,7 @@ def extract_page_records(
     for key_name, prefix in (
         ("diplomatic_hanzi_lines", "hanzi_line"),
         ("hanzi_lines", "hanzi_line"),
+        ("hanzi_cols", "hanzi_col"),
     ):
         for idx, line in enumerate(page.get(key_name) or [], start=1):
             s = _clean_str(line)

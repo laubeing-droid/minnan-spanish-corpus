@@ -2,9 +2,9 @@
 
 [简体中文](README.md) | [English](README.en.md) | [Español](README.es.md)
 
-本库整理 **1592–1838 年**早期闽南语与西班牙语、拉丁语、明清官话及早期英语接触历史文献，现已完成 **18 部典籍全量封存（5,691 物理页、106,756 条可检索记录、411,525 汉字字符）** 与 **Items 1–16 宏大发布（Grand Release）**。全库坚持外交原稿零改动封存与非破坏性 **Wave 8A+8B Overlay 精修层（339 条高清视觉复核补丁）** 分离架构，并建成八大规范结构栏目分类法、物理隔离的 **17 世纪西/拉→现代白话中文派生译注层（52,304 条）**、**4 项计量语言学实证审计**、**4 大专题历史数据库**、**全库检索引擎 v2**、**零外部 CDN 本地离线研究工作台**、**CLDF 1.2 + TEI P5 XML 国际开放科学数据包**与 **5 篇可投稿学术论文**。
+本库整理 **1592–1838 年**早期闽南语与西班牙语、拉丁语、明清官话及早期英语接触历史文献，现已完成 **19 部典籍全量封存（5,753 物理页、107,308 条可检索记录，含 1593 年梵蒂冈孤本 `B03`《基督教教义》）** 与 **Items 1–16 宏大发布（Grand Release）**。全库坚持外交原稿零改动封存与非破坏性 **Wave 8A+8B Overlay 精修层（339 条高清视觉复核补丁）** 分离架构，提供开箱即读的 **[19 部人类直接阅读版 Markdown（`reading_editions/`）](reading_editions/README.md)**，并建成八大规范结构栏目分类法、物理隔离的 **17 世纪西/拉→现代白话中文派生译注层（52,304 条）**、**4 项计量语言学实证审计**、**4 大专题历史数据库**、**全库检索引擎 v2**、**零外部 CDN 本地离线研究工作台**、**CLDF 1.2 + TEI P5 XML 国际开放科学数据包**与 **5 篇可投稿学术论文**。
 
-**文档导航**：[总交付清单 2026-12-27（Items 1–16 SHA-256）](docs/DELIVERABLES_MASTER_CATALOG_20261227.md) · [底本总清单 2026-12-26（18书 SHA-256）](docs/DELIVERABLES_MASTER_CATALOG_20261226.md) · [全库索引](corpus_index/CORPUS_INDEX_README.md) · [Wave 8A+8B 精修报告（339 补丁）](docs/qa_cross_audit/WAVE8_REFINEMENT_REPORT.md) · [八大规范栏目分类法](docs/qa_cross_audit/SECTION_TYPE_TAXONOMY.md) · [白话派生译注层](derived_layers/spanish_latin_zh_glosses/README.md) · [学术对勘版](docs/comparative_editions/) · [实证审计（AUDIT_01–04）](docs/empirical_audits/) · [专题数据库（DB_01–04）](docs/thematic_databases/) · [学术论文（PAPER_01–05）](docs/papers/) · [CLDF 1.2](exports/cldf/README.md) · [TEI P5 XML](exports/tei/README.md)
+**一键直达**：**[19 部人类直接阅读版 `.md`（`reading_editions/`）](reading_editions/README.md)** · [总交付清单 2026-12-27（Items 1–16 SHA-256）](docs/DELIVERABLES_MASTER_CATALOG_20261227.md) · [底本总清单 2026-12-26（SHA-256）](docs/DELIVERABLES_MASTER_CATALOG_20261226.md) · [全库索引](corpus_index/CORPUS_INDEX_README.md) · [Wave 8A+8B 精修报告（339 补丁）](docs/qa_cross_audit/WAVE8_REFINEMENT_REPORT.md) · [八大规范栏目分类法](docs/qa_cross_audit/SECTION_TYPE_TAXONOMY.md) · [白话派生译注层](derived_layers/spanish_latin_zh_glosses/README.md) · [学术对勘版](docs/comparative_editions/) · [实证审计（AUDIT_01–04）](docs/empirical_audits/) · [专题数据库（DB_01–04）](docs/thematic_databases/) · [学术论文（PAPER_01–05）](docs/papers/) · [投稿包（DOCX/LaTeX）](docs/papers/submission_packages/) · [CLDF 1.2](exports/cldf/README.md) · [TEI P5 XML](exports/tei/README.md)
 **核心参考**：[方法论](docs/METHODOLOGY.md) · [数据字典](docs/DATA_SCHEMA.md) · [22源总目](docs/SOURCES.md) · [校对手册](docs/COLLATION_GUIDE.md) · [扩展书目 REF-INDEX_08](docs/bibliography_indices/REF-INDEX_08_EXT_B02_B08_B09_B10_B12.md) · [实际意义](docs/SIGNIFICANCE.md) · [历史背景](docs/HISTORICAL_BACKGROUND.md) · [项目历史](docs/PROJECT_HISTORY.md) · [使用方法](docs/USAGE.md) · [更新日志](CHANGELOG.md)
 **治理与方法**：[范围与局限声明](docs/SCOPE_AND_LIMITS.md) · [四账制度](docs/LEDGERS.md) · [声调几何图鉴](docs/TONE_MARKS.md) · [工程经验教训](docs/LESSONS.md) · [RSI 记录（2026-12-27 · Items 1–16 闭环）](docs/rsi_records/RSI-20261227-01_ITEMS1_16_MEGA_ZERG_CLOSURE.md) · [RSI 记录（2026-12-26）](docs/rsi_records/RSI-20261226-01_MEGA_SWARM_AND_CROSS_AUDIT.md) · [门禁修订协议](docs/GATE_AMENDMENT_PROTOCOL.md) · [入门书目](docs/BIBLIOGRAPHY.md) · [术语表](docs/GLOSSARY.md) · [贡献指南](CONTRIBUTING.md)
 **Agent 检索与引用**：[使用入口 / Agent guide](docs/AGENT_GUIDE.md) · [方法论姊妹库：《一种闽南文史的未来》](https://github.com/laubeing-droid/minnan-historiography-book)
@@ -12,11 +12,81 @@
 
 ---
 
+## 0. 快速导航：仓库全景文件树 & 19 部典籍一键直达
+
+> **想直接用肉眼通读每一部古籍转写？** 请直接打开顶层目录 **[`reading_editions/`](reading_editions/README.md)**（19 部按年代排序的 Markdown 阅读版，共 `9.70 MB`，GitHub / VS Code / Obsidian 点开即读）。
+> **想跑脚本、做批量检索或校验哈希？** 原始封存机读底本（`.jsonl` / `.json`）位于 `literature/workspace_*/`。
+
+### 0.1 仓库全景文件树（Visual Repository File Tree）
+
+```text
+minnan-spanish-corpus/
+├── reading_editions/                     # 【人类直接阅读版】19 部古籍按年代排列的 Markdown（点开即读！）
+│   ├── README.md                         #   19 书阅读版总目（年代、馆藏、页数、记录数、底本对照）
+│   ├── 01_1592_明心宝鉴_Mingxin_Baojian.md
+│   ├── 02_1593_B03_基督教教义_Doctrina_Christiana.md   # ★ 第 19 部：1593 梵蒂冈孤本 BAV Riserva V.73
+│   ├── ...                               #   （03–18 按年代顺排）
+│   └── 19_1838_B12_戴尔漳州话词汇_Dyer_1838.md
+│
+├── literature/
+│   ├── workspace_m2_dhs834/              # 【机器封存底本】DHS 西班牙—华语辞典（1,103 页 blind_read_p*.json + v2 M4）
+│   ├── workspace_p2_*/                   # 【机器封存底本】Phase 2 核心 8 书（明心宝鉴/实录/便览/罗马本/巴黎本/UB/HAB/Tomo211）
+│   ├── workspace_ext_*/                  # 【机器封存底本】扩展 10 书（含 B03 基督教教义 / B02 格物 / B05-B12）
+│   └── tools/                            # 【确定性工具链】build_reading_editions.py / corpus_search.py / 离线工作台 / 导出器
+│
+├── docs/
+│   ├── papers/                           # 【5 篇可投稿学术论文】PAPER_01–05.md + 审稿审计（reviews/）
+│   │   └── submission_packages/          # 【出版级投稿包】三线表 Word (.docx) + XeLaTeX (.tex/.bib)
+│   ├── empirical_audits/                 # 【4 项计量语言学实证审计】AUDIT_01–04（.md + .json）
+│   ├── thematic_databases/               # 【4 大专题历史数据库】DB_01–04（含 17,896 词头多表 .xlsx 辞典）
+│   ├── comparative_editions/             # 【3 部学术对勘版】Angelica×BnF / Díaz 双抄本 / 马尼拉三部曲
+│   ├── qa_cross_audit/                   # 【Wave 8A+8B 精校层】wave8_overlay_patches.jsonl（339 补丁）+ 八大栏目分类法
+│   └── bibliography_indices/             # 【学术书目索引】REF-INDEX_01–08
+│
+├── derived_layers/
+│   └── spanish_latin_zh_glosses/         # 【物理隔离白话译注层】12 册西/拉文献 52,304 条现代白话中文导读
+│
+├── exports/
+│   ├── cldf/                             # 【国际开放科学 CLDF 1.2】90,408 词形 / 6 语种 / sources.bib
+│   └── tei/                              # 【国际开放科学 TEI P5 XML】19 份标准 XML（内嵌 Wave 8 校勘装置）
+│
+├── corpus_index/                         # 全库只读索引清单（corpus_manifest.json）
+└── tests/                                # 全套自动化单测（含 test_reading_editions.py）
+```
+
+### 0.2 19 部典籍一键直达表（人类阅读版 `.md` × 机器封存底本 `.jsonl`）
+
+| # | 年代 | 典籍名称 | 馆藏索书号 | 页数 | 【人类直接阅读版 `.md`】 | 【机器封存底本 `.jsonl` / `.json`】 |
+| :---: | :---: | --- | --- | ---: | --- | --- |
+| 01 | c. 1592 | 《明心宝鉴》汉西对译 | BNE MSS/6040 | 315 | [01_明心宝鉴.md](reading_editions/01_1592_明心宝鉴_Mingxin_Baojian.md) | [diplomatic_17_BNE_MSS6040.jsonl](literature/workspace_p2_cobo_mingxin/diplomatic_17_BNE_MSS6040.jsonl) |
+| 02 | **1593** | **《基督教教义》（`B03` 新入库）** | **BAV Riserva V.73** | **62** | **[02_B03_基督教教义.md](reading_editions/02_1593_B03_基督教教义_Doctrina_Christiana.md)** | **[B03_Doctrina_1593_full.jsonl](literature/workspace_ext_b03_doctrina1593/B03_Doctrina_1593_full.jsonl)** |
+| 03 | 1593 | 《无极天主正教真传实录》 | BNE R/33396 | 164 | [03_真传实录.md](reading_editions/03_1593_无极天主正教真传实录_Shilu.md) | [diplomatic_18_BNE_R33396.jsonl](literature/workspace_p2_cobo_shilu/diplomatic_18_BNE_R33396.jsonl) |
+| 04 | 1604 | 《华语—西班牙语辞典》（罗马本） | Angelica Ms. 60 | 169 | [04_罗马安杰利卡辞典.md](reading_editions/04_1604_罗马安杰利卡辞典_Angelica_Ms60.md) | [workspace_p2_angelica60/](literature/workspace_p2_angelica60/) |
+| 05 | 1604 | 《华语—西班牙语辞典》（巴黎本） | BnF Chinois 9276 | 178 | [05_巴黎国家图书馆辞典.md](reading_editions/05_1604_巴黎国家图书馆辞典_BnF_Chinois9276.md) | [workspace_p2_bnf9276/](literature/workspace_p2_bnf9276/) |
+| 06 | 1606 | 《新刊僚氏正教便览》 | ÖNB Sin 282-A | 559 | [06_正教便览.md](reading_editions/06_1606_新刊僚氏正教便览_Bianlan.md) | [diplomatic_21_ONB_Sin282A_131DA152.jsonl](literature/workspace_p2_onb_bianlan/diplomatic_21_ONB_Sin282A_131DA152.jsonl) |
+| 07 | 1607 | 《新刊格物穷理便览》（`B02`） | ÖNB 101.F.7281 | 677 | [07_B02_格物穷理便览.md](reading_editions/07_1607_B02_新刊格物穷理便览_Gewu.md) | [diplomatic_B02_ONB_101F7281_677p.jsonl](literature/workspace_ext_b02_gewu/diplomatic_B02_ONB_101F7281_677p.jsonl) |
+| 08 | c. 1620 | 《漳州话语法》（巴塞罗那本） | UB Ms. 1027 | 122 | [08_巴塞罗那闽南语语法.md](reading_editions/08_1620_巴塞罗那闽南语语法_UB_Ms1027.md) | [workspace_p2_ub1027/](literature/workspace_p2_ub1027/) |
+| 09 | c. 1626 | 《西班牙—华语辞典》（DHS） | AUST Tomo 215 | 1,103 | [09_西班牙华语辞典_DHS.md](reading_editions/09_1626_西班牙华语辞典_DHS.md) | [workspace_m2_dhs834/](literature/workspace_m2_dhs834/) |
+| 10 | c. 1600s | 《沃尔芬比特尔唐人手稿》14 册 | HAB 91.2 Extrav 01–14 | 461 | [10_HAB唐人手稿14册.md](reading_editions/10_1600s_沃尔芬比特尔唐人手稿14册_HAB_14vols.md) | [workspace_p2_hab/](literature/workspace_p2_hab/) |
+| 11 | 1643 | 《迪亚斯官话辞典》（莱顿本 `B09`） | Leiden Acad. 229 | 251 | [11_B09_迪亚斯莱顿本.md](reading_editions/11_1643_B09_迪亚斯官话辞典_莱顿本_Diaz_Leiden.md) | [diplomatic_B09_Diaz_1643_Leiden_251p.jsonl](literature/workspace_ext_b09_diaz_leiden/diplomatic_B09_Diaz_1643_Leiden_251p.jsonl) |
+| 12 | 1643 | 《迪亚斯官话辞典》（柏林本 `B09`） | SBB Ms. Sin. 13 | 612 | [12_B09_迪亚斯柏林本.md](reading_editions/12_1643_B09_迪亚斯官话辞典_柏林本_Diaz_SBB.md) | [diplomatic_B09_Diaz_1643_SBB_612p.jsonl](literature/workspace_ext_b09_diaz_sbb/diplomatic_B09_Diaz_1643_SBB_612p.jsonl) |
+| 13 | 1703 | 《华语官话语法》（万济国 `B10`） | Canton 1703 Print | 147 | [13_B10_万济国官话语法.md](reading_editions/13_1703_B10_万济国官话语法_Varo_1703.md) | [diplomatic_B10_Varo_1703_147p.jsonl](literature/workspace_ext_b10_varo1703/diplomatic_B10_Varo_1703_147p.jsonl) |
+| 14 | c. 1716 | 《马尼拉闽南语语法与教理残本》 | AUST Tomo 211 | 10 | [14_马尼拉闽南语语法残本.md](reading_editions/14_1716_马尼拉闽南语语法残本_AUST_Tomo211.md) | [workspace_p2_aust211/](literature/workspace_p2_aust211/) |
+| 15 | 17–19c | 《厦门话西汉辞典样页》（`B05`） | AUST Tomo 214 Bis | 10 | [15_B05_厦门话西汉辞典样页.md](reading_editions/15_1700s_B05_厦门话西汉辞典样页_AUST_Tomo214Bis.md) | [diplomatic_B05_AUST_Tomo214Bis_10p.jsonl](literature/workspace_ext_b05_aust214bis/diplomatic_B05_AUST_Tomo214Bis_10p.jsonl) |
+| 16 | 17–19c | 《闽粤汉西辞典样页》（`B06`） | AUST Tomo 216 | 20 | [16_B06_闽粤汉西辞典样页.md](reading_editions/16_1700s_B06_闽粤汉西辞典样页_AUST_Tomo216.md) | [diplomatic_B06_AUST_Tomo216_20p.jsonl](literature/workspace_ext_b06_aust216/diplomatic_B06_AUST_Tomo216_20p.jsonl) |
+| 17 | 1730 | 《中国博物志》卷一（拜尔 `B08`） | St. Petersburg 1730 v1 | 402 | [17_B08_拜尔博物志卷一.md](reading_editions/17_1730_B08_拜尔中国博物志_卷一_Bayer_v1.md) | [diplomatic_B08_Bayer_1730_v1_402p.jsonl](literature/workspace_ext_b08_bayer1730/diplomatic_B08_Bayer_1730_v1_402p.jsonl) |
+| 18 | 1730 | 《中国博物志》卷二（拜尔 `B08`） | St. Petersburg 1730 v2 | 410 | [18_B08_拜尔博物志卷二.md](reading_editions/18_1730_B08_拜尔中国博物志_卷二_Bayer_v2.md) | [diplomatic_B08_Bayer_1730_v2_410p.jsonl](literature/workspace_ext_b08_bayer1730/diplomatic_B08_Bayer_1730_v2_410p.jsonl) |
+| 19 | 1838 | 《漳州话词汇与声调论》（戴尔 `B12`） | Malacca 1838 Print | 81 | [19_B12_戴尔漳州话词汇.md](reading_editions/19_1838_B12_戴尔漳州话词汇_Dyer_1838.md) | [diplomatic_B12_Dyer_1838_81p.jsonl](literature/workspace_ext_b12_dyer1838/diplomatic_B12_Dyer_1838_81p.jsonl) |
+
+> **合计**：**19 部封存典籍** · **5,753 物理页** · **107,308 条记录**（可运行 `python -X utf8 literature/tools/build_reading_editions.py` 随时从封存底本确定性重算全部 19 份 `.md` 阅读版）。
+
+---
+
 ## 1. 研究什么
 
 明末至清中叶（1592–1838 年），马尼拉多明我会传教士及后续欧洲汉学家在与闽南语华人（Sangleys）及明清官话社群的接触中，留下了辞书、语法、教理问答、汉西译著、拉丁汉学专著与民间契约书信。这批材料是重建早期漳州系闽南语、明清官话语音与中西文化交流史的一手证据。
 
-本库包含 **Phase 1–2 核心 22 份来源 PDF（9 条书组线，8 部主典籍）** 与 **Wave 5/6 扩展典籍（10 部，1607–1838）**，共计 **18 部封存典籍、5,691 物理页**（完整 SHA-256、字符数与 QA 差异率总账见 [总交付清单](docs/DELIVERABLES_MASTER_CATALOG_20261226.md)）：
+本库包含 **Phase 1–2 核心 22 份来源 PDF（9 条书组线，9 部主典籍）** 与 **Wave 5/6 + B03 扩展典籍（10 部，1593–1838）**，共计 **19 部封存典籍、5,753 物理页**（完整 SHA-256、字符数与 QA 差异率总账见 [总交付清单](docs/DELIVERABLES_MASTER_CATALOG_20261226.md) 与 [`B03_SEAL_RECEIPT.md`](literature/workspace_ext_b03_doctrina1593/B03_SEAL_RECEIPT.md)）：
 
 ### 1.1 核心 22 源书组线（Phase 1–2，1592–c.1720）
 
@@ -32,10 +102,11 @@
 | 8 | 《新刊僚氏正教便览》 | ÖNB Sin 282-A (`131DA152`) | 559 / 580 |
 | 9 | 《漳州话天主教教理问答 / 生理人语法》残页 | AUST Tomo 211 | 10 / 10 |
 
-### 1.2 Wave 5/6 扩展典籍（10 部，1607–1838，合计 2,610 页）
+### 1.2 扩展典籍（10 部，1593–1838，合计 2,672 页）
 
 | 书目编号 | 文献 | 年代 | 语种范围 | 封存页数 |
 | --- | --- | ---: | --- | ---: |
+| `B03_BAV_RiservaV73_1593` | 《基督教教义》*Doctrina Christiana en letra y lengua China* (Manila: Keng Yong, BAV Riserva V.73) | 1593 | 闽—汉—西 | 62 |
 | `B02_ONB_101F7281` | 《新刊格物穷理便览》*Símbolo de la fe* (Tomás Mayor, ÖNB) | 1607 | 汉—闽—西 | 677 |
 | `B05_AUST_Tomo214Bis` | *Vocabulario Español-Chino del dialecto de Emuy* (AUST Tomo 214 Bis) | 17–19c | 西—闽 | 10 |
 | `B06_AUST_Tomo216` | *Vocabulario Chino-Español del dialecto de Emuy* (AUST Tomo 216) | 17–19c | 闽—西 | 20 |
@@ -79,6 +150,7 @@ DHS 四栏分别记录西班牙语词头（L）、汉字（H）、闽南语原�
 
 | 路径 | 内容 |
 | --- | --- |
+| `reading_editions/` | **19 部历史典籍人类直接阅读版 Markdown（`.md`）**与按年代总目 [`reading_editions/README.md`](reading_editions/README.md)（共 5,753 页、107,308 条、9.70 MB，非破坏性标注 Wave 8 精校与白话导读） |
 | `corpus_index/` | 全库只读索引清单 `corpus_manifest.json`（`schema_version 2.0.0`，18 书 / 5,691 页 / 106,756 条 / 339 覆层 / DHS M4 & 声调解码）与 `CORPUS_INDEX_README.md` |
 | `docs/DELIVERABLES_MASTER_CATALOG_20261227.md` | Wave 10–14 Items 1–16 全部交付物实测字节数与 SHA-256 总账（衔接 [`2026-12-26`](docs/DELIVERABLES_MASTER_CATALOG_20261226.md) 18 书底本总账） |
 | `docs/qa_cross_audit/` | Wave 7 六环雷达（`LOOP1`–`LOOP6`）、ÖNB 21 页定位器、Wave 8A+8B 精修补丁 `wave8_overlay_patches.jsonl`（339 条）、精修报告及八大规范栏目分类法 `section_type_taxonomy.json`（268 标签） |

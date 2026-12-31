@@ -19,3 +19,12 @@
 ## 浏览器核查备注（BNE）
 - 西班牙国家图书馆（BNE）旧版入口 `bdh-rd.bne.es/viewer.vm?id=0000058860` 自动跳转至新版 `bnedigital.bne.es/bd/card?oid=0000058860&site=bdh` 后返回 `404 NOT FOUND`（系馆方门户迁移断链）。
 - 经新版门户检索定位真实 UUID 永久入口：`17_BNE_MSS6040` 为 `https://bnedigital.bne.es/bd/es/card?id=e88f7e13-b197-4cf9-8c23-8eacad953075`（viewer `https://bnedigital.bne.es/bd/es/viewer?id=e88f7e13-b197-4cf9-8c23-8eacad953075`）；`18_BNE_R33396` 为 `https://bnedigital.bne.es/bd/es/card?id=0160187c-9d9b-4f34-84d6-bc03fd310c69`（viewer `https://bnedigital.bne.es/bd/es/viewer?id=0160187c-9d9b-4f34-84d6-bc03fd310c69`）。两书官网标准派生档清晰度与本地原件（`17_BNE_MSS6040` `1418×1909` px / 207.9 MB，`18_BNE_R33396` `1517×2094` px / 40.2 MB）一致，维持本地原件不替换。
+
+## 2026-12-31 进展增补（B03 替代闭环与后续优先级更新）
+
+- **B03（梵蒂冈 `BAV Riserva.V.73` — 全卷付费复拍暂缓）**：已通过官方 OCLC CONTENTdm IIIF（`section7:39880`）合法获取 1951 年 UST Press 完整 266 页影印版 PDF（`38,071,673` 字节，SHA-256 `55fd6f4365aceac47fe12b463ced3fdfebf1f7610d6e39dcfdf683c577d0e921`；IIIF Manifest `244,309` 字节，SHA-256 `8339dbddaf8b7158d84b17824ad54a8f8a8c9f2993889248e328867f7c779666`）。1593 年原版全 62 面木刻已完成盲读封箱（`B03_Doctrina_1593_full.jsonl`，546 行、7,439 汉字，盲读复核差异率仅 `0.58%`），且**零水印遮挡**，仅 `f.11v` / `f.30v` 两叶共 7 处残字记入 `B03_VATICAN_SPOT_CHECK_LIST.md`。原外联申请项下全卷梵蒂冈复拍费**正式暂缓**，仅保留 2 叶精准抽检备选。
+- **B01（British Library `Add. MS 25317`）**：2026-12-31 复核大英图书馆仍未数字化；EMHo 数字化项目持续至 **2027 年 6 月**（`https://gams.uni-graz.at/emho`）。
+- **B04（APAF Valladolid）**：2026-12-31 复核台湾清华大学出版社 2025 年纸本出版 340 页、无电子版（`https://thup.site.nthu.edu.tw/p/406-1210-301960,r764.php?Lang=zh-tw`）；继续待 APAF 回复。
+- **B05 / B06（AUST Manila）**：2026-12-31 复核官方数字馆仍仅开放 10 页 / 20 页样页，继续待节后人工回复。
+- **B07（University of Glasgow `MS Hunter 175`）**：2026-12-31 复核已定位格拉斯哥大学编目 PDF（`https://eprints.gla.ac.uk/163266/2/163266.pdf#page=31`），无公开影像，继续待馆方回复。
+- **B13（#1 下一顺位优先目标 — 国内合法影印丛书渠道）**：Elihu Doty 1853《翻譯英華廈腔語彙》优先循国内影印再版获取：① 福建人民出版社 2020 第 13 册（`https://ci.nii.ac.jp/ncid/BC08903420`）；② 商务印书馆 2024 第 77 卷（`https://ci.nii.ac.jp/ncid/BD14245770`）；③ 商务印书馆 2022 第二辑（`https://www.cp.com.cn/book/5bdd3743-7.html`）。

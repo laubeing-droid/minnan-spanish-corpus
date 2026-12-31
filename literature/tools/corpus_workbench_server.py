@@ -296,6 +296,7 @@ def fold_hanzi(text: str) -> str:
 #   - "300dpi":   `<subdir>/pdf_{page:04d}_300dpi.png` (fallback `pdf_{page:04d}.png`)
 #   - "hab_vol":  `<subdir>/p{page:02d}.png` or `p{page:03d}.png` or `p{page:04d}.png`
 #   - "pdf4":     `<subdir>/pdf_{page:04d}.png`
+#   - "page4":    `<subdir>/page_{page:04d}.png`
 SOURCE_TILE_MAP: Dict[str, Tuple[str, str]] = {
     "01_DHS_Hispanico_Sinicum": ("01_DHS", "dhs"),
     "01_DHS": ("01_DHS", "dhs"),
@@ -308,6 +309,7 @@ SOURCE_TILE_MAP: Dict[str, Tuple[str, str]] = {
     "21_ONB_131DA152": ("21_ONB_131DA152", "pdf4"),
     "22_AUST_Tomo211": ("22_AUST_Tomo211", "300dpi"),
     "B02_ONB_101F7281": ("ext_B02_ONB_101F7281", "pdf4"),
+    "B03_BAV_RiservaV73_1593": ("ext_B03_Doctrina1593", "page4"),
     "B05_AUST_Tomo214Bis": ("ext_B05_AUST214Bis", "pdf4"),
     "B06_AUST_Tomo216": ("ext_B06_AUST216", "pdf4"),
     "B08_Bayer_1730_v1": ("ext_B08_Bayer1730_v1", "pdf4"),
@@ -372,6 +374,8 @@ def resolve_tile_path(
             target_dir / f"p{page:04d}.png",
             target_dir / f"pdf_{page:04d}.png",
         ])
+    elif kind == "page4":
+        candidates.append(target_dir / f"page_{page:04d}.png")
     else:
         candidates.append(target_dir / f"pdf_{page:04d}.png")
 
@@ -395,6 +399,7 @@ def _scan_available_tiles(tiles_root: Path) -> Dict[str, set[int]]:
     if not tiles_root.exists():
         return available
     pdf_re = re.compile(r"^pdf_(\d{4})(?:_300dpi)?\.png$", re.IGNORECASE)
+    page_re = re.compile(r"^page_(\d{4})\.png$", re.IGNORECASE)
     hab_re = re.compile(r"^p(\d{2,4})\.png$", re.IGNORECASE)
     dhs_dir_re = re.compile(r"^page_(\d{4})$", re.IGNORECASE)
 
@@ -421,6 +426,10 @@ def _scan_available_tiles(tiles_root: Path) -> Dict[str, set[int]]:
                                         pages.add(pnum)
                             elif kind == "hab_vol" and entry.is_file():
                                 m = hab_re.match(name) or pdf_re.match(name)
+                                if m:
+                                    pages.add(int(m.group(1)))
+                            elif kind == "page4" and entry.is_file():
+                                m = page_re.match(name)
                                 if m:
                                     pages.add(int(m.group(1)))
                             elif entry.is_file():
@@ -845,7 +854,7 @@ class CorpusWorkbenchBackend:
         return {
             "schema_version": SERVER_SCHEMA_VERSION,
             "year_span": self.manifest.get("year_span", "1592-1838"),
-            "book_count": int(self.manifest.get("book_count", 18)),
+            "book_count": int(self.manifest.get("book_count", 19)),
             "total_source_files": int(self.manifest.get("total_source_files", 0)),
             "total_pages_indexed": int(self.manifest.get("total_pages_indexed", 0)),
             "total_records_indexed": int(self.manifest.get("total_records_indexed", 0)),

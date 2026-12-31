@@ -322,6 +322,21 @@ SOURCE_BIBS: Dict[str, SourceBibSpec] = {
         primary_lang_id="nan-x-manila-16c",
         note="ONB Vienna 101.F.7281; third volume of the Manila Pedro de Vera Chinese woodblock trilogy (677 pages).",
     ),
+    "B03_BAV_RiservaV73_1593": SourceBibSpec(
+        book_id="B03_BAV_RiservaV73_1593",
+        bib_key="doctrina1593",
+        entry_type="book",
+        author="{Dominican Missionaries in Manila (Keng Yong press)}",
+        title="{Doctrina Christiana en letra y lengua China (1593 汉文《基督教教義》)}",
+        year="1593",
+        year_sort=1593,
+        institution="Biblioteca Apostolica Vaticana (via 1951 UST Press facsimile)",
+        shelfmark="BAV Riserva.V.73",
+        place="Manila (Pari\\'an)",
+        medium="Xylographic woodblock print (Keng Yong press, Pari\\'an of Manila)",
+        primary_lang_id="nan-x-manila-16c",
+        note="Biblioteca Apostolica Vaticana Riserva.V.73 (via 1951 UST Press facsimile); earliest surviving Hokkien vernacular Catholic catechism woodblock print (62 pages).",
+    ),
     "B05_AUST_Tomo214Bis": SourceBibSpec(
         book_id="B05_AUST_Tomo214Bis",
         bib_key="aust214bis",
@@ -1276,10 +1291,10 @@ def render_csv_text(fieldnames: Sequence[str], rows: Sequence[Dict[str, str]]) -
 
 
 def render_sources_bib(manifest: Dict[str, Any]) -> str:
-    """Render clean, valid BibTeX for all 18 primary sources with archival shelfmarks."""
+    """Render clean, valid BibTeX for all primary sources with archival shelfmarks."""
     manifest_by_id = {b["book_id"]: b for b in manifest.get("books", [])}
     blocks: List[str] = [
-        "% BibTeX bibliography for minnan-spanish-corpus (18 sealed historical sources, 1592-1838)",
+        f"% BibTeX bibliography for minnan-spanish-corpus ({len(cs.CORPUS_REGISTRY)} sealed historical sources, 1592-1838)",
         "% Auto-generated deterministically by literature/tools/export_cldf_tei.py",
         "",
     ]
@@ -1325,7 +1340,7 @@ def build_cldf_metadata(manifest: Dict[str, Any], form_count: int, param_count: 
         "dc:title": "minnan-spanish-corpus (1592-1838): Early Minnan-Spanish, Guanhua Mandarin, and Neo-Latin CLDF Dataset",
         "dc:description": (
             f"Cross-Linguistic Data Formats (CLDF 1.2 Wordlist) export derived deterministically from "
-            f"{manifest.get('book_count', 18)} sealed historical sources ({manifest.get('year_span', '1592-1838')}; "
+            f"{manifest.get('book_count', len(cs.CORPUS_REGISTRY))} sealed historical sources ({manifest.get('year_span', '1592-1838')}; "
             f"{manifest.get('total_pages_indexed', 0)} pages; {form_count} attested forms; {param_count} parameters). "
             f"Diplomatic raw ink (Form) is strictly preserved alongside non-destructive Wave 8 overlay readings (Overlay_Form)."
         ),
@@ -1619,7 +1634,7 @@ def export_cldf_package(
     readme_lines = [
         "# CLDF 1.2 Export — `minnan-spanish-corpus` (1592–1838)",
         "",
-        "This directory contains a deterministic, Frictionless CSVW / **CLDF 1.2 Wordlist** package derived read-only from the 18 sealed historical sources indexed in `corpus_index/corpus_manifest.json` and joined non-destructively with `docs/qa_cross_audit/wave8_overlay_patches.jsonl`.",
+        f"This directory contains a deterministic, Frictionless CSVW / **CLDF 1.2 Wordlist** package derived read-only from the {len(SOURCE_BIBS)} sealed historical sources indexed in `corpus_index/corpus_manifest.json` and joined non-destructively with `docs/qa_cross_audit/wave8_overlay_patches.jsonl`.",
         "",
         "## Files",
         "",
@@ -1629,7 +1644,7 @@ def export_cldf_package(
         f"| `languages.csv` | Historical & contact language varieties (Glottocodes, ISO 639-3, geo coordinates) | {len(lang_rows)} |",
         f"| `parameters.csv` | Normalized lexicographical concepts & Hanzi/gloss headwords | {len(param_rows)} |",
         f"| `forms.csv` | Attested historical forms (`Form` raw ink preserved + `Overlay_Form` & `Verdict_Status`) | {len(forms_rows)} |",
-        f"| `sources.bib` | BibTeX bibliographic records & archival shelfmarks for all 18 primary sources | {len(SOURCE_BIBS)} |",
+        f"| `sources.bib` | BibTeX bibliographic records & archival shelfmarks for all {len(SOURCE_BIBS)} primary sources | {len(SOURCE_BIBS)} |",
         "",
         "## Language Inventory (`languages.csv`)",
         "",
@@ -1721,7 +1736,7 @@ def build_corpus_tei_header(manifest: Dict[str, Any], book_xml_modes: Dict[str, 
         edition_stmt,
         "edition",
         text=(
-            f"Version 1.0.0 — {manifest.get('book_count', 18)} sealed historical works "
+            f"Version 1.0.0 — {manifest.get('book_count', len(cs.CORPUS_REGISTRY))} sealed historical works "
             f"({manifest.get('total_pages_indexed', 0)} physical pages, "
             f"{manifest.get('total_records_indexed', 0)} indexed records, "
             f"{manifest.get('overlay_patch_count', 0)} Wave 8 non-destructive overlay patches)"
@@ -1796,6 +1811,12 @@ def build_corpus_tei_header(manifest: Dict[str, Any], book_xml_modes: Dict[str, 
         "change",
         {"when": "2026-12-26"},
         "Initial deterministic TEI P5 corpus header and 18-book export generated by literature/tools/export_cldf_tei.py.",
+    )
+    _tei_sub(
+        rev_desc,
+        "change",
+        {"when": "2026-12-31"},
+        "Added Book #19 B03_BAV_RiservaV73_1593 (1593 Doctrina Christiana en letra y lengua China, 62 woodblock pages).",
     )
     return root
 
@@ -2031,12 +2052,12 @@ def export_tei_package(
     readme_lines = [
         "# TEI P5 XML Export — `minnan-spanish-corpus` (1592–1838)",
         "",
-        "This directory contains valid **TEI P5 XML** (`http://www.tei-c.org/ns/1.0`) representations generated deterministically from the 18 sealed historical sources and joined non-destructively with `docs/qa_cross_audit/wave8_overlay_patches.jsonl`.",
+        f"This directory contains valid **TEI P5 XML** (`http://www.tei-c.org/ns/1.0`) representations generated deterministically from the {len(registry)} sealed historical sources and joined non-destructively with `docs/qa_cross_audit/wave8_overlay_patches.jsonl`.",
         "",
         "## Architecture",
         "",
-        "- `corpus_teiHeader.xml`: Master `<teiCorpus>` header indexing all 18 historical texts with bibliographic shelfmarks, manuscript/print descriptions, language inventory (`<langUsage>`), diplomatic transcription rules, and Wave 8 Overlay editorial principles.",
-        "- `<book_id>.xml` (18 files): Per-book `<TEI>` documents with full `<teiHeader>` (`<msDesc>`, archival shelfmark, SHA-256 content anchor) and `<text><body>` organized by physical page (`<pb ed=\"pdf\" facs=\"pXXXX\"/>`).",
+        f"- `corpus_teiHeader.xml`: Master `<teiCorpus>` header indexing all {len(registry)} historical texts with bibliographic shelfmarks, manuscript/print descriptions, language inventory (`<langUsage>`), diplomatic transcription rules, and Wave 8 Overlay editorial principles.",
+        f"- `<book_id>.xml` ({len(registry)} files): Per-book `<TEI>` documents with full `<teiHeader>` (`<msDesc>`, archival shelfmark, SHA-256 content anchor) and `<text><body>` organized by physical page (`<pb ed=\"pdf\" facs=\"pXXXX\"/>`).",
         "- **Critical Apparatus for Wave 8 Overlay**: Every patched entry preserves the sealed diplomatic ink inside `<rdg type=\"diplomatic\">` alongside the visually audited Wave 8 reading inside `<lem resp=\"#wave8-qa\">` within `<app type=\"wave8-overlay\">`.",
         f"- **Repository Footprint Budget**: Total XML size is `{total_tei_bytes:,}` bytes (strictly `<= 15 MB`).",
         "",
@@ -2044,7 +2065,7 @@ def export_tei_package(
         "",
         "| File | Mode | Pages | Bytes |",
         "| --- | --- | ---: | ---: |",
-        f"| `corpus_teiHeader.xml` | `corpus-header` | 5,691 (indexed) | {header_bytes:,} |",
+        f"| `corpus_teiHeader.xml` | `corpus-header` | {manifest.get('total_pages_indexed', 0):,} (indexed) | {header_bytes:,} |",
     ]
     for spec in registry:
         fname = f"{spec.book_id}.xml"

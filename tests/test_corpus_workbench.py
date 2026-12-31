@@ -111,9 +111,9 @@ class CorpusWorkbenchServerTests(unittest.TestCase):
     def test_api_overview(self) -> None:
         status, data = self._get_json("/api/overview")
         self.assertEqual(status, 200)
-        self.assertEqual(data["book_count"], 18)
-        self.assertEqual(data["total_pages_indexed"], 5691)
-        self.assertEqual(data["total_records_indexed"], 106756)
+        self.assertEqual(data["book_count"], 19)
+        self.assertEqual(data["total_pages_indexed"], 5753)
+        self.assertEqual(data["total_records_indexed"], 107308)
         self.assertEqual(data["overlay_patch_count"], 339)
         self.assertEqual(data["canonical_section_count"], 8)
         self.assertEqual(data["empirical_audits_count"], 4)
@@ -125,13 +125,13 @@ class CorpusWorkbenchServerTests(unittest.TestCase):
     def test_api_books(self) -> None:
         status, data = self._get_json("/api/books")
         self.assertEqual(status, 200)
-        self.assertEqual(data["book_count"], 18)
-        self.assertEqual(len(data["books"]), 18)
-        self.assertEqual(len(data["timeline"]), 18)
+        self.assertEqual(data["book_count"], 19)
+        self.assertEqual(len(data["books"]), 19)
+        self.assertEqual(len(data["timeline"]), 19)
         years = [b["year"] for b in data["timeline"]]
         self.assertEqual(years, sorted(years))
-        self.assertEqual(sum(b["pages_indexed"] for b in data["books"]), 5691)
-        self.assertEqual(sum(b["records_indexed"] for b in data["books"]), 106756)
+        self.assertEqual(sum(b["pages_indexed"] for b in data["books"]), 5753)
+        self.assertEqual(sum(b["records_indexed"] for b in data["books"]), 107308)
 
     def test_api_search_hanzi_and_trad_simp_folding(self) -> None:
         # Simplified query "实录" must match Traditional "實錄"
@@ -147,6 +147,15 @@ class CorpusWorkbenchServerTests(unittest.TestCase):
         self.assertIn("citation_chicago", first)
         self.assertIn("citation_bibtex", first)
         self.assertIsInstance(first["has_tile"], bool)
+
+        # B03 (1593 Doctrina Christiana) smoke search
+        q_b03 = urllib.parse.quote("美里矧")
+        st_b03, d_b03 = self._get_json(f"/api/search?q={q_b03}&mode=hanzi&limit=10")
+        self.assertEqual(st_b03, 200)
+        self.assertGreater(d_b03["total_matches"], 0)
+        self.assertTrue(
+            any(r["book_id"] == "B03_BAV_RiservaV73_1593" for r in d_b03["results"])
+        )
 
     def test_api_search_rom_western_gloss_overlay_and_dhs_tone(self) -> None:
         # Romanization search
@@ -229,7 +238,7 @@ class CorpusWorkbenchServerTests(unittest.TestCase):
         self.assertGreaterEqual(len(data["voiced_stops_nasals"]), 9)
         self.assertGreaterEqual(len(data["checked_and_nasal_codas"]), 9)
         self.assertGreaterEqual(len(data["syntax_timeline"]), 14)
-        self.assertEqual(len(data["corpus_composition"]["books"]), 18)
+        self.assertEqual(len(data["corpus_composition"]["books"]), 19)
         self.assertEqual(len(data["corpus_composition"]["canonical_sections"]), 8)
         self.assertEqual(len(data["empirical_audits"]), 4)
         self.assertEqual(len(data["thematic_databases"]), 4)
@@ -263,14 +272,23 @@ class CorpusWorkbenchServerTests(unittest.TestCase):
             self.assertEqual(st_ok, 200)
             self.assertEqual(ctype, "image/png")
             self.assertTrue(raw.startswith(b"\x89PNG\r\n\x1a\n"))
+        if self._server.backend.has_tile("B03_BAV_RiservaV73_1593", 254):
+            st_b03, ct_b03, raw_b03 = _http_get(
+                self._base_url, "/api/tile?source=B03_BAV_RiservaV73_1593&page=254"
+            )
+            self.assertEqual(st_b03, 200)
+            self.assertEqual(ct_b03, "image/png")
+            self.assertTrue(raw_b03.startswith(b"\x89PNG\r\n\x1a\n"))
 
-        # 4. Synthetic isolated tile directory test (always verifies 200 image/png + HAB vol13 3-digit)
+        # 4. Synthetic isolated tile directory test (always verifies 200 image/png + HAB vol13 3-digit + B03 page4)
         with tempfile.TemporaryDirectory(prefix="wb_tiles_") as tdir:
             troot = Path(tdir)
             (troot / "20_Angelica_Ms60").mkdir(parents=True)
             (troot / "20_Angelica_Ms60" / "pdf_0003.png").write_bytes(_TINY_PNG)
             (troot / "03_HAB_Extrav" / "vol13").mkdir(parents=True)
             (troot / "03_HAB_Extrav" / "vol13" / "p005.png").write_bytes(_TINY_PNG)
+            (troot / "ext_B03_Doctrina1593").mkdir(parents=True)
+            (troot / "ext_B03_Doctrina1593" / "page_0254.png").write_bytes(_TINY_PNG)
 
             orig_tiles_dir = self._server.backend.tiles_dir
             try:
@@ -284,6 +302,13 @@ class CorpusWorkbenchServerTests(unittest.TestCase):
                 self.assertEqual(st2, 200)
                 self.assertEqual(ct2, "image/png")
                 self.assertEqual(raw2, _TINY_PNG)
+
+                st_b, ct_b, raw_b = _http_get(
+                    self._base_url, "/api/tile?source=B03_BAV_RiservaV73_1593&page=254"
+                )
+                self.assertEqual(st_b, 200)
+                self.assertEqual(ct_b, "image/png")
+                self.assertEqual(raw_b, _TINY_PNG)
 
                 st3, body3 = self._get_json("/api/tile?source=20_Angelica_Ms60&page=99")
                 self.assertEqual(st3, 404)

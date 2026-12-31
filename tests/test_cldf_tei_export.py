@@ -108,10 +108,10 @@ class CldfPackageTests(unittest.TestCase):
                 self.assertTrue(row["Name"].strip())
         self.assertGreater(len(param_ids), 1000)
 
-        # 3. sources.bib (all 18 primary sources present)
+        # 3. sources.bib (all 19 primary sources present)
         bib_text = (CLDF_DIR / "sources.bib").read_text(encoding="utf-8")
         bib_keys = set(BIB_ENTRY_RE.findall(bib_text))
-        self.assertEqual(len(bib_keys), 18, f"Expected 18 BibTeX entries, got {len(bib_keys)}")
+        self.assertEqual(len(bib_keys), 19, f"Expected 19 BibTeX entries, got {len(bib_keys)}")
         for spec in cs.CORPUS_REGISTRY:
             self.assertIn(exp.SOURCE_BIBS[spec.book_id].bib_key, bib_keys)
 
@@ -176,7 +176,7 @@ class TeiPackageTests(unittest.TestCase):
         self.assertTrue((TEI_DIR / "README.md").is_file(), "Missing exports/tei/README.md")
 
         xml_files = sorted(TEI_DIR.glob("*.xml"))
-        self.assertEqual(len(xml_files), 19, f"Expected 19 XML files (header + 18 books), got {len(xml_files)}")
+        self.assertEqual(len(xml_files), 20, f"Expected 20 XML files (header + 19 books), got {len(xml_files)}")
 
         total_bytes = 0
         total_app_nodes = 0
@@ -195,7 +195,7 @@ class TeiPackageTests(unittest.TestCase):
                 self.assertEqual(root.tag, f"{TEI_NS}teiCorpus")
                 self.assertIsNotNone(root.find(f"{TEI_NS}teiHeader"))
                 bibls = root.findall(f".//{TEI_NS}listBibl/{TEI_NS}bibl")
-                self.assertEqual(len(bibls), 18, "corpus_teiHeader.xml must index all 18 books")
+                self.assertEqual(len(bibls), 19, "corpus_teiHeader.xml must index all 19 books")
                 for b in bibls:
                     ptr = b.find(f"{TEI_NS}ptr")
                     self.assertIsNotNone(ptr)
@@ -209,6 +209,8 @@ class TeiPackageTests(unittest.TestCase):
                 self.assertIsNotNone(body, f"Missing <text><body> in {xml_path.name}")
                 pbs = body.findall(f".//{TEI_NS}pb")
                 self.assertGreater(len(pbs), 0, f"No <pb> page markers in {xml_path.name}")
+                if xml_path.name == "B03_BAV_RiservaV73_1593.xml":
+                    self.assertEqual(len(pbs), 62, "B03 TEI export must contain all 62 woodblock pages")
 
                 for app in body.findall(f".//{TEI_NS}app"):
                     total_app_nodes += 1

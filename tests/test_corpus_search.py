@@ -736,8 +736,8 @@ class CorpusSearchIntegrationTests(unittest.TestCase):
 
         manifest = json.loads(raw_manifest)
         self.assertTrue(manifest["l12_copyright_compliant"])
-        self.assertEqual(manifest["book_count"], 18)
-        self.assertEqual(manifest["total_pages_indexed"], 5691)
+        self.assertEqual(manifest["book_count"], 19)
+        self.assertEqual(manifest["total_pages_indexed"], 5753)
         self.assertGreater(manifest["total_records_indexed"], 50000)
         self.assertEqual(manifest["section_taxonomy_file"], "docs/qa_cross_audit/section_type_taxonomy.json")
         self.assertEqual(
@@ -778,6 +778,18 @@ class CorpusSearchIntegrationTests(unittest.TestCase):
         hit = res["results"][0]
         for key in ("book_title", "year", "source_id", "pdf_page", "folio_label", "diplomatic_line", "overlay_status"):
             self.assertIn(key, hit)
+
+    def test_smoke_b03_doctrina_1593(self) -> None:
+        res = cs.search_corpus(hanzi="美里矧", limit=10)
+        self.assertGreater(res["total_matches"], 0)
+        b03_hits = [r for r in res["results"] if r["book_id"] == "B03_BAV_RiservaV73_1593"]
+        self.assertGreater(len(b03_hits), 0)
+        self.assertEqual(b03_hits[0]["canonical_section"], "BODY_DOCTRINE_PROSE")
+
+        res_title = cs.search_corpus(gloss="Keng yong", source="B03", limit=5)
+        self.assertGreater(res_title["total_matches"], 0)
+        self.assertEqual(res_title["results"][0]["book_id"], "B03_BAV_RiservaV73_1593")
+        self.assertEqual(res_title["results"][0]["canonical_section"], "FRONT_MATTER")
 
     def test_smoke_rom_lang(self) -> None:
         res = cs.search_corpus(rom="lang", limit=5)
@@ -888,9 +900,9 @@ class CorpusSearchIntegrationTests(unittest.TestCase):
         tax = json.loads(tax_path.read_text(encoding="utf-8"))
         self.assertTrue(tax["derived_layer_only"])
         self.assertFalse(tax["raw_sealed_sources_modified"])
-        self.assertEqual(tax["book_count"], 18)
-        self.assertEqual(tax["total_pages_scanned"], 5691)
-        self.assertEqual(tax["total_records_scanned"], 106756)
+        self.assertEqual(tax["book_count"], 19)
+        self.assertEqual(tax["total_pages_scanned"], 5753)
+        self.assertEqual(tax["total_records_scanned"], 107308)
         self.assertEqual(len(tax["canonical_categories"]), 8)
         self.assertEqual(
             sum(c["records"] for c in tax["canonical_categories"]),

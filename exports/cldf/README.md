@@ -1,6 +1,6 @@
 # CLDF 1.2 Export — `minnan-spanish-corpus` (1592–1838)
 
-This directory contains a deterministic, Frictionless CSVW / **CLDF 1.2 Wordlist** package derived read-only from the 18 sealed historical sources indexed in `corpus_index/corpus_manifest.json` and joined non-destructively with `docs/qa_cross_audit/wave8_overlay_patches.jsonl`.
+This directory contains a deterministic, Frictionless CSVW / **CLDF 1.2 Wordlist** package derived read-only from the 19 sealed historical sources indexed in `corpus_index/corpus_manifest.json` and joined non-destructively with `docs/qa_cross_audit/wave8_overlay_patches.jsonl`.
 
 ## Files
 
@@ -10,7 +10,7 @@ This directory contains a deterministic, Frictionless CSVW / **CLDF 1.2 Wordlist
 | `languages.csv` | Historical & contact language varieties (Glottocodes, ISO 639-3, geo coordinates) | 6 |
 | `parameters.csv` | Normalized lexicographical concepts & Hanzi/gloss headwords | 33378 |
 | `forms.csv` | Attested historical forms (`Form` raw ink preserved + `Overlay_Form` & `Verdict_Status`) | 90408 |
-| `sources.bib` | BibTeX bibliographic records & archival shelfmarks for all 18 primary sources | 18 |
+| `sources.bib` | BibTeX bibliographic records & archival shelfmarks for all 19 primary sources | 19 |
 
 ## Language Inventory (`languages.csv`)
 

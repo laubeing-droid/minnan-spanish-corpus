@@ -3,19 +3,19 @@
   "l12_copyright_compliant": true,
   "read_only_sealed_sources": true,
   "year_span": "1592-1838",
-  "book_count": 18,
-  "total_source_files": 1129,
-  "total_pages_indexed": 5691,
-  "total_records_indexed": 106756,
+  "book_count": 19,
+  "total_source_files": 1130,
+  "total_pages_indexed": 5753,
+  "total_records_indexed": 107308,
   "overlay_file": "docs/qa_cross_audit/wave8_overlay_patches.jsonl",
   "overlay_patch_count": 339,
   "total_overlaid_records": 342,
   "section_taxonomy_file": "docs/qa_cross_audit/section_type_taxonomy.json",
   "canonical_section_counts": {
-    "FRONT_MATTER": 6526,
+    "FRONT_MATTER": 6532,
     "BODY_LEXICON": 52347,
     "BODY_GRAMMAR": 11820,
-    "BODY_DOCTRINE_PROSE": 18859,
+    "BODY_DOCTRINE_PROSE": 19405,
     "BODY_LITERARY_BILINGUAL": 5718,
     "BODY_COMMERCIAL_FOLKLIFE": 1778,
     "INDEX_APPENDIX": 9490,
@@ -391,6 +391,39 @@
         "BLANK_COVER_NONTEXT": 17
       },
       "content_sha256": "58d9ef5468b4e2c94b68184066e4f7e78fcf9bb912a997272aec8268a304f9ac"
+    },
+    {
+      "book_id": "B03_BAV_RiservaV73_1593",
+      "title": "1593 汉文《基督教教義》(Doctrina Christiana en letra y lengua China, BAV Riserva.V.73)",
+      "year": 1593,
+      "year_display": "1593",
+      "language_scope": "Chinese-Hokkien-Spanish",
+      "aliases": [
+        "B03",
+        "Doctrina_1593",
+        "BAV_RiservaV73"
+      ],
+      "sub_source_ids": [
+        "B03_BAV_RiservaV73_1593"
+      ],
+      "glob_patterns": [
+        "literature/workspace_ext_b03_doctrina1593/B03_Doctrina_1593_full.jsonl"
+      ],
+      "file_count": 1,
+      "pages_indexed": 62,
+      "records_indexed": 552,
+      "overlaid_records": 0,
+      "canonical_section_counts": {
+        "FRONT_MATTER": 6,
+        "BODY_LEXICON": 0,
+        "BODY_GRAMMAR": 0,
+        "BODY_DOCTRINE_PROSE": 546,
+        "BODY_LITERARY_BILINGUAL": 0,
+        "BODY_COMMERCIAL_FOLKLIFE": 0,
+        "INDEX_APPENDIX": 0,
+        "BLANK_COVER_NONTEXT": 0
+      },
+      "content_sha256": "a78d33c0e41b23efc5eed56fe0bf1f2f2b2ac0b2fce623e04b82aac6a77757d4"
     },
     {
       "book_id": "B05_AUST_Tomo214Bis",

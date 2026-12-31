@@ -3,19 +3,19 @@
   "derived_layer_only": true,
   "l12_copyright_compliant": true,
   "raw_sealed_sources_modified": false,
-  "book_count": 18,
-  "total_pages_scanned": 5691,
-  "total_records_scanned": 106756,
-  "distinct_raw_section_types": 268,
-  "distinct_raw_section_types_with_records": 231,
+  "book_count": 19,
+  "total_pages_scanned": 5753,
+  "total_records_scanned": 107308,
+  "distinct_raw_section_types": 270,
+  "distinct_raw_section_types_with_records": 233,
   "canonical_categories": [
     {
       "category": "FRONT_MATTER",
       "description": "Title pages, half-titles, prefaces, dedications, approbations, licenses, tables of contents, introductions, epistolae, and provenance front matter.",
-      "raw_label_count": 34,
-      "pages": 284,
-      "records": 6526,
-      "record_share_pct": 6.11,
+      "raw_label_count": 35,
+      "pages": 285,
+      "records": 6532,
+      "record_share_pct": 6.09,
       "raw_labels": [
         "ARCHIVAL_COVER_AND_TITLE_LABEL",
         "COVER_TITLE",
@@ -50,7 +50,8 @@
         "spanish_title_page",
         "table_of_contents",
         "title_page",
-        "title_verso"
+        "title_verso",
+        "woodblock_title_page"
       ]
     },
     {
@@ -59,7 +60,7 @@
       "raw_label_count": 35,
       "pages": 2380,
       "records": 52347,
-      "record_share_pct": 49.03,
+      "record_share_pct": 48.78,
       "raw_labels": [
         "4_COLUMN_STANDARD",
         "BILINGUAL_GLOSSARY",
@@ -104,7 +105,7 @@
       "raw_label_count": 42,
       "pages": 276,
       "records": 11820,
-      "record_share_pct": 11.07,
+      "record_share_pct": 11.02,
       "raw_labels": [
         "ARTE_SANGLEY_GRAMMAR",
         "ARTE_SANGLEY_GRAMMAR_CONCLUSION",
@@ -153,10 +154,10 @@
     {
       "category": "BODY_DOCTRINE_PROSE",
       "description": "Doctrinal treatises, catechisms, confessionaries, theological/devotional prose, woodblock doctrinal texts, commentaries, and doctrinal diagrams.",
-      "raw_label_count": 46,
-      "pages": 1467,
-      "records": 18859,
-      "record_share_pct": 17.67,
+      "raw_label_count": 47,
+      "pages": 1528,
+      "records": 19405,
+      "record_share_pct": 18.08,
       "raw_labels": [
         "BODY_TEXT",
         "CATECHISM_DOCTRINAL_LISTS",
@@ -203,7 +204,8 @@
         "rosary_instruction",
         "rosary_mysteries",
         "section_start",
-        "table_and_text"
+        "table_and_text",
+        "woodblock_doctrine_body"
       ]
     },
     {
@@ -212,7 +214,7 @@
       "raw_label_count": 14,
       "pages": 392,
       "records": 5718,
-      "record_share_pct": 5.36,
+      "record_share_pct": 5.33,
       "raw_labels": [
         "CONVERSATIONAL_PHRASES_PRIMARY",
         "DIALOGUES",
@@ -236,7 +238,7 @@
       "raw_label_count": 12,
       "pages": 99,
       "records": 1778,
-      "record_share_pct": 1.67,
+      "record_share_pct": 1.66,
       "raw_labels": [
         "ACCOUNT_LEDGER",
         "CALENDAR_TABLE",
@@ -258,7 +260,7 @@
       "raw_label_count": 18,
       "pages": 83,
       "records": 9490,
-      "record_share_pct": 8.89,
+      "record_share_pct": 8.84,
       "raw_labels": [
         "BOUND_APPENDIX_LETTER",
         "BOUND_APPENDIX_LETTER_ENVELOPE",
@@ -626,7 +628,9 @@
     "vita_confucii": "BODY_LITERARY_BILINGUAL",
     "vocabulary": "BODY_LEXICON",
     "vocabulary_and_index": "BODY_LEXICON",
-    "vocabulary_table": "BODY_LEXICON"
+    "vocabulary_table": "BODY_LEXICON",
+    "woodblock_doctrine_body": "BODY_DOCTRINE_PROSE",
+    "woodblock_title_page": "FRONT_MATTER"
   },
   "raw_label_stats": {
     "4_COLUMN_STANDARD": {
@@ -2840,6 +2844,22 @@
       "books": [
         "B12_Dyer_1838"
       ]
+    },
+    "woodblock_doctrine_body": {
+      "canonical_section": "BODY_DOCTRINE_PROSE",
+      "pages": 61,
+      "records": 546,
+      "books": [
+        "B03_BAV_RiservaV73_1593"
+      ]
+    },
+    "woodblock_title_page": {
+      "canonical_section": "FRONT_MATTER",
+      "pages": 1,
+      "records": 6,
+      "books": [
+        "B03_BAV_RiservaV73_1593"
+      ]
     }
   },
   "per_book_summary": [
@@ -3121,6 +3141,34 @@
         "BODY_COMMERCIAL_FOLKLIFE": 0,
         "INDEX_APPENDIX": 1,
         "BLANK_COVER_NONTEXT": 19
+      }
+    },
+    {
+      "book_id": "B03_BAV_RiservaV73_1593",
+      "title": "1593 汉文《基督教教義》(Doctrina Christiana en letra y lengua China, BAV Riserva.V.73)",
+      "year": 1593,
+      "pages": 62,
+      "records": 552,
+      "distinct_raw_labels": 2,
+      "canonical_record_counts": {
+        "FRONT_MATTER": 6,
+        "BODY_LEXICON": 0,
+        "BODY_GRAMMAR": 0,
+        "BODY_DOCTRINE_PROSE": 546,
+        "BODY_LITERARY_BILINGUAL": 0,
+        "BODY_COMMERCIAL_FOLKLIFE": 0,
+        "INDEX_APPENDIX": 0,
+        "BLANK_COVER_NONTEXT": 0
+      },
+      "canonical_page_counts": {
+        "FRONT_MATTER": 1,
+        "BODY_LEXICON": 0,
+        "BODY_GRAMMAR": 0,
+        "BODY_DOCTRINE_PROSE": 61,
+        "BODY_LITERARY_BILINGUAL": 0,
+        "BODY_COMMERCIAL_FOLKLIFE": 0,
+        "INDEX_APPENDIX": 0,
+        "BLANK_COVER_NONTEXT": 0
       }
     },
     {
