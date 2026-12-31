@@ -1,0 +1,172 @@
+{
+  "schema_version": "1.0.0",
+  "audit_issue": "A04",
+  "generated_date": "2026-12-31",
+  "purpose": "Physical folio deduplication registry separating digital calibration rescans from genuine physical codex re-binding duplicate leaves. Raw diplomatic JSONL records remain strictly intact; downstream statistical pipelines MUST consult this map to exclude digital calibration rescans from body statistics and report physical re-binding duplicates transparently.",
+  "policy": {
+    "raw_scan_records_mutated": false,
+    "digital_calibration_rescan_rule": "EXCLUDE_FROM_BODY_STATS: digital_calibration_rescan (preserve raw scan record as archival digitization evidence, never count toward body token/cluster frequencies or statistical tests)",
+    "physical_rebinding_duplicate_rule": "FLAG_SEPARATELY: physical_rebinding_duplicate (genuine extra woodblock leaves physically bound into the surviving codex; report both physical-codex counts and deduplicated-unique-folio counts without conflating with digital rescans)"
+  },
+  "books": {
+    "21_ONB_Sin282A_131DA152": {
+      "source_file": "literature/workspace_p2_onb_bianlan/diplomatic_21_ONB_Sin282A_131DA152.jsonl",
+      "total_digital_pages": 559,
+      "digital_calibration_rescans_count": 2,
+      "physical_rebinding_duplicate_faces_count": 8,
+      "exclude_from_body_stats_pages": [
+        1,
+        2
+      ],
+      "physical_rebinding_duplicate_pages": [
+        189,
+        190,
+        193,
+        194,
+        197,
+        198,
+        201,
+        202
+      ],
+      "entries": [
+        {
+          "pdf_page": 1,
+          "folio_label": "上廿四（校准尺拍摄页，左下铅笔241）",
+          "section_type": "calibration_color_chart",
+          "dedup_action": "EXCLUDE_FROM_BODY_STATS",
+          "dedup_category": "digital_calibration_rescan",
+          "canonical_body_pdf_page": 492,
+          "canonical_body_folio_label": "上廿四 (241v)",
+          "evidence": "ONB digitization color-calibration chart placed over cols 1-3 of folio 上廿四 (241v); 6 visible columns correspond to cols 4-9 of p.492 (5/6 columns verbatim identical after punctuation normalization; col 3 has 1-char variant 眾事 vs 罪事). Previously injected 3 duplicate '僚氏' tokens into DIOS cluster in DB_02.",
+          "keep_raw_record": true
+        },
+        {
+          "pdf_page": 2,
+          "folio_label": "上廿三（校准尺拍摄页，右下铅笔242）",
+          "section_type": "calibration_color_chart",
+          "dedup_action": "EXCLUDE_FROM_BODY_STATS",
+          "dedup_category": "digital_calibration_rescan",
+          "canonical_body_pdf_page": 493,
+          "canonical_body_folio_label": "上廿三 (242r)",
+          "evidence": "ONB digitization color-calibration chart placed over cols 7-9 of folio 上廿三 (242r); 6/6 visible columns match cols 1-6 of p.493 100% verbatim after punctuation normalization.",
+          "keep_raw_record": true
+        },
+        {
+          "pdf_page": 189,
+          "folio_label": "下四十七 (90r, duplicate of 89r)",
+          "section_type": "body_text",
+          "dedup_action": "FLAG_PHYSICAL_DUPLICATE",
+          "dedup_category": "physical_rebinding_duplicate",
+          "canonical_body_pdf_page": 187,
+          "canonical_body_folio_label": "下四十七 (89r)",
+          "evidence": "Genuine physical duplicate woodblock leaf bound into ONB Sin 282-A (leaf 90r duplicates 89r; 100.0% normalized char match, 125/125 chars). Present in both ONB 131DA152 and Google 10353A27 scans.",
+          "keep_raw_record": true
+        },
+        {
+          "pdf_page": 190,
+          "folio_label": "下四十六 (90v, duplicate of 89v)",
+          "section_type": "body_text",
+          "dedup_action": "FLAG_PHYSICAL_DUPLICATE",
+          "dedup_category": "physical_rebinding_duplicate",
+          "canonical_body_pdf_page": 188,
+          "canonical_body_folio_label": "下四十六 (89v)",
+          "evidence": "Genuine physical duplicate woodblock leaf bound into ONB Sin 282-A (leaf 90v duplicates 89v; 100.0% normalized char match, 129/129 chars).",
+          "keep_raw_record": true
+        },
+        {
+          "pdf_page": 193,
+          "folio_label": "下四十五 (92r, duplicate of 91r)",
+          "section_type": "body_text",
+          "dedup_action": "FLAG_PHYSICAL_DUPLICATE",
+          "dedup_category": "physical_rebinding_duplicate",
+          "canonical_body_pdf_page": 191,
+          "canonical_body_folio_label": "下四十五 (91r)",
+          "evidence": "Genuine physical duplicate woodblock leaf bound into ONB Sin 282-A (leaf 92r duplicates 91r; 100.0% normalized char match, 135/135 chars).",
+          "keep_raw_record": true
+        },
+        {
+          "pdf_page": 194,
+          "folio_label": "下四十四 (92v, duplicate of 91v)",
+          "section_type": "body_text",
+          "dedup_action": "FLAG_PHYSICAL_DUPLICATE",
+          "dedup_category": "physical_rebinding_duplicate",
+          "canonical_body_pdf_page": 192,
+          "canonical_body_folio_label": "下四十四 (91v)",
+          "evidence": "Genuine physical duplicate woodblock leaf bound into ONB Sin 282-A (leaf 92v duplicates 91v; 100.0% normalized char match, 107/107 chars).",
+          "keep_raw_record": true
+        },
+        {
+          "pdf_page": 197,
+          "folio_label": "下四十三 (94r, duplicate of 93r)",
+          "section_type": "body_text",
+          "dedup_action": "FLAG_PHYSICAL_DUPLICATE",
+          "dedup_category": "physical_rebinding_duplicate",
+          "canonical_body_pdf_page": 195,
+          "canonical_body_folio_label": "下四十三 (93r)",
+          "evidence": "Genuine physical duplicate woodblock leaf bound into ONB Sin 282-A (leaf 94r duplicates 93r; 100.0% normalized char match, 120/120 chars).",
+          "keep_raw_record": true
+        },
+        {
+          "pdf_page": 198,
+          "folio_label": "下四十二 (94v, duplicate of 93v)",
+          "section_type": "body_text",
+          "dedup_action": "FLAG_PHYSICAL_DUPLICATE",
+          "dedup_category": "physical_rebinding_duplicate",
+          "canonical_body_pdf_page": 196,
+          "canonical_body_folio_label": "下四十二 (93v)",
+          "evidence": "Genuine physical duplicate woodblock leaf bound into ONB Sin 282-A (leaf 94v duplicates 93v; 100.0% normalized char match, 110/110 chars).",
+          "keep_raw_record": true
+        },
+        {
+          "pdf_page": 201,
+          "folio_label": "下四十乙 (96)",
+          "section_type": "body_text",
+          "dedup_action": "FLAG_PHYSICAL_DUPLICATE",
+          "dedup_category": "physical_rebinding_duplicate",
+          "canonical_body_pdf_page": 199,
+          "canonical_body_folio_label": "下四十一 (95r)",
+          "evidence": "Adjacent 4th physical duplicate woodblock leaf bound in the same 89r-96v gathering (leaf 96r duplicates 95r; 96.9% normalized char overlap, 128/129 chars).",
+          "keep_raw_record": true
+        },
+        {
+          "pdf_page": 202,
+          "folio_label": "下四十a (96))",
+          "section_type": "body_text",
+          "dedup_action": "FLAG_PHYSICAL_DUPLICATE",
+          "dedup_category": "physical_rebinding_duplicate",
+          "canonical_body_pdf_page": 200,
+          "canonical_body_folio_label": "下四十 (95v)",
+          "evidence": "Adjacent 4th physical duplicate woodblock leaf bound in the same 89r-96v gathering (leaf 96v duplicates 95v; 96.9% normalized char overlap, 129/130 chars).",
+          "keep_raw_record": true
+        }
+      ]
+    },
+    "18_BNE_R33396": {
+      "source_file": "literature/workspace_p2_cobo_shilu/diplomatic_18_BNE_R33396.jsonl",
+      "total_digital_pages": 164,
+      "digital_calibration_rescans_count": 0,
+      "physical_rebinding_duplicate_faces_count": 0,
+      "exclude_from_body_stats_pages": [],
+      "physical_rebinding_duplicate_pages": [],
+      "entries": []
+    },
+    "B02_ONB_101F7281": {
+      "source_file": "literature/workspace_ext_b02_gewu/diplomatic_B02_ONB_101F7281_677p.jsonl",
+      "total_digital_pages": 677,
+      "digital_calibration_rescans_count": 0,
+      "physical_rebinding_duplicate_faces_count": 0,
+      "exclude_from_body_stats_pages": [],
+      "physical_rebinding_duplicate_pages": [],
+      "entries": []
+    },
+    "B03_BAV_RiservaV73_1593": {
+      "source_file": "literature/workspace_ext_b03_doctrina1593/B03_Doctrina_1593_full.jsonl",
+      "total_digital_pages": 62,
+      "digital_calibration_rescans_count": 0,
+      "physical_rebinding_duplicate_faces_count": 0,
+      "exclude_from_body_stats_pages": [],
+      "physical_rebinding_duplicate_pages": [],
+      "entries": []
+    }
+  }
+}

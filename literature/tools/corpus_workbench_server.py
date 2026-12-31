@@ -55,7 +55,7 @@ AUDITS_DIR = REPO_ROOT / "docs" / "empirical_audits"
 THEMATIC_DIR = REPO_ROOT / "docs" / "thematic_databases"
 TILES_DIR = REPO_ROOT / "literature" / "tiles"
 
-SERVER_SCHEMA_VERSION = "1.0.0"
+SERVER_SCHEMA_VERSION = "2.0.0"
 ALLOWED_LOOPBACK_HOSTS = frozenset({"127.0.0.1", "localhost", "::1"})
 SAFE_SOURCE_RE = re.compile(r"^[A-Za-z0-9_.\-]+$")
 SAFE_PAGE_RE = re.compile(r"^[1-9][0-9]{0,3}$")
@@ -507,6 +507,10 @@ def _load_gloss_map(gloss_dir: Path) -> Dict[str, Dict[str, Any]]:
                         "expanded_western": obj.get("expanded_western") or "",
                         "gloss_confidence": obj.get("gloss_confidence") or "",
                         "gloss_provenance": obj.get("gloss_provenance") or "",
+                        "lexical_hints_unreviewed": obj.get("lexical_hints_unreviewed") or "",
+                        "candidate_translation": obj.get("candidate_translation") or "",
+                        "translation_tier": obj.get("translation_tier") or "",
+                        "verification_status": obj.get("verification_status") or "",
                     }
     return gloss_map
 
@@ -628,7 +632,7 @@ class CorpusWorkbenchBackend:
             );
             CREATE TABLE IF NOT EXISTS records (
                 id INTEGER PRIMARY KEY,
-                record_id TEXT NOT NULL,
+                record_id TEXT NOT NULL UNIQUE,
                 book_id TEXT NOT NULL,
                 book_title TEXT NOT NULL,
                 year INTEGER NOT NULL,
@@ -657,6 +661,10 @@ class CorpusWorkbenchBackend:
                 expanded_norm TEXT NOT NULL,
                 gloss_confidence TEXT NOT NULL,
                 gloss_provenance TEXT NOT NULL,
+                lexical_hints_unreviewed TEXT NOT NULL,
+                candidate_translation TEXT NOT NULL,
+                translation_tier TEXT NOT NULL,
+                verification_status TEXT NOT NULL,
                 dhs_m4_status TEXT,
                 tone_category_json TEXT,
                 tone_mark_decoded_json TEXT
@@ -680,6 +688,7 @@ class CorpusWorkbenchBackend:
                 overlay_text, overlay_folded, overlay_norm, overlay_status, overlay_patch_id,
                 zh_gloss_plain, zh_gloss_folded, expanded_western, expanded_norm,
                 gloss_confidence, gloss_provenance,
+                lexical_hints_unreviewed, candidate_translation, translation_tier, verification_status,
                 dhs_m4_status, tone_category_json, tone_mark_decoded_json
             ) VALUES (
                 ?, ?, ?, ?, ?, ?,
@@ -689,6 +698,7 @@ class CorpusWorkbenchBackend:
                 ?, ?, ?, ?, ?,
                 ?, ?, ?, ?,
                 ?, ?,
+                ?, ?, ?, ?,
                 ?, ?, ?
             )
         """
@@ -706,6 +716,10 @@ class CorpusWorkbenchBackend:
             exp_west = g["expanded_western"] if g else ""
             g_conf = g["gloss_confidence"] if g else ""
             g_prov = g["gloss_provenance"] if g else ""
+            g_hints = g["lexical_hints_unreviewed"] if g else ""
+            g_cand = g["candidate_translation"] if g else ""
+            g_tier = g["translation_tier"] if g else ""
+            g_verif = g["verification_status"] if g else ""
             ov_text = rec.get("overlay_text")
             tc_json = (
                 json.dumps(rec["tone_category"], ensure_ascii=False)
@@ -748,6 +762,10 @@ class CorpusWorkbenchBackend:
                 cs.normalize_latin(exp_west),
                 g_conf,
                 g_prov,
+                g_hints,
+                g_cand,
+                g_tier,
+                g_verif,
                 rec.get("dhs_m4_status"),
                 tc_json,
                 td_json,
@@ -859,6 +877,10 @@ class CorpusWorkbenchBackend:
             "total_pages_indexed": int(self.manifest.get("total_pages_indexed", 0)),
             "total_records_indexed": int(self.manifest.get("total_records_indexed", 0)),
             "overlay_patch_count": len(self.overlays_raw),
+            "overlay_exact_unique_bound": int(self.manifest.get("overlay_exact_unique_bound", 0)),
+            "overlay_ambiguous_unbound": int(self.manifest.get("overlay_ambiguous_unbound", 0)),
+            "overlay_attached_patches": int(self.manifest.get("overlay_attached_patches", 0)),
+            "overlay_refused_patches": int(self.manifest.get("overlay_refused_patches", 0)),
             "total_overlaid_records": int(self.manifest.get("total_overlaid_records", 0)),
             "overlay_status_counts": dict(ov_status),
             "overlay_loop_counts": dict(ov_loops),
@@ -915,7 +937,18 @@ class CorpusWorkbenchBackend:
                 "sample_tile_page": first_tile_page,
                 "has_derived_gloss": ginfo is not None,
                 "derived_gloss_records": ginfo["total_western_records"] if ginfo else 0,
-                "derived_gloss_semantic_pct": ginfo["semantic_gloss_coverage_pct"] if ginfo else 0.0,
+                "derived_gloss_hint_coverage_pct": (
+                    ginfo.get("hint_coverage_pct_not_accuracy", ginfo.get("semantic_gloss_coverage_pct", 0.0))
+                    if ginfo
+                    else 0.0
+                ),
+                "derived_gloss_semantic_pct": (
+                    ginfo.get("hint_coverage_pct_not_accuracy", ginfo.get("semantic_gloss_coverage_pct", 0.0))
+                    if ginfo
+                    else 0.0
+                ),
+                "derived_gloss_verification_status": ginfo.get("verification_status") if ginfo else None,
+                "derived_gloss_human_verified_count": int(ginfo.get("human_verified_count", 0)) if ginfo else 0,
             })
         timeline = sorted(books_out, key=lambda x: (x["year"], x["book_id"]))
         return {
@@ -1311,6 +1344,10 @@ class CorpusWorkbenchBackend:
                 "expanded_western": row["expanded_western"],
                 "gloss_confidence": row["gloss_confidence"],
                 "gloss_provenance": row["gloss_provenance"],
+                "lexical_hints_unreviewed": row["lexical_hints_unreviewed"] or None,
+                "candidate_translation": row["candidate_translation"] or None,
+                "translation_tier": row["translation_tier"] or None,
+                "verification_status": row["verification_status"] or None,
                 "dhs_m4_status": row["dhs_m4_status"],
                 "tone_category": json.loads(tc_raw) if tc_raw else None,
                 "tone_mark_decoded": json.loads(td_raw) if td_raw else None,

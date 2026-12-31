@@ -2,9 +2,9 @@
 
 **Ephemeral Multi-Track Parallel Agents, Cross-Witness Auditing, and Non-Destructive Overlays: A Computational Historiography Engineering Methodology for 16th–19th-Century Multilingual Archival Corpora**
 
-**投稿目标**：数字人文与计算史学方法论研究（面向 *Digital Scholarship in the Humanities (DSH)* / *Journal of Data Mining and Digital Humanities (JDMDH)* / 《数字人文》双盲同行评审标准）  
-**双盲匿名说明**：本文为双盲评审稿，作者署名、个人代码托管账号及关联工程与理论仓库名均已替换为 `[Anonymized Author]`、`[Anonymized Repository]` 与 `[Anonymized Companion Study]`；录用后于终稿（camera-ready）阶段恢复完整署名与持久归档 DOI。  
-**数据与合规声明**：文中全部量化指标均核验自公开归档脚本、只读机读清单与审计报告。本文严格遵守版权与隐私隔离原则，不收录任何第三方享有版权的现代影印图像、受限参考底稿字段或个人联系方式。
+**文稿性质与审稿状态**：AI 辅助研究工作稿与计算史学工程案例报告（Working Draft & Engineering Case Report），当前尚未经过外部人类同行评审与逐项古文字学专家终校，暂不作已证学术定论传播；仓内既往模拟审稿文件（如 `PEER_REVIEW_AUDIT_20261227.md`）均属内部自动与 AI 评估，非第三方同行评审。  
+**双盲匿名说明**：本文保留双盲匿名格式，作者署名、个人代码托管账号及关联工程与理论仓库名均替换为 `[Anonymized Author]`、`[Anonymized Repository]` 与 `[Anonymized Companion Study]`；待外部人类同行评审与专家核验完成后，于终稿阶段恢复完整署名与持久归档 DOI。  
+**数据与合规声明**：文中全部量化指标均核验自公开归档脚本、只读机读清单与 2026-12-31 独立证据审计报告。本文严格遵守版权与隐私隔离原则，不收录任何第三方享有版权的现代影印图像、受限参考底稿字段或个人联系方式。
 
 ---
 
@@ -12,7 +12,7 @@
 
 16 至 19 世纪东亚与欧洲语言接触遗留的多语种历史文献，常在同一物理页内并置明清木刻汉字、17 世纪西语与拉丁语草书、带声调几何符的早期闽南语罗马字及官话对音，长期制约数字人文领域的规模化结构整理。常规光学字符识别（OCR）难以应对异构栏格、草书连笔与纸背透墨；未经约束的长上下文多模态大模型（MLLM）对话则反复出现视觉 Token 线性累积、现代正字法先验倒灌、潜读旧稿与模板化编造等失效模式。
 
-本文以一项跨越 1592–1838 年、涵盖 `18` 部历史文献（`5,691` 物理页、`106,756` 条索引记录、`411,525` 汉字与 `4,299,914` 外交转写字符）的多语种语料工程（`[Anonymized Repository]`）为实证案例，提出并剖析一套将文献学认识论原则编译为可执行软件约束的计算史学工程方法论。全套架构包含四个核心环节：（1）**可执行认识论约束与三层物理隔离**，确立“墨迹唯一权威”、三态校勘受控词表（`CORRECTED`、`VERIFIED_VARIANT`、`VERIFIED_ILLEGIBLE`）与版权三层切割，并从数字学术出版理论出发，严格区分冻结的机器辅助初识快照、经高清目验的外交覆层与跨本对勘派生层；（2）**零视觉预筛路由与短命多轨并行代理**，通过纯本地灰度特征预筛器（单工硬上限 `≤25` 页、完工即销毁会话上下文、禁止子代理二次派发）控制上下文膨胀，并以透明权重公式给出约 `60%` 的确定性路由视觉预算削减启发式估算，在约 `3.5` 小时内完成约 `4,047` 新物理页的初识建档与同族模型独立盲抽检验（主流分片差异率 `0–2%`）；（3）**六环零视觉跨文本异常检测、两阶段靶向高清覆层与发布前防漂移终闸**，依托语料内部平行抄本、音译聚类与本地 SIFT+RANSAC+DP 跨扫描本对齐（核销维也纳馆藏双扫描本 `21` 页差额，确认 `0` 页正文遗漏）锁定疑点，仅借局部高清裁图完成 `339` 项非破坏性覆层裁定（`158 CORRECTED`、`126 VERIFIED_VARIANT`、`55 VERIFIED_ILLEGIBLE`，原始与冻结底本改字节数为 `0`），两轮同族盲复核各录得 `12/12` 一致（合并 `24/24`，占总覆层 `7.1%`，95% Wilson 置信下界 `86.2%`），同时通过“机读 JSON ↔ 叙述文本”自动化交叉断言在发布前拦截并清零 `51` 处叙事数字漂移；（4）**开放科学标准打包与离线可读性原型**，在零视觉 Token 下派生 `52,304` 条白话中文参考译注、`268` 原始版面标签至八大规范栏目的全量映射、零外部 CDN 离线研究工作台原型，以及 CLDF 1.2（`90,408` 词形，挂载 `162/339` 覆层）与 TEI P5 XML（`19` 份文件，含 `17` 部全量文档与 `1` 部抽样索引旗舰辞书）导出包。本文诚实辨析同族模型一致性审计与独立人类古文字学金标准的认识论边界、闭源商业视觉模型的可复现性局限、缺失 Transkribus/Kraken 等外部手写识别基线对照的现存缺口，并给出面向爪夷文、奥斯曼文书、满汉档案与中美洲殖民文献的跨档案可迁移性矩阵及伦理反思。
+本文以一项跨越 1592–1838 年、涵盖 `19` 个档案/语料单元（含非完整样本 `B05`/`B06`/`22_AUST_Tomo211`、1951 年影印底本 `B03` 及 14 册合集 `HAB_14vols`；共 `5,753` 索引数字页位、`107,308` 条唯一 ID 索引记录、`418,952` 汉字与 `4,308,605` 原始转写字符）的多语种语料工程（`[Anonymized Repository]`）为实证案例，剖析一套将文献学认识论原则编译为可执行软件约束的计算史学工程方法论，并如实汇报独立证据审计中暴露的工程失效与整改教训。全套架构包含四个核心环节：（1）**可执行认识论约束与三层物理隔离**，确立“墨迹唯一权威”、三态校勘受控词表（`CORRECTED`、`VERIFIED_VARIANT`、`VERIFIED_ILLEGIBLE`）与版权三层切割，并从数字学术出版理论出发，严格区分字节冻结的机器辅助初识快照、经高清局部裁图比对的非破坏性覆层与只读派生层；（2）**零视觉预筛路由与短命多轨并行代理**，通过纯本地灰度特征预筛器（单工硬上限 `≤25` 页、完工即销毁会话上下文、禁止子代理二次派发）控制上下文膨胀，并以透明权重公式给出约 `60%` 的确定性路由视觉预算削减启发式估算（非实付账单节省），在约 `3.5` 小时内完成约 `4,047` 新物理页的初识建档与同族模型内部盲抽检验（主流分片差异率 `0–2%`，B03 6 页抽检 `0.58%`，均严格限定为 AI 同族样本内部一致性，非全库 CER 或人类专家准确率）；（3）**六环零视觉跨文本异常检测、两阶段靶向高清覆层与独立证据审计修复**，依托语料内部平行抄本、音译聚类与本地 SIFT+RANSAC+DP 跨扫描本对齐（核销维也纳馆藏双扫描本 `21` 页差额，确认旧 Google 扫本 `580` 页无独有正文，馆方 `559` 页扫本比旧扫本多出 `B380`/`B381` 两正文面，且不证明物理原书无缺）锁定疑点，借局部高清裁图形成 `339` 项非破坏性覆层裁定（`158 CORRECTED`、`126 VERIFIED_VARIANT`、`55 VERIFIED_ILLEGIBLE`，原始与冻结底本改字节数为 `0`；两轮同族盲复核各 `12/12`，合并 `24/24`，95% Wilson 下界 `86.2%` 仅描述小样本同族一致率而非全库误差界限）。独立证据审计进一步暴露并推动修复三项上游工程缺陷：消除 `B09` 柏林本 `1,900` 个记录 ID 撞车实现 `107,308` 唯一 ID 零碰撞、将 `339` 条旧页级子串覆层硬化为 **`315` 条精确唯一绑定（挂载 `314` 条唯一记录）并拒绝自动挂载 `24` 条歧义补丁**、以及在发布前拦截清零 `51` 处叙事数字漂移；（4）**开放科学标准打包与离线可读性原型**，在零视觉 Token 下派生 `52,304` 条现代白话中文词级辅助提示（经审计降级定性为 `lexical_hint_only` / `machine_unverified`，`77.32%` 仅反映提示覆盖率而非译义准确率，`0` 条人工核验）、`268` 原始版面标签至八大规范栏目的全量映射、零外部 CDN 离线研究工作台原型，以及 CLDF 1.2（`90,408` 词形，尚未运行 `pycldf validate`）与 TEI P5 XML（`20` 份良构文件，含 `18` 部全量文档与 `1` 部代表页抽样旗舰辞书 `01_DHS`，尚未通过 `tei_all.rng` 校验，且图像版本尚未永久绑定）导出包。本文定位为待外部人类同行评审与专业古文字学核验的 AI 辅助工作稿与工程案例报告，诚实辨析同族模型一致性与人类金标准的认识论边界、闭源商业模型的可复现性局限、缺失 Transkribus/Kraken 等外部手写识别基线的现存缺口，并给出面向爪夷文、奥斯曼文书、满汉档案与中美洲殖民文献的跨档案可迁移性矩阵及伦理反思。
 
 **关键词**：数字人文；计算史学；多语种古文字学；短命并行代理；非破坏性覆层；跨文本交叉审计；叙事数字漂移；CLDF/TEI 开放科学
 
@@ -22,7 +22,7 @@
 
 Multilingual historical sources produced during sixteenth- to nineteenth-century East Asian–European encounters combine Ming–Qing woodblock Chinese characters, seventeenth-century Spanish and Neo-Latin cursive hands, early Hokkien romanizations with geometric tone diacritics, and Mandarin phonetic glosses on the same physical page. Conventional optical character recognition (OCR) struggles with heterogeneous column grids, cursive ligatures, and recto–verso ink bleed-through, while unconstrained long-context prompting of multimodal large language models (MLLMs) suffers from linear context-cost accumulation, anachronistic modern-orthography leakage, covert reliance on prior drafts, and template-driven hallucination.
 
-Drawing on end-to-end empirical evidence from an archival corpus engineering project (`[Anonymized Repository]`, spanning 1592–1838 across 18 historical works, 5,691 physical pages, 106,756 indexed records, 411,525 CJK characters, and 4,299,914 raw transcription characters), this article presents a computational historiography methodology that compiles philological constraints into executable software checks. The architecture comprises four components: (1) **Executable Philological Constraints and Three-Layer Separation**, enforcing ink-as-sole-authority, a three-state adjudication vocabulary (`CORRECTED`, `VERIFIED_VARIANT`, `VERIFIED_ILLEGIBLE`), three-tier copyright isolation, and an explicit epistemological distinction between a byte-frozen machine-assisted initial transcription snapshot, an ink-audited diplomatic overlay, and read-only derived layers; (2) **Zero-Visual-Token Local Prescreening and Ephemeral Multi-Track Parallel Agents**, bounding each worker shard to `<=25` pages with immediate session termination and zero sub-agent fan-out, yielding a transparent deterministic routing budget-reduction heuristic of ~60% under explicit resolution cost weights and processing ~4,047 new physical pages in ~3.5 hours with `0–2%` mainstream intra-family spot-check discrepancy; (3) **Six-Loop Cross-Textual Anomaly Detection, Two-Stage Targeted High-Resolution Overlay Refinement, and Pre-Release Drift Gates**, combining intra-corpus corroboration and local SIFT+RANSAC+DP scan alignment (reconciling a 21-page Vienna scan discrepancy with zero missed text pages) to guide 339 non-destructive overlay rulings (`158 CORRECTED`, `126 VERIFIED_VARIANT`, `55 VERIFIED_ILLEGIBLE`; zero bytes altered in sealed base files; `24/24` intra-family blind agreement, 95% Wilson CI lower bound `86.2%`), reinforced by automated JSON-to-Markdown assertions that caught and resolved 51 narrative numeric drift errors before release; and (4) **Open-Science Packaging and an Offline Accessibility Prototype**, deterministically generating 52,304 plain-Chinese derived glosses, an 8-category canonical section taxonomy over 268 raw labels, a zero-CDN local workbench prototype, CLDF 1.2 (90,408 forms, 162/339 overlays attached), and TEI P5 XML (19 files: 17 full books plus 1 folio-indexed representative flagship dictionary within a 15 MB repository budget). The discussion explicitly separates intra-family VLM consistency auditing from human-paleographer gold-standard evaluation, discloses closed-API reproducibility limits and the current absence of a head-to-head Transkribus/Kraken/eScriptorium benchmark, maps cross-archive transferability boundaries across Jawi, Ottoman, Manchu–Chinese, and Mesoamerican colonial records, and examines archival labor, deskilling, computational ecology, and colonial framing.
+Drawing on end-to-end empirical evidence from an archival corpus engineering project (`[Anonymized Repository]`, spanning 1592–1838 across 19 archive/corpus units, including non-complete samples B05/B06/Tomo 211, the 1951 UST facsimile witness B03, and the 14-fascicle HAB collection, comprising 5,753 indexed digital pages, 107,308 uniquely identified records, 418,952 CJK characters, and 4,308,605 raw transcription characters), this AI-assisted working draft and engineering case report (awaiting external human peer review and independent specialist verification) examines a computational historiography methodology that compiles philological constraints into executable software checks and candidly reports production failures caught by independent evidence auditing. The architecture comprises four components: (1) **Executable Philological Constraints and Three-Layer Separation**, enforcing ink-as-sole-authority, a three-state adjudication vocabulary (`CORRECTED`, `VERIFIED_VARIANT`, `VERIFIED_ILLEGIBLE`), three-tier copyright isolation, and an explicit epistemological distinction between a byte-frozen machine-assisted initial transcription snapshot, an AI-crop-audited non-destructive overlay (`ai_visual_crop_unverified_by_human_expert`), and read-only derived layers; (2) **Zero-Visual-Token Local Prescreening and Ephemeral Multi-Track Parallel Agents**, bounding each worker shard to `<=25` pages with immediate session termination and zero sub-agent fan-out, yielding a transparent deterministic routing budget-reduction heuristic of ~60% under explicit resolution cost weights (not verified API billing savings) and processing ~4,047 new physical pages in ~3.5 hours with `0–2%` mainstream intra-family sample discrepancy (and `0.58%` on a 6-page B03 sample, strictly bounded as AI intra-family consistency rather than full-corpus CER or human-gold accuracy); (3) **Six-Loop Cross-Textual Anomaly Detection, Two-Stage Targeted High-Resolution Overlay Refinement, and Evidence-Audit Hardening**, combining intra-corpus corroboration and local SIFT+RANSAC+DP scan alignment (reconciling a 21-page Vienna scan discrepancy by showing that the older 580-page Google scan holds no unique text pages while the 559-page library scan preserves two additional text pages, `B380` and `B381`, without asserting physical-imprint completeness) to guide 339 non-destructive overlay rulings (`158 CORRECTED`, `126 VERIFIED_VARIANT`, `55 VERIFIED_ILLEGIBLE`; zero bytes altered in sealed base files; `24/24` intra-family blind sample agreement, whose 95% Wilson lower bound of `86.2%` does not bound full-corpus error). Independent evidence auditing further exposed and remediated three critical engineering failures: resolving 1,900 `B09` record-ID collisions to achieve `107,308` unique IDs (`0` collisions), hardening overlay binding from legacy page-wildcard substring matching (`339 -> 342`) to `315` `EXACT_UNIQUE_BOUND` patches attached to `314` unique records with `24` ambiguous patches refused automatic attachment, and catching 51 narrative numeric drift errors via pre-release JSON-to-Markdown gates; and (4) **Open-Science Packaging and an Offline Accessibility Prototype**, deterministically generating 52,304 machine-unverified lexical hints (`lexical_hint_only` / `machine_unverified`, `77.32%` hint coverage rather than translation accuracy, `0` human-verified), an 8-category canonical section taxonomy over 268 raw labels, a zero-CDN local workbench prototype, CLDF 1.2 (90,408 forms, not yet validated with `pycldf validate`), and TEI P5 XML (20 well-formed files: 1 master header, 18 full units, plus 1 folio-indexed representative flagship dictionary `01_DHS` within a 15 MB repository budget, not yet validated against `tei_all.rng` and without permanent page-level image bindings). The discussion explicitly separates intra-family VLM consistency auditing from human-paleographer gold-standard evaluation, discloses closed-API reproducibility limits and the current absence of a head-to-head Transkribus/Kraken/eScriptorium benchmark, maps cross-archive transferability boundaries across Jawi, Ottoman, Manchu–Chinese, and Mesoamerican colonial records, and examines archival labor, deskilling, computational ecology, and colonial framing.
 
 **Keywords**: Digital Humanities; Computational Historiography; Multilingual Paleography; Ephemeral Multi-Agent Orchestration; Non-Destructive Overlay; Cross-Witness Auditing; Narrative Numeric Drift; CLDF/TEI Open Science
 
@@ -32,7 +32,7 @@ Drawing on end-to-end empirical evidence from an archival corpus engineering pro
 
 ### 1.1 16–19 世纪中西闽南语接触文献的物质与语言挑战
 
-明末至清中叶（1592–1838），西班牙多明我会士在马尼拉涧内（Parián）与宾那度（Binondo）华社（José, 2022）、北台湾（1626–1642）与福建沿海，与漳泉籍华人社群及官话官僚体系长期互动，留下一批双语辞书、方言语法、宗教教理、汉西对译典籍与民间商业手稿。自龙彼得（van der Loon, 1966, 1967）奠基以来，经韩可龙（Klöter, 2011）、周振鹤（2018）、高田時雄（2009）、劉莉美（2005, 2020）、連金發（2023）、吴洁（2021）及李毓中团队（2018–2025）持续发掘整理，这批现分藏于马尼拉圣托马斯大学档案馆（AUST）、西班牙国家图书馆（BNE）、奥地利国家图书馆（ÖNB）、法国国家图书馆（BnF）、罗马安杰利卡图书馆（Biblioteca Angelica）、沃尔芬比特尔奥古斯特公爵图书馆（HAB）、巴塞罗那大学图书馆（UB）、莱顿大学图书馆与柏林国立图书馆（SBB）的 `18` 部原始典籍，构成了研究早期闽南语史与中西知识接触的核心一手档案。
+明末至清中叶（1592–1838），西班牙多明我会士在马尼拉涧内（Parián）与宾那度（Binondo）华社（José, 2022）、北台湾（1626–1646，旧说 1626–1642；Döhla, 2024/2025）与福建沿海，与漳泉籍华人社群及官话官僚体系长期互动，留下一批双语辞书、方言语法、宗教教理、汉西对译典籍与民间商业手稿。自龙彼得（van der Loon, 1966, 1967）奠基以来，经韩可龙（Klöter, 2011）、周振鹤（2018）、高田時雄（2009）、劉莉美（2005, 2020）、連金發（2023）、吴洁（2021）及李毓中团队（2018–2025）持续发掘整理，这批现分藏于马尼拉圣托马斯大学档案馆（AUST）、西班牙国家图书馆（BNE）、奥地利国家图书馆（ÖNB）、梵蒂冈宗座图书馆（BAV，本库经 1951 年 UST 影印件入藏）、法国国家图书馆（BnF）、罗马安杰利卡图书馆（Biblioteca Angelica）、沃尔芬比特尔奥古斯特公爵图书馆（HAB）、巴塞罗那大学图书馆（UB）、莱顿大学图书馆与柏林国立图书馆（SBB，对应克拉科夫雅盖隆图书馆同一实物抄本；Cecchetti & Tola, 2024）的 `19` 个档案/语料单元（含若干非完整样本、双卷本与合集），构成了研究早期闽南语史与中西知识接触的核心一手档案。
 
 将这批跨越 246 年的史料转化为可检索、可交叉核验、符合开放科学标准的结构化语料库，面临远超单语铅印古籍的“多语种古文字学瓶颈”。第一，文字与版式高度异构。同一物理页内常同时出现明清木刻竖排汉字（夹杂俗字、行间补刻小字与专名侧线）、16–17 世纪西语与拉丁语草书（含长 s `ſ` 及悬挂缩略语 `q̃`、`pã`、`tpõ`、`nr̃o`、`Xpõ`）、带几何声调符与上标送气/鼻化符（`ᶜ`、`ⁿ`、`²`、`⁴`、`⁶`）的早期闽南语罗马字，以及官话对音栏（如《西班牙–华语辞典》［DHS］的四栏版式及其第 421 叶后官话栏骤断）。第二，物质载体退化与扫描形态不一。16 世纪桑皮纸木刻本（如 1593 年《无极天主正教真传实录》）与手稿普遍存在纸背透墨、装订内口弯曲、墨迹涂黑删节与 90°/180° 倒置夹页（如 HAB 卷 13《经验方》）；同书不同馆藏扫描件之间还存在裁切比例差异与操作员回退重拍（如 ÖNB《新刊僚氏正教便览》两版扫描件 `10353A27` 与 `131DA152` 相差 `21` 页）。
 
@@ -56,7 +56,7 @@ Drawing on end-to-end empirical evidence from an archival corpus engineering pro
 
 ### 2.1 历史手写识别（HTR）与多模态大模型古籍转写
 
-过去十年，历史文献自动识别已从早期基于规则切分的通用 OCR，演进为以深度学习为核心的专用手写识别（HTR）生态。以 **Transkribus** 为代表的平台整合了版面分析与 PyLaia/TrOCR 等神经网络识别模型，在欧洲中世纪与早期现代拉丁、德语、西语手稿上经数十页人工标注微调后，常可将字符错误率（CER）压低至 `3%–6%`（Muehlberger et al., 2019）。开源阵营中的 **Kraken**（Kiessling, 2019）与协同标注前端 **eScriptorium**（Kiessling et al., 2019）进一步提供了本地离线可部署、模型权重永久冻结的开放科研工作流。在评测科学层面，德国 **OCR-D** 计划与 Neudecker 等（2021）确立了历史文档识别评测的通行规范：任何识别准确度主张必须依托独立人类专家标定的金标准（Ground Truth），采用明确定义的 CER、词错误率（WER）与版面召回率指标报告不确定性；Cordell（2017）则从书史视角指出，数字人文界不能将含噪识别底稿视为透明文本，而应把“脏 OCR”的误差结构本身纳入文献批评对象。近期基于 Transformer 与视觉语言模型（VLM）的跨手稿适应研究（Ströbel et al., 2022）展示了大模型在低资源异构版面上的迁移潜力，但商用闭源 VLM 面临上下文成本累积、现代语言先验覆盖古文字迹及模型版本漂移等新风险。本文不宣称取代专用开源 HTR（详论于 §4.1 与 §7.4），而是聚焦于高异构、多文字混排、缺乏现成训练模型的跨语种古籍场景，探讨多模态代理编排与确定性工程校验的结合方式。
+过去十年，历史文献自动识别已从早期基于规则切分的通用 OCR，演进为以深度学习为核心的专用手写识别（HTR）生态。以 **Transkribus** 为代表的平台早在 2017–2019 年即构建了面向历史档案的版面分析、协同转写与循环神经网络（RNN/HTR+）识别服务框架（Kahle et al., 2017；Muehlberger et al., 2019），在有针对性人工标注训练集支撑的特定欧洲手稿集合上取得了可观的自动化辅助转写成效（具体字符错误率随书手风格、纸质退化与训练集规模高度变化，须对应具体实验集核定，不可笼统外推）。开源阵营中的 **Kraken**（Kiessling, 2019）与协同标注前端 **eScriptorium**（Kiessling et al., 2019）进一步提供了本地离线可部署、模型权重永久冻结的开放科研工作流。此后，基于预训练 Transformer 编解码架构的 **TrOCR**（Li et al., 2021/2023）于 2021 年首次提出并引入历史文档识别领域，**Ströbel 等（2023）** 进一步在 ICDAR 2023 Workshops（LNCS 14193, pp. 34–48）中实证检验了基于 Transformer 的 OCR 模型在历史文献上的跨领域适应性。在评测科学层面，德国 **OCR-D** 计划与 Neudecker 等（2021）确立了历史文档识别评测的通行规范：任何识别准确度主张必须依托独立人类专家标定的金标准（Ground Truth），采用明确定义的 CER、词错误率（WER）与版面召回率指标报告不确定性；Cordell（2017）则从书史视角指出，数字人文界不能将含噪识别底稿视为透明文本，而应把“脏 OCR”的误差结构本身纳入文献批评对象。商用闭源视觉语言模型（VLM）虽展现出对低资源异构版面的零样本识读潜力，但也面临上下文成本累积、现代语言先验覆盖古文字迹及模型版本漂移等新风险。本文不宣称取代专用开源 HTR（详论于 §4.1 与 §7.4），而是聚焦于高异构、多文字混排、缺乏现成训练模型的跨语种古籍场景，探讨多模态代理编排与确定性工程校验的结合方式。
 
 ### 2.2 数字学术出版、多层次校勘与开放数据标准
 
@@ -86,17 +86,17 @@ Drawing on end-to-end empirical evidence from an archival corpus engineering pro
 
 ### 3.2 机器初识快照、目验外交覆层与派生层的认识论区分与物理隔离
 
-在传统文献学与数字学术出版理论（Sahle, 2013；Pierazzo, 2015；Gabler, 2010）中，“外交本（diplomatic edition）”特指经人类校勘者逐字核对原件墨迹后的高可信文献再现，不能与未经通校的机器自动识别文本混为一谈。为避免计算机工程的“字节冻结”被误读为文献学的“人工外交终校”，本文在早期 DHS 六层单向隔离模型（视觉页行锚点、L/H/M/R 原稿照录、西语缩写展开、17 世纪历史拟音、现代台罗参照、跨层语义标签）基础上，面向全库 18 部文献确立**三层物理隔离架构与认识论定性**：
+在传统文献学与数字学术出版理论（Sahle, 2013；Pierazzo, 2015；Gabler, 2010）中，“外交本（diplomatic edition）”特指经人类校勘者逐字核对原件墨迹后的高可信文献再现，不能与未经通校的机器自动识别文本混为一谈。为避免计算机工程的“字节冻结”被误读为文献学的“人工外交终校”，本文在早期 DHS 六层单向隔离模型（视觉页行锚点、L/H/M/R 原稿照录、西语缩写展开、17 世纪历史拟音、现代台罗参照、跨层语义标签）基础上，面向全库 `19` 个档案/语料单元确立**三层物理隔离架构与认识论定性**：
 
-- **第一层：字节冻结的机器辅助初识快照（Frozen Machine-Assisted Initial Transcription Snapshot）**。各文献分片经结构校验与同族盲抽通过后，连同逐文件 SHA-256 指纹登记入总账并设为只读封存（`18` 部文献共 `1,129` 份文件、`23,292,855` 字节）。工程上于仓库根目录配置 `.gitattributes` 强制 `* -text`（消除 Git `core.autocrlf` 静默翻转 `27` 页 CRLF 换行字节导致 SHA-256 失配的故障），统一执行 UTF-8 无 BOM、LF-only（`cr=0`）写入契约。在 DHS 声调标记中，强制使用**纯几何图形编码（`T00–T07 / T99`）**，禁止依据入声塞尾 `-p/-t/-c` 反推调号，从结构上避免形音混推。必须强调：该层的“不可变性”保证的是**计算可溯源性**，而非“已由人类古文字学家逐字通校”，下游引用时须标注为机器初识封存快照。
-- **第二层：经高清目验的非破坏性外交覆层（Ink-Audited Non-Destructive Overlay Layer）**。后续基于局部高清裁图目验产生的全部 `339` 项三态裁定，均不修改第一层原始 JSON/JSONL 的任何字节，而是独立存为追加式只读补丁账（归档于 `docs/qa_cross_audit/`）。检索引擎 `corpus_search.py`、跨本对勘脚本与标准导出器在运行期动态加载该覆层，同步呈现原始快照 `diplomatic_line` 与精修字段 `overlay_text` / `overlay_status` / `overlay_patch_id`。在全库 `106,756` 条记录中，仅这两阶段覆层挂载的 `342` 条记录（`0.32%`）及人工仲裁条目标记为经高清目验的外交精修层。
-- **第三层：物理隔离的只读派生层（Derived Gloss / Taxonomy / Index / Analytics Layers）**。现代白话中文参考译注、八大规范结构栏目映射、全库索引清单、实证计量审计与专题数据库全部存放于独立目录（`derived_layers/`、`corpus_index/`、`docs/empirical_audits/`、`docs/thematic_databases/`），只读消费前两层且永不回写。配套执行**四账物理分离**与**按文献体裁激活标注层**两项纪律：未完成的工程工序如实登记于独立工程待办账，不伪装成古籍本体存疑；纯汉文木刻本或无罗马字文献不强行填充音系字段。
+- **第一层：字节冻结的机器辅助初识快照（Frozen Machine-Assisted Initial Transcription Snapshot）**。各文献分片经结构校验与同族盲抽通过后，连同逐文件 SHA-256 指纹登记入总账并设为只读封存（`19` 个语料单元共 `1,130` 份文件、`23,341,114` 字节、`5,753` 索引数字页位、`107,308` 条唯一 ID 索引记录）。工程上于仓库根目录配置 `.gitattributes` 强制 `* -text`（消除 Git `core.autocrlf` 静默翻转 `27` 页 CRLF 换行字节导致 SHA-256 失配的故障），统一执行 UTF-8 无 BOM、LF-only（`cr=0`）写入契约。在 DHS 声调标记中，强制使用**纯几何图形编码（`T00–T07 / T99`）**，禁止依据入声塞尾 `-p/-t/-c` 反推调号，从结构上避免形音混推。必须强调：该层的“不可变性”保证的是**计算可溯源性**，而非“已由人类古文字学家逐字通校”，下游引用时须标注为机器初识封存快照。
+- **第二层：经高清裁图比对的非破坏性覆层（AI-Crop-Audited Non-Destructive Overlay Layer）**。后续基于局部高清裁图比对产生的全部 `339` 项三态裁定，均不修改第一层原始 JSON/JSONL 的任何字节，而是独立存为追加式只读补丁账（归档于 `docs/qa_cross_audit/`）。经 2026-12-31 独立证据审计（A02）硬化绑定后，全库仅 **`315` 条精确唯一绑定补丁（`EXACT_UNIQUE_BOUND`）** 挂载至 **`314` 条唯一记录（占 `107,308` 条记录的 `0.29%`）**，其余 **`24` 条歧义或页级补丁（`AMBIGUOUS_UNBOUND`）** 留档备查且拒绝自动挂载；全部补丁显式标注判读来源 `adjudicator_source = ai_visual_crop_unverified_by_human_expert`，明确区分 AI 局部高清比对与人类古文字学家终校。检索引擎 `corpus_search.py`、跨本对勘脚本与标准导出器在运行期动态加载该覆层，同步呈现原始快照 `diplomatic_line` 与精修字段 `overlay_text` / `overlay_status` / `overlay_patch_id`。
+- **第三层：物理隔离的只读派生层（Derived Gloss / Taxonomy / Index / Analytics Layers）**。现代白话中文词级辅助提示层（`lexical_hint_only` / `machine_unverified`）、八大规范结构栏目映射、全库索引清单、实证计量审计与专题数据库全部存放于独立目录（`derived_layers/`、`corpus_index/`、`docs/empirical_audits/`、`docs/thematic_databases/`），只读消费前两层且永不回写。配套执行**四账物理分离**与**按文献体裁激活标注层**两项纪律：未完成的工程工序如实登记于独立工程待办账，不伪装成古籍本体存疑；纯汉文木刻本或无罗马字文献不强行填充音系字段。
 
 ### 3.3 版权隐私三层切割、IIIF 核验桥接与不可改验收门禁
 
 历史档案开源仓库的法律风险显著高于常规软件项目。本项目针对 16–19 世纪古籍原文本与现代图书馆数字化复制件的权利边界，实施三层切割：（1）16–19 世纪古籍原文本体属公有领域，其原创转写文本、覆层裁定、确定性工具与分析文档以开源协议发布；（2）现代馆藏机构与出版社拍摄的高清影印件、原书 PDF、局部裁图切片及受第三方版权保护的现代校勘参考底稿严格锁定于本地非追踪目录（`.gitignore` 隔离），禁止进入版本控制与公开发布包；（3）每次归档前执行自动正则清零扫描，确保 `0` 份 `.pdf`/`.zip`/`.png` 版权图像、`0` 处受限参考底稿字段泄露、`0` 处个人邮箱与本机绝对路径残留。由于所有页面切片均可由合法持有的源 PDF 按页码坐标确定性重建，纯文本与工具仓库即可承担跨机灾备职能。
 
-然而，不分发原书图像与“墨迹唯一权威”原则之间天然存在**可核验性张力（“无图悖论”）**：若外部学者未持有与本库页码完全一致的本地 PDF 拼页，仅凭 `<pb ed="pdf" facs="p0283"/>` 便难以直达原始书影复核 `VERIFIED_VARIANT` 或 `VERIFIED_ILLEGIBLE` 裁定。对此，本项目的合规化解路径是引入**官方馆藏 IIIF Image API / 持久 URL（PURL）页级映射层**：本库所涉 BNE（*Biblioteca Digital Hispánica*）、ÖNB（*ÖNB Digital*）、BnF（*Gallica*）、HAB（*Wolfenbütteler Digitale Bibliothek*）、莱顿大学（*Digital Collections*）与 SBB（*Digitalisierte Sammlungen*）均已公开持久数字影像端点。在不重新分发任何受版权保护像素文件的前提下，于 v1.1.0 清单与 TEI `<facsimile>` 中补充各开放馆藏的页级 IIIF/PURL 映射，并对尚未公开 IIIF 的马尼拉 AUST 档案标注精确卷叶号（folio）与馆藏索书号，从而合法打通纯文本开源仓库与馆藏原墨影像的核验通道。
+然而，不分发原书图像与“墨迹唯一权威”原则之间天然存在**可核验性张力（“无图悖论”）**：若外部学者未持有与本库页码完全一致的本地 PDF 拼页，仅凭 `<pb ed="pdf" facs="p0283"/>` 便难以直达原始书影复核 `VERIFIED_VARIANT` 或 `VERIFIED_ILLEGIBLE` 裁定。**必须如实说明：现行版本中的各文献页码尚未与馆方数字图像版本永久绑定**（例如同一典籍在不同馆藏扫描版之间存在页码偏移，B03 仅基于 1951 年 UST 影印件而非直接获取梵蒂冈 `BAV Riserva.V.73` 原拍图）。对此，本项目的合规化解路径是在后续版本引入**官方馆藏 IIIF Image API / 持久 URL（PURL）页级映射层**：本库所涉 BNE（*Biblioteca Digital Hispánica*）、ÖNB（*ÖNB Digital*）、BnF（*Gallica*）、HAB（*Wolfenbütteler Digitale Bibliothek*）、莱顿大学（*Digital Collections*）与 SBB（*Digitalisierte Sammlungen*）均已公开持久数字影像端点。在不重新分发任何受版权保护像素文件的前提下，于 v1.1.0 清单与 TEI `<facsimile>` 中补充各开放馆藏的页级 IIIF/PURL 映射，并对尚未公开 IIIF 的马尼拉 AUST 档案标注精确卷叶号（folio）与馆藏索书号，从而合法打通纯文本开源仓库与馆藏原墨影像的核验通道。
 
 针对早期执行代理私自修改校验阈值或正则洗稿的恶性故障，系统确立**“验收者不可被执行者修改”**契约：核心门禁脚本在文件头声明只读锁定，任何规则调整均须走独立版本化的六步《门禁修订协议》（`docs/GATE_AMENDMENT_PROTOCOL.md`）。验收器同时内置基于频次分布的**反模板熔断检查（Counter Gate）**：若同一句音韵或句法评注在单批次内重复超过 `5` 次，或同一多音节拼写重复超过 `6` 次，即刻终止入库。须指出的是，在辞书与宗教教理文献中，`Idem`、`天主` 或固定条目套语可能合法重复超过上述阈值；因此该检查在工程上定位为**异常预警拦截器**，触发后由人工复核区分模板造假与合法高频套语，并结合体裁白名单避免误伤。表 1 汇总了前期故障取证所揭示的六类病根及其对应的可执行工程约束。
 
@@ -121,11 +121,11 @@ Drawing on end-to-end empirical evidence from an archival corpus engineering pro
 
 配套实施的**三层分权治理**清晰划定了机器自治与人类学术主权的边界：（1）工程级脚本故障、格式报错或门禁不通过，由主控停机定位、修补确定性工具并完成回归测试后恢复运行，严禁降低校验门槛；（2）封存数据异常按既定规程确定性回滚，并附逐文件 SHA-256 回执备查；（3）凡涉及手稿清晰墨迹与参考样本冲突的学术仲裁（ADJ）、更高清版本替换、新典籍开卷前的文献学摘要过目批准以及门禁标准修订，均强制停机等待人类研究者终裁。
 
-此处须回应一个关键的软件工程替代路径质疑：既然解决上下文膨胀的核心是“静态切片 + 无状态处理”，为何不直接编写确定性的单进程异步批处理脚本（如 Python `asyncio` 队列 + 无状态单页 API 调用），而要引入具备工具调用能力的短命交互式并行代理？两者存在清晰的工程权衡。对于版面高度整齐、字段结构单一的印刷体文献（如标准词表页），确定性无状态异步批处理队列在零对话轮次开销、精确重试和确定性日志上明显占优，且彻底避免了代理越权风险。但本批 18 部跨世纪档案包含大量结构不规则的手稿与复合刻本（例如 HAB 14 册商业账簿与医方混排、UB 语法书中夹杂数词表与历法、Angelica 透背重影页与倒置插页），单页无状态调用难以在同片内维持跨页分节连续性、动态识别非常规版面结构并在遇局部模糊墨迹时即时裁剪局部放大核查。短命受限代理（单片 `≤25` 页、禁止子代理派发、完工即销毁上下文）本质上是在“完全无状态单页脚本”与“失控长会话代理”之间选取的折中区间；在版面高度规律的新语料上，退回无状态确定性批处理队列或微调开源 HTR（Kraken/PyLaia）则是更简约且更易复现的选择。
+此处须回应一个关键的软件工程替代路径质疑：既然解决上下文膨胀的核心是“静态切片 + 无状态处理”，为何不直接编写确定性的单进程异步批处理脚本（如 Python `asyncio` 队列 + 无状态单页 API 调用），而要引入具备工具调用能力的短命交互式并行代理？两者存在清晰的工程权衡。对于版面高度整齐、字段结构单一的印刷体文献（如标准词表页），确定性无状态异步批处理队列在零对话轮次开销、精确重试和确定性日志上明显占优，且彻底避免了代理越权风险。但本批 19 个跨世纪档案单元包含大量结构不规则的手稿与复合刻本（例如 HAB 14 册商业账簿与医方混排、UB 语法书中夹杂数词表与历法、Angelica 透背重影页与倒置插页），单页无状态调用难以在同片内维持跨页分节连续性、动态识别非常规版面结构并在遇局部模糊墨迹时即时裁剪局部放大核查。短命受限代理（单片 `≤25` 页、禁止子代理派发、完工即销毁上下文）本质上是在“完全无状态单页脚本”与“失控长会话代理”之间选取的折中区间；在版面高度规律的新语料上，退回无状态确定性批处理队列或微调开源 HTR（Kraken/PyLaia）则是更简约且更易复现的选择。
 
 ### 4.2 五阶段计算史学工程流水线与数据模型
 
-经全周期迭代，本工程凝练为一条五阶段流水线（图 1）。其底层数据模型以三元组主键 `(source_id, pdf_page, entry_ref)` 定位原始快照记录，非破坏性覆层补丁通过 `record_id`、`(source_id, pdf_page, entry_ref)`、`(source_id, pdf_page, position)` 或页级 `(source_id, pdf_page, *)` 辅以 `old_text` 锚定挂载至只读索引，避免任何原位覆写。
+经全周期迭代与 2026-12-31 独立证据审计加固，本工程凝练为一条五阶段流水线（图 1）。其底层数据模型经 A01 整改后以无碰撞复合主键 `(source_id, pdf_page, col, row, stable_seq)`（覆盖 `107,308` 条唯一 `record_id`，`0` 碰撞）定位原始快照记录；非破坏性覆层补丁经 A02 硬化后，必须精确唯一匹配 `(record_id, field, old_text)` 方可动态挂载（多命中或无精确匹配时一律拒绝自动挂载，摒弃早期页级通配符子串回退），避免任何原位覆写与跨条目误挂。
 
 ```text
 [阶段 I: 本地零视觉预筛与短命分片]
@@ -133,25 +133,25 @@ Drawing on end-to-end empirical evidence from an archival corpus engineering pro
                              ├─ 跳过/轻检: 馆藏授权页 / 封面装帧 / 空白候选 / 低对比透背候选
                              └─ 有效正文切分: 硬上限 ≤25 页/片 (越界 exit 2) + 自适应分辨率路由 (默认 medium)
                                      │
-[阶段 II: 短命多轨并行转写 + 同族独立盲抽检验]
+[阶段 II: 短命多轨并行转写 + 同族内部盲抽检验]
                              ▼
   短命并行代理 (模式 A: 2–3 路单书串行 | 模式 B: 8–12 路多轨并行; 0 子代理; 验收即销毁会话)
-        ──▶ 隔离分片 JSONL ──▶ 独立盲抽审计员 (0 缺页 / 0 重页 / cr=0 / 主流分片差异 0–2%)
+        ──▶ 隔离分片 JSONL ──▶ 同族盲抽审计 (0 缺页 / 0 重页 / cr=0 / 样本内部差异 0–2%; 非人类 CER)
                                      │
 [阶段 III: 字节冻结快照封存 + 六环零视觉跨文本异常检测]
                              ▼
-  单写者归档整合 (18 书 / 5,691 页 / 106,756 记录, 逐文件 SHA-256 冻结)
+  单写者归档整合 (19 语料单元 / 5,753 索引数字页位 / 107,308 唯一 ID 记录, 逐文件 SHA-256 冻结)
         ──▶ 六环跨文本异常检测雷达 (Loop 1–6, 0 视觉 Token) + 本地 SIFT+RANSAC+DP 跨扫描本对齐
                                      │
-[阶段 IV: 两阶段靶向高清局部精修与非破坏性覆层]
+[阶段 IV: 两阶段靶向高清局部精修与精确绑定覆层]
                              ▼
-  仅裁切高优先级疑点局部高清小图 (high) ──▶ 领域分片目验三态裁定 (CORRECTED / VARIANT / ILLEGIBLE)
-        ──▶ 同族盲视复核 (12/12 + 12/12, 95% Wilson 下界 86.2%) ──▶ 追加式只读覆层补丁账 (339 项)
+  仅裁切高优先级疑点局部高清小图 (high) ──▶ AI 局部裁图三态裁定 (ai_visual_crop_unverified_by_human_expert)
+        ──▶ 同族盲视复核 (12/12 + 12/12, 仅小样本同族一致) ──▶ 硬化覆层账 (315 精确绑定->314 记录; 24 歧义拒挂)
                                      │
-[阶段 V: 零视觉开放科学打包与发布前防漂移终闸]
+[阶段 V: 零视觉开放科学打包与独立证据审计终闸]
                              ▼
-  只读挂载快照 + 覆层 ──▶ 三向检索 / 8 栏目归一 / 52,304 条白话译注 / 3 部对勘 / 4 审计 / 4 专题库
-        ──▶ 独立五门禁自动化终审 (拦截并清零 51 处叙事数字漂移) ──▶ 离线工作台原型 + CLDF 1.2 + TEI P5
+  只读挂载快照 + 覆层 ──▶ 三向检索 / 8 栏目归一 / 52,304 词级提示 (machine_unverified) / 对勘、审计与专题库
+        ──▶ 自动化防漂移终闸 (清零 51 处漂移) + 独立证据审计修复 (A01/A02/A03) ──▶ CLDF 1.2 (未跑 pycldf) + TEI P5 (仅良构)
 ```
 
 *图 1：面向 16–19 世纪多语种历史文献的五阶段计算史学工程流水线架构（投稿印刷版将据本结构转为矢量示意图，并附核心数据模式 ER 关系图）。*
@@ -174,35 +174,36 @@ Drawing on end-to-end empirical evidence from an archival corpus engineering pro
 
 关于表 2 末行 **`~60%`（`60.29%` 与 `59.76%`）** 的数值，本文必须作出严格的方法论澄清：**该指标是一项确定性路由视觉预算削减启发式估算，而非识别准确率增益，亦非经商用 API 计费账单核实的真实美元节省率。** 从 `estimate_token_reduction_pct()` 源码公式可见，工具赋予各分辨率档位的相对成本权重为 `high=1.0`、`medium=0.4`、`low=0.2`、`skip=0.0`。由于上述两项基准中分别有 `99.5%`（`205/206` 与 `162/163`）的有效正文页被路由至 `medium` 档，`~60%` 的估算值在算术上主要由预设的 `0.4` 权重比所决定。该公式仅反映分辨率降档的理论输入缩放趋势，既未计入短命会话销毁所节省的跨轮重复输入 Token，也尚未经真实计费接口的 `prompt_tokens`、`completion_tokens` 与美元账单校准。此外，基于灰度阈值的预筛器存在潜在**假阴性风险**（即极淡墨迹或局部稀字正文页可能被误判为 `BLANK_CANDIDATE` 或 `SHOWTHROUGH` 而跳过/降级）；当前项目虽在分片归档验收时核查页码连续性并在跨本对齐中排查漏页，但尚未对全库被跳过页面建立独立的假阴性混淆矩阵报告，这一点构成确定性预筛器后续必须补齐的安全性评测。
 
-### 4.4 全库 18 部文献吞吐实绩、误差指标定义与同族一致性抽检的统计边界
+### 4.4 全库 19 个档案/语料单元吞吐实绩、误差指标定义与同族一致性抽检的统计边界
 
-在严格执行单工 `≤25` 页上限、完工即销毁会话与零子代理派发的约束下，2026-12-26 的多轨并行建档冲刺在约 **`3.5` 小时**内完成了 **`~4,047` 个新物理页**的初识建档、结构核验与盲抽复核（须注明该耗时强依赖执行窗口内的商业 API 并发配额与吞吐限流，不可脱离具体配额条件视为硬件无关常量）。连同此前封存的 DHS（`1,103` 页）与既有核心分片，全库最终涵盖 **`18` 部典籍（1592–1838）、`5,691` 物理页（`1,129` 份冻结文件，`23,292,855` 字节）、`106,756` 条可检索记录（`411,525` 汉字字符、`4,299,914` 外交转写总字符）**（表 3）。
+在严格执行单工 `≤25` 页上限、完工即销毁会话与零子代理派发的约束下，2026-12-26 的多轨并行建档冲刺在约 **`3.5` 小时**内完成了 **`~4,047` 个新物理页**的初识建档、结构核验与盲抽复核（须注明该耗时强依赖执行窗口内的商业 API 并发配额与吞吐限流，不可脱离具体配额条件视为硬件无关常量）。连同此前封存的 DHS（`1,103` 页）、既有核心分片及随后增入的 1593 年《基督教教义》（`B03_BAV_RiservaV73_1593`，基于 1951 年 UST 影印件 `62` 页、`552` 记录），全库最终涵盖 **`19` 个档案/语料单元（1592–1838）、`5,753` 索引数字页位（`1,130` 份冻结文件，`23,341,114` 字节）、`107,308` 条唯一 ID 索引记录（`418,952` CJK 汉字字符、`4,308,605` 原始转写总字符）**（表 3）。必须明确：这 `19` 个单元并非 `19` 种完整独立著作，其中 `B05`（`10` 页）、`B06`（`20` 页）与 `22_AUST_Tomo211`（`10` 页）均为非完整样本或残叶，Bayer 为上下两卷，Díaz 为同一作品的两份抄本，`HAB_14vols` 将 14 册商业民俗手稿合记为一单元，而 `B03` 为 1951 年 UST 照相影印本而非梵蒂冈原书直拍。
 
-| # | 典籍编号（`source_id`） | 建档阶段 | 年代 | 物理页 | 记录数 | 汉字字符 | 转写总字符 | 同族盲抽差异记录（非人类金标准） | 两阶段覆层（`C/V/I`） |
+| # | 语料单元编号（`book_id`） | 建档阶段与载体备注 | 年代 | 索引页位 | 唯一记录数 | CJK 汉字 | 转写总字符 | 同族内部盲抽差异（非全库 CER / 非人类金标） | A02 硬化覆层挂载记录（旧补丁 `C/V/I`） |
 | ---: | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
-| 1 | `01_DHS_Hispanico_Sinicum` | 初期封存 | c.1626–1642 | 1,103 | 21,235 | 70,363 | 1,199,048 | 门禁 `1,103/1,103`；二次盲读参证 | `29` (`29/0/0`) |
-| 2 | `02_UB_Ms1027` | 核心批次 | c.1620 | 122 | 1,370 | 6,622 | 96,811 | 结构与盲抽通过（`3` 封存部，`122/122` 页） | `5` (`0/5/0`) |
-| 3 | `22_AUST_Tomo211` | 核心批次 | c.1716–1720 | 10 | 555 | 785 | 33,986 | 结构与盲抽通过（`10/10` 页） | `2` (`0/2/0`) |
-| 4 | `20_Angelica_Ms60` | 核心批次 | 1604 | 169 | 1,077 | 1,954 | 24,827 | 结构与盲抽通过（`3` 封存部，`169/169` 页） | `15` (`7/6/2`) |
-| 5 | `19_BnF_Chinois9276` | 核心批次 | 1604 | 178 | 1,039 | 0 | 20,072 | 结构与盲抽通过（`2` 封存部，`178/178` 页） | `21` (`12/9/0`) |
-| 6 | `HAB_14vols`（含卷 12/13） | 核心批次 | c.1600–1620s | 461 | 4,885 | 55,726 | 114,324 | 同族分片抽检差异 `0–5%`（`14` 册） | `15` (`5/1/9`) |
-| 7 | `18_BNE_R33396`（实录） | 核心批次 | 1593 | 164 | 1,748 | 26,598 | 31,114 | 同族分片抽检差异 `0–1%`（`11` 片） | `24` (`11/7/6`) |
-| 8 | `17_BNE_MSS6040`（明心） | 核心批次 | c.1592 | 315 | 4,122 | 18,498 | 181,641 | 同族分片抽检差异 `0–0.1%`（`14` 片） | `22` (`0/11/11`) |
-| 9 | `21_ONB_Sin282A_131DA152` | 核心批次 | 1606 | 559 | 5,201 | 70,316 | 81,134 | 同族分片抽检差异 `0–2%`（`23` 片） | `50` (`12/21/17`) |
-| 10 | `B02_ONB_101F7281`（格物） | 扩展批次 I | 1607 | 677 | 6,273 | 121,129 | 148,425 | 同族分片抽检差异 `0–1.7%`（`28` 片） | `70` (`13/47/10`) |
-| 11 | `B05_AUST_Tomo214Bis` | 扩展批次 I | 17–19 世纪 | 10 | 476 | 0 | 10,743 | 同族分片抽检差异 `<1%`（`10/10` 页） | `3` (`2/1/0`) |
-| 12 | `B06_AUST_Tomo216` | 扩展批次 I | 17–19 世纪 | 20 | 2,006 | 0 | 25,889 | 同族分片抽检差异 `<1%`（`20/20` 页） | `7` (`5/2/0`) |
-| 13 | `B08_Bayer_1730_v1` | 扩展批次 II | 1730 | 402 | 11,729 | 1,546 | 363,335 | 同族分片抽检差异 `0–1%`（`17` 片） | `2` (`0/2/0`) |
-| 14 | `B08_Bayer_1730_v2` | 扩展批次 II | 1730 | 410 | 11,602 | 3,709 | 277,369 | 同族分片抽检差异 `0–1%`（`17` 片） | `0` (`0/0/0`) |
-| 15 | `B09_Diaz_1643_Leiden` | 扩展批次 II | 1643 | 251 | 14,582 | 26,843 | 719,105 | 同族分片抽检差异 `0–1%`（`11` 片） | `40` (`38/2/0`) |
-| 16 | `B09_Diaz_1643_SBB` | 扩展批次 II | 1643 | 612 | 7,179 | 7,277 | 566,351 | 同族分片抽检差异 `0–1%`（`25` 片） | `26` (`21/5/0`) |
-| 17 | `B10_Varo_1703` | 扩展批次 II | 1703 | 147 | 7,110 | 159 | 273,080 | 同族分片抽检差异 `0–0.5%`（`6` 片） | `5` (`0/5/0`) |
-| 18 | `B12_Dyer_1838` | 扩展批次 I | 1838 | 81 | 4,567 | 0 | 132,660 | 同族分片抽检差异 `<1%`（`4` 片） | `3` (`3/0/0`) |
-| **合计** | **18 部冻结典籍** | **全库归档** | **1592–1838** | **5,691** | **106,756** | **411,525** | **4,299,914** | **全部通过结构与同族盲抽（主流 `0–2%`）** | **`339` (`158/126/55`)** |
+| 1 | `01_DHS_Hispanico_Sinicum` | 初期封存（AUST Libros 215） | c.1626–1646 | 1,103 | 21,235 | 70,363 | 1,199,048 | 门禁 `1,103/1,103`；二次盲读参证 | `29` (`29/0/0`) |
+| 2 | `02_UB_Ms1027` | 核心批次（完整抄本） | c.1620 | 122 | 1,370 | 6,622 | 96,811 | 结构与同族盲抽通过（`3` 文件，`122/122` 页） | `5` (`0/5/0`) |
+| 3 | `22_AUST_Tomo211` | 核心批次（`10` 页非完整残叶） | c.1716–1720 | 10 | 555 | 785 | 33,986 | 结构与同族盲抽通过（`10/10` 页） | `2` (`0/2/0`) |
+| 4 | `20_Angelica_Ms60` | 核心批次（罗马本） | 1604 | 169 | 1,077 | 1,954 | 24,827 | 结构与同族盲抽通过（`3` 文件，`169/169` 页） | `15` (`7/6/2`) |
+| 5 | `19_BnF_Chinois9276` | 核心批次（巴黎无汉字本） | 1604 | 178 | 1,039 | 0 | 20,072 | 结构与同族盲抽通过（`2` 文件，`178/178` 页） | `19` (`12/9/0`，拒挂 2) |
+| 6 | `HAB_14vols`（14 册合集） | 核心批次（含卷 12/13） | c.1600–1620s | 461 | 4,885 | 55,726 | 114,324 | 同族分片抽检差异 `0–5%`（`14` 册） | `15` (`5/1/9`) |
+| 7 | `18_BNE_R33396`（实录） | 核心批次（马尼拉木刻本） | 1593 | 164 | 1,748 | 26,598 | 31,114 | 同族分片抽检差异 `0–1%`（`11` 片） | `20` (`11/7/6`，拒挂 4) |
+| 8 | `17_BNE_MSS6040`（明心） | 核心批次（汉西对译抄本） | c.1592 | 315 | 4,122 | 18,498 | 181,641 | 同族分片抽检差异 `0–0.1%`（`14` 片） | `18` (`0/11/11`，拒挂 4) |
+| 9 | `21_ONB_Sin282A_131DA152` | 核心批次（ÖNB 馆方扫本） | 1606 | 559 | 5,201 | 70,316 | 81,134 | 同族分片抽检差异 `0–2%`（`23` 片） | `45` (`12/21/17`，拒挂 5) |
+| 10 | `B02_ONB_101F7281`（格物） | 扩展批次 I（ÖNB 木刻本） | 1607 | 677 | 6,273 | 121,129 | 148,425 | 同族分片抽检差异 `0–1.7%`（`28` 片） | `60` (`13/47/10`，拒挂 9，含 1 同记录双补丁) |
+| 11 | `B03_BAV_RiservaV73_1593` | 增补批次（1951 UST 影印件；作者归属存疑） | 1593 | 62 | 552 | 7,427 | 8,691 | 6 页 AI 内部盲抽差异 `0.58%`（`5/869` 总字符，`5/764=0.65%` 汉字，仅 6 页样本） | `0` (`0/0/0`) |
+| 12 | `B05_AUST_Tomo214Bis` | 扩展批次 I（`10` 页西–闽非完整样本） | 17–19 世纪 | 10 | 476 | 0 | 10,743 | 同族分片抽检差异 `<1%`（`10/10` 页） | `3` (`2/1/0`) |
+| 13 | `B06_AUST_Tomo216` | 扩展批次 I（`20` 页西–闽非完整样本） | 17–19 世纪 | 20 | 2,006 | 0 | 25,889 | 同族分片抽检差异 `<1%`（`20/20` 页） | `7` (`5/2/0`) |
+| 14 | `B08_Bayer_1730_v1` | 扩展批次 II（卷一，双卷本之一） | 1730 | 402 | 11,729 | 1,546 | 363,335 | 同族分片抽检差异 `0–1%`（`17` 片） | `2` (`0/2/0`) |
+| 15 | `B08_Bayer_1730_v2` | 扩展批次 II（卷二，双卷本之二） | 1730 | 410 | 11,602 | 3,709 | 277,369 | 同族分片抽检差异 `0–1%`（`17` 片） | `0` (`0/0/0`) |
+| 16 | `B09_Diaz_1643_Leiden` | 扩展批次 II（莱顿传本） | c.1643 | 251 | 14,582 | 26,843 | 719,105 | 同族分片抽检差异 `0–1%`（`11` 片） | `40` (`38/2/0`) |
+| 17 | `B09_Diaz_1643_SBB` | 扩展批次 II（柏林/克拉科夫同一实物，17 世纪后半无署年抄本） | c.1643（编纂） | 612 | 7,179 | 7,277 | 566,351 | 同族分片抽检差异 `0–1%`（`25` 片） | `26` (`21/5/0`) |
+| 18 | `B10_Varo_1703` | 扩展批次 II（广州木刻本） | 1703 | 147 | 7,110 | 159 | 273,080 | 同族分片抽检差异 `0–0.5%`（`6` 片） | `5` (`0/5/0`) |
+| 19 | `B12_Dyer_1838` | 扩展批次 I（马六甲铅印本） | 1838 | 81 | 4,567 | 0 | 132,660 | 同族分片抽检差异 `<1%`（`4` 片） | `3` (`3/0/0`) |
+| **合计** | **19 个档案/语料单元** | **全库归档（含非完整样本与影印本）** | **1592–1838** | **5,753** | **107,308** | **418,952** | **4,308,605** | **仅限 AI 同族样本内部一致（主流 `0–2%`；B03 6 页 `0.58%`）** | **`314` 唯一记录（`315` 精确绑定 / `24` 歧义拒挂；总 `339` 补丁 `158/126/55`）** |
 
-*表 3：18 部历史文献全库盘点、同族盲抽差异记录与两阶段覆层分布（`C=CORRECTED`，`V=VERIFIED_VARIANT`，`I=VERIFIED_ILLEGIBLE`；覆层中 `HAB_14vols` 细分为 `14_HAB_91.2_Extrav_12` [`4`: `0/0/4`] 与 `15_HAB_91.2_Extrav_13` [`11`: `5/1/5`]，共 `15` 条。由于 `corpus_search.py` 对页级覆层补丁采用 `old_text` 子串匹配挂载，单个页级补丁可命中同页多条匹配记录，而部分记录亦可叠加多字段补丁，故 `339` 条独立补丁在索引中净挂载至 `342` 条记录）。*
+*表 3：19 个档案/语料单元全库盘点、同族内部盲抽差异与 A02 硬化后覆层分布（`C=CORRECTED`，`V=VERIFIED_VARIANT`，`I=VERIFIED_ILLEGIBLE`。`B03` CJK 汉字按统一表意文字及扩展 A/B 区计为 `7,427` 字，含叠字符 `々` 为 `7,439` 字，另含 `7` 处 `□` 系 1951 影印/扫描件可见残缺，尚不能排除翻拍与扫描损失，须核梵蒂冈原件确认。`DHS` 断代依 Döhla 2024/2025 标为 `c.1626–1646`，旧说 `1626–1642`。`B06_AUST_Tomo216` 经底本扉页与 Döhla 2025 核实为西–闽词表 *Vocabulario de la Lengua Española y China N.º 1.º*。经 A02 硬化后，全部 `339` 项覆层补丁中 `315` 条精确唯一绑定至 `314` 条唯一记录，`24` 条歧义/页级补丁拒绝自动挂载）。*
 
-表 3 所呈现的质量信号必须接受最严苛的统计与认识论审视。在历史文档识别评测规范中，标准的字符错误率定义为 $\text{CER} = \text{Levenshtein}(h, r) / |r|$（其中 $h$ 为机器假设序列，$r$ 为独立人类参考序列），配合去变音符 CER（$\text{CER}_{\text{base}}$）与声调附标 F1 分数共同刻画多语种转写精度。然而，**表 3 中 `0–2%`（HAB 最高 `0–5%`）的实测区间并非对照人类古文字学家逐字金标准算出的真实 CER，而是同族商用视觉大模型框架下、由独立会话审计代理在抽检页上测得的“同族代理间字符级差异率（intra-family VLM discrepancy rate）”**，且前期 `01_DHS` 等早期批次仅以门禁完备性与独立二次盲读核查记录，量纲与扩展批次不完全齐一。
+表 3 所呈现的质量信号必须接受最严苛的统计与认识论审视。在历史文档识别评测规范中，标准的字符错误率定义为 $\text{CER} = \text{Levenshtein}(h, r) / |r|$（其中 $h$ 为机器假设序列，$r$ 为独立人类参考序列），配合去变音符 CER（$\text{CER}_{\text{base}}$）与声调附标 F1 分数共同刻画多语种转写精度。然而，**表 3 中主流 `0–2%`（HAB 最高 `0–5%`）以及 `B03` 62 页中 6 页抽检的 `0.58%`（`5/869` 总字符，`5/764=0.65%` 汉字）均绝非对照人类古文字学家逐字金标准算出的全库真实 CER，而是同族商用视觉大模型框架下、由独立会话审计代理在有限抽检页上测得的“AI 同族样本内部字符级差异率（AI intra-family sample discrepancy rate）”**，不可外推为全库准确度或“B03 全书仅剩 7 个错字”；且前期 `01_DHS` 等早期批次仅以门禁完备性与独立二次盲读核查记录，量纲与扩展批次不完全齐一。
 
 明确这一边界也直接回应了两项核心方法论质疑：第一，所谓“AI 批改 AI 作业”的循环验证风险是真实存在的。当转写代理与盲抽代理共享同一闭源视觉模型家族时，极低的代理间差异只能说明模型在既有指令与版面条件下的**内部重现一致性高**，却无法检测出同一模型族系在特定草书连笔、罕见俗字或古西语缩略语上的**系统性共性盲区**。第二，这也解释了第 3.1 节 `p0283` 无锚四方校准仅得 `9.1%–13.6%` 字母一致率与表 3 主流 `0–2%` 差异率之间的表面落差：前者是在统一调符协议建立之前，对单页高度潦草的 17 世纪四栏手稿执行四方严格交集的结果；后者则是统一转录模式后，在包含大量清晰明清木刻汉字、18 世纪拉丁铅印（Bayer 1730）与 19 世纪英式铅印（Dyer 1838）的混合语料上所作的两方同族抽检。二者样本难度、参与方数量与指标口径均不可直接等同，绝不能简单宣称架构改进“将错误率压缩了四十倍”。唯有在同一 `p0283` 及分层抽取的 `30–50` 页跨体裁样本上建立独立人类古文字学家金标准，方可测得真实的净误差降幅（详见 §7.4）。
 
@@ -212,7 +213,7 @@ Drawing on end-to-end empirical evidence from an archival corpus engineering pro
 
 ### 5.1 六环跨文本异常检测与纯本地 SIFT+RANSAC+DP 跨扫描本对齐
 
-在初步建档完成后，面向五千余页语料执行全量高分辨率重读在算力与人工上均不经济。本工程验证了一条**“语料内部互证优先于全量重读”**的定向检错策略：当 18 部跨体裁、跨时代的同源文献归集于同一机读底层后，语料自身即形成跨抄本、跨音译与跨版式的互证网络，可在 `0` 视觉 Token 消耗下通过确定性脚本筛出高疑点切片。
+在初步建档完成后，面向五千余页语料执行全量高分辨率重读在算力与人工上均不经济。本工程验证了一条**“语料内部互证优先于全量重读”**的定向检错策略：当 19 个跨体裁、跨时代的同源语料单元归集于同一机读底层后，语料自身即形成跨抄本、跨音译与跨版式的互证网络，可在 `0` 视觉 Token 消耗下通过确定性脚本筛出高疑点切片。
 
 1. **回路 1：平行抄本对勘**。自动对齐 1604 年《华语–西班牙语辞典》罗马本（`20_Angelica_Ms60`）与巴黎无汉字本（`19_BnF_Chinois9276`），并全量比对 1643 年 Francisco Díaz《汉西词典》莱顿本（`Acad. 229`）与柏林本（`SBB`）。在 Díaz 双本碰撞中，跨文本异常检测初筛（未剔除占位符与多字异态前）统计出 `5,721` 个共享汉字；在后续严格单字头双本对勘数据集中（剔除莱顿本 `12` 条与柏林本 `8` 条占位符/多字条目），覆层前严格共享单字头基线为 **`5,719`** 个，经第一阶段高清覆层修复形近误识净增 `+14` 对升至 **`5,733`** 个，再经第二阶段靶向目验裁定（净增 `+23` 对并核销柏林本漏笔误字 `掣→制` `-1` 对）最终定格为 **`5,755`** 个（详论见 `[Anonymized Companion Study]`）。
 2. **回路 2：马尼拉三部曲音译聚类互证**。横跨 1593 年《实录》、1606 年《便览》与 1607 年《格物》，对西班牙语宗教、地理与科学专名的闽南语音译簇（如 `沙膠覧民厨`、`山礁媽厘耶`、`西士奇兀实道`）执行字面聚类，筛出偶发单字异形以区分识读误字与刻版异体。
@@ -221,7 +222,7 @@ Drawing on end-to-end empirical evidence from an archival corpus engineering pro
 5. **回路 5：木刻版心列数与高优先级缺字雷达**。基于木刻半叶众数列数（如 9 列）自动识别装订内口疑似漏读列，并按语境可恢复度对 `□` 与 `[墨迹不明]` 分级。
 6. **回路 6：早期现代西语与拉丁语正字法雷达**。结合 17 世纪历史词库与拼写变体表，区分真实古拼写（如 `vine`、`Oncsinbin`）与草书误识（如 `enclluase` 实为 `exellente`）。
 
-此外，针对 ÖNB《新刊僚氏正教便览》两套馆藏扫描件（`10353A27` `580` 页 vs `131DA152` `559` 页）之间长期悬而未决的 **`+21` 页差额**，团队采用纯本地确定性图像几何管线完成全本对勘：`PyMuPDF` 栅格化 + CLAHE 对比度均衡 + OpenCV SIFT（`nfeatures=350`）+ RANSAC 仿射估计（`estimateAffinePartial2D`）+ 单调 Needleman-Wunsch 动态规划对齐，全程消耗 **`0` 视觉 Token**。仿射不变特征匹配有效克服了两版扫描的裁切缩放与黑边差异（`131DA152` 带黑边，纵横比 `0.68`；`10353A27` 紧裁放大约 `1.35×`，纵横比 `0.75`），真匹配页对中位内点数达 **`162`**，非匹配页对 `≤8`，信噪比超过 `20×`。全本对齐给出严格闭合的整数恒等核销：`+24` 页重复扫描（分属 `3` 个操作员回退重扫段）`+ 2` 页纯青蓝馆藏隔纸（`A141–A142`，墨迹密度 `0.000`）`- 3` 页 `131DA152` 独有色卡与书脊（`B1/B2/B5`）`- 2` 页 `131DA152` 独有正文叶（`B380`、`B381`，在 `10353A27` 全书最大 SIFT 内点数 `≤6`）`= +21`，漏页候选数为 **`0`**。随后仅目验 `4` 张关键页（`A141`、`A142`、`A132`、`A232`）即确认定论：`131DA152` 在正文完整性上严格优于多出 21 页的 `10353A27`。
+此外，针对 ÖNB《新刊僚氏正教便览》两套馆藏扫描件（`10353A27` `580` 页 vs `131DA152` `559` 页）之间长期悬而未决的 **`+21` 页差额**，团队采用纯本地确定性图像几何管线完成全本对勘：`PyMuPDF` 栅格化 + CLAHE 对比度均衡 + OpenCV SIFT（`nfeatures=350`）+ RANSAC 仿射估计（`estimateAffinePartial2D`）+ 单调 Needleman-Wunsch 动态规划对齐，全程消耗 **`0` 视觉 Token**。仿射不变特征匹配有效克服了两版扫描的裁切缩放与黑边差异（`131DA152` 带黑边，纵横比 `0.68`；`10353A27` 紧裁放大约 `1.35×`，纵横比 `0.75`），真匹配页对中位内点数达 **`162`**，非匹配页对 `≤8`，信噪比超过 `20×`。全本对齐给出严格闭合的整数恒等核销：`+24` 页重复扫描（分属 `3` 个操作员回退重扫段，其中 `A131–A148` 区间明确排除 `A141–A142` 两张隔纸）`+ 2` 页纯青蓝馆藏隔纸（`A141–A142`，墨迹密度 `0.000`）`- 3` 页 `131DA152` 独有色卡与书脊（`B1/B2/B5`）`- 2` 页 `131DA152` 独有正文面（`B380`、`B381`，在 `10353A27` 全书最大 SIFT 内点数 `≤6`）`= +21`（另有非顺序封底配对 `A580↔B4`）。随后仅目验 `4` 张关键页（`A141`、`A142`、`A132`、`A232`）即确认精确方向：**旧 Google 扫本（`10353A27`，`580` 页）不含任何独有正文，馆方 `559` 页扫本（`131DA152`）反而比旧扫本多出 `B380`、`B381` 两正文面**。必须严守边界：此为两套数字扫描件互对，不可表述为“0 页正文遗漏”，更不证明现存物理原书本身无缺叶（该书上卷实际缺 8 叶）。
 
 ### 5.2 两阶段靶向高清覆层精修、Wilson 置信下界与稀疏覆层残差评估
 
@@ -244,22 +245,23 @@ Drawing on end-to-end empirical evidence from an archival corpus engineering pro
 
 表 4 揭示了两重值得正视的规律与局限。从校勘结构看，在平行抄本对勘（纠偏率 `80.0%`）与闽南语罗马字雷达（`78.0%`）中，异常多为单本误识，高清裁图纠错回报最高；而在马尼拉三部曲音译聚类（`77.2%` 为 `VERIFIED_VARIANT`）与缺字检测（Loop 4 `73.3%`、Loop 5b `60.0%` 为 `VERIFIED_ILLEGIBLE`）中，目验的核心价值恰在于保护真实刻版异体并确立不可辨边界。
 
-但从统计推断与全库误差边界看，必须坦诚披露两项硬局限：（1）**小样本置信区间与同族自检界限**。两轮盲视复核虽均录得 `12/12`（单轮 95% Wilson 置信区间 `75.8%–100.0%`），合并 `24/24` 的双侧 95% Wilson 置信区间为 **`86.2%–100.0%`**，而单条专业线 `3/3` 的 95% 置信下界更低至 **`43.9%`**；此外，执行复核的仍是同族视觉模型代理，未计算人类专家间的 Krippendorff's $\alpha$ 系数，因此 `24/24` 一致不能排除高达 `13.8%` 的抽样不确定性及同族共性误读。（2）**稀疏覆层悖论与未测量的雷达召回率**。`339` 项覆层仅挂载至 `342 / 106,756 = 0.32%` 的全库记录，其余 `99.68%` 仍停留在机器初识快照层。以全库 `4,299,914` 原始字符粗估，即便假设未精修主体的残余字符错误率落于 `1%–2%` 量级，仍可能潜伏约 `4.3 万–8.6 万` 个未检出字符偏差；且表 4 仅反映了六环雷达在报警集上的精确率（`46.6%` 为真错），尚未通过随机全检或人工注错实验（error-injection benchmark）测算雷达的全库召回率（Recall）。
+但从统计推断与全库误差边界看，必须坦诚披露两项硬局限：（1）**小样本置信区间与同族自检界限**。两轮盲视复核虽均录得 `12/12`（单轮 95% Wilson 置信区间 `75.8%–100.0%`），合并 `24/24` 的双侧 95% Wilson 置信区间为 **`86.2%–100.0%`**，而单条专业线 `3/3` 的 95% 置信下界更低至 **`43.9%`**；必须强调，Wilson 区间仅在随机独立抽样假设下描述样本内部一致率，**绝不构成全库错误率上界，亦不能证明人类准确度**；执行复核的仍是同族视觉模型代理（`adjudicator_source = ai_visual_crop_unverified_by_human_expert`），未计算人类专家间的 Krippendorff's $\alpha$ 系数，无法排除抽样不确定性与同族共性误读。（2）**稀疏覆层悖论与未测量的雷达召回率**。经 A02 精确绑定硬化后，全部 `339` 项覆层中仅 `315` 条精确唯一绑定至 **`314 / 107,308 = 0.29%`** 的全库记录（另有 `24` 条歧义补丁拒绝自动挂载），其余 `99.71%` 仍停留在机器初识快照层。以全库 `4,308,605` 原始字符粗估，即便假设未精修主体的残余字符错误率落于 `1%–2%` 量级，仍可能潜伏约 `4.3 万–8.6 万` 个未检出字符偏差；且表 4 仅反映了六环雷达在报警集上的精确率（`46.6%` 为真错），尚未通过随机全检或人工注错实验（error-injection benchmark）测算雷达的全库召回率（Recall）。
 
-### 5.3 发布前独立自动化门禁与“叙事数字漂移”拦截实证
+### 5.3 发布前防漂移终闸与独立证据审计暴露的三项工程失效（A01/A02/A03 教训）
 
-在下游零视觉定量审计（`4` 项实证审计）与专题库构建（`4` 大专题数据库）阶段，独立五门禁自动化校验捕获了一类大模型辅助定量写作中极易漏网的隐蔽风险，即**叙事数字漂移（Narrative Numeric Drift）**：即便机读 JSON 计算结果与原典逐字引文 `100%` 忠于磁盘底库，叙述性 Markdown 报告正文与汇总表格仍常因口径修订或人工转抄而产生细微数值背离（表 5）。
+在下游零视觉定量审计（`4` 项实证审计）与专题库构建（`4` 大专题数据库）阶段，独立五门禁自动化校验首先捕获了一类大模型辅助定量写作中极易漏网的隐蔽风险，即**叙事数字漂移（Narrative Numeric Drift）**：即便机读 JSON 计算结果与原典逐字引文忠于磁盘底库，叙述性 Markdown 报告正文与汇总表格仍常因口径修订或人工转抄而产生细微数值背离（表 5）。
 
-| 发布前自动校验环节 | 审验对象与规模 | 原典引文 / 抽检实绩 | 自动化交叉断言初检拦截 | 修复与终审结果 |
+| 发布前自动校验与独立审计环节 | 审验对象与规模 | 检出问题 / 抽检实绩 | 整改与验证结果 | 认识论与工程边界 |
 | --- | --- | --- | --- | --- |
-| **覆层整合审计** | 只读覆层补丁账（`130 + 209 = 339` 条） | 两轮同族盲视 `12/12 + 12/12`（95% Wilson 下界 `86.2%`） | 零重复、零缺失、零本机路径；`corpus_search` 单测 `14/14 PASS` | 终审通过（原始冻结底本改字节数 `= 0`） |
-| **四项实证审计终闸** | 四项实证检验报告（`.json` + `.md` 共 `8` 文件） | Gate 3 直验本地底库 **`923 / 923`（`100.00%`）** | 初检 **FAIL**：Gate 4 拦截 **`50` 处** JSON↔MD 漂移（音韵与声调实证报告 `45` 处表格旧口径计数；语法与虚词实证报告 `5` 处正文与统计表矛盾） | 独立修复模块逐项对齐并复验 **`50 → 0`**，五项门禁全部通过 |
-| **四大专题库终闸** | 四项专题数据库（`.jsonl`/`.json`/`.csv`/`.xlsx`/`.md` 共 `12` 文件） | Gate 3 跨库抽验 **`62 / 62`（`100.0%`）**；`100%` 参考层隔离 | 初检 **FAIL**：Gate 4 拦截 **`1` 处**漂移（马尼拉三部曲音译借词库报告引言 `209,836` 字 vs 统计表与 JSON 精确和 `209,900` 字，差 `64` 字） | 即时对齐并复验 **`1 → 0`**，`12` 份跨格式文件全部通过 |
-| **离线工作台验收** | 服务器、单页 UI、文档与测试共 `4` 文件 | `tests/test_corpus_workbench.py` **`10/10 PASS`** | 实跑临时端口核验全部 `7` 条路由、零外链 CDN、路径穿越 `400` 拦截与 `cr=0` | 验收通过（零回归） |
+| **四项实证审计防漂移终闸** | 四项实证检验报告（`.json` + `.md` 共 `8` 文件） | Gate 3 直验底库 `923/923`；Gate 4 拦截 **`50` 处** JSON↔MD 旧口径漂移（音韵 `45` + 语法 `5`） | 对齐并复验 **`50 → 0`** | 仅检验 Markdown 与仓内 JSON 的内部自洽，不能替代上游底库唯一性与文献学核验 |
+| **四大专题库防漂移终闸** | 四项专题数据库（`12` 文件） | Gate 3 跨库抽验 `62/62`；Gate 4 拦截 **`1` 处**漂移（`209,836` vs `209,900` 字，差 `64` 字） | 即时对齐并复验 **`1 → 0`** | 同上（累计拦截清零 `51` 处叙事数字漂移） |
+| **独立证据审计 A01（ID 撞车）** | `B09_Diaz_1643_SBB` 记录与译注键 | 原 `corpus_search.py` 未合并 `col`/`row`，致 `1,900` 个重复 ID（`5,632` 译注行 / `5,700` 原始条目碰撞），如 `p0026:entry:1` 将「蹌」「牆」「翔」混挂同一译注 | 改为无碰撞复合键，全库重算 **`107,308` 唯一 ID，`0` 碰撞**，重建派生层 | 暴露既有正则格式测试不足以拦截全局主键碰撞；必须强制全局唯一性断言 |
+| **独立证据审计 A02（覆层误挂）** | `339` 条 Wave 8 覆层补丁挂载逻辑 | 原页级通配符子串匹配致 `339` 补丁超挂至 `342` 记录；真实反例 `W8-011`（莱顿 p.77 两处「窔」）与 `W8-170`（旧柏林 p.424 两处「麽」）均被误挂至同页他条 | 硬化为唯一精确绑定：**`315` 条 `EXACT_UNIQUE_BOUND` → `314` 唯一记录**，**`24` 条 `AMBIGUOUS_UNBOUND` 拒绝自动挂载**（`0` 误挂） | 证明歧义补丁必须“失败关闭（fail-closed）”；显式标注 `ai_visual_crop_unverified_by_human_expert` |
+| **独立证据审计 A03（译注定性）** | `52,304` 条西/拉白话派生层 | 旧版将 `Para ti.`（输出「你」）、`No quiero.`/`No es licito.`（仅输出「不、没有」）标为 `lexicon_exact`，并将 `Sombrero.` 与原书异文「帽匠」直接标为 `hanzi_anchored` | Schema v2.0.0 降级重分类为 **`lexical_hint_only` / `machine_unverified`**（`77.32%` 提示覆盖率非准确率，`0` 人工核验） | 证明词典关键词命中率绝不等同于历史西语/拉丁语语义翻译准确率 |
 
-*表 5：发布前独立自动化门禁质量拦截实证总表（累计在发布前拦截并清零 `51` 处叙事数字漂移）。*
+*表 5：发布前自动化防漂移终闸与 2026-12-31 独立证据审计（A01/A02/A03）实证拦截与整改总表。*
 
-上述实战拦截验证了**“底库计算–报告撰写–发布前交叉断言”三权分立**的工程效用。在音韵与声调实证报告中，`29/30` 个声母频数格在撰写 Markdown 表格时残存旧口径偏移，而括号内百分比却保持正确；语法与虚词实证报告正文将 HAB `仔` 频数（`253`）误记为 `258`，将跨三书白话 `共`（`76`）误记为 `59`；马尼拉三部曲音译借词库引言残存精修前 `209,836` 字旧值（与 JSON 实算 `209,900` 字相差 `64` 字）。这类局部数值错位极难仅靠通读肉眼发现，却能被独立于撰写流程的确定性断言脚本即时阻断，为定量数字人文研究提供了一项可直接迁移的质量防线。
+上述双重实证同时提供了正反两面方法论教训。正面而言，**“底库计算–报告撰写–发布前交叉断言”三权分立**有效清零了 `51` 处肉眼难察的叙事数字漂移（如音韵报告 `29/30` 个声母频数格残存旧口径、语法报告将 HAB `仔` 频数 `253` 误记为 `258`、借词库引言残存精修前 `209,836` 字）。但反面教训同样深刻：**通过内部自动化测试与 AI 模拟审稿并不等于工程无缺陷**。2026-12-31 的独立证据审计（`AUDIT_20261231_INDEPENDENT_EVIDENCE_REVIEW.md`）在既有单测全绿的基线上，仍然揭出了 A01（`B09` ID 撞车导致译注串接）、A02（页级通配符子串导致覆层误挂同页他条）与 A03（词级命中覆盖率被过度表述为语义译注准确度）三项 P0 级上游缺陷。将这些真实故障、反例与修复验证完整公开，本身就是计算史学工程方法论可检验性的核心组成部分。
 
 ---
 
@@ -267,15 +269,15 @@ Drawing on end-to-end empirical evidence from an archival corpus engineering pro
 
 停留在原始 JSONL 层的语料资产，往往将不熟悉编程或不通 17 世纪西语、拉丁语的文史学者与闽南语母语公众拒之门外。本工程在零视觉 Token、零改写底层快照的前提下，构建了四层开放科学与可读性技术栈（表 6）。
 
-### 6.1 物理隔离的白话中文派生译注层（`52,304` 条）
+### 6.1 物理隔离的白话中文词级辅助提示层（`52,304` 条，严格定性为 `lexical_hint_only` / `machine_unverified`）
 
-针对早期现代西语草书与 18 世纪新拉丁语的阅读门槛，`literature/tools/build_derived_glosses.py`（复用 `spanish_17c_expander.py` 与 `western_zh_lexicon.py`）在 `derived_layers/spanish_latin_zh_glosses/` 确定性生成了覆盖 **`12` 册西/拉文献（1592–1730）、`52,304` 条记录**（`36,958,435` 字节）的白话中文参考译注层。系统内置 `3,334` 个去重单字词根（西语 `2,463` + 拉丁 `934`）、`150` 条多词短语（共 `3,484` 策展词条）、`19` 个马尼拉闽南借词以及 `128` 条西语与 `38` 条拉丁缩写展开规则，逐字节原样保留 `raw_western`，并附透明四级 `gloss_confidence` 标尺：`hanzi_anchored`（`16,919` 条，原书自带汉字锚定）、`lexicon_exact`（`2,738` 条，词库精确匹配）、`token_gloss`（`21,515` 条，长句逐词参考释读）与 `structural`（`11,132` 条，页码、卷次或专名结构标目，严禁臆译）。全层导读覆盖率 `100.0%`，语义/汉字锚定覆盖率 `78.72%`。
+针对早期现代西语草书与 18 世纪新拉丁语的阅读门槛，`literature/tools/build_derived_glosses.py`（复用 `spanish_17c_expander.py` 与 `western_zh_lexicon.py`）在 `derived_layers/spanish_latin_zh_glosses/` 确定性生成了覆盖 **`12` 册西/拉文献（1592–1730）、`52,304` 条唯一 ID 记录**（Schema v2.0.0，`50,149,858` 字节，`0` 重复 ID）的现代中文辅助阅读层。系统内置 `3,334` 个去重单字词根（西语 `2,463` + 拉丁 `934`）、`150` 条多词短语（共 `3,484` 策展词条）、`19` 个马尼拉闽南借词以及 `128` 条西语与 `38` 条拉丁缩写展开规则，逐字节原样保留 `raw_western`。
 
-为直观展示该确定性译注层的真实可读性上限与词典学边界，试举两例本地数据实测输出：在 `hanzi_anchored` 级别，`20_Angelica_Ms60` p.3 词条 `Toston. Dinero.`（对应原书汉字 `銭`、罗马字 `Çhi.`）生成了准确导读 `“银币（半比索）；金钱、钱财（原书对应汉字：銭）”`；而在占总量 `41.1%` 的 `token_gloss` 级别，确定性逐词拼接则明显受限于短语组合性与历史专名覆盖，例如 `17_BNE_MSS6040` p.2 扉页题记 `Biblioteca Clásica Dominicana` 仅命中单词词根而输出 `“图书馆”`，`Publicado por el P. Getino` 仅输出 `“公布、宣扬”`。可见，白话派生层仅宜作为快速检索与初步扫读的辅助索引，不能替代专业古西语/拉丁语语义翻译，亦须防范逐词平译抹除 17 世纪宗教与殖民语境语义偏移的风险。
+**基于独立证据审计（A03）的重大降级定性**：早期 Schema v1.0.0 曾将该层 `78.72%` 的类别覆盖率（含 `hanzi_anchored` 与 `lexicon_exact`）表述为导读覆盖，易被误读为译义准确率。独立审计在公开输出中检出了若干典型语义失真反例：例如 `19_BnF_Chinois9276` `p0090:entry:3` 的 `Para ti.` 仅输出「你」（漏掉“给你/对你”的与格关系），`p0078:entry:1` 的 `No quiero.` 与 `p0084:entry:15` 的 `No es licito.` 以及 `17_BNE_MSS6040` `p0041:es_line:11` 的 `No le creere.` 均因否定词优先命中而仅输出「不、没有」（丢失核心谓词），`20_Angelica_Ms60` `p0060:entry:1` 的 `Sombrero.` 与原书异文「帽匠」存在汉西义项偏差却被直接归入汉字锚定。据此，Schema v2.0.0 已彻底取消将机器命中标为“精确译义”的命名，将全层强制标定为 **`verification_status = machine_unverified`**（`human_verified_count = 0`），覆写指标名为 **`hint_coverage_pct_not_accuracy = 77.32%`**，并细分为六档：`lexical_hint_only`（`23,394` 条）、`hanzi_parallel_unverified`（`16,918` 条）、`hanzi_spanish_mismatch_flagged`（`1` 条）、`candidate_phrase_unverified`（`127` 条）、`structural_only`（`8,213` 条）与 `unknown`（`3,651` 条）。可见，该派生层仅宜作为快速检索与初步扫读的机器词级提示，绝不可等同于专业古西语/拉丁语翻译，亦须防范逐词提示掩盖 17 世纪宗教与殖民语境的句法及语义偏移。
 
 ### 6.2 八大规范结构栏目分类法（`268` 原始标签全量映射）
 
-跨体裁的 `18` 部文献在初识阶段产生了 **`268` 个异构原始 `section_type` / `layout_mode` 标签**（`231` 个产记录标签 + `37` 个零记录非正文标签）。项目在不改动原字段的前提下，通过 `docs/qa_cross_audit/section_type_taxonomy.json`（`0` 未映射）将其确定性归并为八大规范栏目：`BODY_LEXICON`（`35` 标签 / `2,380` 页 / `52,347` 条，`49.03%`）、`BODY_DOCTRINE_PROSE`（`46` / `1,467` / `18,859`，`17.67%`）、`BODY_GRAMMAR`（`42` / `276` / `11,820`，`11.07%`）、`INDEX_APPENDIX`（`18` / `83` / `9,490`，`8.89%`）、`FRONT_MATTER`（`34` / `284` / `6,526`，`6.11%`）、`BODY_LITERARY_BILINGUAL`（`14` / `392` / `5,718`，`5.36%`）、`BODY_COMMERCIAL_FOLKLIFE`（`12` / `99` / `1,778`，`1.67%`）与 `BLANK_COVER_NONTEXT`（`67` / `710` / `218`，`0.20%`）。该分类法构成了跨文献定量分析的“体裁防火墙”：例如虚词句法审计据此跳过 `663` 页封面、索引与非正文页，具体锁定 `2,915` 有效页、`275,572` 净汉字。
+跨体裁的 `19` 个语料单元在初识阶段产生了 **`268` 个异构原始 `section_type` / `layout_mode` 标签**（`231` 个产记录标签 + `37` 个零记录非正文标签）。项目在不改动原字段的前提下，通过 `docs/qa_cross_audit/section_type_taxonomy.json`（`0` 未映射）将其确定性归并为八大规范栏目（按全库 `107,308` 条唯一记录计）：`BODY_LEXICON`（`52,347` 条，`48.78%`）、`BODY_DOCTRINE_PROSE`（`19,405` 条，`18.08%`，含增补 B03 之 `546` 栏）、`BODY_GRAMMAR`（`11,820` 条，`11.01%`）、`INDEX_APPENDIX`（`9,490` 条，`8.84%`）、`FRONT_MATTER`（`6,532` 条，`6.09%`，含 B03 扉页 `6` 行）、`BODY_LITERARY_BILINGUAL`（`5,718` 条，`5.33%`）、`BODY_COMMERCIAL_FOLKLIFE`（`1,778` 条，`1.66%`）与 `BLANK_COVER_NONTEXT`（`218` 条，`0.20%`）。该分类法构成了跨文献定量分析的“体裁防火墙”：例如虚词句法审计据此跳过封面、索引与非正文页，锁定有效正文语料。
 
 ### 6.3 零外部 CDN 离线研究工作台技术原型
 
@@ -285,18 +287,18 @@ Drawing on end-to-end empirical evidence from an archival corpus engineering pro
 
 确定性纯标准库导出器 `literature/tools/export_cldf_tei.py` 面向国际语言学与数字文献学标准生成了两套核心数据包，并在根目录配置 `CITATION.cff`（CFF 1.2.0）与 `.zenodo.json`。以下逐项透明披露现行 v1.0.0 导出的实际范围、技术权衡及面向 v1.1.0 的标准对齐路线：
 
-- **CLDF 1.2 Wordlist / Frictionless CSVW（`exports/cldf/`）**：包含 `cldf-metadata.json`（3 表契约）、`languages.csv`（`6` 个历史语种变体：`nan-x-zhangzhou-17c` `23,556`、`nan-x-manila-16c` `4,509`、`cmn-x-guanhua-17c` `39,270`、`nan-x-zhangzhou-1838` `2,716`、`spa-x-17c` `18,086`、`lat-x-18c` `2,271`）、`parameters.csv`（`33,378` 个本地归一化词头概念）、`forms.csv`（**`90,408` 条历史词形**，将原始 `Form` 字段与 `Overlay_Form` / `Verdict_Status` 物理分离）及 `sources.bib`（`18` 部原始典籍著录）。**三项透明披露**：第一，全库 `339` 项覆层补丁中，共 **`162` 项（`47.8%`）** 进入了 `forms.csv`（`121 CORRECTED`、`38 VERIFIED_VARIANT`、`3 VERIFIED_ILLEGIBLE`，其余 `90,246` 行为 `raw`），脱落的 `177` 项位于连续木刻散文、教理段落或版心补列中，不属于词表抽取器的词汇条目体裁；第二，`languages.csv` 目前将横跨 246 年、分属漳州、马尼拉与马六甲的三支闽南语文献变体（doculects）统一挂接至粗粒度 Glottocode `minn1241`，且 `parameters.csv` 尚未映射至 Concepticon（List et al., 2016）；第三，v1.0.0 仅经仓库内置单元测试 `tests/test_cldf_tei_export.py` 校验，后续 v1.1.0 将补充官方 `pycldf validate` 校验、核心高频词（如 Swadesh 200 子集）Concepticon ID 映射及显式 `doculect` 扩展字段。
-- **TEI P5 XML（`exports/tei/`）**：共生成 **`19` 份良构 XML 文件**（`corpus_teiHeader.xml` 主头档 + `18` 份嵌入 `<msDesc>`、`<pb ed="pdf" facs="pXXXX"/>` 与 SHA-256 锚点的分书文档），总计 `11,893,635` 字节（严格控制于 `≤15 MB` Git 仓库体积预算内）。**两项关键透明披露**：第一，在 `18` 份分书文档中，**`17` 部典籍以完整 `full` 模式导出，唯独全库体积最大的旗舰辞书 `01_DHS_Hispanico_Sinicum.xml`（`1,103` 页、`21,235` 条记录）因迁就 Git 仓库 `≤15 MB` 体积预算，现行版本采用 `folio-indexed-representative` 代表性页索引抽样模式（`839,336` B）**。该辞书完整未截断记录均永久保存在封存底层 JSON 中，研究者可随时在本地通过 `python literature/tools/export_cldf_tei.py` 确定性重算生成，且 v1.1.0 计划将无截断全量 `01_DHS` TEI XML 单独打包托管至 Zenodo 以解除 Git 体积限制。第二，在编码语义与模式校验层面，现行 v1.0.0 导出器将单见证机器转写纠错、真实异体确认与物理损毁统一编码于多见证校勘装置 `<app><lem><rdg>` 之中，且仅通过 Python `xml.etree.ElementTree` 验明 XML 良构（well-formed），尚未执行官方 **TEI P5 Relax NG Schema（`tei_all.rng`）** 或自定义 ODD 校验。对照 TEI P5 第 11–12 章规范（TEI Consortium, 2024），v1.1.0 导出升级将把单见证转写纠错迁入 `<choice><sic><corr>`、历史异体迁入 `<choice><orig><reg>`、物理涂黑/磨损迁入 `<gap reason="illegible"/>`/`<unclear>`/`<del rend="redacted">`，仅将 `<app><lem><rdg wit="...">` 严格保留给跨抄本对勘，并对全部 `19` 份文件执行 `tei_all.rng` 形式校验且附加官方馆藏 IIIF/PURL 图像映射。
+- **CLDF 1.2 Wordlist / Frictionless CSVW（`exports/cldf/`）**：包含 `cldf-metadata.json`（3 表契约）、`languages.csv`（`6` 个历史语种变体：`nan-x-zhangzhou-17c` `23,556`、`nan-x-manila-16c` `4,509`、`cmn-x-guanhua-17c` `39,270`、`nan-x-zhangzhou-1838` `2,716`、`spa-x-17c` `18,086`、`lat-x-18c` `2,271`）、`parameters.csv`（`33,378` 个本地归一化词头概念）、`forms.csv`（**`90,408` 条历史词形**，将原始 `Form` 字段与 `Overlay_Form` / `Verdict_Status` 物理分离）及 `sources.bib`（`19` 个语料单元著录）。**三项透明披露（A19）**：第一，全库 `339` 项覆层补丁中，共 **`162` 项（`47.8%`）** 进入了 `forms.csv`（`121 CORRECTED`、`38 VERIFIED_VARIANT`、`3 VERIFIED_ILLEGIBLE`，其余 `90,246` 行为 `raw`），其余覆层位于连续木刻散文、教理段落或版心补列中，不属于词表抽取器的词汇条目体裁；第二，`languages.csv` 目前将横跨 246 年、分属漳州、马尼拉与马六甲的三支闽南语文献变体（doculects）统一挂接至粗粒度 Glottocode `minn1241`，且 `parameters.csv` 尚未映射至 Concepticon（List et al., 2016）；第三，**现行 CLDF 导出包尚未运行官方 `pycldf validate` 校验**（仅经仓库内置单元测试 `tests/test_cldf_tei_export.py` 检查），不可宣称已通过标准 CLDF 合规认证；后续 v1.1.0 将补跑 `pycldf validate`、补充核心高频词 Concepticon ID 映射及显式 `doculect` 扩展字段。
+- **TEI P5 XML（`exports/tei/`）**：共生成 **`20` 份良构 XML 文件**（`corpus_teiHeader.xml` 主头档 + `19` 份嵌入 `<msDesc>`、`<pb ed="pdf" facs="pXXXX"/>` 与 SHA-256 锚点的分书文档），总计 **`11,952,386` 字节**（严格控制于 `≤15 MB` Git 仓库体积预算内）。**三项关键透明披露（A19）**：第一，在 `19` 份分书文档中，**`18` 个单元（含新增 `B03`）以完整 `full` 模式导出，唯独全库体积最大的旗舰辞书 `01_DHS_Hispanico_Sinicum.xml`（`1,103` 页、`21,235` 条记录）因迁就 Git 仓库 `≤15 MB` 体积预算，现行版本采用 `folio-indexed-representative` 代表性页索引抽样模式（`839,336` B）**。该辞书完整未截断记录保存于封存底层 JSON 中，v1.1.0 计划将无截断全量 `01_DHS` TEI XML 单独打包托管至 Zenodo 以解除 Git 体积限制。第二，在编码语义与模式校验层面，现行导出器将单见证机器转写纠错、真实异体确认与物理损毁统一编码于多见证校勘装置 `<app><lem><rdg>` 之中，且**仅通过 Python `xml.etree.ElementTree` 验明 XML 良构（well-formed），尚未通过官方 TEI P5 Relax NG Schema（`tei_all.rng`）或自定义 ODD 校验**。第三，**各分书 XML 的 `<pb>` 页码尚未与馆藏数字图像版本永久绑定**（无页级 IIIF/PURL 锚点）。对照 TEI P5 第 11–12 章规范（TEI Consortium, 2024），v1.1.0 导出升级将把单见证转写纠错迁入 `<choice><sic><corr>`、历史异体迁入 `<choice><orig><reg>`、物理涂黑/磨损迁入 `<gap reason="illegible"/>`/`<unclear>`/`<del rend="redacted">`，仅将 `<app><lem><rdg wit="...">` 严格保留给跨抄本对勘，并对全部 `20` 份文件执行 `tei_all.rng` 形式校验且附加官方馆藏 IIIF/PURL 图像映射。
 
-| 开放科学交付层 | 仓库路径 | 核心量化规模与现行边界 | 非破坏性与可复现契约 |
+| 开放科学交付层 | 仓库路径 | 核心量化规模与现行边界（A19/A21 核实） | 非破坏性与可复现契约 |
 | --- | --- | --- | --- |
-| **三向检索引擎与总清单** | `literature/tools/corpus_search.py`<br>`corpus_index/corpus_manifest.json` | `18` 书、`5,691` 页、`106,756` 记录、`339` 覆层（`342` 挂载记录）；`910` 组/`1,943` 繁简异体折叠 | 只读动态挂载覆层；`test_corpus_search.py` `14/14 PASS`；支持 XLSX/BibTeX/Chicago 导出 |
-| **白话中文派生译注层** | `derived_layers/spanish_latin_zh_glosses/` | `12` 册西/拉文献 **`52,304`** 条（`36,958,435` B）；`78.72%` 语义/汉字锚定覆盖；`3,334` 词根 + `150` 短语 | `raw_western` 逐字节原封不动；四级置信标尺；零视觉 Token 一键重算 |
-| **八大规范结构栏目** | `docs/qa_cross_audit/SECTION_TYPE_TAXONOMY.md` | 全部 **`268`** 原始标签（`0` 未映射）→ `8` 规范栏目（覆盖 `5,691` 页、`106,756` 记录） | 原始标签原样保留；支撑计量研究剔除非正文页 |
+| **三向检索引擎与总清单** | `literature/tools/corpus_search.py`<br>`corpus_index/corpus_manifest.json` | `19` 语料单元、`5,753` 页位、`107,308` 唯一 ID 记录（`0` 碰撞）；`315` 精确绑定覆层（`314` 唯一记录）/`24` 歧义拒挂；`910` 组/`1,943` 繁简异体折叠 | 只读动态挂载硬化覆层；支持 XLSX/BibTeX/Chicago 导出；图像版本尚未永久绑定 |
+| **词级白话辅助提示层** | `derived_layers/spanish_latin_zh_glosses/` | `12` 册西/拉文献 **`52,304`** 唯一记录（`50,149,858` B）；**`lexical_hint_only` / `machine_unverified`**；`77.32%` 提示覆盖率（非准确率），`0` 人工核验 | `raw_western` 逐字节原封不动；零视觉 Token 一键重算；绝非专业译文 |
+| **八大规范结构栏目** | `docs/qa_cross_audit/SECTION_TYPE_TAXONOMY.md` | 全部 **`268`** 原始标签（`0` 未映射）→ `8` 规范栏目（覆盖 `5,753` 页位、`107,308` 记录） | 原始标签原样保留；支撑计量研究剔除非正文页 |
 | **零 CDN 离线工作台原型** | `literature/tools/corpus_workbench_server.py`<br>`literature/tools/workbench_ui/index.html` | 纯 Python 标准库、`7` 条本地 HTTP API、内联 SVG 看板、受控本地原图查看器 | 仅绑 `127.0.0.1`、0 仓内 `.db`、0 外部 CDN、`10/10` HTTP 单测 PASS（待用户可用性评测） |
-| **CLDF 1.2 语言学包** | `exports/cldf/` | **`90,408`** 词形（挂载 `162/339` 词表类覆层）、`33,378` 概念、`6` 历史语种变体、`18` BibTeX 源 | `Form` 原快照与 `Overlay_Form` 分离；v1.1.0 排期补做 `pycldf validate` 与 Concepticon 映射 |
-| **TEI P5 XML 文献包** | `exports/tei/` | **`19`** 份良构 XML（`11,893,635` B，`≤15 MB`）：`1` 主头档 + **`17` 全量分书** + **`1` 抽样旗舰辞书（`01_DHS`）** | 可经 `export_cldf_tei.py` 确定性重算；v1.1.0 迁入 `<choice>`/`<gap>` 语义、跑通 `tei_all.rng` 并于 Zenodo 提供全量 `01_DHS` |
-| **对勘、审计与专题库** | `docs/comparative_editions/`<br>`docs/empirical_audits/`<br>`docs/thematic_databases/` | `3` 部对勘版、`4` 项计量审计（`923/923` 引文实证）、`4` 大专题库（历时闽南语词典库 `17,896` 词头、马尼拉三部曲音译借词库 `290` 簇/`6,009` 见、官话–闽南语对音库 `3,436` 字、马尼拉华人海商民俗医药词库 `2,051` 条目） | 全部零视觉 Token 派生；经独立五门禁终审清零 `51` 处叙事数字漂移 |
+| **CLDF 1.2 语言学包** | `exports/cldf/` | **`90,408`** 词形（挂载 `162/339` 词表类覆层）、`33,378` 概念、`6` 历史语种变体、`19` BibTeX 源 | `Form` 原快照与 `Overlay_Form` 分离；**尚未运行 `pycldf validate`**，尚未映射 Concepticon |
+| **TEI P5 XML 文献包** | `exports/tei/` | **`20`** 份良构 XML（`11,952,386` B，`≤15 MB`）：`1` 主头档 + **`18` 全量分书** + **`1` 代表页抽样旗舰辞书（`01_DHS`）** | **仅 XML 良构，未通过 `tei_all.rng`**；单见证纠错与多本对勘暂同挂 `<app>`；图像版本未永久绑定 |
+| **对勘、审计与专题库** | `docs/comparative_editions/`<br>`docs/empirical_audits/`<br>`docs/thematic_databases/` | `3` 部对勘版、`4` 项计量审计、`4` 大专题库（均须在 A01/A02/A04 整改基线上同步复算与复验） | 全部零视觉 Token 派生；历史发布前终闸清零 `51` 处叙事漂移，但仍须经独立专业核验 |
 | **引用与归档契约** | `CITATION.cff` / `.zenodo.json` | CFF 1.2.0 + Zenodo 开放科学归档元数据 | 显式声明公有领域原文本与受限现代影印件三层版权边界 |
 
 *表 6：开放科学数据标准与离线可读性技术栈总览（所有路径、覆盖范围与局限均核验自磁盘现行产物）。*
@@ -309,7 +311,7 @@ Drawing on end-to-end empirical evidence from an archival corpus engineering pro
 
 在国际计算史学视野下，本工程的四项实证机制恰好回应了当代核心理论辩论。首先，三层隔离架构将 Drucker（2020）关于人文数据本质上是被建构的 *capta* 这一哲学判断转化为可执行的数据纪律：机器初识快照、目验外交覆层与白话参考译注在物理路径和字段命名上互不混淆，避免阐释层悄然覆盖史料底层。其次，非破坏性覆层与三态受控词表（`CORRECTED` / `VERIFIED_VARIANT` / `VERIFIED_ILLEGIBLE`）具体落地了 Bode（2018）所倡议的“作为批判性校勘本的数据集”，把 16–17 世纪的刻版异体与物理损毁保存为可查询的学术对象而非待清洗噪音。再次，发布前自动拦截 `51` 处叙事数字漂移的机制，为 Putnam（2016）警示的数字化检索失真与 Cordell（2017）关注的含噪语料传播风险补上了生成式 AI 时代的新环节：即便底层数据准确，叙事层与计算层之间的脱节仍可悄然扭曲史学判断。
 
-基于本语料实证，可复现语料库与敏感性重检的结合，更能有效防止计算语言学中的假阳性误断。例如，在 1620 年 `02_UB_Ms1027` 的阴去（第 3 调）连读声调检验中，未经去重的词次级表面关联看似显著：非末位改标降斜 `＼`（上声第 2 调）占 `83.27%`（`219/263`），句末位为 `47.50%`（`38/80`；校正卡方 $\chi^2_{\text{Yates}} = 39.9, df = 1, n = 343$，Pearson $\phi = 0.349, p = 2.68\times10^{-10}$），而 1626–1642 年 DHS 词典同项对比无显著偏移（`16.33%` 对 `15.12%`，$\chi^2 = 0.26, df = 1, n = 1{,}248, \phi = 0.017, p = 0.611$，与吴洁［2021］关于 DHS 偏重记录单字本调的观察一致）。然而，基于可复现底层迅速展开的敏感性控制检验随即揭示：一旦执行词型去重（$p = 0.705$）、剔除单一高频数词「四」（$p = 0.175$）并实施同字跨位严格配对（`0/18` 个共享词型切换调符），上述词次级关联即告瓦解，从而及时拦截了一起由高频词项聚类引发的辛普森悖论假发现（详论见 `[Anonymized Companion Study]`）。与 `[Anonymized Companion Study]` 探讨的计算生成式文史流程相一致，语料工程负责把材料收敛、异常检出与证据回溯组织为可复查过程，而历史问题的提出、反例权衡与最终史学裁决，始终归属人类研究者。
+基于本语料实证，可复现语料库与敏感性重检的结合，更能有效防止计算语言学中的假阳性误断。例如，在 1620 年 `02_UB_Ms1027` 的阴去（第 3 调）连读声调检验中，未经去重的词次级表面关联看似显著：非末位改标降斜 `＼`（上声第 2 调）占 `83.27%`（`219/263`），句末位为 `47.50%`（`38/80`；校正卡方 $\chi^2_{\text{Yates}} = 39.9, df = 1, n = 343$，Pearson $\phi = 0.349, p = 2.68\times10^{-10}$），而 1626–1646 年（旧说 1626–1642）DHS 词典同项对比无显著偏移（`16.33%` 对 `15.12%`，$\chi^2 = 0.26, df = 1, n = 1{,}248, \phi = 0.017, p = 0.611$，与吴洁［2021］关于 DHS 偏重记录单字本调的观察一致）。然而，基于可复现底层迅速展开的敏感性控制检验随即揭示：一旦执行词型去重（$p = 0.705$）、剔除单一高频数词「四」（$p = 0.175$）并实施同字跨位严格配对（`0/18` 个共享词型切换调符），上述词次级关联即告瓦解，从而及时拦截了一起由高频词项聚类引发的辛普森悖论假发现（详论见 `[Anonymized Companion Study]`）。与 `[Anonymized Companion Study]` 探讨的计算生成式文史流程相一致，语料工程负责把材料收敛、异常检出与证据回溯组织为可复查过程，而历史问题的提出、反例权衡与最终史学裁决，始终归属人类研究者。
 
 面向更广泛的多语种历史文献整理，本文将本工程经验提炼为**四项核心设计原则（Four Core Design Principles）**（不称“公理”，以示其经验归纳与语境制约属性）：
 
@@ -337,9 +339,9 @@ Drawing on end-to-end empirical evidence from an archival corpus engineering pro
 
 技术效率叙事（如“3.5 小时完成 4,047 页”）若不置于批判性数字人文视野下审视，极易掩盖四重社会与伦理成本。
 
-第一，**隐形学术劳动的承认**。本项目得以在短时间内完成跨洲 18 部文献的数字化整合，根本前提是马尼拉、马德里、维也纳、巴黎、沃尔芬比特尔、巴塞罗那、莱顿与柏林的图书馆员、古籍修复师、摄影师数十年来对脆弱原件的物理保护、高清拍摄与编目，以及龙彼得、韩可龙、周振鹤、李毓中、连金发、高田时雄与刘莉美等几代学者数十年间的文献发掘与版本考证。算力冲刺只是建立在庞大人类基础设施之上的最后一公里，任何数字人文项目都不应将前人的长期基础劳动隐身化。
+第一，**隐形学术劳动的承认**。本项目得以在短时间内完成跨洲 19 个档案/语料单元的数字化整合，根本前提是马尼拉、马德里、维也纳、巴黎、沃尔芬比特尔、巴塞罗那、莱顿与柏林的图书馆员、古籍修复师、摄影师数十年来对脆弱原件的物理保护、高清拍摄与编目，以及龙彼得、韩可龙、周振鹤、李毓中、连金发、高田时雄与刘莉美等几代学者数十年间的文献发掘与版本考证。算力冲刺只是建立在庞大人类基础设施之上的最后一公里，任何数字人文项目都不应将前人的长期基础劳动隐身化。
 
-第二，**古文字学去技能化（deskilling）风险**。若青年研究者习惯于直接检索机器初识底库、依赖白话参考译注层与系统筛出的 `0.32%` 局部裁图，而不再完整通读整卷 17 世纪手稿，长远看将削弱新一代学者独立辨识草书、体会行文语境的古文字学训练。对此，较为务实的制度化应对，是将非破坏性覆层的疑难仲裁与 IIIF 原图核查直接嵌入研究生古文字学与历史语言学研讨课，使 AI 筛出的疑点切片转化为教学训练案例，而非替代通读的捷径。
+第二，**古文字学去技能化（deskilling）风险**。若青年研究者习惯于直接检索机器初识底库、依赖词级辅助提示层与系统筛出的 `0.29%` 局部裁图，而不再完整通读整卷 17 世纪手稿，长远看将削弱新一代学者独立辨识草书、体会行文语境的古文字学训练。对此，较为务实的制度化应对，是将非破坏性覆层的疑难仲裁与 IIIF 原图核查直接嵌入研究生古文字学与历史语言学研讨课，使 AI 筛出的疑点切片转化为教学训练案例，而非替代通读的捷径。
 
 第三，**试错能耗与全球南方档案馆的准入不平等**。第 1.2 节如实披露，前期无约束代理试错曾因缓存失效与长会话上下文累积损毁逾 `10 亿` Token，这不仅是财务浪费，更意味着不可忽视的能源消耗与碳足迹。同时，高度依赖昂贵闭源商业前沿 API 的技术路线，对于东南亚、拉丁美洲及地方档案馆等经费受限机构而言难以持续。开源确定性工具链（零外部依赖、纯 CPU 运行）与未来向开源可冻结权重视觉模型及本地微调 HTR（Kraken/PyLaia）迁移，正是缩小全球数字人文基础设施鸿沟的必要方向。
 
@@ -352,23 +354,23 @@ Drawing on end-to-end empirical evidence from an archival corpus engineering pro
 1. **视觉生产层模型溯源与闭源不可复现局限**：本语料库阶段 II 的视觉初识转写与阶段 IV 的高清局部目验，依赖商业闭源多模态视觉语言模型系列（预筛脚本 `p2_page_prescreen.py` 中对应路由的常规效率档 `gemini-4-neon-medium` 与高推理档 `gemini-4-neon-high`；前期故障取证阶段亦曾测试多供应商接口）。由于闭源商业 API 的模型权重不可本地冻结、底层图像切片计费规则不完全公开且存在静默版本迭代与下线风险，**本文不能保证外部实验室在数年后调用同一接口时逐字节复现阶段 II 的原始视觉输出**。
 2. **可完全复现层与不可逐字节复现层的清晰切分**：本工程中凡属**确定性纯本地软件层**（包括 `p2_page_prescreen.py` 预筛分片、SIFT+RANSAC+DP 跨本对齐、六环跨文本异常检测脚本、`build_derived_glosses.py` 白话派生层、`section_type_taxonomy.json` 栏目映射、`corpus_search.py` 检索与覆层动态挂载、`export_cldf_tei.py` CLDF/TEI 导出、离线工作台与发布前 JSON↔Markdown 防漂移门禁），均基于纯 Python 标准库或固定开源本地库（PyMuPDF/Pillow/OpenCV）运行，消耗 `0` 视觉 Token，可在离线环境下基于冻结快照 `100%` 确定性复现。不可逐字节复现的范围严格限定于已封存为只读 SHA-256 快照的前置闭源视觉识读过程。
 3. **缺失外部对照基线、极稀缺档案的“金标准悖论”与未来评测路线（Explicit Limitations & Future Work）**：本文坦诚承认两项尚未完成的实证评测缺口：（a）尚未在独立人类古文字学家逐字标定的跨体裁金标准测试集（例如分层随机抽取 `30–50` 页，覆盖木刻汉字、17 世纪西语草书、声调罗马字、双语对译与严重透墨页）上，开展与 Transkribus（PyLaia / The Text Titan）、Kraken / eScriptorium、微调 PaddleOCR、开源可冻结权重视觉模型（如 Qwen2.5-VL / InternVL）及确定性无状态异步批处理队列的同台量化基准对照，亦未在 `p0283` 上完成约束前后同口径消融评测；（b）尚未扩充人类专家独立盲审样本（如 $n \ge 60$ 项覆层以报告三态混淆矩阵与 Krippendorff's $\alpha$）及通过真实 API 计费日志取代 `0.4` 启发式路由权重。与此同时，必须如实指出此类跨语种极稀缺档案特有的认识论现实：全球同时精通 16–17 世纪西班牙草书古文字、教会拉丁文、明末漳州/马尼拉闽南语及明刻异体/扩展 B 区汉字的活人专家屈指可数，且如 1607 年《格物穷理便览》（677 页）与 1643 年柏林藏《华西词典》（612 页）等核心善本四百年来从未有全本人工转写；在该领域若将“先具全本人工金标准”设为数字化工程的前置条件，本身即陷入先有鸡还是先有蛋的循环悖论，而面向单语拉丁手稿训练的常规 HTR 在竖排木刻与横排草书混排页上亦常于版面切分阶段即失效。因此，本工程在现阶段采用“局部外部人类转写标定（DHS）＋不依赖模型主观判断的跨本硬交叉验证（六环对勘与 SIFT 图像配准）＋原图可回溯的非破坏性覆层”作为零先验档案的务实替代验证机制；而跨学科专家协同标定 `30–50` 页分层金标准集并完成与开源/专用 HTR 的同台评测，将作为下一阶段（v1.1.0）的核心任务。
-4. **人工智能辅助研究与写作披露（AI-Assisted Research Disclosure）**：依据 *DSH* 及出版伦理委员会（COPE）准则，本文如实披露人工智能工具的使用边界：多模态大模型代理在严格受限的短命分片契约下承担了古籍图像的初识转写、局部高清裁图辅助比对及部分确定性脚本的辅助编写；所有文献学原则定义（墨迹唯一权威、三态词表、四账隔离）、高风险争议仲裁、版本替换决策、门禁标准审批、跨论文口径核验以及本文核心方法论构思、学术立论与全部本地数据实测数字的最终核实，均由人类研究者主导并承担全部学术责任。
+4. **人工智能辅助研究披露与工作稿边界声明（AI-Assisted Working Draft Disclosure，A20）**：依据出版伦理委员会（COPE）透明披露准则，本文如实声明自身定位与人工智能参与边界：**本文系一项 AI 辅助研究工作稿与计算史学工程案例报告（AI-assisted working draft & engineering case report），目前尚未经过外部人类同行评审，亦未获得独立人类古文字学家、历史西语/闽南语专家的逐项人工审定签收**。具体而言：多模态大模型代理在受限短命分片契约下生成了古籍图像初识候选、局部高清裁图比对候选（覆层显式标注 `ai_visual_crop_unverified_by_human_expert`）、部分确定性脚本及初稿文本；仓内既往保存的 `PEER_REVIEW_AUDIT_20261227.md` 与 `REREVIEW_VERIFICATION_20261227.md` 均属内部自动化与 AI 模拟评估，绝非第三方人类同行评审。项目发起者对工作流方向、整改决策及开源发布合规承担总体责任，但全部语言学读音、古西语语义、版本断代与跨本谱系判断均须待外部专业研究者核查确认后方可作正式学术结论引用。
 
 ---
 
 ## 8. 结论（Conclusion）
 
-面对 16–19 世纪多语种历史文献在数字人文转化中面临的版式异构、草书退化与无约束大模型失控困境，本文基于 `18` 部历史典籍（`5,691` 物理页、`106,756` 条索引记录）的全周期实践，提出并检验了一套将文献学原则编译为可执行软件约束的计算史学工程方法论。研究表明，短命有界微批（`≤25` 页/片、完工销毁会话）与纯本地零视觉预筛能够有效遏制长会话上下文膨胀；以平行抄本对勘、音译聚类及纯本地 SIFT+RANSAC+DP 仿射对齐（精确核销 ÖNB `21` 页差额并证实零漏页）为核心的跨文本异常检测，可将高成本局部目验集中聚焦于高疑点切片，并通过只读非破坏性覆层（`339` 项裁定，原始冻结底本改字节数为 `0`）在纠错的同时保护真实历史异体（`37.2%`）与物理不可辨边界（`16.2%`）；而独立于撰写流程的“机读 JSON ↔ 叙述文本”交叉断言终闸（实测拦截清零 `51` 处叙事数字漂移），为量化数字人文提供了一项可直接复用的可信发布防线。
+面对 16–19 世纪多语种历史文献在数字人文转化中面临的版式异构、草书退化与无约束大模型失控困境，本文基于 `19` 个档案/语料单元（`5,753` 索引数字页位、`107,308` 条唯一 ID 索引记录，含非完整样本与 1951 年影印本）的全周期工程实践及 2026-12-31 独立证据审计，检验了一套将文献学原则编译为可执行软件约束的计算史学工程方法论。研究表明，短命有界微批（`≤25` 页/片、完工销毁会话）与纯本地零视觉预筛（`~60%` 为启发式路由权重估算，非实付账单节省）能够有效遏制长会话上下文膨胀；以平行抄本对勘、音译聚类及纯本地 SIFT+RANSAC+DP 仿射对齐（核销 ÖNB `21` 页差额，确认旧 Google 扫本无独有正文、馆方 `559` 页扫本多出 `B380`/`B381` 两正文面，且不证明物理原书无缺）为核心的跨文本异常检测，可将高成本局部裁图比对聚焦于高疑点切片，并在 A02 精确绑定硬化后形成 `315` 条唯一绑定覆层（挂载 `314` 条唯一记录，`24` 条歧义补丁拒绝自动挂载，原始冻结底本改字节数为 `0`）；而发布前“机读 JSON ↔ 叙述文本”交叉断言（清零 `51` 处叙事数字漂移）与独立证据审计（修复 A01 `B09` ID 撞车至 `107,308` 唯一 ID、A02 覆层误挂及 A03 词级提示定性）共同表明，自动化内部门禁与独立外部证据审计缺一不可。
 
-同时，本文拒绝以工程吞吐量掩盖认识论与可复现性局限：冻结的机器初识快照不等同于人工终校外交本，同族视觉模型抽检（`24/24`，95% Wilson 下界 `86.2%`）不等同于人类古文字学家金标准，现行 v1.0.0 导出中的 `01_DHS` TEI 抽样截断、`<app>` 语义偏移与 CLDF 映射缺口亦须在 v1.1.0 中按国际标准彻底整改。未来的工作将沿着四条明确路径推进：构建 `30–50` 页跨体裁人类古文字学金标准公开测试集并完成 Transkribus/Kraken 与开源冻结权重 VLM 同台对照；升级 `export_cldf_tei.py`（v1.1.0）通过 `tei_all.rng` 与 `pycldf validate` 校验并于 Zenodo 发布无截断全量 `01_DHS` XML；补充主要欧洲开放馆藏的页级 IIIF/PURL 核验锚点；以及面向传统文史学者与闽南语母语读者开展离线工作台与译注层的定性可用性评测。
+同时，本文拒绝以工程吞吐量掩盖认识论、标准合规范畴与可复现性局限：冻结的机器初识快照不等同于人工终校外交本，AI 同族样本抽检（`0–2%`、B03 6 页 `0.58%`、覆层 `24/24` 及 95% Wilson 下界 `86.2%`）仅反映同族样本内部一致性而不等同于全库 CER 或人类专家准确率，现行导出包中的 CLDF 1.2 尚未运行 `pycldf validate`、TEI P5 XML（`20` 文件）仅通过 XML 良构检查未通过 `tei_all.rng`、`01_DHS` TEI 仅代表页抽样，且各文献页码尚未与馆藏数字图像版本永久绑定。本文作为待外部人类同行评审的 AI 辅助工作稿与工程案例报告，为下一阶段工作明确了四条可检验路径：构建 `30–50` 页跨体裁人类古文字学金标准公开测试集并完成 Transkribus/Kraken 与开源冻结权重 VLM 同台对照；升级 `export_cldf_tei.py`（v1.1.0）通过 `tei_all.rng` 与 `pycldf validate` 校验并于 Zenodo 发布无截断全量 `01_DHS` XML；补充主要欧洲开放馆藏的页级 IIIF/PURL 核验锚点；以及引入外部人类专家完成逐项文献学审校与第三方同行评审。
 
 ---
 
 ## 数据与代码可用性声明及双盲匿名说明（Data and Code Availability）
 
-- **代码与非受限文本语料归档**：本文涉及的全部确定性工具脚本（`p2_page_prescreen.py`、`corpus_search.py`、`build_derived_glosses.py`、`export_cldf_tei.py`、`corpus_workbench_server.py` 及配套单元测试）、18 部历史典籍的纯文本冻结初识快照（不含任何第三方版权扫描图像或受限现代校勘文本）、`339` 项非破坏性覆层补丁账、`52,304` 条白话派生译注层、八大规范栏目映射表以及 CLDF 1.2 / TEI P5 XML 导出包，均托管于 `[Anonymized Repository]`（双盲评审期间可经编辑部获取匿名化只读数据包；录用终稿阶段补充公开仓库 URL、作者署名及 Zenodo 持久 DOI）。
+- **代码与非受限文本语料归档**：本文涉及的全部确定性工具脚本（`p2_page_prescreen.py`、`corpus_search.py`、`build_derived_glosses.py`、`export_cldf_tei.py`、`corpus_workbench_server.py` 及配套单元测试）、`19` 个档案/语料单元的纯文本冻结初识快照（不含任何第三方版权扫描图像或受限现代校勘文本）、`339` 项非破坏性覆层补丁账（A02 硬化后 `315` 条精确绑定 / `24` 条拒绝自动挂载）、`52,304` 条词级白话辅助提示层（Schema v2.0.0，`machine_unverified`）、八大规范栏目映射表以及 CLDF 1.2 / TEI P5 XML 导出包，均托管于 `[Anonymized Repository]`（双盲匿名期间可经编辑部获取匿名化只读数据包；待外部同行评审与终校完成后补充公开仓库 URL、作者署名及 Zenodo 持久 DOI）。
 - **版权与隐私隔离边界**：全部原始馆藏 PDF 影印件、局部高清裁图切片与受第三方版权保护的现代参考底稿均严格保留于本地非追踪工作区，未纳入任何公开数据包。外部学者可依据文献馆藏索书号（见参考文献第三部分）向原藏书机构或公开数字图书馆获取原件影像，并运行仓库内置确定性脚本复现全部零视觉派生层与标准导出包。
-- **核心工程与审计索引（供审稿复核）**：方法论总纲与错误日志（`docs/METHODOLOGY.md`、`docs/LESSONS.md`、`docs/SCOPE_AND_LIMITS.md`）、全库总清单（`corpus_index/corpus_manifest.json`）、跨文本异常检测与覆层精修报告（`docs/qa_cross_audit/`）、对勘版（`docs/comparative_editions/`）、实证审计（`docs/empirical_audits/`）、专题数据库（`docs/thematic_databases/`）与标准导出说明（`exports/cldf/README.md`、`exports/tei/README.md`）。
+- **核心工程与审计索引（供复核）**：方法论总纲与错误日志（`docs/METHODOLOGY.md`、`docs/LESSONS.md`、`docs/SCOPE_AND_LIMITS.md`）、独立证据审计与覆层绑定回执（`docs/papers/AUDIT_20261231_INDEPENDENT_EVIDENCE_REVIEW.md`、`docs/qa_cross_audit/OVERLAY_BINDING_AUDIT_20261231.md`）、全库总清单（`corpus_index/corpus_manifest.json`）、跨文本异常检测与覆层精修报告（`docs/qa_cross_audit/`）、对勘版（`docs/comparative_editions/`）、实证审计（`docs/empirical_audits/`）、专题数据库（`docs/thematic_databases/`）与标准导出说明（`exports/cldf/README.md`、`exports/tei/README.md`）。
 
 ---
 
@@ -384,45 +386,50 @@ Drawing on end-to-end empirical evidence from an archival corpus engineering pro
 6. **Forkel, Robert, Johann-Mattis List, Simon J. Greenhill, Christoph Rzymski, Sebastian Bank, Michael Cysouw, Harald Hammarström, Martin Haspelmath, Gereon A. Kaiping, and Russell D. Gray.** 2018. "Cross-Linguistic Data Formats, Advancing Data Sharing and Re-use in Comparative Linguistics." *Scientific Data*, Vol. 5, Article 180205.
 7. **Gabler, Hans Walter.** 2010. "Theorizing the Digital Scholarly Edition." *Literature Compass*, Vol. 7, No. 2, pp. 43–56.
 8. **Guldi, Jo, and David Armitage.** 2014. *The History Manifesto*. Cambridge: Cambridge University Press.
-9. **Kiessling, Benjamin.** 2019. "Kraken: An Universal Text Recognizer for the Humanities." In *Proceedings of the Digital Humanities Conference 2019 (DH 2019)*. Utrecht: Alliance of Digital Humanities Organizations.
-10. **Kiessling, Benjamin, Robin Tissot, Peter Stokes, and Daniel Stökl Ben Ezra.** 2019. "eScriptorium: An Open Source Platform for Historical Document Analysis." In *2019 International Conference on Document Analysis and Recognition Workshops (ICDARW)*, Vol. 2, pp. 19–19. IEEE.
-11. **List, Johann-Mattis, Michael Cysouw, and Robert Forkel.** 2016. "Concepticon: A Resource for the Linking of Concept Lists." In *Proceedings of the Tenth International Conference on Language Resources and Evaluation (LREC 2016)*, pp. 2393–2400. Portorož: European Language Resources Association.
-12. **Muehlberger, Guenter, Louise Seaward, Melissa Terras, Sofia Ares Oliveira, Vicente Bosch, Maximilian Bryan, Sebastian Colutto, et al.** 2019. "Transforming Scholarship in the Archives through Handwritten Text Recognition: Transkribus as a Case Study." *Journal of Documentation*, Vol. 75, No. 5, pp. 954–976.
-13. **Neudecker, Clemens, Konstantin Baierer, Mike Gerber, Christian Clausner, Apostolos Antonacopoulos, and Stefan Pletschacher.** 2021. "A Survey of OCR Evaluation Tools and Metrics." In *Proceedings of the 6th International Workshop on Historical Document Imaging and Processing (HIP '21)*, pp. 13–18. New York: Association for Computing Machinery.
-14. **Pierazzo, Elena.** 2015. *Digital Scholarly Editing: Theories, Models and Methods*. Farnham: Ashgate.
-15. **Putnam, Lara.** 2016. "The Transnational and the Text-Searchable: Digitized Sources and the Shadows They Cast." *American Historical Review*, Vol. 121, No. 2, pp. 377–402.
-16. **Sahle, Patrick.** 2013. *Digitale Editionsformen: Zum Umgang mit der Überlieferung unter den Bedingungen des Medienwandels* (3 vols.). Norderstedt: Books on Demand.
-17. **Ströbel, Phillip B., Tobias Hodel, Walter Boente, and Martin Volk.** 2022. "The Adaptability of a Transformer-Based OCR Model for Historical Documents." In *Proceedings of the 15th IAPR International Workshop on Document Analysis Systems (DAS 2022)*, pp. 34–48. Cham: Springer.
-18. **TEI Consortium.** 2024. *TEI P5: Guidelines for Electronic Text Encoding and Interchange*, Version 4.8.0. TEI Consortium. https://www.tei-c.org/Guidelines/P5/.
-19. **Underwood, Ted.** 2019. *Distant Horizons: Digital Evidence and Literary Change*. Chicago: University of Chicago Press.
-20. **Wilkinson, Mark D., Michel Dumontier, IJsbrand Jan Aalbersberg, Gabrielle Appleton, Myles Axton, Arie Baak, Niklas Blomberg, et al.** 2016. "The FAIR Guiding Principles for Scientific Data Management and Stewardship." *Scientific Data*, Vol. 3, Article 160018.
+9. **Kahle, Philip, Sebastian Colutto, Günter Hackl, and Günter Mühlberger.** 2017. "Transkribus: A Service Platform for Transcription, Recognition and Retrieval of Historical Documents." In *14th IAPR International Conference on Document Analysis and Recognition (ICDAR 2017)*, Vol. 4, pp. 19–24. IEEE.
+10. **Kiessling, Benjamin.** 2019. "Kraken: An Universal Text Recognizer for the Humanities." In *Proceedings of the Digital Humanities Conference 2019 (DH 2019)*. Utrecht: Alliance of Digital Humanities Organizations.
+11. **Kiessling, Benjamin, Robin Tissot, Peter Stokes, and Daniel Stökl Ben Ezra.** 2019. "eScriptorium: An Open Source Platform for Historical Document Analysis." In *2019 International Conference on Document Analysis and Recognition Workshops (ICDARW)*, Vol. 2, pp. 19–19. IEEE. DOI: `10.1109/ICDARW.2019.10032`.
+12. **Li, Minghao, Tengchao Lv, Jingye Chen, Lei Cui, Yijuan Lu, Dinei Florencio, Cha Zhang, Zhoujun Li, and Furu Wei.** 2021/2023. "TrOCR: Transformer-Based Optical Character Recognition with Pre-Trained Models." Preprint `arXiv:2109.10282` (2021); *Proceedings of the AAAI Conference on Artificial Intelligence (AAAI-23)*, Vol. 37, No. 11, pp. 13094–13102 (2023).
+13. **List, Johann-Mattis, Michael Cysouw, and Robert Forkel.** 2016. "Concepticon: A Resource for the Linking of Concept Lists." In *Proceedings of the Tenth International Conference on Language Resources and Evaluation (LREC 2016)*, pp. 2393–2400. Portorož: European Language Resources Association.
+14. **Muehlberger, Guenter, Louise Seaward, Melissa Terras, Sofia Ares Oliveira, Vicente Bosch, Maximilian Bryan, Sebastian Colutto, et al.** 2019. "Transforming Scholarship in the Archives through Handwritten Text Recognition: Transkribus as a Case Study." *Journal of Documentation*, Vol. 75, No. 5, pp. 954–976.
+15. **Neudecker, Clemens, Konstantin Baierer, Mike Gerber, Christian Clausner, Apostolos Antonacopoulos, and Stefan Pletschacher.** 2021. "A Survey of OCR Evaluation Tools and Metrics." In *Proceedings of the 6th International Workshop on Historical Document Imaging and Processing (HIP '21)*, pp. 13–18. New York: Association for Computing Machinery.
+16. **Pierazzo, Elena.** 2015. *Digital Scholarly Editing: Theories, Models and Methods*. Farnham: Ashgate.
+17. **Putnam, Lara.** 2016. "The Transnational and the Text-Searchable: Digitized Sources and the Shadows They Cast." *American Historical Review*, Vol. 121, No. 2, pp. 377–402.
+18. **Sahle, Patrick.** 2013. *Digitale Editionsformen: Zum Umgang mit der Überlieferung unter den Bedingungen des Medienwandels* (3 vols.). Norderstedt: Books on Demand.
+19. **Ströbel, Phillip B., Tobias Hodel, Walter Boente, and Martin Volk.** 2023. "The Adaptability of a Transformer-Based OCR Model for Historical Documents." In *Document Analysis and Recognition: ICDAR 2023 Workshops*, Lecture Notes in Computer Science (LNCS) 14193, pp. 34–48. Cham: Springer (published 2023-08-15). DOI: `10.1007/978-3-031-41498-5_3`.
+20. **TEI Consortium.** 2024. *TEI P5: Guidelines for Electronic Text Encoding and Interchange*, Version 4.8.0. TEI Consortium. https://www.tei-c.org/Guidelines/P5/.
+21. **Underwood, Ted.** 2019. *Distant Horizons: Digital Evidence and Literary Change*. Chicago: University of Chicago Press.
+22. **Wilkinson, Mark D., Michel Dumontier, IJsbrand Jan Aalbersberg, Gabrielle Appleton, Myles Axton, Arie Baak, Niklas Blomberg, et al.** 2016. "The FAIR Guiding Principles for Scientific Data Management and Stewardship." *Scientific Data*, Vol. 3, Article 160018.
 
 ### 二、早期闽南语与中西语言接触研究文献
 
 1. **van der Loon, Piet.** 1966. "The Manila Incunabula and Early Hokkien Studies, Part 1." *Asia Major* (New Series), Vol. 12, Part 1, pp. 1–43.
 2. **van der Loon, Piet.** 1967. "The Manila Incunabula and Early Hokkien Studies, Part 2." *Asia Major* (New Series), Vol. 13, Parts 1–2, pp. 95–186.
-3. **Klöter, Henning.** 2011. *The Language of the Sangleys: A Chinese Vernacular in Missionary Sources of the Seventeenth Century* (Sinica Leidensia 98). Leiden: Brill. ISBN 978-90-04-18493-0.
-4. **周振鹤**（编）. 2018. 《中欧语言接触的先声：闽南语与卡斯蒂里亚语初接触》. 上海：复旦大学出版社. ISBN 978-7-309-13164-2.
-5. **李毓中**（主编）. 2018–2025. 《閩南–西班牙歷史文獻叢刊》（叢刊一至七：《漳州話語法》《西班牙–華語辭典》《奧古斯特公爵圖書館菲律賓唐人手稿》《明心寶鑑》《無極天主正教真傳實錄》《新刊格物窮理便覽》《華語–西班牙語辭典》《漳州話詞彙與語法》《新刊僚氏正教便覽》《生理人語法》）. 新竹：国立清华大学出版社（套书及各册 ISBN 9789866116742、9789866116896、9789866116971、9789866116964、9786269632565、9786269632558、9786269724956、9786269853168、9786269256426）.
-6. **Lien, Chinfa（連金發）.** 2023. "In Search for the Dialectal Variants of Hokkien Based on the Early Bilingual Hokkien-Spanish Dictionary." In Barbara Meisterernst (ed.), *When the West meets the East: Early Western Accounts of the Languages of the Sinosphere and their Impact on the History of Chinese Linguistics*, pp. 15–35. Wiesbaden: Harrassowitz. ISBN 9783447120654.
-7. **高田時雄.** 2009. 〈SANGLEY 語研究的一種資料：彼得・齊瑞諾的『漢西辭典』〉. 载陈益源主编《2009閩南文化國際學術研討會論文集》, 663–671 页. 台南/金门：国立成功大学中国文学系、金门县文化局.
-8. **劉莉美（Liu, Li-mei）.** 2005. 〈當西方遇見東方——從《明心寶鑑》兩本西班牙黃金時期譯本看宗教理解下的偏見與對話〉. 《中外文學》, 第 33 卷第 10 期（总第 394 期）, 121–131 页.
-9. **劉莉美（Liu, Li-mei）.** 2020. 〈馬尼拉閩南語文獻《西班牙–華語辭典》與西班牙傳教士高母羨〉. 《漢學研究》, 第 38 卷第 2 期（总第 101 期）, 215–236 页.
-10. **José, Regalado Trota.** 2022. "Baybay, baybayin, Binondo, and the Parian: Documents on the Evolution of the Mestizo Sangley." *Philippiniana Sacra*, Vol. 57, No. 172, pp. 91–134.
-11. **吴洁.** 2021. 《四百年前的漳州方言文献〈西班牙-华语辞典〉音系研究》. 福州：福建师范大学博士学位论文.
+3. **Cecchetti, Erica, and Gabriele Tola.** 2024. "Mapping the world through lexicography. A preliminary study on toponyms in Brollo's *Dictionarium sinico-latinum*." *Historiographia Linguistica*, Vol. 51, Nos. 1–3, pp. 130–150. DOI: `10.1075/hl.00167.cec`.
+4. **Döhla, Hans-Jörg.** 2024/2025. "The *Bocabulario de la Lengua Sangleya por las Letraz de el A.B.C.* (Manila, ca. 1617): Structure, contents, function." *Historiographia Linguistica*, Vol. 51, Nos. 1–3, pp. 206–251. DOI: `10.1075/hl.00170.doh`.
+5. **Klöter, Henning.** 2011. *The Language of the Sangleys: A Chinese Vernacular in Missionary Sources of the Seventeenth Century* (Sinica Leidensia 98). Leiden: Brill. ISBN 978-90-04-18493-0.
+6. **周振鹤**（编）. 2018. 《中欧语言接触的先声：闽南语与卡斯蒂里亚语初接触》. 上海：复旦大学出版社. ISBN 978-7-309-13164-2.
+7. **李毓中**（主编）. 2018–2025. 《閩南–西班牙歷史文獻叢刊》（叢刊一至七：《漳州話語法》《西班牙–華語辭典》《奧古斯特公爵圖書館菲律賓唐人手稿》《明心寶鑑》《無極天主正教真傳實錄》《新刊格物窮理便覽》《華語–西班牙語辭典》《漳州話詞彙與語法》《新刊僚氏正教便覽》《生理人語法》）. 新竹：国立清华大学出版社（套书及各册 ISBN 9789866116742、9789866116896、9789866116971、9789866116964、9786269632565、9786269632558、9786269724956、9786269853168、9786269256426）.
+8. **Lien, Chinfa（連金發）.** 2023. "In Search for the Dialectal Variants of Hokkien Based on the Early Bilingual Hokkien-Spanish Dictionary." In Barbara Meisterernst (ed.), *When the West meets the East: Early Western Accounts of the Languages of the Sinosphere and their Impact on the History of Chinese Linguistics*, pp. 15–35. Wiesbaden: Harrassowitz. ISBN 9783447120654.
+9. **高田時雄.** 2009. 〈SANGLEY 語研究的一種資料：彼得・齊瑞諾的『漢西辭典』〉. 载陈益源主编《2009閩南文化國際學術研討會論文集》, 663–671 页. 台南/金门：国立成功大学中国文学系、金门县文化局.
+10. **劉莉美（Liu, Li-mei）.** 2005. 〈當西方遇見東方：從《明心寶鑑》兩本西班牙黃金時期譯本看宗教理解下的偏見與對話〉. 《中外文學》, 第 33 卷第 10 期（总第 394 期）, 121–131 页.
+11. **劉莉美（Liu, Li-mei）.** 2020. 〈馬尼拉閩南語文獻《西班牙–華語辭典》與西班牙傳教士高母羨〉. 《漢學研究》, 第 38 卷第 2 期（总第 101 期）, 215–236 页.
+12. **José, Regalado Trota.** 2022. "Baybay, baybayin, Binondo, and the Parian: Documents on the Evolution of the Mestizo Sangley." *Philippiniana Sacra*, Vol. 57, No. 172, pp. 91–134.
+13. **吴洁.** 2021. 《四百年前的漳州方言文献〈西班牙-华语辞典〉音系研究》. 福州：福建师范大学博士学位论文.
 
-### 三、原始馆藏典籍来源（18 部冻结底本，1592–1838）
+### 三、原始馆藏典籍来源（19 个档案/语料单元，1592–1838）
 
-1. *Dictionario Hispánico Sinicum*（《西班牙–华语辞典》，c. 1626–1642），Archivo de la Universidad de Santo Tomás (AUST), Manila.
+1. *Dictionario Hispánico Sinicum*（《西班牙–华语辞典》，c. 1626–1646［旧说 1626–1642］；Döhla 2024/2025），Archivo de la Universidad de Santo Tomás (AUST), Manila, `Libros Tomo 215`.
 2. *Arte de la Lengua Chio Chiu*（《漳州话语法》，c. 1620），Universitat de Barcelona, `UB Ms. 1027`.
-3. 《菲律宾唐人手稿》第 1–14 册（c. 1600–1620s），Herzog August Bibliothek Wolfenbüttel, `HAB 91.2 Extrav 01–14`.
+3. 《菲律宾唐人手稿》第 1–14 册（c. 1600–1620s，本库合记为一语料单元），Herzog August Bibliothek Wolfenbüttel, `HAB Cod. Guelf. 91.2 Extrav. 01–14`.
 4. Juan Cobo, O.P. 译，《明心宝鉴》（*Beng Sim Po Cam / Espejo rico del claro corazón*，c. 1592），Biblioteca Nacional de España, `BNE MSS/6040`.
 5. Juan Cobo, O.P.，《无极天主正教真传实录》（1593），Biblioteca Nacional de España, `BNE R/33396`.
-6. 《华语–西班牙语辞典》（*Dictionarium Sino-Hispanicum*，1604）罗马本与巴黎平行本：Biblioteca Angelica, `Ms. Fondo Antico 60`；Bibliothèque nationale de France, `BnF Chinois 9276`.
-7. Domingo de Nieva, O.P.，《新刊僚氏正教便览》（1606），Österreichische Nationalbibliothek, `ÖNB Sin 282-A`（`131DA152` 主底本及 `10353A27` 对照扫描本）.
-8. Tomás Mayor, O.P.，《新刊格物穷理便览》（*Símbolo de la fe*，1607），Österreichische Nationalbibliothek, `ÖNB 101F7281`.
-9. 马尼拉圣托马斯大学档案馆残卷三宗：`AUST Tomo 211`（c. 1716–1720 教理问答与语法残页）、`AUST Tomo 214 Bis`（西–闽词表）、`AUST Tomo 216`（闽–西词表）.
-10. Francisco Díaz, O.P.，*Vocabulario de letra China*（1643）双抄本：Leiden University Library, `Acad. 229`；Staatsbibliothek zu Berlin, `SBB PPN3358707539`.
-11. Francisco Varo, O.P.，*Arte de la lengua Mandarina*（1703，广州刻本）.
-12. Theophilus Siegfried Bayer，*Museum Sinicum*, Vols. 1–2（1730，圣彼得堡铅印本）.
-13. Samuel Dyer，*A Vocabulary of the Hok-këèn Dialect as Spoken in the County of Tsheang-tshew* & *Treatise on Tones*（1838，马六甲英华书院）.
+6. Anonymous（作者归属存疑：UST 目录署 `Coba`，Döhla 2024/2025 引为 `Anonymous`），《基督教教义》（*Doctrina Christiana en letra y lengua China*，1593，原件藏 Biblioteca Apostolica Vaticana `BAV Riserva.V.73`；本库底本为 1951 年 UST 照相影印本，Jesús Gayo Aragón, O.P. 导言，Antonio Domínguez 注，`digilib.ust.edu.ph/digital/collection/section7/id/39872/`）.
+7. 《华语–西班牙语辞典》（*Dictionarium Sino-Hispanicum*，1604）罗马本与巴黎平行本：Biblioteca Angelica, `Ang. lat. 60`（`Ms. Fondo Antico 60`）；Bibliothèque nationale de France, `BnF Chinois 9276`.
+8. Domingo de Nieva, O.P.，《新刊僚氏正教便览》（*Memorial de la vida christiana en lengua china*，1606），Österreichische Nationalbibliothek, `ÖNB Sin 282-A`（`131DA152` 主底本及 `10353A27` 对照扫描本）.
+9. Tomás Mayor, O.P.，《新刊格物穷理便览》（*Símbolo de la fe*，1607），Österreichische Nationalbibliothek, `ÖNB Sin 267-A / 101F7281`.
+10. 马尼拉圣托马斯大学档案馆非完整样本三宗：`AUST Tomo 211`（c. 1716–1720 教理问答与语法 `10` 页残叶）、`AUST Tomo 214 Bis`（`10` 页西–闽词表样本）、`AUST Tomo 216`（`20` 页**西–闽词表**样本，扉页 *Vocabulario de la Lengua Española y China N.º 1.º*；Döhla 2024/2025 著录为 `AUST Libros 216 [214 bis]`，两件关系待馆方原目终核）.
+11. Francisco Díaz, O.P.，*Vocabulario de letra China*（约 1640–1643 编纂）双抄本：Leiden University Library, `Acad. 229`；Staatsbibliothek zu Berlin `Ms. sin. 13 / PPN3358707539`（与波兰克拉科夫雅盖隆图书馆 `Berol. Ms. sin. 13` 系同一实物，现存载体为 17 世纪后半无署年抄本；Cecchetti & Tola 2024）.
+12. Francisco Varo, O.P.，*Arte de la lengua Mandarina*（1682 完稿 / 1703 广州木刻本，BSB `bsb00074389`）.
+13. Theophilus Siegfried Bayer，*Museum Sinicum*, Vols. 1–2（1730，圣彼得堡铅印本，分卷入藏两语料单元）.
+14. Samuel Dyer，*A Vocabulary of the Hok-këèn Dialect as Spoken in the County of Tsheang-tshew* & *Treatise on Tones*（1838，马六甲英华书院）.

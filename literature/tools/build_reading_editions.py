@@ -234,11 +234,11 @@ READING_EDITIONS_PLAN: Tuple[ReadingEditionSpec, ...] = (
         order=16,
         filename="16_1700s_B06_闽粤汉西辞典样页_AUST_Tomo216.md",
         book_id="B06_AUST_Tomo216",
-        zh_title="《闽粤汉西辞典样页》",
-        orig_title="Vocabulario Chino-Español del dialecto de Emuy",
+        zh_title="《西班牙—华语辞典样页》（AUST Libros Tomo 216，20页）",
+        orig_title="Vocabulario de la Lengua Española y China (AUST Libros Tomo 216, 20p sample; cf. Döhla 2025 VLEC Libros 216 [214 bis])",
         year_display="17–19c",
-        shelfmark="AUST Manila Tomo 216",
-        language_scope="闽—西",
+        shelfmark="AUST Manila Libros Tomo 216",
+        language_scope="西—闽",
         raw_source_display="literature/workspace_ext_b06_aust216/diplomatic_B06_AUST_Tomo216_20p.jsonl",
         render_mode="lexicon_table",
     ),
@@ -323,7 +323,12 @@ def _format_overlay_note(rec: Dict[str, Any]) -> str:
 
 
 def _load_book_glosses(repo_root: Path, book_id: str) -> Dict[str, str]:
-    """Load concise plain-Chinese glosses for a book (skipping noisy unmapped placeholders)."""
+    """Load honest layered machine-unverified gloss hints/candidates for a book.
+
+    Strictly distinguishes `[候选译文·未审]` (candidate_translation) from
+    `[词级提示·未审]` (lexical_hints_unreviewed) and skips structural/unknown
+    placeholders so raw diplomatic text is never misrepresented as human-verified translation.
+    """
     gpath = repo_root / "derived_layers" / "spanish_latin_zh_glosses" / f"gloss_{book_id}.jsonl"
     if not gpath.exists():
         return {}
@@ -337,18 +342,33 @@ def _load_book_glosses(repo_root: Path, book_id: str) -> Dict[str, str]:
             rid = obj.get("record_id")
             if not rid:
                 continue
-            conf = obj.get("gloss_confidence") or ""
-            prov = obj.get("gloss_provenance") or ""
-            if conf == "structural" and (
-                "unmapped_or_proper_name" in prov or "numeral_or_code" in prov
-            ):
+            tier = obj.get("translation_tier") or ""
+            if tier in ("structural_only", "unknown"):
                 continue
-            zh = _md_inline(obj.get("zh_gloss_plain") or "")
-            if not zh:
+            if tier == "hanzi_spanish_mismatch_flagged":
+                label = _md_inline(obj.get("zh_gloss_plain") or "")
+            else:
+                cand = _md_inline(obj.get("candidate_translation") or "")
+                hints = _md_inline(obj.get("lexical_hints_unreviewed") or "")
+                if cand:
+                    label = f"[候选译文·未审] {cand}"
+                elif hints:
+                    label = f"[词级提示·未审] {hints}"
+                else:
+                    # Legacy schema fallback
+                    conf = obj.get("gloss_confidence") or ""
+                    prov = obj.get("gloss_provenance") or ""
+                    if conf == "structural" and (
+                        "unmapped_or_proper_name" in prov or "numeral_or_code" in prov
+                    ):
+                        continue
+                    zh = _md_inline(obj.get("zh_gloss_plain") or "")
+                    label = zh
+            if not label:
                 continue
-            if len(zh) > 96:
-                zh = zh[:93].rstrip() + "…"
-            out[rid] = zh
+            if len(label) > 96:
+                label = label[:93].rstrip() + "…"
+            out[rid] = label
     return out
 
 
@@ -500,7 +520,7 @@ def _render_book_markdown(
         f"# {ed.zh_title} · {ed.orig_title}",
         "",
         "> **人类直接阅读版**（由 [`literature/tools/build_reading_editions.py`](../literature/tools/build_reading_editions.py) 从封存外交底本确定性生成）。",
-        "> 完整保留原稿外交字面；高清视觉复核精校以非破坏性 `[精校补丁 W8-NNN: ...]` 标注；西/拉文献附派生白话参考。",
+        "> 完整保留原稿外交字面；Wave 8 精确绑定补丁（仅挂载 `EXACT_UNIQUE_BOUND`，拒绝未绑定项；属 AI 视觉裁切复核、尚未经人类专家终审）以非破坏性 `[精校补丁 W8-NNN: ...]` 标注；西/拉文献附机辅派生 `[词级提示·未审]` / `[候选译文·未审]` 参考（零人工终审）。",
         "> 返回：[19 书阅读版总目](README.md) · [仓库首页](../README.md)",
         "",
         "| 项目 | 信息 |",
@@ -513,7 +533,7 @@ def _render_book_markdown(
         f"| 收录记录数 | {total_records:,} 条 |",
         f"| 汉字字符数 | {hanzi_chars:,} 字 |",
         f"| Wave 8 精校标注 | {overlay_records:,} 条 |",
-        f"| 白话派生译注 | {gloss_hits:,} 条 |" if gloss_hits else "| 白话派生译注 | —（以汉字/英语为主或未挂载） |",
+        f"| 派生词级提示（未审） | {gloss_hits:,} 条 |" if gloss_hits else "| 派生词级提示（未审） | —（以汉字/英语为主或未挂载） |",
         f"| 机器封存底本 | `{ed.raw_source_display}` |",
         "",
         "---",
@@ -561,10 +581,10 @@ def _render_book_markdown(
         elif ed.render_mode == "lexicon_table":
             has_hanzi = any(r.get("hanzi") for r in recs)
             if has_hanzi:
-                lines.append("| # | 汉字 | 罗马字音写 | 原释 | 白话参考 / 精校 |")
+                lines.append("| # | 汉字 | 罗马字音写 | 原释 | 词级提示（未审） / 精校 |")
                 lines.append("| ---: | --- | --- | --- | --- |")
             else:
-                lines.append("| # | 罗马字音写 | 原释 | 白话参考 / 精校 |")
+                lines.append("| # | 罗马字音写 | 原释 | 词级提示（未审） / 精校 |")
                 lines.append("| ---: | --- | --- | --- |")
             for idx, r in enumerate(recs, start=1):
                 hz = _md_cell(r.get("hanzi") or "")
@@ -613,7 +633,7 @@ def _render_book_markdown(
                 zh_g = gloss_map.get(r["record_id"])
                 extra_parts: List[str] = []
                 if zh_g:
-                    extra_parts.append(f"白话：{zh_g}")
+                    extra_parts.append(zh_g)
                 if ov:
                     extra_parts.append(ov)
                 extra = f" `{' | '.join(extra_parts)}`" if extra_parts else ""
@@ -657,7 +677,7 @@ def _render_index_readme(all_stats: List[Dict[str, Any]]) -> str:
         "",
         f"- **典籍总数**：**19 部**（1592–1838 年，含 18 部核心/扩展全量书 + 第 19 部 1593 年 `B03`《基督教教义》）",
         f"- **物理页数**：**{tot_pages:,} 页** · **记录数**：**{tot_records:,} 条** · **汉字字符**：**{tot_hanzi:,} 字**",
-        f"- **精校与译注**：非破坏性内嵌 **Wave 8A+8B 精校补丁标注**（{tot_overlays:,} 处挂载，完整保留原稿外交原墨）及物理隔离白话派生译注参考；DHS 严格遵循 L12 版权合规（零 `UST.md` 泄露）",
+        f"- **精校与译注**：非破坏性内嵌 **Wave 8A+8B 精确记录绑定精校补丁标注**（{tot_overlays:,} 处挂载，仅采纳 `EXACT_UNIQUE_BOUND`、拒绝 `AMBIGUOUS_UNBOUND`，完整保留原稿外交原墨；属 AI 视觉裁切复核、未经人类专家终审）及物理隔离机辅派生 `[词级提示·未审]` / `[候选译文·未审]`（零人工终审）；DHS 严格遵循 L12 版权合规（零 `UST.md` 泄露）",
         f"- **总文件体积**：**{tot_bytes / (1024 * 1024):.2f} MB**（全部 UTF-8 无 BOM、LF-only）",
         "- **一键重算**：`python -X utf8 literature/tools/build_reading_editions.py`",
         "- **返回首页**：[`../README.md`](../README.md)",
@@ -682,7 +702,7 @@ def _render_index_readme(all_stats: List[Dict[str, Any]]) -> str:
             "## 阅读说明",
             "",
             "1. **外交原墨零篡改**：所有正文、汉字、17 世纪西/拉/英罗马字音写均逐字提取自封存底本；任何高清视觉复核修正均以 `[精校补丁 W8-NNN: 新读法]` 附注于原墨之后。",
-            "2. **辞书表格化排版**：DHS（`09`）、罗马本/巴黎本（`04`/`05`）、迪亚斯官话辞典双本（`11`/`12`）、厦门话/闽粤辞典样页（`15`/`16`）与戴尔漳州话词汇（`19`）均按页整理为 Markdown 表格，便于横向对照。",
+            "2. **辞书表格化排版**：DHS（`09`）、罗马本/巴黎本（`04`/`05`）、迪亚斯官话辞典双本（`11`/`12`）、厦门话/AUST 216 西汉辞典样页（`15`/`16`）与戴尔漳州话词汇（`19`）均按页整理为 Markdown 表格，便于横向对照。",
             "3. **木刻与语法书逐页顺读**：《明心宝鉴》（`01`）、1593《基督教教义》（`02`）、《无极天主正教真传实录》（`03`）、《正教便览》（`06`）、《格物穷理便览》（`07`）、巴塞罗那语法（`08`）、沃尔芬比特尔 14 册（`10`）、万济国官话语法（`13`）、马尼拉语法残本（`14`）与拜尔《中国博物志》两卷（`17`/`18`）按页/按卷逐行排布。",
             "4. **机器检索与学术引用**：如需跨书模糊检索（繁简异体/台罗查古拼）或导出 Excel/BibTeX/Chicago 脚注，请使用 `literature/tools/corpus_search.py` 或本地离线工作台 `literature/tools/corpus_workbench_server.py`。",
         ]

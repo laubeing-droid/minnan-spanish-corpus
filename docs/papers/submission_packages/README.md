@@ -6,11 +6,11 @@ This directory contains publication-grade Word (`.docx`) and compile-ready XeLaT
 
 | Paper ID | Source Manuscript | Language Variant | Tables | BibTeX Refs | Recommended Target Journals |
 | --- | --- | --- | ---: | ---: | --- |
-| **PAPER_01** | `PAPER_01_MANILA_TRILOGY_PHONETIC_LOANS.md` | Simplified Chinese + English Abstract | 10 | 68 | *T'oung Pao* / *Asia Major* / 《历史语言研究所集刊》 / *Monumenta Serica* |
-| **PAPER_02** | `PAPER_02_DIAZ_1643_STEMMA_5733_HANZI.md` | Simplified Chinese + English Abstract | 13 | 28 | *Historiographia Linguistica* / *Bulletin of Chinese Linguistics* / 《中国语文》 |
-| **PAPER_03** | `PAPER_03_ANGELICA_BNF_PARALLEL_ANCHORING.md` | Traditional Chinese + English Abstract | 7 | 35 | 《清華學報》(*Tsing Hua Journal of Chinese Studies*) / *Language and Linguistics* / 《漢學研究》 |
-| **PAPER_04** | `PAPER_04_EARLY_HOKKIEN_TONES_ORTHOGRAPHY_1620_1838.md` | Simplified Chinese + English Abstract | 9 | 46 | *Diachronica* / *Journal of Chinese Linguistics* / *Journal of East Asian Linguistics* |
-| **PAPER_05** | `PAPER_05_MEGA_SWARM_HISTORICAL_CORPUS_METHODOLOGY.md` | Simplified Chinese + English Abstract (Double-Blind Ready) | 7 | 44 | *Digital Scholarship in the Humanities (DSH)* / *JDMDH* / 《数字人文》 |
+| **PAPER_01** | `PAPER_01_MANILA_TRILOGY_PHONETIC_LOANS.md` | Simplified Chinese + English Abstract | 10 | 70 | *T'oung Pao* / *Asia Major* / 《历史语言研究所集刊》 / *Monumenta Serica* |
+| **PAPER_02** | `PAPER_02_DIAZ_1643_STEMMA_5733_HANZI.md` | Simplified Chinese + English Abstract | 13 | 30 | *Historiographia Linguistica* / *Bulletin of Chinese Linguistics* / 《中国语文》 |
+| **PAPER_03** | `PAPER_03_ANGELICA_BNF_PARALLEL_ANCHORING.md` | Traditional Chinese + English Abstract | 7 | 37 | 《清華學報》(*Tsing Hua Journal of Chinese Studies*) / *Language and Linguistics* / 《漢學研究》 |
+| **PAPER_04** | `PAPER_04_EARLY_HOKKIEN_TONES_ORTHOGRAPHY_1620_1838.md` | Simplified Chinese + English Abstract | 9 | 48 | *Diachronica* / *Journal of Chinese Linguistics* / *Journal of East Asian Linguistics* |
+| **PAPER_05** | `PAPER_05_MEGA_SWARM_HISTORICAL_CORPUS_METHODOLOGY.md` | Simplified Chinese + English Abstract (Double-Blind Ready) | 7 | 49 | *Digital Scholarship in the Humanities (DSH)* / *JDMDH* / 《数字人文》 |
 
 ## 2. Word (`.docx`) Viewing & Typography Notes
 
@@ -39,22 +39,22 @@ xelatex PAPER_01.tex
 
 | File | Format | Bytes | SHA-256 |
 | --- | :---: | ---: | --- |
-| `PAPER_01.docx` | DOCX | 115,668 | `0b039da1e6f734b58ae1f99c9cb612bb578ac09e47e6b57b250a023ee870278f` |
-| `PAPER_01.tex` | XeLaTeX | 107,120 | `e1124008b07972c3a16fe7259233cd3226ca35403e95e25213c41134b1fbcbef` |
-| `PAPER_01.bib` | BibTeX | 28,017 | `feae05ab23620e8dd0e7aa03d004458da1810dca4c7a74741536f32918d3f110` |
-| `PAPER_02.docx` | DOCX | 110,076 | `0b6ae4892735d9a00f104cb7a19d708151484245c8149d466178141ce03cdbdd` |
-| `PAPER_02.tex` | XeLaTeX | 108,222 | `9fdec866cdf48d7a48a84e1089ed4062c3ef2bfe278200e900ffb39ff1e08976` |
-| `PAPER_02.bib` | BibTeX | 12,736 | `0b5e969cdbb8bbfe33e459d7c9e7aa84f2c12d305acb1005ea51d5feb1d51658` |
-| `PAPER_03.docx` | DOCX | 100,149 | `b67a118875e9982976d30c72ebb64061e4c040d33bb839eb18c7f1653271a783` |
-| `PAPER_03.tex` | XeLaTeX | 91,256 | `efa4680071e1a267ca27d2579f6ad7824edb9c0def90f23c977c0ba3904a119a` |
-| `PAPER_03.bib` | BibTeX | 16,189 | `3c1c9b450cde97751482a04deb193607a8d84674092f03d6eb615d2b18212f2f` |
-| `PAPER_04.docx` | DOCX | 113,164 | `af996324bfc47aa0ba761afad393ff06af5cb40ed540772bc636f2e0c4a0a218` |
-| `PAPER_04.tex` | XeLaTeX | 103,441 | `4f705f2c3e686ff90ca55fb25434970cb5dcc946c5a69790f6566e3162d921d9` |
-| `PAPER_04.bib` | BibTeX | 22,124 | `ee6a9500e6aaf502207edcf927a1d9c863b7a833fc1011c84736f94efe949bb0` |
-| `PAPER_05.docx` | DOCX | 112,251 | `82e39f4dedf1fe4f5165f995a9c6bc1d9efc0fe9d3c8f6076c55e44f18f9190a` |
-| `PAPER_05.tex` | XeLaTeX | 106,593 | `2ddd7030cf08ede81bc7b321a13ca7b5dcb7e3f5959e3a60145c0a509e79b25d` |
-| `PAPER_05.bib` | BibTeX | 19,793 | `d0e6d35fb249133c5508ee7bab0e228fd1e663e2e75dae436db7845cafe782ce` |
+| `PAPER_01.docx` | DOCX | 124,046 | `e51705c32fd4b39a490f0768ad71b7c64bad21e6c4900c8fdbe130892949786f` |
+| `PAPER_01.tex` | XeLaTeX | 119,849 | `f17fc2c5bc81f02dee87c61442e92ce79a49aa721f3c8953a3ce6b72950d0653` |
+| `PAPER_01.bib` | BibTeX | 29,554 | `71c24b6f152a9ab46a3997786ea9f42b718cf415b7bcf170a64102f4b1245764` |
+| `PAPER_02.docx` | DOCX | 116,873 | `95f67794f7443b86e0bd25495702ad40facead29470133fdc8b6b55634dd97ce` |
+| `PAPER_02.tex` | XeLaTeX | 120,890 | `56009e813d86a266f8834eb8c8a09011cb3d9c7bee9e6ac14b5bf1e98a396e20` |
+| `PAPER_02.bib` | BibTeX | 14,206 | `30b2f939c9baf7e348d9f23a6fffa28a880de3eb121fd50db91749538e8aa254` |
+| `PAPER_03.docx` | DOCX | 106,384 | `d4e78320ce27e1804f8eea018873dc41cfb063984cbcea57ceb9768e8dde6580` |
+| `PAPER_03.tex` | XeLaTeX | 99,763 | `ae1971b00f8c79b7b5c8dede9a4c2bb28a45e061bf599d24ff3eb9e9f2c617a2` |
+| `PAPER_03.bib` | BibTeX | 17,474 | `3eebf292b26c2b5ebe1659ebf5c76d818433cb18610c76fe7a7934d84e0790bb` |
+| `PAPER_04.docx` | DOCX | 118,869 | `2db3d01368c0f31530025b52b753d5b2449f82142686edbdbfcf427947d03d0e` |
+| `PAPER_04.tex` | XeLaTeX | 112,149 | `93033fe10439164ac307f92ae9a91247096b2d2d7f687ca854c8620fbc24a39e` |
+| `PAPER_04.bib` | BibTeX | 23,720 | `4d50696a8bb24f3349c404862e98045ea0cbbcea0eb34dcaba456d165ac904f0` |
+| `PAPER_05.docx` | DOCX | 120,398 | `6bd97ac39cd34d6df99409f375d7c3521a4d057e3b52303d69dbe948d1d98c9a` |
+| `PAPER_05.tex` | XeLaTeX | 118,245 | `6134d09296f605ad23dbe31799a8dfacd66ea149a42a5ef4f550b2db9f0af721` |
+| `PAPER_05.bib` | BibTeX | 23,849 | `7669114e0a3b6de12908837a6779a8926e753919764121bd0f26b2edaf699209` |
 
-- **Total exported files**: `15` (`5 .docx + 5 .tex + 5 .bib`), combined `1,166,799` bytes.
+- **Total exported files**: `15` (`5 .docx + 5 .tex + 5 .bib`), combined `1,266,269` bytes.
 - **Encoding invariant**: Every `.tex`, `.bib`, and `.md` file is UTF-8 without BOM and LF-only (`cr=0`).
 - **Privacy & copyright invariant**: Zero personal emails, zero local filesystem paths, zero copyright images, and zero restricted third-party teacher-text leaks.

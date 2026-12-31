@@ -55,6 +55,12 @@
             "required": true
           },
           {
+            "name": "Record_ID",
+            "datatype": "string",
+            "required": true,
+            "dc:description": "Globally unique corpus record_id from corpus_search.py (A01)."
+          },
+          {
             "name": "Language_ID",
             "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#languageReference",
             "datatype": "string",

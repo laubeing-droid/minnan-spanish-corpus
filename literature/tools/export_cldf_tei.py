@@ -357,15 +357,15 @@ SOURCE_BIBS: Dict[str, SourceBibSpec] = {
         bib_key="aust216",
         entry_type="misc",
         author="{Dominican Missionaries in Fujian and Manila}",
-        title="{Vocabulario Chino-Espa\\~nol del dialecto de Emuy}",
+        title="{Vocabulario de la Lengua Espa\\~nola y China (AUST Libros Tomo 216, 20p sample; cf. D\\\"ohla 2025 VLEC Libros 216 [214 bis])}",
         year="1650--1850",
         year_sort=1650,
         institution="Archivo de la Universidad de Santo Tom\\'as (AUST), Manila",
-        shelfmark="Tomo 216",
+        shelfmark="Libros, Tomo 216",
         place="Manila / Fujian",
-        medium="Manuscript Hokkien-Spanish romanized vocabulary",
+        medium="Manuscript Spanish-Hokkien romanized vocabulary (20p sample)",
         primary_lang_id="nan-x-zhangzhou-17c",
-        note="AUST Manila Tomo 216; Hokkien-to-Spanish romanized vocabulary (20 pages).",
+        note="AUST Manila Libros Tomo 216; Spanish-to-Hokkien romanized vocabulary (20p sample; cf. D\\\"ohla 2025 VLEC Libros 216 [214 bis]).",
     ),
     "B08_Bayer_1730_v1": SourceBibSpec(
         book_id="B08_Bayer_1730_v1",
@@ -604,11 +604,28 @@ class ParameterRegistry:
         return [self._rows[k] for k in sorted(self._rows.keys())]
 
 
-def load_overlay_index(overlay_path: Optional[Path]) -> Dict[Tuple[str, int], List[Dict[str, Any]]]:
-    """Load Wave 8 overlay patches keyed by (source_id, pdf_page)."""
-    by_page: Dict[Tuple[str, int], List[Dict[str, Any]]] = {}
+def load_overlay_index(
+    overlay_path: Optional[Path],
+) -> Tuple[Dict[str, List[Dict[str, Any]]], Dict[Tuple[str, int], List[Dict[str, Any]]], Dict[str, int]]:
+    """Load Wave 8 overlay patches with strict A02 exact-record binding enforcement.
+
+    Returns `(bound_by_record_id, legacy_by_page, stats)`:
+      - Any patch with `binding_status` present and `!= "EXACT_UNIQUE_BOUND"` is
+        strictly REFUSED (zero ambiguous overlays).
+      - Bound patches with `target_record_id` / `record_id` are keyed strictly by
+        exact `record_id` (no page-level fuzzy matching).
+      - `legacy_by_page` is populated ONLY for synthetic/legacy patches lacking
+        both `binding_status` and `target_record_id`.
+    """
+    by_record: Dict[str, List[Dict[str, Any]]] = {}
+    legacy_by_page: Dict[Tuple[str, int], List[Dict[str, Any]]] = {}
+    stats: Dict[str, int] = {
+        "total_patches": 0,
+        "exact_unique_bound": 0,
+        "ambiguous_unbound_refused": 0,
+    }
     if not overlay_path or not overlay_path.exists():
-        return by_page
+        return by_record, legacy_by_page, stats
     with overlay_path.open("r", encoding="utf-8") as fh:
         for line in fh:
             line = line.strip()
@@ -617,11 +634,73 @@ def load_overlay_index(overlay_path: Optional[Path]) -> Dict[Tuple[str, int], Li
             obj = json.loads(line)
             if not isinstance(obj, dict):
                 continue
+            stats["total_patches"] += 1
+            bstatus = obj.get("binding_status")
+            if bstatus is not None and bstatus != "EXACT_UNIQUE_BOUND":
+                stats["ambiguous_unbound_refused"] += 1
+                continue
+            target_rid = cs._clean_str(obj.get("target_record_id") or obj.get("record_id"))
+            if target_rid:
+                stats["exact_unique_bound"] += 1
+                by_record.setdefault(target_rid, []).append(obj)
+                continue
             src = cs._clean_str(obj.get("source_id") or obj.get("book_id"))
             pg = obj.get("pdf_page")
-            if src and pg is not None:
-                by_page.setdefault((src, int(pg)), []).append(obj)
-    return by_page
+            if src and pg is not None and bstatus is None:
+                legacy_by_page.setdefault((src, int(pg)), []).append(obj)
+            else:
+                stats["ambiguous_unbound_refused"] += 1
+    return by_record, legacy_by_page, stats
+
+
+def _entry_ref_for_dict_entry(ent: Dict[str, Any], idx1: int, seen_refs: Dict[str, int]) -> str:
+    """Compute exact A01 canonical entry_ref matching corpus_search.extract_page_records."""
+    col_val = cs._clean_str(ent.get("col"))
+    row_val = cs._clean_str(ent.get("row"))
+    pos_val = cs._clean_str(ent.get("pos"))
+    row_idx_val = cs._clean_str(ent.get("row_idx"))
+    if col_val and row_val:
+        ref = f"c{col_val}:r{row_val}:e{idx1}"
+    elif pos_val:
+        ref = f"entry:{pos_val}"
+    elif row_idx_val:
+        ref = f"entry:{row_idx_val}"
+    elif row_val:
+        ref = f"entry:{row_val}"
+    else:
+        ref = f"entry:{idx1}"
+    if ref in seen_refs:
+        seen_refs[ref] += 1
+        return f"{ref}:e{seen_refs[ref]}"
+    seen_refs[ref] = 1
+    return ref
+
+
+def match_patches_for_record(
+    record_id: str,
+    bound_by_record: Dict[str, List[Dict[str, Any]]],
+    page_legacy_patches: Sequence[Dict[str, Any]],
+    entry_idx_0: Optional[int],
+    field_hints: Sequence[str],
+    haystacks: Sequence[str],
+) -> List[Dict[str, Any]]:
+    """Match exact-record-bound Wave 8 patches (A02) with legacy synthetic fallback."""
+    bound = bound_by_record.get(record_id)
+    if bound:
+        matched: List[Dict[str, Any]] = []
+        for patch in bound:
+            f_expr = cs._clean_str(patch.get("target_field") or patch.get("field"))
+            m = FIELD_IDX_RE.match(f_expr)
+            sub_f = (m.group(3) or m.group(1)) if m else f_expr
+            if field_hints and sub_f and sub_f not in field_hints:
+                # For multi-column records (e.g. DHS L/M/R), attach column-specific patch only to its column
+                if sub_f in ("source_L", "source_M", "source_R"):
+                    continue
+            matched.append(patch)
+        return matched
+    if page_legacy_patches:
+        return match_patches_for_entry(page_legacy_patches, entry_idx_0, field_hints, haystacks)
+    return []
 
 
 def match_patches_for_entry(
@@ -724,7 +803,8 @@ def format_page_coord(pdf_page: int, folio_label: str) -> str:
 def extract_cldf_forms(
     repo_root: Path,
     registry: Sequence[cs.BookSpec],
-    overlay_by_page: Dict[Tuple[str, int], List[Dict[str, Any]]],
+    bound_by_record: Dict[str, List[Dict[str, Any]]],
+    legacy_by_page: Dict[Tuple[str, int], List[Dict[str, Any]]],
     param_reg: ParameterRegistry,
 ) -> List[Dict[str, str]]:
     """Extract CLDF forms.csv rows across the lexicographical & grammatical books."""
@@ -740,6 +820,7 @@ def extract_cldf_forms(
 
     def add_form(
         row_id_base: str,
+        record_id: str,
         lang_id: str,
         raw_form: str,
         hanzi: str,
@@ -758,6 +839,7 @@ def extract_cldf_forms(
         rows.append(
             {
                 "ID": next_unique_id(row_id_base),
+                "Record_ID": record_id,
                 "Language_ID": lang_id,
                 "Parameter_ID": param_id,
                 "Form": form_clean,
@@ -786,8 +868,8 @@ def extract_cldf_forms(
             folio_label = cs._extract_folio_label(page)
             page_coord = format_page_coord(pdf_page, folio_label)
             page_patches = (
-                overlay_by_page.get((source_id, pdf_page))
-                or overlay_by_page.get((spec.book_id, pdf_page))
+                legacy_by_page.get((source_id, pdf_page))
+                or legacy_by_page.get((spec.book_id, pdf_page))
                 or []
             )
 
@@ -797,17 +879,19 @@ def extract_cldf_forms(
                     if not isinstance(ent, dict):
                         continue
                     pos = ent.get("position", idx0 + 1)
+                    rec_id = f"{source_id}:p{pdf_page:04d}:pos:{pos}"
                     src_l = cs._clean_str(ent.get("source_L"))
                     src_h = cs._clean_str(ent.get("source_H"))
                     src_m = cs._clean_str(ent.get("source_M"))
                     src_r = cs._clean_str(ent.get("source_R"))
 
                     if not is_placeholder(src_m):
-                        mp = match_patches_for_entry(
-                            page_patches, idx0, ("entries", "source_M"), (src_m, src_h, src_l)
+                        mp = match_patches_for_record(
+                            rec_id, bound_by_record, page_patches, idx0, ("entries", "source_M", "source_H"), (src_m, src_h, src_l)
                         )
                         add_form(
                             f"F_{bib_key}_p{pdf_page:04d}_pos{pos}_m",
+                            rec_id,
                             "nan-x-zhangzhou-17c",
                             src_m,
                             src_h,
@@ -817,11 +901,12 @@ def extract_cldf_forms(
                             mp,
                         )
                     if not is_placeholder(src_r):
-                        mp_r = match_patches_for_entry(
-                            page_patches, idx0, ("entries", "source_R"), (src_r, src_h, src_l)
+                        mp_r = match_patches_for_record(
+                            rec_id, bound_by_record, page_patches, idx0, ("entries", "source_R"), (src_r, src_h, src_l)
                         )
                         add_form(
                             f"F_{bib_key}_p{pdf_page:04d}_pos{pos}_r",
+                            rec_id,
                             "cmn-x-guanhua-17c",
                             src_r,
                             src_h,
@@ -842,11 +927,12 @@ def extract_cldf_forms(
                                 ],
                                 sep=" ; ",
                             )
-                            mp_l = match_patches_for_entry(
-                                page_patches, idx0, ("entries", "source_L"), (src_l,)
+                            mp_l = match_patches_for_record(
+                                rec_id, bound_by_record, page_patches, idx0, ("entries", "source_L"), (src_l,)
                             )
                             add_form(
                                 f"F_{bib_key}_p{pdf_page:04d}_pos{pos}_es",
+                                rec_id,
                                 "spa-x-17c",
                                 src_l,
                                 src_h,
@@ -862,10 +948,13 @@ def extract_cldf_forms(
                 for idx0, ex in enumerate(page.get("hokkien_examples") or []):
                     if not isinstance(ex, dict):
                         continue
+                    rec_id = f"{source_id}:p{pdf_page:04d}:example:{idx0+1}"
                     rom = cs._clean_str(ex.get("hokkien_rom"))
                     hz = cs._clean_str(ex.get("hanzi_if_any"))
                     gl = cs._clean_str(ex.get("spanish_gloss"))
-                    mp = match_patches_for_entry(
+                    mp = match_patches_for_record(
+                        rec_id,
+                        bound_by_record,
                         page_patches,
                         idx0,
                         ("hokkien_examples", "hokkien_rom", "diplomatic_text"),
@@ -873,6 +962,7 @@ def extract_cldf_forms(
                     )
                     add_form(
                         f"F_{bib_key}_p{pdf_page:04d}_ex{idx0+1}",
+                        rec_id,
                         "nan-x-zhangzhou-17c",
                         rom,
                         hz,
@@ -888,15 +978,17 @@ def extract_cldf_forms(
                 for idx0, bp in enumerate(page.get("bilingual_pairs") or []):
                     if not isinstance(bp, dict):
                         continue
+                    rec_id = f"{source_id}:p{pdf_page:04d}:pair:{idx0+1}"
                     rom = cs._clean_str(bp.get("hokkien_rom"))
                     gl = cs._join_nonempty(
                         [cs._clean_str(bp.get("spanish_or_latin")), cs._clean_str(bp.get("gloss_note"))]
                     )
-                    mp = match_patches_for_entry(
-                        page_patches, idx0, ("bilingual_pairs", "hokkien_rom"), (rom, gl)
+                    mp = match_patches_for_record(
+                        rec_id, bound_by_record, page_patches, idx0, ("bilingual_pairs", "hokkien_rom"), (rom, gl)
                     )
                     add_form(
                         f"F_{bib_key}_p{pdf_page:04d}_pair{idx0+1}",
+                        rec_id,
                         "nan-x-zhangzhou-17c",
                         rom,
                         "",
@@ -909,9 +1001,13 @@ def extract_cldf_forms(
                     s = cs._clean_str(line)
                     if not s:
                         continue
-                    mp = match_patches_for_entry(page_patches, idx0, ("hokkien_lines",), (s,))
+                    rec_id = f"{source_id}:p{pdf_page:04d}:hokkien_line:{idx0+1}"
+                    mp = match_patches_for_record(
+                        rec_id, bound_by_record, page_patches, idx0, ("hokkien_lines",), (s,)
+                    )
                     add_form(
                         f"F_{bib_key}_p{pdf_page:04d}_hl{idx0+1}",
+                        rec_id,
                         "nan-x-zhangzhou-17c",
                         s,
                         "".join(CJK_RE.findall(s)),
@@ -924,9 +1020,12 @@ def extract_cldf_forms(
 
             # 4. 20_Angelica_Ms60 & 19_BnF_Chinois9276 (1604 Manila Sangley Hokkien dictionaries)
             if spec.book_id in ("20_Angelica_Ms60", "19_BnF_Chinois9276"):
+                seen_refs: Dict[str, int] = {}
                 for idx0, ent in enumerate(page.get("entries") or []):
                     if not isinstance(ent, dict):
                         continue
+                    eref = _entry_ref_for_dict_entry(ent, idx0 + 1, seen_refs)
+                    rec_id = f"{source_id}:p{pdf_page:04d}:{eref}"
                     hz = cs._clean_str(ent.get("hanzi"))
                     rom = cs._join_nonempty(
                         [
@@ -937,7 +1036,9 @@ def extract_cldf_forms(
                     gl = cs._join_nonempty(
                         [cs._clean_str(ent.get(k)) for k in ("spanish_gloss", "gloss", "gloss_es")]
                     )
-                    mp = match_patches_for_entry(
+                    mp = match_patches_for_record(
+                        rec_id,
+                        bound_by_record,
                         page_patches,
                         idx0,
                         ("entries", "romanization_raw", "spanish_gloss", "hanzi"),
@@ -945,6 +1046,7 @@ def extract_cldf_forms(
                     )
                     add_form(
                         f"F_{bib_key}_p{pdf_page:04d}_e{idx0+1}",
+                        rec_id,
                         "nan-x-manila-16c",
                         rom or hz,
                         hz,
@@ -958,11 +1060,13 @@ def extract_cldf_forms(
             # 5. HAB_14vols (Manila Sangley bilingual/glossary entries)
             if spec.book_id == "HAB_14vols":
                 for idx0, he in enumerate(page.get("bilingual_or_glossary_entries") or []):
+                    rec_id = f"{source_id}:p{pdf_page:04d}:glossary:{idx0+1}"
                     if isinstance(he, str):
                         s = he.strip()
                         if s:
                             add_form(
                                 f"F_{bib_key}_{source_id}_p{pdf_page:04d}_g{idx0+1}",
+                                rec_id,
                                 "nan-x-manila-16c",
                                 s,
                                 "".join(CJK_RE.findall(s)),
@@ -983,6 +1087,7 @@ def extract_cldf_forms(
                     )
                     add_form(
                         f"F_{bib_key}_{source_id}_p{pdf_page:04d}_g{idx0+1}",
+                        rec_id,
                         "nan-x-manila-16c",
                         rom or hz,
                         hz,
@@ -999,11 +1104,13 @@ def extract_cldf_forms(
                     s = cs._clean_str(term)
                     if not s:
                         continue
-                    mp = match_patches_for_entry(
-                        page_patches, idx0, ("minnan_or_loanword_terms", "diplomatic_hanzi_lines"), (s,)
+                    rec_id = f"{source_id}:p{pdf_page:04d}:loanword:{idx0+1}"
+                    mp = match_patches_for_record(
+                        rec_id, bound_by_record, page_patches, idx0, ("minnan_or_loanword_terms", "diplomatic_hanzi_lines"), (s,)
                     )
                     add_form(
                         f"F_{bib_key}_p{pdf_page:04d}_lw{idx0+1}",
+                        rec_id,
                         "nan-x-manila-16c",
                         s,
                         "".join(CJK_RE.findall(s)),
@@ -1017,17 +1124,19 @@ def extract_cldf_forms(
             # 7. B05_AUST_Tomo214Bis & B06_AUST_Tomo216 (Emuy / Zhangzhou vocabularies)
             if spec.book_id in ("B05_AUST_Tomo214Bis", "B06_AUST_Tomo216"):
                 for idx0, re_item in enumerate(page.get("romanization_entries") or []):
+                    rec_id = f"{source_id}:p{pdf_page:04d}:rom_entry:{idx0+1}"
                     if isinstance(re_item, dict):
                         rom = cs._clean_str(re_item.get("romanization"))
                         gl = cs._clean_str(re_item.get("spanish"))
                     else:
                         rom = cs._clean_str(re_item)
                         gl = ""
-                    mp = match_patches_for_entry(
-                        page_patches, idx0, ("romanization_entries", "romanization"), (rom, gl)
+                    mp = match_patches_for_record(
+                        rec_id, bound_by_record, page_patches, idx0, ("romanization_entries", "romanization"), (rom, gl)
                     )
                     add_form(
                         f"F_{bib_key}_p{pdf_page:04d}_re{idx0+1}",
+                        rec_id,
                         "nan-x-zhangzhou-17c",
                         rom,
                         "",
@@ -1047,6 +1156,7 @@ def extract_cldf_forms(
                     s = cs._clean_str(ex)
                     if not s:
                         continue
+                    rec_id = f"{source_id}:p{pdf_page:04d}:rom_ex:{idx0+1}"
                     if "=" in s:
                         lhs, rhs = s.split("=", 1)
                         lhs = lhs.strip()
@@ -1055,6 +1165,7 @@ def extract_cldf_forms(
                         if lhs:
                             add_form(
                                 f"F_{bib_key}_p{pdf_page:04d}_rx{idx0+1}",
+                                rec_id,
                                 zh_lang,
                                 lhs,
                                 hz,
@@ -1066,6 +1177,7 @@ def extract_cldf_forms(
                         if rhs and len(rhs) <= 120:
                             add_form(
                                 f"F_{bib_key}_p{pdf_page:04d}_la{idx0+1}",
+                                rec_id,
                                 "lat-x-18c",
                                 rhs,
                                 hz,
@@ -1077,6 +1189,7 @@ def extract_cldf_forms(
                     elif len(s) <= 80:
                         add_form(
                             f"F_{bib_key}_p{pdf_page:04d}_rx{idx0+1}",
+                            rec_id,
                             zh_lang,
                             s,
                             "".join(CJK_RE.findall(s)),
@@ -1089,9 +1202,12 @@ def extract_cldf_forms(
 
             # 9. B09_Diaz_1643_Leiden & B09_Diaz_1643_SBB (Late-Ming Guanhua Mandarin + Neo-Latin)
             if spec.book_id in ("B09_Diaz_1643_Leiden", "B09_Diaz_1643_SBB"):
+                seen_refs_diaz: Dict[str, int] = {}
                 for idx0, ent in enumerate(page.get("entries") or []):
                     if not isinstance(ent, dict):
                         continue
+                    eref = _entry_ref_for_dict_entry(ent, idx0 + 1, seen_refs_diaz)
+                    rec_id = f"{source_id}:p{pdf_page:04d}:{eref}"
                     hz = cs._clean_str(ent.get("hanzi"))
                     rom = cs._join_nonempty(
                         [
@@ -1121,7 +1237,9 @@ def extract_cldf_forms(
                     gl_all = cs._join_nonempty([gl_es, gl_la])
                     if not rom and not hz:
                         continue
-                    mp = match_patches_for_entry(
+                    mp = match_patches_for_record(
+                        rec_id,
+                        bound_by_record,
                         page_patches,
                         idx0,
                         ("entries", "hanzi", "romanization", "gloss", "gloss_text"),
@@ -1129,6 +1247,7 @@ def extract_cldf_forms(
                     )
                     add_form(
                         f"F_{bib_key}_p{pdf_page:04d}_e{idx0+1}",
+                        rec_id,
                         "cmn-x-guanhua-17c",
                         rom or hz,
                         hz,
@@ -1140,6 +1259,7 @@ def extract_cldf_forms(
                     if gl_la:
                         add_form(
                             f"F_{bib_key}_p{pdf_page:04d}_la{idx0+1}",
+                            rec_id,
                             "lat-x-18c",
                             gl_la,
                             hz,
@@ -1156,16 +1276,18 @@ def extract_cldf_forms(
                     s = cs._clean_str(ex)
                     if not s:
                         continue
+                    rec_id = f"{source_id}:p{pdf_page:04d}:rom_ex:{idx0+1}"
                     if "=" in s:
                         lhs, rhs = s.split("=", 1)
                         form_val, gl_val = lhs.strip(), rhs.strip()
                     else:
                         form_val, gl_val = s, ""
-                    mp = match_patches_for_entry(
-                        page_patches, idx0, ("romanization_examples", "spanish_lines"), (s,)
+                    mp = match_patches_for_record(
+                        rec_id, bound_by_record, page_patches, idx0, ("romanization_examples", "spanish_lines"), (s,)
                     )
                     add_form(
                         f"F_{bib_key}_p{pdf_page:04d}_rx{idx0+1}",
+                        rec_id,
                         "cmn-x-guanhua-17c",
                         form_val,
                         "".join(CJK_RE.findall(s)),
@@ -1191,6 +1313,7 @@ def extract_cldf_forms(
                             for j, sub in enumerate(sub_list, start=1):
                                 if not isinstance(sub, dict):
                                     continue
+                                rec_id = f"{source_id}:p{pdf_page:04d}:entry:{idx0+1}.{sub_key}:{j}"
                                 rom = cs._join_nonempty(
                                     [
                                         cs._clean_str(sub.get(k))
@@ -1204,11 +1327,12 @@ def extract_cldf_forms(
                                     ]
                                 )
                                 if rom:
-                                    mp = match_patches_for_entry(
-                                        page_patches, idx0, ("entries", "romanization"), (rom, gl)
+                                    mp = match_patches_for_record(
+                                        rec_id, bound_by_record, page_patches, idx0, ("entries", "romanization"), (rom, gl)
                                     )
                                     add_form(
                                         f"F_{bib_key}_p{pdf_page:04d}_e{idx0+1}_{j}",
+                                        rec_id,
                                         "nan-x-zhangzhou-1838",
                                         rom,
                                         "",
@@ -1220,6 +1344,7 @@ def extract_cldf_forms(
                                     sub_emitted = True
                     if sub_emitted:
                         continue
+                    rec_id = f"{source_id}:p{pdf_page:04d}:entry:{idx0+1}"
                     rom = cs._join_nonempty(
                         [
                             cs._clean_str(item.get(k))
@@ -1233,11 +1358,12 @@ def extract_cldf_forms(
                         ]
                     )
                     if rom:
-                        mp = match_patches_for_entry(
-                            page_patches, idx0, ("entries", "romanization"), (rom, gl)
+                        mp = match_patches_for_record(
+                            rec_id, bound_by_record, page_patches, idx0, ("entries", "romanization"), (rom, gl)
                         )
                         add_form(
                             f"F_{bib_key}_p{pdf_page:04d}_e{idx0+1}",
+                            rec_id,
                             "nan-x-zhangzhou-1838",
                             rom,
                             "",
@@ -1255,12 +1381,16 @@ def extract_cldf_forms(
                     s = cs._clean_str(line)
                     if not s or len(s) > 64:
                         continue
+                    rec_id = f"{source_id}:p{pdf_page:04d}:es_line:{idx0+1}"
                     norm_s = cs.normalize_latin(s)
                     if norm_s and (bib_key, norm_s) not in seen_spanish_lemmas and len(seen_spanish_lemmas) < 25000:
                         seen_spanish_lemmas.add((bib_key, norm_s))
-                        mp = match_patches_for_entry(page_patches, idx0, ("spanish_lines",), (s,))
+                        mp = match_patches_for_record(
+                            rec_id, bound_by_record, page_patches, idx0, ("spanish_lines",), (s,)
+                        )
                         add_form(
                             f"F_{bib_key}_p{pdf_page:04d}_es{idx0+1}",
+                            rec_id,
                             "spa-x-17c",
                             s,
                             "",
@@ -1367,6 +1497,12 @@ def build_cldf_metadata(manifest: Dict[str, Any], form_count: int, param_count: 
                             "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#id",
                             "datatype": {"base": "string", "format": "[a-zA-Z0-9_\\-]+"},
                             "required": True,
+                        },
+                        {
+                            "name": "Record_ID",
+                            "datatype": "string",
+                            "required": True,
+                            "dc:description": "Globally unique corpus record_id from corpus_search.py (A01).",
                         },
                         {
                             "name": "Language_ID",
@@ -1563,14 +1699,16 @@ def build_cldf_metadata(manifest: Dict[str, Any], form_count: int, param_count: 
 def export_cldf_package(
     repo_root: Path,
     manifest: Dict[str, Any],
-    overlay_by_page: Dict[Tuple[str, int], List[Dict[str, Any]]],
+    bound_by_record: Dict[str, List[Dict[str, Any]]],
+    legacy_by_page: Dict[Tuple[str, int], List[Dict[str, Any]]],
+    overlay_stats: Dict[str, int],
     cldf_dir: Path,
     registry: Sequence[cs.BookSpec] = cs.CORPUS_REGISTRY,
 ) -> Dict[str, Any]:
     """Generate the complete CLDF 1.2 Wordlist package under `cldf_dir`."""
     cldf_dir.mkdir(parents=True, exist_ok=True)
     param_reg = ParameterRegistry()
-    forms_rows = extract_cldf_forms(repo_root, registry, overlay_by_page, param_reg)
+    forms_rows = extract_cldf_forms(repo_root, registry, bound_by_record, legacy_by_page, param_reg)
     param_rows = param_reg.rows()
 
     lang_rows = [
@@ -1597,7 +1735,7 @@ def export_cldf_package(
         "Hanzi_Headword", "Primary_Gloss", "Concept_Kind",
     ]
     form_cols = [
-        "ID", "Language_ID", "Parameter_ID", "Form", "Overlay_Form",
+        "ID", "Record_ID", "Language_ID", "Parameter_ID", "Form", "Overlay_Form",
         "Hanzi", "Gloss", "Source", "Page", "Verdict_Status", "Overlay_Patch_ID",
     ]
 
@@ -1634,7 +1772,13 @@ def export_cldf_package(
     readme_lines = [
         "# CLDF 1.2 Export — `minnan-spanish-corpus` (1592–1838)",
         "",
-        f"This directory contains a deterministic, Frictionless CSVW / **CLDF 1.2 Wordlist** package derived read-only from the {len(SOURCE_BIBS)} sealed historical sources indexed in `corpus_index/corpus_manifest.json` and joined non-destructively with `docs/qa_cross_audit/wave8_overlay_patches.jsonl`.",
+        f"This directory contains a deterministic, Frictionless CSVW / **CLDF 1.2 Wordlist** package derived read-only from the {len(SOURCE_BIBS)} sealed historical sources indexed in `corpus_index/corpus_manifest.json` and joined non-destructively with exact-record-bound Wave 8 overlays (`docs/qa_cross_audit/wave8_overlay_patches.jsonl`).",
+        "",
+        "## Validation & Scope Boundaries (A19)",
+        "",
+        "- **Internal Python Validation Only (NOT yet `pycldf validate`)**: This CLDF 1.2 package has passed internal Python CSVW schema and referential-integrity unit tests (`tests/test_cldf_tei_export.py`), but **has NOT yet been validated with external `pycldf validate`**.",
+        "- **Sibling TEI P5 Export Status**: The companion `exports/tei/` XML files are **XML well-formed (`ElementTree`) only and have NOT been validated against Relax NG `tei_all.rng`**; `01_DHS_Hispanico_Sinicum.xml` is **representative-folio indexed only** (not full-book TEI), and archival page image versions are not permanently bound.",
+        f"- **Exact-Record Overlay Binding (A02)**: Only `EXACT_UNIQUE_BOUND` Wave 8 patches ({overlay_stats.get('exact_unique_bound', 0)} bound) are eligible for attachment; `AMBIGUOUS_UNBOUND` patches ({overlay_stats.get('ambiguous_unbound_refused', 0)} refused) are strictly excluded (zero ambiguous overlays). Wave 8 patches are AI visual-crop annotations (`ai_visual_crop_unverified_by_human_expert`) and have not yet undergone final human-expert sign-off.",
         "",
         "## Files",
         "",
@@ -2052,7 +2196,15 @@ def export_tei_package(
     readme_lines = [
         "# TEI P5 XML Export — `minnan-spanish-corpus` (1592–1838)",
         "",
-        f"This directory contains valid **TEI P5 XML** (`http://www.tei-c.org/ns/1.0`) representations generated deterministically from the {len(registry)} sealed historical sources and joined non-destructively with `docs/qa_cross_audit/wave8_overlay_patches.jsonl`.",
+        f"This directory contains XML well-formed **TEI P5 XML** (`http://www.tei-c.org/ns/1.0`) representations generated deterministically from the {len(registry)} sealed historical sources and joined non-destructively with exact-record-bound Wave 8 overlays (`docs/qa_cross_audit/wave8_overlay_patches.jsonl`).",
+        "",
+        "## Validation & Scope Boundaries (A19)",
+        "",
+        "- **XML Well-Formedness Only (NOT yet Relax NG `tei_all.rng` validated)**: All TEI P5 XML files in this directory have been verified as **XML well-formed via Python `xml.etree.ElementTree`** (`tests/test_cldf_tei_export.py`), and **have NOT been validated against Relax NG `tei_all.rng`**.",
+        "- **`01_DHS_Hispanico_Sinicum.xml` Scope**: `01_DHS_Hispanico_Sinicum.xml` is **representative-folio indexed only** (`folio-indexed-representative`, preserving every `<pb>` page marker, all exact-bound Wave 8 `<app>` nodes, and sampled head/tail entries per page to stay within the `<= 15 MB` Git footprint budget) — it is **NOT** a full-book TEI transcription.",
+        "- **Image Binding**: `<pb facs=\"pXXXX\"/>` coordinates refer to local PDF page indices; external archival image versions/IIIF URIs are **not permanently bound**.",
+        "- **Sibling CLDF 1.2 Export Status**: The companion `exports/cldf/` package has passed internal Python CSVW/referential integrity tests (`tests/test_cldf_tei_export.py`), and **has NOT yet been validated with external `pycldf validate`**.",
+        "- **Exact-Record Overlay Binding (A02)**: Only `EXACT_UNIQUE_BOUND` Wave 8 patches (315 bound; 24 `AMBIGUOUS_UNBOUND` strictly refused) are emitted in `<app type=\"wave8-overlay\">` nodes; all Wave 8 overlays are AI visual-crop annotations (`ai_visual_crop_unverified_by_human_expert`).",
         "",
         "## Architecture",
         "",
@@ -2112,14 +2264,17 @@ def export_all(
     t_dir = tei_dir or (repo_root / "exports" / "tei")
 
     manifest = json.loads(m_path.read_text(encoding="utf-8"))
-    overlay_by_page = load_overlay_index(o_path)
+    bound_by_record, legacy_by_page, overlay_stats = load_overlay_index(o_path)
 
     result: Dict[str, Any] = {
         "manifest": str(m_path),
         "overlay": str(o_path) if o_path else None,
+        "overlay_stats": overlay_stats,
     }
     if only in ("all", "cldf"):
-        result["cldf"] = export_cldf_package(repo_root, manifest, overlay_by_page, c_dir, registry=registry)
+        result["cldf"] = export_cldf_package(
+            repo_root, manifest, bound_by_record, legacy_by_page, overlay_stats, c_dir, registry=registry
+        )
     if only in ("all", "tei"):
         result["tei"] = export_tei_package(
             repo_root, manifest, o_path, t_dir, registry=registry, max_total_bytes=max_tei_bytes

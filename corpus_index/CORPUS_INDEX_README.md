@@ -11,7 +11,7 @@ corpus files committed in this repository (1592–1838).
 - **Source files**: `1130`
 - **Total pages indexed**: `5753`
 - **Total searchable records**: `107308`
-- **Wave 8 overlay patches active**: `339` (`342` overlaid records)
+- **Wave 8 overlay patches active**: `339` (`314` overlaid records)
 - **Canonical section taxonomy**: `docs/qa_cross_audit/section_type_taxonomy.json` (8 canonical categories)
 - **DHS v2 M4 & Tone-Lock**: `3957` matched DHS records, `44` specialist-adjudicated records, `20373` tone-decoded DHS records (`APPROVED_LOCKED_20261223`)
 - **Search Engine v2**: `910` Hanzi Trad/Simp/Historical variant groups (`1943` characters), fuzzy `--tailo` Hokkien query expansion, lazy `--with-gloss` join (`12` books / `52304` plain-Chinese gloss records), and XLSX/BibTeX/Chicago publication exports
@@ -33,7 +33,7 @@ corpus files committed in this repository (1592–1838).
 | `B02_ONB_101F7281` | 1607 | Chinese-Hokkien-Spanish | 1 | 677 | 6273 | 《新刊格物穷理便览》 Símbolo de la fe en lengua y letra china (Tomás Mayor, ONB 101.F.7281) |
 | `B03_BAV_RiservaV73_1593` | 1593 | Chinese-Hokkien-Spanish | 1 | 62 | 552 | 1593 汉文《基督教教義》(Doctrina Christiana en letra y lengua China, BAV Riserva.V.73) |
 | `B05_AUST_Tomo214Bis` | 17th-19th c. | Spanish-Hokkien | 1 | 10 | 476 | Vocabulario Español-Chino del dialecto de Emuy con letras romanas (AUST Tomo 214 Bis) |
-| `B06_AUST_Tomo216` | 17th-19th c. | Hokkien-Spanish | 1 | 20 | 2006 | Vocabulario Chino-Español del dialecto de Emuy (AUST Tomo 216) |
+| `B06_AUST_Tomo216` | 17th-19th c. | Spanish-Hokkien | 1 | 20 | 2006 | Vocabulario de la Lengua Española y China (AUST Libros Tomo 216, 20p sample; cf. Döhla 2025 VLEC Libros 216 [214 bis]) |
 | `B08_Bayer_1730_v1` | 1730 | Latin-Chinese-Hokkien | 1 | 402 | 11729 | Museum Sinicum, Vol. 1 (T. S. Bayer, St. Petersburg) |
 | `B08_Bayer_1730_v2` | 1730 | Latin-Chinese-Hokkien | 1 | 410 | 11602 | Museum Sinicum, Vol. 2 (T. S. Bayer, St. Petersburg) |
 | `B09_Diaz_1643_Leiden` | 1643 | Mandarin-Spanish | 1 | 251 | 14582 | Vocabulario de letra China con la explicacion Castellana (Francisco Díaz, Leiden Ms.) |

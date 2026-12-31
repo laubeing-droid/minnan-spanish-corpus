@@ -1,7 +1,7 @@
 # 《新刊僚氏正教便览》 · Memorial de la vida christiana en lengua china (Domingo de Nieva, 1606)
 
 > **人类直接阅读版**（由 [`literature/tools/build_reading_editions.py`](../literature/tools/build_reading_editions.py) 从封存外交底本确定性生成）。
-> 完整保留原稿外交字面；高清视觉复核精校以非破坏性 `[精校补丁 W8-NNN: ...]` 标注；西/拉文献附派生白话参考。
+> 完整保留原稿外交字面；Wave 8 精确绑定补丁（仅挂载 `EXACT_UNIQUE_BOUND`，拒绝未绑定项；属 AI 视觉裁切复核、尚未经人类专家终审）以非破坏性 `[精校补丁 W8-NNN: ...]` 标注；西/拉文献附机辅派生 `[词级提示·未审]` / `[候选译文·未审]` 参考（零人工终审）。
 > 返回：[19 书阅读版总目](README.md) · [仓库首页](../README.md)
 
 | 项目 | 信息 |
@@ -14,7 +14,7 @@
 | 收录记录数 | 5,201 条 |
 | 汉字字符数 | 70,316 字 |
 | Wave 8 精校标注 | 45 条 |
-| 白话派生译注 | —（以汉字/英语为主或未挂载） |
+| 派生词级提示（未审） | —（以汉字/英语为主或未挂载） |
 | 机器封存底本 | `literature/workspace_p2_onb_bianlan/diplomatic_21_ONB_Sin282A_131DA152.jsonl` |
 
 ---

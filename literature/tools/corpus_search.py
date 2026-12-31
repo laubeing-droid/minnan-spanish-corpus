@@ -270,10 +270,10 @@ CORPUS_REGISTRY: Tuple[BookSpec, ...] = (
     ),
     BookSpec(
         book_id="B06_AUST_Tomo216",
-        title="Vocabulario Chino-Español del dialecto de Emuy (AUST Tomo 216)",
+        title="Vocabulario de la Lengua Española y China (AUST Libros Tomo 216, 20p sample; cf. Döhla 2025 VLEC Libros 216 [214 bis])",
         year=1650,
         year_display="17th-19th c.",
-        language_scope="Hokkien-Spanish",
+        language_scope="Spanish-Hokkien",
         glob_patterns=("literature/workspace_ext_b06_aust216/diplomatic_B06_AUST_Tomo216_20p.jsonl",),
         aliases=("B06", "AUST_Tomo216"),
     ),
@@ -915,17 +915,17 @@ BOOK_BIBLIO_META: Dict[str, Dict[str, Any]] = {
         "bib_key": "aust216",
         "entry_type": "misc",
         "bib_author": "{Dominican Missionaries in Fujian and Manila}",
-        "bib_title": "{Vocabulario Chino-Espa\\~nol del dialecto de Emuy}",
+        "bib_title": "{Vocabulario de la Lengua Espa\\~nola y China (AUST Libros Tomo 216, 20p sample; cf. D\\\"ohla 2025 VLEC Libros 216 [214 bis])}",
         "bib_year": "1650--1850",
         "bib_address": "Manila / Fujian",
-        "bib_howpublished": "Archivo de la Universidad de Santo Tom\\'as (AUST), Manila; Shelfmark: Tomo 216",
-        "bib_note": "AUST Manila Tomo 216; Hokkien-to-Spanish romanized vocabulary (20 pages). Shelfmark: Tomo 216.",
+        "bib_howpublished": "Archivo de la Universidad de Santo Tom\\'as (AUST), Manila; Shelfmark: Libros, Tomo 216",
+        "bib_note": "AUST Manila Libros Tomo 216; Spanish-to-Hokkien romanized vocabulary (20p sample; cf. D\\\"ohla 2025 VLEC Libros 216 [214 bis]). Shelfmark: Libros, Tomo 216.",
         "chicago_author": "Dominican Missionaries in Fujian and Manila",
-        "chicago_title": "Vocabulario Chino-Español del dialecto de Emuy",
+        "chicago_title": "Vocabulario de la Lengua Española y China (AUST Libros Tomo 216, 20p sample; cf. Döhla 2025 VLEC Libros 216 [214 bis])",
         "chicago_year": "17th–19th c.",
         "chicago_place": "Manila / Fujian",
         "institution": "Archivo de la Universidad de Santo Tomás (AUST), Manila",
-        "shelfmark": "Tomo 216",
+        "shelfmark": "Libros, Tomo 216",
         "is_print": False,
     },
     "B08_Bayer_1730_v1": {
@@ -1985,13 +1985,26 @@ def extract_page_records(
                     )
                 ]
             )
-            ref_id = _clean_str(ent.get("pos")) or _clean_str(ent.get("row_idx")) or _clean_str(ent.get("row")) or str(idx)
+            col_val = _clean_str(ent.get("col"))
+            row_val = _clean_str(ent.get("row"))
+            pos_val = _clean_str(ent.get("pos"))
+            row_idx_val = _clean_str(ent.get("row_idx"))
+            if col_val and row_val:
+                entry_ref = f"c{col_val}:r{row_val}:e{idx}"
+            elif pos_val:
+                entry_ref = f"entry:{pos_val}"
+            elif row_idx_val:
+                entry_ref = f"entry:{row_idx_val}"
+            elif row_val:
+                entry_ref = f"entry:{row_val}"
+            else:
+                entry_ref = f"entry:{idx}"
             raw = _join_nonempty([hanzi, rom, gloss], sep=" | ")
             if raw:
                 records.append(
                     _make_record(
                         spec, source_id, pdf_page, folio_label, section_type,
-                        f"entry:{ref_id}", hanzi, rom, gloss, raw, source_file,
+                        entry_ref, hanzi, rom, gloss, raw, source_file,
                     )
                 )
 
@@ -2160,23 +2173,41 @@ def extract_page_records(
                     )
                 )
 
+    seen_refs: Dict[str, int] = {}
     for rec in records:
         rec["canonical_section"] = canonical_section
+        ref = rec["entry_ref"]
+        if ref in seen_refs:
+            seen_refs[ref] += 1
+            new_ref = f"{ref}:e{seen_refs[ref]}"
+            rec["entry_ref"] = new_ref
+            rec["record_id"] = f"{rec['source_id']}:p{rec['pdf_page']:04d}:{new_ref}"
+        else:
+            seen_refs[ref] = 1
     return records
 
 
-def load_overlay_patches(overlay_path: Optional[Path]) -> Dict[str, List[Dict[str, Any]]]:
-    """Load optional Wave 8 overlay patches into a lookup dict (key -> list of patches).
+def load_overlay_patches_with_stats(
+    overlay_path: Optional[Path],
+) -> Tuple[Dict[str, List[Dict[str, Any]]], Dict[str, int]]:
+    """Load Wave 8 overlay patches into an exact-record-only lookup dict plus audit stats.
 
-    Supports keying by:
-      - `record_id`
-      - `(source_id, pdf_page, entry_ref)` -> `f"{source_id}:p{pdf_page:04d}:{entry_ref}"`
-      - `(source_id, pdf_page, position)` -> `f"{source_id}:p{pdf_page:04d}:pos:{position}"`
-      - page-level `(source_id, pdf_page)` -> `f"{source_id}:p{pdf_page:04d}:*"`
+    A02 hardening:
+      - Page-wildcard (`:*`) fallback is REMOVED.
+      - Patches MUST specify an exact record key (`target_record_id`, `record_id`,
+        or `(source_id, pdf_page, target_entry_ref|entry_ref|position)`).
+      - If `binding_status` is present and != `EXACT_UNIQUE_BOUND`, the patch is
+        refused for automatic attachment and counted in `unbound_refused`.
     """
     patches: Dict[str, List[Dict[str, Any]]] = {}
+    stats: Dict[str, int] = {
+        "total_patches": 0,
+        "exact_unique_bound": 0,
+        "ambiguous_unbound": 0,
+        "unbound_refused": 0,
+    }
     if not overlay_path or not overlay_path.exists():
-        return patches
+        return patches, stats
     with overlay_path.open("r", encoding="utf-8") as fh:
         for line in fh:
             line = line.strip()
@@ -2185,35 +2216,60 @@ def load_overlay_patches(overlay_path: Optional[Path]) -> Dict[str, List[Dict[st
             obj = json.loads(line)
             if not isinstance(obj, dict):
                 continue
+            stats["total_patches"] += 1
+            bstatus = obj.get("binding_status")
+            if bstatus is not None and bstatus != "EXACT_UNIQUE_BOUND":
+                stats["ambiguous_unbound"] += 1
+                stats["unbound_refused"] += 1
+                continue
             keys: List[str] = []
-            if obj.get("record_id"):
-                keys.append(str(obj["record_id"]))
+            for rk in ("target_record_id", "record_id"):
+                val = _clean_str(obj.get(rk))
+                if val and val not in keys:
+                    keys.append(val)
             src = _clean_str(obj.get("source_id") or obj.get("book_id"))
             if src and obj.get("pdf_page") is not None:
                 pg = int(obj["pdf_page"])
-                if obj.get("entry_ref"):
-                    keys.append(f"{src}:p{pg:04d}:{obj['entry_ref']}")
+                ref_val = _clean_str(obj.get("target_entry_ref") or obj.get("entry_ref"))
+                if ref_val:
+                    k = f"{src}:p{pg:04d}:{ref_val}"
+                    if k not in keys:
+                        keys.append(k)
                 elif obj.get("position") is not None:
-                    keys.append(f"{src}:p{pg:04d}:pos:{obj['position']}")
-                else:
-                    keys.append(f"{src}:p{pg:04d}:*")
+                    k = f"{src}:p{pg:04d}:pos:{obj['position']}"
+                    if k not in keys:
+                        keys.append(k)
+            if not keys:
+                stats["unbound_refused"] += 1
+                continue
+            stats["exact_unique_bound"] += 1
             for k in keys:
                 patches.setdefault(k, []).append(obj)
+    return patches, stats
+
+
+def load_overlay_patches(overlay_path: Optional[Path]) -> Dict[str, List[Dict[str, Any]]]:
+    """Load Wave 8 overlay patches into an exact-record-only lookup dict."""
+    patches, _ = load_overlay_patches_with_stats(overlay_path)
     return patches
 
 
 def _patch_matches_record(patch: Dict[str, Any], record: Dict[str, Any]) -> bool:
-    """Return True if a page-level Wave 8 patch applies to this specific record."""
+    """Verify exact old_text and binding_status for an exact-record-bound patch."""
+    bstatus = patch.get("binding_status")
+    if bstatus is not None and bstatus != "EXACT_UNIQUE_BOUND":
+        return False
     old_text = _clean_str(patch.get("old_text"))
     if not old_text:
-        return record.get("entry_ref", "").endswith(":1")
+        # Synthetic/legacy exact-keyed patch without old_text (already matched by exact record_id)
+        return "old_text" not in patch
     if old_text.startswith("[MISSING"):
         m = re.search(r"before\s+([^\]]+)\]", old_text)
         if m:
             anchor = normalize_hanzi(m.group(1))
             if anchor and anchor in normalize_hanzi(record["diplomatic_line"]):
                 return True
-        return record.get("entry_ref", "").endswith(":1")
+        return False
     raw_hay = record["diplomatic_line"]
     if old_text in raw_hay:
         return True
@@ -2227,25 +2283,24 @@ def _patch_matches_record(patch: Dict[str, Any], record: Dict[str, Any]) -> bool
 
 
 def apply_overlay(record: Dict[str, Any], patches: Dict[str, List[Dict[str, Any]]]) -> Dict[str, Any]:
-    """Attach Wave 8 overlay metadata without mutating original diplomatic text."""
+    """Attach exact-record-bound Wave 8 overlay metadata without mutating original diplomatic text."""
     if not patches:
         return record
     exact_candidates = (
         patches.get(record["record_id"])
         or patches.get(f"{record['book_id']}:p{record['pdf_page']:04d}:{record['entry_ref']}")
+        or []
     )
+    if not exact_candidates:
+        return record
     matched_patches: List[Dict[str, Any]] = []
-    if exact_candidates:
-        matched_patches.extend(exact_candidates)
-    else:
-        page_candidates = (
-            patches.get(f"{record['source_id']}:p{record['pdf_page']:04d}:*")
-            or patches.get(f"{record['book_id']}:p{record['pdf_page']:04d}:*")
-            or []
-        )
-        for p in page_candidates:
-            if _patch_matches_record(p, record):
-                matched_patches.append(p)
+    seen_ids: Set[int] = set()
+    for p in exact_candidates:
+        if id(p) in seen_ids:
+            continue
+        if _patch_matches_record(p, record):
+            seen_ids.add(id(p))
+            matched_patches.append(p)
     if not matched_patches:
         return record
     patch = matched_patches[0]
@@ -2396,10 +2451,16 @@ def _load_gloss_layer_summary(repo_root: Path) -> Optional[Dict[str, Any]]:
     totals = data.get("corpus_totals") or {}
     return {
         "manifest_file": "derived_layers/spanish_latin_zh_glosses/GLOSS_LAYER_MANIFEST.json",
-        "schema_version": data.get("schema_version", "1.0.0"),
+        "schema_version": data.get("schema_version", "2.0.0"),
         "books_covered": int(totals.get("books_processed", len(data.get("books") or []))),
         "total_western_records": int(totals.get("total_western_records", 0)),
-        "semantic_gloss_coverage_pct": totals.get("semantic_gloss_coverage_pct"),
+        "verification_status": data.get("verification_status", "machine_unverified"),
+        "human_verified_count": int(totals.get("human_verified_count", 0)),
+        "candidate_translation_count": int(totals.get("candidate_translation_count", 0)),
+        "lexical_hint_count": int(totals.get("lexical_hint_count", 0)),
+        "hint_coverage_pct_not_accuracy": totals.get(
+            "hint_coverage_pct_not_accuracy", totals.get("semantic_gloss_coverage_pct")
+        ),
     }
 
 
@@ -2508,7 +2569,7 @@ def build_sqlite_cache(
             """
             CREATE TABLE records (
                 id INTEGER PRIMARY KEY AUTOINCREMENT,
-                record_id TEXT NOT NULL,
+                record_id TEXT NOT NULL UNIQUE,
                 book_id TEXT NOT NULL,
                 book_title TEXT NOT NULL,
                 year INTEGER NOT NULL,
@@ -2649,7 +2710,7 @@ def build_manifest(
     dhs_adj_path: Optional[Path] = None,
 ) -> Dict[str, Any]:
     """Scan all sealed diplomatic files (read-only) and emit manifest (v2.0.0) + README."""
-    patches = load_overlay_patches(overlay_path)
+    patches, overlay_stats = load_overlay_patches_with_stats(overlay_path)
     taxonomy = load_section_taxonomy(taxonomy_path)
     resolved_m4_dir, resolved_adj_path = _resolve_default_dhs_paths(
         repo_root, dhs_m4_dir, dhs_adj_path
@@ -2675,6 +2736,8 @@ def build_manifest(
 
     books_meta: List[Dict[str, Any]] = []
     all_records_for_db: List[Dict[str, Any]] = []
+    seen_record_ids: Set[str] = set()
+    patch_hit_counts: Dict[str, int] = {}
     total_pages = 0
     total_records = 0
     total_overlaid = 0
@@ -2699,6 +2762,10 @@ def build_manifest(
                 taxonomy=taxonomy,
                 dhs_m4_resolutions=dhs_m4_map if spec.format_kind == "dhs_json" else None,
             ):
+                rid = rec["record_id"]
+                if rid in seen_record_ids:
+                    raise ValueError(f"Duplicate record_id detected during build: {rid}")
+                seen_record_ids.add(rid)
                 rec = apply_overlay(rec, patches)
                 rec_count += 1
                 cat = rec["canonical_section"]
@@ -2706,6 +2773,10 @@ def build_manifest(
                 corpus_section_counts[cat] = corpus_section_counts.get(cat, 0) + 1
                 if rec["overlay_status"] != "raw":
                     overlaid_count += 1
+                    for pid in (rec.get("overlay_patch_id") or "").split(","):
+                        pid = pid.strip()
+                        if pid:
+                            patch_hit_counts[pid] = patch_hit_counts.get(pid, 0) + 1
                 if spec.format_kind == "dhs_json":
                     if rec.get("dhs_m4_resolution") is not None:
                         dhs_m4_stats["matched_dhs_records"] += 1
@@ -2744,12 +2815,22 @@ def build_manifest(
             }
         )
 
+    multi_attached = {pid: cnt for pid, cnt in patch_hit_counts.items() if cnt > 1}
+    if multi_attached:
+        raise ValueError(f"Overlay patch attached to multiple records: {multi_attached}")
+    if len(seen_record_ids) != total_records:
+        raise ValueError(
+            f"record_id uniqueness assertion failed: unique={len(seen_record_ids)} != total={total_records}"
+        )
+
     if db_path is not None:
         build_sqlite_cache(db_path, all_records_for_db)
 
     years = [b["year"] for b in books_meta if b["pages_indexed"] > 0]
     gloss_summary = _load_gloss_layer_summary(repo_root)
     hv_stats = hv.variant_stats()
+    overlay_attached_patches = len(patch_hit_counts)
+    overlay_refused = overlay_stats["total_patches"] - overlay_attached_patches
     manifest: Dict[str, Any] = {
         "schema_version": "2.0.0",
         "l12_copyright_compliant": True,
@@ -2759,12 +2840,18 @@ def build_manifest(
         "total_source_files": total_files,
         "total_pages_indexed": total_pages,
         "total_records_indexed": total_records,
+        "unique_record_ids": len(seen_record_ids),
+        "record_id_collisions": 0,
         "overlay_file": (
             overlay_path.relative_to(repo_root).as_posix()
             if overlay_path and overlay_path.exists() and overlay_path.is_relative_to(repo_root)
             else None
         ),
-        "overlay_patch_count": len({id(p) for plist in patches.values() for p in plist}),
+        "overlay_patch_count": overlay_stats["total_patches"],
+        "overlay_exact_unique_bound": overlay_stats["exact_unique_bound"],
+        "overlay_ambiguous_unbound": overlay_stats["ambiguous_unbound"],
+        "overlay_attached_patches": overlay_attached_patches,
+        "overlay_refused_patches": overlay_refused,
         "total_overlaid_records": total_overlaid,
         "section_taxonomy_file": (
             taxonomy_path.relative_to(repo_root).as_posix()

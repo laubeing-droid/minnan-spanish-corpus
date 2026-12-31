@@ -1,17 +1,22 @@
 #!/usr/bin/env python3
 """Zero-Visual-Token Derived Gloss Builder (17th-18th c. Spanish/Latin -> Plain Chinese).
 
-Builds a physically isolated, reproducible modern plain-Chinese gloss layer under
+Builds a physically isolated, reproducible modern plain-Chinese derived aid layer under
 `derived_layers/spanish_latin_zh_glosses/` for the 12 Western-language diplomatic
 books in the corpus (1592-1730), without EVER modifying any raw sealed diplomatic
 JSONL or frozen file.
 
-Key guarantees:
-  - Imports and extends `spanish_17c_expander.py` cleanly.
+Key guarantees (Schema v2.0.0 — Honest Layered Schema):
+  - Imports `corpus_search.extract_page_records()` so every `record_id` matches the
+    globally unique canonical ID 1:1 with ZERO collisions (verified at build time).
   - Preserves `raw_western` verbatim (byte-for-byte identical to raw diplomatic ink).
-  - Keys every record by canonical `record_id` (`{source_id}:p{pdf_page:04d}:{entry_ref}`).
-  - Assigns transparent `gloss_confidence` (`hanzi_anchored`, `lexicon_exact`,
-    `token_gloss`, `structural`) and `gloss_provenance`.
+  - Separates `raw_western`, `expanded_western`, `lexical_hints_unreviewed`,
+    `candidate_translation`, and `human_verified_translation` (honestly `null` until
+    human expert review).
+  - Assigns transparent `translation_tier` (`candidate_phrase_unverified`,
+    `lexical_hint_only`, `hanzi_parallel_unverified`, `hanzi_spanish_mismatch_flagged`,
+    `structural_only`, `unknown`) and `verification_status` (`"machine_unverified"`).
+  - Never conflates machine hint coverage with human-verified translation accuracy.
   - Writes UTF-8 without BOM, LF-only (`cr=0`) JSONL files, manifest, and README.
 """
 
@@ -96,6 +101,104 @@ def _latin_uv_variants(tok: str) -> List[str]:
         if v_form != tok and v_form not in cands:
             cands.append(v_form)
     return cands
+# Valid honest translation tiers (Schema v2.0.0)
+TRANSLATION_TIERS: Tuple[str, ...] = (
+    "candidate_phrase_unverified",
+    "lexical_hint_only",
+    "hanzi_parallel_unverified",
+    "hanzi_spanish_mismatch_flagged",
+    "structural_only",
+    "unknown",
+)
+
+# Supplemental 17th-c. Spanish lemmas needed for A03 accuracy (kept here so lexicon stays clean)
+SUPPLEMENTAL_ES_LEMMAS: Dict[str, str] = {
+    "nipa": "水椰叶/尼帕棕榈叶",
+    "licito": "合法的、被允许的",
+    "ilicito": "不合法的、不被允许的",
+    "quiero": "想要、愿意",
+    "quieres": "想要、愿意",
+    "quiere": "想要、愿意",
+    "queremos": "想要、愿意",
+    "quieren": "想要、愿意",
+    "creere": "相信（将来时）",
+    "creera": "相信（将来时）",
+    "creo": "相信、信仰",
+    "sombrerero": "帽匠、制帽人",
+    "sonbrerero": "帽匠、制帽人",
+}
+
+# Verified deterministic Spanish negation, dative/prepositional, and material phrase patterns.
+# These emit `candidate_translation` (still marked `machine_unverified` until human review).
+VERIFIED_PHRASE_PATTERNS: Dict[str, str] = {
+    # Prepositional datives & pronouns
+    "para ti": "给你／对你",
+    "para mi": "给我／对我",
+    "para si": "给自己／对自己",
+    "para el": "给他／对他",
+    "para ella": "给她／对她",
+    "para nosotros": "给我们／对我们",
+    "para vosotros": "给你们／对你们",
+    "para ellos": "给他们／对他们",
+    "a ti": "对你／向你",
+    "a mi": "对我／向我",
+    "por ti": "为了你／因你",
+    "por mi": "为了我／因我",
+    "de ti": "关于你／你的",
+    "de mi": "关于我／我的",
+    "contigo": "与你一起",
+    "conmigo": "与我一起",
+    # Negated clauses (never collapse to bare "不、没有")
+    "no quiero": "我不要／不愿意",
+    "no quiere": "他/她不要／不愿意",
+    "no quieren": "他们不要／不愿意",
+    "no queremos": "我们不要／不愿意",
+    "no es licito": "不合法／不被允许",
+    "no es bueno": "不好／不善",
+    "no es malo": "不坏／不恶",
+    "no es verdad": "不是真的／不真实",
+    "no es justo": "不公正／不合理",
+    "no es posible": "不可能",
+    "no es necesario": "不必要",
+    "no tener": "没有／不拥有",
+    "no tiene": "没有／不拥有",
+    "no tengo": "我没有／不拥有",
+    "no le creere": "我不相信他",
+    "no te creere": "我不相信你",
+    "no creo": "我不相信",
+    "no se": "我不知道",
+    "no sabe": "不知道",
+    "no saber": "不知道／不懂",
+    "no puede": "不能／无法",
+    "no puedo": "我不能／无法",
+    "no poder": "不能／无力",
+    "no hay": "没有／不存在",
+    "no hacer": "不做／不为",
+    "no decir": "不说",
+    "no ver": "不看／看不见",
+    "no oir": "不听／听不见",
+    "no comer": "不吃",
+    "no beber": "不喝",
+    "no hablar": "不说话",
+    "no venir": "不来",
+    "no ir": "不去",
+    "no dar": "不给",
+    # Material / ethnographic phrases
+    "como sombrero de nipa": "如同水椰叶编织的斗笠／草帽",
+    "sombrero de nipa": "水椰叶编织的斗笠／草帽",
+}
+
+# Known Hanzi-vs-Spanish semantic mismatches audited in primary sources (e.g. A03 / P3)
+# Keyed by (book_id, pdf_page, hanzi_anchor, folded_western_exact) -> honest mismatch explanation
+HANZI_SPANISH_MISMATCH_TABLE: Dict[Tuple[str, int, str, str], str] = {
+    (
+        "20_Angelica_Ms60",
+        60,
+        "帽匠",
+        "sombrero",
+    ): "西文为「帽子」，原书对应汉字作「帽匠」（巴黎平行本 Chinois 9276 对应作 Sonbrerero.），汉西义项不合，待专业核定",
+}
+
 # Stopwords skipped in token-level content summary (still preserved when standalone or negated)
 ES_STOPWORDS = {
     "a", "al", "de", "del", "el", "la", "las", "lo", "los", "un", "una", "unos", "unas",
@@ -337,6 +440,10 @@ def _lookup_single_lemma(token_ascii: str, lang_hint: str) -> Optional[Tuple[str
         info = spanish_17c_expander.MANILA_SANGLEY_GLOSSARY[token_ascii]
         return (f"{info['hanzi']}（{info['zh_note']}）", "sangley", token_ascii)
 
+    # Supplemental 17th-c. Spanish lemmas (A03 additions: nipa, licito, quiero, creere, etc.)
+    if lang_hint in ("es", "es_la") and token_ascii in SUPPLEMENTAL_ES_LEMMAS:
+        return (SUPPLEMENTAL_ES_LEMMAS[token_ascii], "es", token_ascii)
+
     primary = (lex.LATIN_ZH_LEXICON, "la") if lang_hint == "la" else (lex.SPANISH_ZH_LEXICON, "es")
     secondary = (lex.SPANISH_ZH_LEXICON, "es") if lang_hint == "la" else (lex.LATIN_ZH_LEXICON, "la")
 
@@ -567,12 +674,60 @@ def _gloss_structural_line(raw_text: str, expanded_text: str, entry_ref: str) ->
     return None
 
 
+def _match_deterministic_candidate_phrase(
+    folded_full: str,
+    folded_tokens: Sequence[str],
+    book_lang: str,
+) -> Optional[Tuple[str, str]]:
+    """Match ONLY genuine phrase/clause rules or verified negation/preposition patterns.
+
+    Returns `(candidate_translation, provenance)` or `None`.
+    NEVER emits bare `"不、没有"` for a negated clause.
+    """
+    if not folded_full:
+        return None
+
+    # 1. Explicit verified Spanish negation / dative / ethnographic patterns
+    if folded_full in VERIFIED_PHRASE_PATTERNS:
+        return (VERIFIED_PHRASE_PATTERNS[folded_full], f"verified_pattern({folded_full})")
+
+    # 2. Exact whole-phrase match in curated PHRASE_ZH_GLOSSARY (multi-word only)
+    if " " in folded_full and folded_full in lex.PHRASE_ZH_GLOSSARY:
+        return (lex.PHRASE_ZH_GLOSSARY[folded_full], f"phrase_glossary({folded_full})")
+
+    # 3. Deterministic 2-3 token Spanish negation rules: `no + verb` or `no es + adj`
+    if book_lang in ("es", "es_la") and len(folded_tokens) == 2 and folded_tokens[0] == "no":
+        pred = folded_tokens[1]
+        hit = _lookup_single_lemma(pred, book_lang)
+        if hit:
+            zh_pred, tag_p, lem_p = hit
+            first_sense = zh_pred.split("、")[0]
+            if lem_p.endswith(("ar", "er", "ir")) or pred in SUPPLEMENTAL_ES_LEMMAS:
+                return (f"不{first_sense}", f"negation_rule(no+{tag_p}:{lem_p})")
+    if (
+        book_lang in ("es", "es_la")
+        and len(folded_tokens) == 3
+        and folded_tokens[0] == "no"
+        and folded_tokens[1] in ("es", "esta")
+    ):
+        adj = folded_tokens[2]
+        hit = _lookup_single_lemma(adj, book_lang)
+        if hit:
+            zh_adj, tag_a, lem_a = hit
+            first_sense = zh_adj.split("、")[0].rstrip("的")
+            return (f"不{first_sense}", f"negation_copula_rule(no+{folded_tokens[1]}+{tag_a}:{lem_a})")
+
+    return None
+
+
 def gloss_western_record(record: Dict[str, Any], book_lang: str) -> Dict[str, Any]:
-    """Generate a single derived plain-Chinese gloss record without mutating raw ink."""
+    """Generate a single honest, layered derived gloss record without mutating raw ink."""
     raw_western = record.get("gloss") or ""
     hanzi_anchor = (record.get("hanzi") or "").strip()
     romanization = (record.get("romanization") or "").strip()
     entry_ref = record.get("entry_ref") or ""
+    book_id = record.get("book_id") or ""
+    pdf_page = int(record.get("pdf_page") or 0)
 
     # Check if raw_western itself contains embedded CJK gloss (e.g. AUST Tomo 211 bilingual_pairs)
     embedded_cjk = "".join(CJK_RE.findall(raw_western))
@@ -593,178 +748,190 @@ def gloss_western_record(record: Dict[str, Any], book_lang: str) -> Dict[str, An
     western_only = lookup_raw.split("|")[0].strip() if (embedded_cjk and "|" in lookup_raw) else lookup_raw
     folded_full = re.sub(r"[^a-z0-9\s]", " ", fold_ascii(western_only))
     folded_full = re.sub(r"\s+", " ", folded_full).strip()
+    raw_tokens = WORD_TOKEN_RE.findall(western_only)
+    folded_tokens = [fold_ascii(t) for t in raw_tokens if fold_ascii(t)]
 
     # --- Tier 0: Structural / Bibliographic / Romanization-only check (when no Hanzi anchor) ---
     if not hanzi_anchor:
         struct_res = _gloss_structural_line(raw_western, expanded_western, entry_ref)
         if struct_res is not None:
             zh_s, prov_s = struct_res
+            zh_plain = f"[版式/书目/注音·非译文] {note_prefix}{zh_s}"
             return _pack_output(
                 record, book_lang, hanzi_anchor, romanization, raw_western,
-                expanded_western, abbrevs, note_prefix + zh_s, "structural", prov_s,
+                expanded_western, abbrevs,
+                lexical_hints_unreviewed=None,
+                candidate_translation=None,
+                translation_tier="structural_only",
+                zh_gloss_plain=zh_plain,
+                gloss_provenance=prov_s,
             )
 
-    # --- Tier 1: Exact whole-phrase match in PHRASE_ZH_GLOSSARY ---
-    core_zh = ""
-    core_tier = ""
-    core_prov = ""
+    # --- Step 1: Check genuine phrase/clause candidate translation rules ---
+    candidate_translation: Optional[str] = None
+    cand_prov = ""
+    cand_res = _match_deterministic_candidate_phrase(folded_full, folded_tokens, book_lang)
+    if cand_res is not None:
+        candidate_translation, cand_prov = cand_res
 
-    if folded_full in lex.PHRASE_ZH_GLOSSARY:
-        core_zh = lex.PHRASE_ZH_GLOSSARY[folded_full]
-        core_tier = "lexicon_exact"
-        core_prov = f"phrase_exact({folded_full})"
+    # --- Step 2: Collect unreviewed dictionary lexical hints ---
+    stop = LA_STOPWORDS if book_lang == "la" else ES_STOPWORDS
+    neg_words = {"no", "non", "sin", "sine", "ni", "nec", "neque", "nunca", "nada", "nihil", "nulla", "nullus"}
 
-    # --- Tier 2: Single-word or short headword (<=5 tokens) exact lexicon match ---
-    if not core_zh:
-        raw_tokens = WORD_TOKEN_RE.findall(western_only)
-        folded_tokens = [fold_ascii(t) for t in raw_tokens if fold_ascii(t)]
+    phrase_hits: List[Tuple[str, str]] = []
+    remaining_text = f" {folded_full} "
+    token_set = set(folded_tokens)
+    if len(folded_tokens) >= 2:
+        for ph, ph_zh in _PHRASES_BY_LEN:
+            first_w = ph.split(" ", 1)[0]
+            if first_w in token_set and f" {ph} " in remaining_text:
+                phrase_hits.append((ph, ph_zh))
+                remaining_text = remaining_text.replace(f" {ph} ", " ")
 
-        # Check multi-word phrase matches embedded in the text (longest first)
-        phrase_hits: List[Tuple[str, str]] = []
-        remaining_text = f" {folded_full} "
-        # Fast pre-check: only scan phrases whose first word appears in folded_tokens
-        token_set = set(folded_tokens)
-        if len(folded_tokens) >= 2:
-            for ph, ph_zh in _PHRASES_BY_LEN:
-                first_w = ph.split(" ", 1)[0]
-                if first_w in token_set and f" {ph} " in remaining_text:
-                    phrase_hits.append((ph, ph_zh))
-                    remaining_text = remaining_text.replace(f" {ph} ", " ")
+    hint_pieces: List[str] = []
+    prov_lemmas: List[str] = []
+    non_neg_hint_count = 0
 
-        # Single-token exact headword
-        if len(folded_tokens) == 1:
-            hit = _lookup_single_lemma(folded_tokens[0], book_lang)
-            if hit:
-                zh_w, tag_w, lem_w = hit
-                core_zh = zh_w
-                core_tier = "lexicon_exact"
-                core_prov = f"lexicon_exact:{tag_w}({lem_w})"
+    for ab in abbrevs:
+        exp_form = ab["expansion"]
+        if exp_form in ABBREV_GLOSS_ZH:
+            az = ABBREV_GLOSS_ZH[exp_form]
+            if az not in hint_pieces:
+                hint_pieces.append(az)
+                prov_lemmas.append(f"abbr:{ab['abbr']}")
+                non_neg_hint_count += 1
 
-        # Short headword phrase (2..5 tokens) where ALL non-stopword tokens hit curated lexicon
-        if not core_zh and 2 <= len(folded_tokens) <= 5:
-            stop = LA_STOPWORDS if book_lang == "la" else ES_STOPWORDS
-            matched_parts: List[str] = []
-            matched_lemmas: List[str] = []
-            content_total = 0
-            content_hit = 0
-            # Include phrase hits first
-            for ph, ph_zh in phrase_hits:
-                if ph_zh not in matched_parts:
-                    matched_parts.append(ph_zh)
-                    matched_lemmas.append(f"ph:{ph}")
-            rem_tokens = [t for t in remaining_text.strip().split() if t]
-            for tok in rem_tokens:
-                if tok in stop:
-                    continue
-                content_total += 1
-                hit = _lookup_single_lemma(tok, book_lang)
-                if hit:
-                    content_hit += 1
-                    zh_w, tag_w, lem_w = hit
-                    if zh_w not in matched_parts:
-                        matched_parts.append(zh_w)
-                    matched_lemmas.append(f"{tag_w}:{lem_w}")
-            if matched_parts and (content_total == 0 or content_hit == content_total):
-                core_zh = "；".join(matched_parts)
-                core_tier = "lexicon_exact"
-                core_prov = f"lexicon_exact_multi({','.join(matched_lemmas[:6])})"
+    for ph, ph_zh in phrase_hits:
+        if ph_zh not in hint_pieces:
+            hint_pieces.append(ph_zh)
+            prov_lemmas.append(f"ph:{ph}")
+            non_neg_hint_count += 1
 
-        # --- Tier 3: Token-level bilingual gloss for prose / sentences / dictionary definitions ---
-        if not core_zh:
-            stop = LA_STOPWORDS if book_lang == "la" else ES_STOPWORDS
-            gloss_pieces: List[str] = []
-            prov_lemmas: List[str] = []
+    for lw in loanwords:
+        lz = f"{lw['hanzi']}（{lw['term']}）"
+        if lz not in hint_pieces:
+            hint_pieces.append(lz)
+            prov_lemmas.append(f"sangley:{lw['term']}")
+            non_neg_hint_count += 1
 
-            # Add expanded abbreviation glosses (e.g. v.g. -> 例如, cap. -> 章)
-            for ab in abbrevs:
-                exp_form = ab["expansion"]
-                if exp_form in ABBREV_GLOSS_ZH:
-                    az = ABBREV_GLOSS_ZH[exp_form]
-                    if az not in gloss_pieces:
-                        gloss_pieces.append(az)
-                        prov_lemmas.append(f"abbr:{ab['abbr']}")
+    rem_tokens = [t for t in remaining_text.strip().split() if t]
+    for tok in rem_tokens:
+        if tok in stop and tok not in neg_words:
+            # Keep prepositions/pronouns in lexical hints when part of a verified pattern
+            if candidate_translation is None:
+                continue
+        hit = _lookup_single_lemma(tok, book_lang)
+        if hit:
+            zh_w, tag_w, lem_w = hit
+            short_zh = zh_w.split("、")[0] if len(rem_tokens) > 8 else zh_w
+            if short_zh not in hint_pieces:
+                hint_pieces.append(short_zh)
+            if len(prov_lemmas) < 8:
+                prov_lemmas.append(f"{tag_w}:{lem_w}")
+            if tok not in neg_words:
+                non_neg_hint_count += 1
 
-            # Add embedded phrase hits
-            for ph, ph_zh in phrase_hits:
-                if ph_zh not in gloss_pieces:
-                    gloss_pieces.append(ph_zh)
-                    prov_lemmas.append(f"ph:{ph}")
+    # Fallback for concise 1-token glosses whose only Western word is a copula/function word
+    if not hint_pieces and len(rem_tokens) == 1:
+        hit = _lookup_single_lemma(rem_tokens[0], book_lang)
+        if hit:
+            zh_w, tag_w, lem_w = hit
+            hint_pieces.append(zh_w)
+            prov_lemmas.append(f"{tag_w}:{lem_w}")
+            if rem_tokens[0] not in neg_words:
+                non_neg_hint_count += 1
 
-            # Add Manila Sangley loanwords
-            for lw in loanwords:
-                lz = f"{lw['hanzi']}（{lw['term']}）"
-                if lz not in gloss_pieces:
-                    gloss_pieces.append(lz)
-                    prov_lemmas.append(f"sangley:{lw['term']}")
+    # CRITICAL A03 GUARD: NEVER emit bare "不、没有" as a lexical hint for a multi-word negated clause
+    # when none of the negated predicate words matched the lexicon.
+    has_neg_prefix = bool(folded_tokens) and folded_tokens[0] in neg_words
+    if has_neg_prefix and len(folded_tokens) >= 2 and candidate_translation is None and non_neg_hint_count == 0:
+        hint_pieces = []
+        prov_lemmas = []
 
-            # Token-by-token gloss of remaining content words (preserving negations!)
-            rem_tokens = [t for t in remaining_text.strip().split() if t]
-            neg_words = {"no", "non", "sin", "sine", "ni", "nec", "neque", "nunca", "nada", "nihil", "nulla", "nullus"}
-            for tok in rem_tokens:
-                if tok in stop and tok not in neg_words:
-                    continue
-                hit = _lookup_single_lemma(tok, book_lang)
-                if hit:
-                    zh_w, tag_w, lem_w = hit
-                    # Compact multi-sense glosses inside long sentence summaries to first sense
-                    short_zh = zh_w.split("、")[0] if len(rem_tokens) > 8 else zh_w
-                    if short_zh not in gloss_pieces:
-                        gloss_pieces.append(short_zh)
-                    if len(prov_lemmas) < 8:
-                        prov_lemmas.append(f"{tag_w}:{lem_w}")
-
-            # Fallback for concise dictionary glosses whose ONLY Western word is a copula/function word
-            # (e.g., Bayer Lexicon Sinicum `çai, (20) est.` -> "是、存在")
-            if not gloss_pieces and rem_tokens:
-                for tok in rem_tokens:
-                    if tok in stop and len(tok) >= 2:
-                        hit = _lookup_single_lemma(tok, book_lang)
-                        if hit:
-                            zh_w, tag_w, lem_w = hit
-                            if zh_w not in gloss_pieces:
-                                gloss_pieces.append(zh_w)
-                            if len(prov_lemmas) < 8:
-                                prov_lemmas.append(f"{tag_w}:{lem_w}")
-
-            if gloss_pieces:
-                # Cap overly long diplomatic_text blocks cleanly while keeping high readability
-                if len(gloss_pieces) > 24:
-                    summary = "；".join(gloss_pieces[:24]) + f"……（共译出{len(gloss_pieces)}个核心词项）"
-                else:
-                    summary = "；".join(gloss_pieces)
-                core_zh = summary
-                core_tier = "token_gloss"
-                core_prov = f"token_gloss({','.join(prov_lemmas[:6])})"
-
-    # --- Combine with Hanzi anchor if present ---
-    if hanzi_anchor:
-        if core_zh:
-            if len(hanzi_anchor) <= 4 and core_tier == "lexicon_exact":
-                final_zh = f"{note_prefix}{core_zh}（原书对应汉字：{hanzi_anchor}）"
-            else:
-                final_zh = f"{note_prefix}【原书汉字：{hanzi_anchor}】{core_zh}"
-            final_prov = f"hanzi_anchor+{core_prov}"
+    lexical_hints: Optional[str] = None
+    if hint_pieces:
+        if len(hint_pieces) > 24:
+            lexical_hints = "；".join(hint_pieces[:24]) + f"……（共命中{len(hint_pieces)}个词级提示）"
         else:
-            # Hanzi anchor exists, Western side is mostly romanization / proper name / brief code
-            final_zh = f"{note_prefix}【原书汉字：{hanzi_anchor}】西文/拉丁注记：{expanded_western}"
-            final_prov = "hanzi_anchor_only"
+            lexical_hints = "；".join(hint_pieces)
+
+    # --- Step 3: Check known Hanzi-vs-Spanish semantic mismatches (A03) ---
+    if hanzi_anchor:
+        mismatch_key = (book_id, pdf_page, hanzi_anchor, folded_full)
+        mismatch_note = HANZI_SPANISH_MISMATCH_TABLE.get(mismatch_key)
+        if mismatch_note:
+            zh_plain = f"[汉西义项不合·待专业核定] {note_prefix}{mismatch_note}"
+            return _pack_output(
+                record, book_lang, hanzi_anchor, romanization, raw_western,
+                expanded_western, abbrevs,
+                lexical_hints_unreviewed=lexical_hints,
+                candidate_translation=None,
+                translation_tier="hanzi_spanish_mismatch_flagged",
+                zh_gloss_plain=zh_plain,
+                gloss_provenance=f"mismatch_flagged({book_id}:p{pdf_page}:{hanzi_anchor}!={folded_full})",
+            )
+
+        # Standard Hanzi-parallel record (honestly unverified!)
+        if candidate_translation:
+            zh_plain = f"[汉字对照·未审] {note_prefix}原书汉字「{hanzi_anchor}」；西文候选译文：{candidate_translation}"
+            prov = f"hanzi_parallel+{cand_prov}"
+        elif lexical_hints:
+            zh_plain = f"[汉字对照·未审] {note_prefix}原书汉字「{hanzi_anchor}」；西文词级提示：{lexical_hints}"
+            prov = f"hanzi_parallel+lexical_hint({','.join(prov_lemmas[:6])})"
+        else:
+            zh_plain = f"[汉字对照·未审] {note_prefix}原书汉字「{hanzi_anchor}」；西文/拉丁原文：{expanded_western}"
+            prov = "hanzi_parallel_only"
         return _pack_output(
             record, book_lang, hanzi_anchor, romanization, raw_western,
-            expanded_western, abbrevs, final_zh, "hanzi_anchored", final_prov,
+            expanded_western, abbrevs,
+            lexical_hints_unreviewed=lexical_hints,
+            candidate_translation=candidate_translation,
+            translation_tier="hanzi_parallel_unverified",
+            zh_gloss_plain=zh_plain,
+            gloss_provenance=prov,
         )
 
-    # --- Non-Hanzi record with matched gloss ---
-    if core_zh:
+    # --- Step 4: Non-Hanzi record with genuine candidate phrase/clause translation ---
+    if candidate_translation:
+        zh_plain = f"[候选译文·未审] {note_prefix}{candidate_translation}"
         return _pack_output(
             record, book_lang, "", romanization, raw_western,
-            expanded_western, abbrevs, note_prefix + core_zh, core_tier, core_prov,
+            expanded_western, abbrevs,
+            lexical_hints_unreviewed=lexical_hints,
+            candidate_translation=candidate_translation,
+            translation_tier="candidate_phrase_unverified",
+            zh_gloss_plain=zh_plain,
+            gloss_provenance=cand_prov,
         )
 
-    # --- Fallback: transparent structural / proper-name / unmapped marker ---
-    fallback_zh = f"{note_prefix}【专名/书目/待考西文】{expanded_western or raw_western}"
+    # --- Step 5: Non-Hanzi record with dictionary lexical hints only ---
+    if lexical_hints:
+        zh_plain = f"[词级提示·未审] {note_prefix}{lexical_hints}"
+        return _pack_output(
+            record, book_lang, "", romanization, raw_western,
+            expanded_western, abbrevs,
+            lexical_hints_unreviewed=lexical_hints,
+            candidate_translation=None,
+            translation_tier="lexical_hint_only",
+            zh_gloss_plain=zh_plain,
+            gloss_provenance=f"lexical_hint({','.join(prov_lemmas[:6])})",
+        )
+
+    # --- Step 6: Unknown / unmapped / negated clause with unknown predicate ---
+    unknown_detail = (
+        f"含否定词短句待核定：{expanded_western or raw_western}"
+        if (has_neg_prefix and len(folded_tokens) >= 2)
+        else (expanded_western or raw_western)
+    )
+    zh_plain = f"[未知/待专业核定] {note_prefix}{unknown_detail}"
     return _pack_output(
         record, book_lang, "", romanization, raw_western,
-        expanded_western, abbrevs, fallback_zh, "structural", "structural:unmapped_or_proper_name",
+        expanded_western, abbrevs,
+        lexical_hints_unreviewed=None,
+        candidate_translation=None,
+        translation_tier="unknown",
+        zh_gloss_plain=zh_plain,
+        gloss_provenance="unknown:unmapped_or_unparsed_clause",
     )
 
 
@@ -782,8 +949,10 @@ def _pack_output(
     raw_western: str,
     expanded_western: str,
     abbrevs: List[Dict[str, str]],
+    lexical_hints_unreviewed: Optional[str],
+    candidate_translation: Optional[str],
+    translation_tier: str,
     zh_gloss_plain: str,
-    gloss_confidence: str,
     gloss_provenance: str,
 ) -> Dict[str, Any]:
     return {
@@ -800,8 +969,13 @@ def _pack_output(
         "raw_western": raw_western,
         "expanded_western": expanded_western,
         "abbreviations_expanded": abbrevs,
+        "lexical_hints_unreviewed": lexical_hints_unreviewed,
+        "candidate_translation": candidate_translation,
+        "human_verified_translation": None,
+        "translation_tier": translation_tier,
+        "verification_status": "machine_unverified",
         "zh_gloss_plain": zh_gloss_plain,
-        "gloss_confidence": gloss_confidence,
+        "gloss_confidence": translation_tier,
         "gloss_provenance": gloss_provenance,
     }
 
@@ -822,9 +996,12 @@ def build_book_glosses(
     """Read a single book's sealed diplomatic JSONL(s) read-only and emit its derived gloss JSONL."""
     spec = SPEC_BY_ID[cfg.book_id]
     out_path = output_dir / f"gloss_{cfg.book_id}.jsonl"
-    conf_counts: Counter = Counter()
+    tier_counts: Counter = Counter()
     total_records = 0
     total_abbrevs = 0
+    candidate_translation_count = 0
+    lexical_hint_count = 0
+    seen_record_ids: set[str] = set()
     source_files_used: List[str] = []
     source_hashes: Dict[str, str] = {}
 
@@ -847,26 +1024,35 @@ def build_book_glosses(
                         g = rec.get("gloss") or ""
                         if not g or not LATIN_LETTER_RE.search(g):
                             continue
+                        rid = rec["record_id"]
+                        if rid in seen_record_ids:
+                            raise ValueError(
+                                f"Duplicate record_id detected while building {cfg.book_id}: {rid}"
+                            )
+                        seen_record_ids.add(rid)
                         derived = gloss_western_record(rec, cfg.lang_hint)
                         lines_out.append(json.dumps(derived, ensure_ascii=False))
                         total_records += 1
-                        conf_counts[derived["gloss_confidence"]] += 1
+                        tier_counts[derived["translation_tier"]] += 1
                         total_abbrevs += len(derived["abbreviations_expanded"])
+                        if derived["candidate_translation"] is not None:
+                            candidate_translation_count += 1
+                        if derived["lexical_hints_unreviewed"] is not None:
+                            lexical_hint_count += 1
 
     output_dir.mkdir(parents=True, exist_ok=True)
     with out_path.open("w", encoding="utf-8", newline="\n") as out_f:
         for ln in lines_out:
             out_f.write(ln + "\n")
 
-    semantic_covered = (
-        conf_counts["hanzi_anchored"]
-        + conf_counts["lexicon_exact"]
-        + conf_counts["token_gloss"]
+    tier_breakdown = {t: tier_counts[t] for t in TRANSLATION_TIERS}
+    hint_covered = (
+        tier_counts["candidate_phrase_unverified"]
+        + tier_counts["lexical_hint_only"]
+        + tier_counts["hanzi_parallel_unverified"]
+        + tier_counts["hanzi_spanish_mismatch_flagged"]
     )
-    semantic_pct = round((semantic_covered / total_records) * 100.0, 2) if total_records else 0.0
-    total_pct = round(
-        ((semantic_covered + conf_counts["structural"]) / total_records) * 100.0, 2
-    ) if total_records else 0.0
+    hint_coverage_pct = round((hint_covered / total_records) * 100.0, 2) if total_records else 0.0
 
     return {
         "book_id": cfg.book_id,
@@ -878,15 +1064,15 @@ def build_book_glosses(
         "source_files": source_files_used,
         "source_sha256": source_hashes,
         "total_western_records": total_records,
+        "unique_record_ids": len(seen_record_ids),
+        "duplicate_record_ids": total_records - len(seen_record_ids),
         "abbreviations_expanded_total": total_abbrevs,
-        "confidence_breakdown": {
-            "hanzi_anchored": conf_counts["hanzi_anchored"],
-            "lexicon_exact": conf_counts["lexicon_exact"],
-            "token_gloss": conf_counts["token_gloss"],
-            "structural": conf_counts["structural"],
-        },
-        "semantic_gloss_coverage_pct": semantic_pct,
-        "total_plain_zh_coverage_pct": total_pct,
+        "candidate_translation_count": candidate_translation_count,
+        "lexical_hint_count": lexical_hint_count,
+        "human_verified_count": 0,
+        "verification_status": "machine_unverified",
+        "tier_breakdown": tier_breakdown,
+        "hint_coverage_pct_not_accuracy": hint_coverage_pct,
     }
 
 
@@ -898,26 +1084,40 @@ def write_manifest_and_readme(
     """Write `GLOSS_LAYER_MANIFEST.json` and `README.md` (UTF-8, LF-only)."""
     lex_stats = lex.lexicon_summary()
     total_recs = sum(b["total_western_records"] for b in book_stats)
-    total_conf: Counter = Counter()
+    total_unique = sum(b["unique_record_ids"] for b in book_stats)
+    total_dups = sum(b["duplicate_record_ids"] for b in book_stats)
+    total_cand = sum(b["candidate_translation_count"] for b in book_stats)
+    total_hint = sum(b["lexical_hint_count"] for b in book_stats)
+    total_tiers: Counter = Counter()
     for b in book_stats:
-        for k, v in b["confidence_breakdown"].items():
-            total_conf[k] += v
-    sem_total = total_conf["hanzi_anchored"] + total_conf["lexicon_exact"] + total_conf["token_gloss"]
-    sem_pct = round((sem_total / total_recs) * 100.0, 2) if total_recs else 0.0
+        for k, v in b["tier_breakdown"].items():
+            total_tiers[k] += v
+    hint_covered_total = (
+        total_tiers["candidate_phrase_unverified"]
+        + total_tiers["lexical_hint_only"]
+        + total_tiers["hanzi_parallel_unverified"]
+        + total_tiers["hanzi_spanish_mismatch_flagged"]
+    )
+    hint_pct = round((hint_covered_total / total_recs) * 100.0, 2) if total_recs else 0.0
     total_bytes = sum(b["output_bytes"] for b in book_stats)
 
     manifest = {
-        "schema_version": "1.0.0",
+        "schema_version": "2.0.0",
         "layer_name": "spanish_latin_zh_glosses",
-        "purpose": "Physically isolated 17th-18th c. Spanish/Latin -> modern plain-Chinese derived gloss layer for native Hokkien readers",
+        "purpose": "Physically isolated 17th-18th c. Spanish/Latin -> modern plain-Chinese derived reading aid (honest layered schema; machine-unverified hints/candidates, NOT human-verified translations)",
         "read_only_sealed_sources": True,
         "raw_ink_mutated": False,
         "zero_visual_tokens": True,
+        "verification_status": "machine_unverified",
+        "human_verified_count": 0,
+        "coverage_disclaimer": "hint_coverage_pct_not_accuracy measures dictionary/parallel hint presence only, NOT translation accuracy or expert verification.",
         "builder_script": "literature/tools/build_derived_glosses.py",
         "lexicon_module": "literature/tools/western_zh_lexicon.py",
         "expander_base": "literature/tools/spanish_17c_expander.py",
         "lexicon_stats": {
             **lex_stats,
+            "supplemental_es_lemmas": len(SUPPLEMENTAL_ES_LEMMAS),
+            "verified_phrase_patterns": len(VERIFIED_PHRASE_PATTERNS),
             "manila_sangley_loanwords": len(spanish_17c_expander.MANILA_SANGLEY_GLOSSARY),
             "spanish_abbrev_rules": len(spanish_17c_expander.SPANISH_ABBREV_RULES) + len(lex.EXTENDED_SPANISH_ABBREV_RULES),
             "latin_abbrev_rules": len(lex.LATIN_ABBREV_RULES),
@@ -925,15 +1125,14 @@ def write_manifest_and_readme(
         "corpus_totals": {
             "books_processed": len(book_stats),
             "total_western_records": total_recs,
+            "unique_record_ids": total_unique,
+            "duplicate_record_ids": total_dups,
             "total_jsonl_bytes": total_bytes,
-            "confidence_breakdown": {
-                "hanzi_anchored": total_conf["hanzi_anchored"],
-                "lexicon_exact": total_conf["lexicon_exact"],
-                "token_gloss": total_conf["token_gloss"],
-                "structural": total_conf["structural"],
-            },
-            "semantic_gloss_coverage_pct": sem_pct,
-            "total_plain_zh_coverage_pct": 100.0 if total_recs else 0.0,
+            "candidate_translation_count": total_cand,
+            "lexical_hint_count": total_hint,
+            "human_verified_count": 0,
+            "tier_breakdown": {t: total_tiers[t] for t in TRANSLATION_TIERS},
+            "hint_coverage_pct_not_accuracy": hint_pct,
         },
         "books": list(book_stats),
     }
@@ -942,64 +1141,70 @@ def write_manifest_and_readme(
     with manifest_path.open("w", encoding="utf-8", newline="\n") as mf:
         mf.write(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n")
 
-    # Build concise, plain-Chinese + English README.md
+    # Build honest, transparent README.md
     rows: List[str] = []
     for b in book_stats:
-        cb = b["confidence_breakdown"]
+        tb = b["tier_breakdown"]
         rows.append(
             f"| `{b['book_id']}` | {b['language_hint']} | {b['total_western_records']:,} | "
-            f"{cb['hanzi_anchored']:,} | {cb['lexicon_exact']:,} | {cb['token_gloss']:,} | "
-            f"{cb['structural']:,} | {b['semantic_gloss_coverage_pct']:.2f}% | "
-            f"{b['output_bytes']:,} B |"
+            f"{b['unique_record_ids']:,} | {tb['candidate_phrase_unverified']:,} | "
+            f"{tb['lexical_hint_only']:,} | {tb['hanzi_parallel_unverified']:,} | "
+            f"{tb['hanzi_spanish_mismatch_flagged']:,} | {tb['structural_only']:,} | "
+            f"{tb['unknown']:,} | {b['hint_coverage_pct_not_accuracy']:.2f}% |"
         )
 
     readme_lines = [
-        "# 17–18 世纪西班牙语 / 拉丁语 → 现代白话中文派生释义层",
+        "# 17–18 世纪西班牙语 / 拉丁语 → 现代白话中文派生辅助释读层（Schema v2.0.0）",
         "",
-        "本目录为**物理隔离的派生释义层（Derived Gloss Layer）**，面向**母语为闽南语、不识 17 世纪西班牙语或拉丁语的读者与研究者**，"
-        "提供全语料库 12 册西文/拉丁文献（1592–1730）的缩写展开与现代白话中文释读。",
+        "> **诚实声明（Verification & Coverage Disclaimer）**：本目录全部记录均为**确定性规则生成的未审辅助提示（`verification_status: \"machine_unverified\"`）**，`human_verified_translation` 字段全部为 `null`。表中“提示覆盖率（`hint_coverage_pct_not_accuracy`）”仅统计词库词级提示、候选短语规则或原书汉字对照的**命中覆盖率**，**绝不等于**完整句法翻译率或专家核定准确率。",
         "",
-        "## 一、严格隔离原则（严禁污染原稿墨迹）",
+        "## 一、严格隔离与唯一主键保障（A01 + A03 修复）",
         "",
         "- **零篡改原稿**：本层仅位于 `derived_layers/spanish_latin_zh_glosses/`，构建过程对 `literature/workspace_*` 下所有封存外交体 JSONL 保持**严格只读**。",
-        "- **逐字保留原墨**：每条派生记录的 `raw_western` 字段与原书外交体记录保持逐字节一致；任何缩写展开、拼写规范化与中文译释均单独写入 `expanded_western` 与 `zh_gloss_plain`。",
-        "- **完全可复现、零视觉 Token**：由 `literature/tools/build_derived_glosses.py` 基于确定性规则（复用 `spanish_17c_expander.py` + `western_zh_lexicon.py` 收录的 "
-        f"{lex_stats['unique_single_lemmas']:,} 个核心西/拉词根及 {lex_stats['multiword_phrases']:,} 条高频固定短语）一键重算生成。",
+        "- **全局唯一 `record_id`（0 重复）**：直接复用 `corpus_search.extract_page_records()` 生成的新一代全局唯一主键（如 `B09_Diaz_1643_SBB:p0026:c1:r1:e1` 区分同页不同栏/行条目），构建时强制执行 `0 duplicate_record_ids` 校验。",
+        "- **逐字保留原墨**：每条派生记录的 `raw_western` 字段与原书外交体记录逐字节一致；缩写展开、词级提示、候选短语译文与待人工审定槽位严格分层隔离。",
+        "- **完全可复现、零视觉 Token**：由 `literature/tools/build_derived_glosses.py` 基于确定性规则一键重算生成。",
         "",
-        "## 二、如何阅读本释义层（字段与置信度分级）",
-        "",
-        "每行 JSONL 通过规范主键 `record_id`（`{source_id}:p{pdf_page:04d}:{entry_ref}`）与 `corpus_search.py` 语料索引 1:1 关联：",
+        "## 二、分层诚实模式（Schema v2.0.0 字段说明）",
         "",
         "| 字段名 | 说明 |",
         "| --- | --- |",
-        "| `record_id` | 与全库检索索引完全一致的主键（`来源ID:p页码:条目号`） |",
+        "| `record_id` | 与 `corpus_search.py` 全库检索索引 1:1 对应的全局唯一主键（0 碰撞） |",
         "| `raw_western` | 原书外交体西文/拉丁文原文（原封不动） |",
-        "| `expanded_western` | 展开 17 世纪西文缩写（`ſ/ç/x/q̃/pã/tpõ/nr̃o/Xpõ/cª/q.f.`）与 17–18 世纪拉丁学术缩写（`v.g./i.e./etc./sc./cap./fol./ton./lit./Chin.`）后的规范可读文本 |",
-        "| `zh_gloss_plain` | 现代白话中文释义（如原条目已有对应汉字，自动锚定显示） |",
-        "| `gloss_confidence` | 四级可信度标尺（见下表） |",
-        "| `gloss_provenance` | 确定性规则与命中的词库词根溯源记录 |",
+        "| `expanded_western` | 展开 17 世纪西文缩写与 17–18 世纪拉丁学术缩写后的规范可读文本 |",
+        "| `lexical_hints_unreviewed` | 未审词典级关键词提示（word-level aid，非整句译文；无命中或版式项为 `null`） |",
+        "| `candidate_translation` | **仅当**命中明确短语/否定/介词与格规则时填写的未审候选译文，其余一律为 `null`（绝不把 `\"No quiero.\"` 等否定句简译为裸“不、没有”） |",
+        "| `human_verified_translation` | 专家人工核定译文槽位（目前全库诚实置为 `null`，待专业历史西语/闽南语学者逐项审定） |",
+        "| `translation_tier` | 六级透明分类（见下表） |",
+        "| `verification_status` | 固定为 `\"machine_unverified\"` |",
+        "| `zh_gloss_plain` | 向后兼容的诚实白话展示串，强制携带分层前缀（如 `[候选译文·未审]`、`[词级提示·未审]`、`[汉西义项不合·待专业核定]`、`[未知/待专业核定]`） |",
+        "| `gloss_confidence` | 与 `translation_tier` 同值（已废弃误导性的 `lexicon_exact` / `hanzi_anchored` 标签） |",
+        "| `gloss_provenance` | 确定性规则与词库词根溯源 |",
         "",
-        "### 四级 `gloss_confidence` 释读指南",
+        "### 六级 `translation_tier` 分类说明",
         "",
-        "1. **`hanzi_anchored`（汉字锚定，最高可靠度）**：原书本条自带对应汉字（如《安杰利卡华西辞典》、迪亚兹《汉字西释辞典》、巴塞罗那《漳州话语法》及 AUST 211 教理对译），同时给出原书对应汉字与西/拉文释义的白话中文。",
-        "2. **`lexicon_exact`（词库精确匹配）**：整条西文/拉丁词头或短语精确命中人工策展的 17–18 世纪双语领域词典（神学、语法、词典学、亲属、贸易、数词、人体、自然与日常动词名词）。",
-        "3. **`token_gloss`（长句逐词白话释读）**：针对较长的语法论述、格言翻译或拉丁正文行，展开缩写并按词序给出核心实词、否定词与短语的白话中文，帮助快速把握句意。",
-        "4. **`structural`（版式/书目/纯注音标目）**：页码、卷次（如 `Tom. II. p. 7. 8.`）、馆藏印章、纯罗马字注音例（如 `chü`、`tym`）或专名行，标注清晰的白话结构说明而不妄加臆译。",
+        "1. **`candidate_phrase_unverified`**：无汉字对照、但命中明确短语/否定句/与格介词规则（如 `Para ti.` → 给你／对你，`No quiero.` → 我不要／不愿意，`No es licito.` → 不合法／不被允许，`No le creere.` → 我不相信他）；仍属未审机器候选。",
+        "2. **`lexical_hint_only`**：无汉字对照且无整句规则，仅提供词典词级关键词提示（如长句仅列实词提示，绝不冒充完整句法译文）。",
+        "3. **`hanzi_parallel_unverified`**：原书本条自带对应汉字，列出原书汉字与西文词级提示/候选短语，但未经专家逐条校核汉西义项是否完全一致。",
+        "4. **`hanzi_spanish_mismatch_flagged`**：已检出原书汉字与西文义项明显不合的条目（如 `20_Angelica_Ms60` p.60 `Sombrero.` = 帽子 vs 原书汉字「帽匠」），显式标红待专业核定。",
+        "5. **`structural_only`**：页码、卷次、馆藏印章、纯罗马字注音例等非译文版式/书目行。",
+        "6. **`unknown`**：未命中词库或含未入库谓词的否定短句，诚实标注 `[未知/待专业核定]` 而不妄译。",
         "",
-        "## 三、全库 12 册覆盖统计",
+        "## 三、全库 12 册统计（提示覆盖率 ≠ 翻译准确率）",
         "",
-        f"- **覆盖总条目**：**{total_recs:,}** 条西文/拉丁语记录（100% 具白话中文说明，其中语义实词/汉字锚定覆盖率 **{sem_pct:.2f}%**）",
-        f"- **双语策展词库规模**：西班牙语 **{lex_stats['spanish_lemmas']:,}** 词根 + 拉丁语 **{lex_stats['latin_lemmas']:,}** 词根（去重合并 **{lex_stats['unique_single_lemmas']:,}** 单字词根 + **{lex_stats['multiword_phrases']:,}** 多词短语 + **{len(spanish_17c_expander.MANILA_SANGLEY_GLOSSARY)}** 马尼拉闽南借词）",
+        f"- **总记录数**：**{total_recs:,}** 条（唯一 `record_id`：**{total_unique:,}**，重复：**{total_dups}**）",
+        f"- **人工核定数（`human_verified_count`）**：**0**（全部为 `machine_unverified`）",
+        f"- **提示/对照覆盖率（`hint_coverage_pct_not_accuracy`）**：**{hint_pct:.2f}%**（仅表词级提示/候选短语/汉字对照覆盖比例，**非翻译准确率**）",
         "",
-        "| Book ID | 语种 | 西/拉条目数 | `hanzi_anchored` | `lexicon_exact` | `token_gloss` | `structural` | 语义覆盖率 | 文件大小 |",
-        "| --- | :---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |",
+        "| Book ID | 语种 | 记录数 | 唯一ID数 | `candidate_phrase_unverified` | `lexical_hint_only` | `hanzi_parallel_unverified` | `hanzi_spanish_mismatch_flagged` | `structural_only` | `unknown` | 提示覆盖率(非准确率) |",
+        "| --- | :---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |",
         *rows,
         "",
         "## 四、一键复现与验收命令",
         "",
         "```bash",
-        "python literature/tools/build_derived_glosses.py",
-        "python -m unittest -v tests/test_derived_glosses.py",
+        "python -X utf8 literature/tools/build_derived_glosses.py",
+        "python -X utf8 -m unittest -v tests/test_derived_glosses.py",
         "```",
         "",
     ]
@@ -1038,7 +1243,7 @@ def build_all(
 
 def main(argv: Optional[Sequence[str]] = None) -> int:
     parser = argparse.ArgumentParser(
-        description="Build physically isolated 17th-18th c. Spanish/Latin -> Plain-Chinese derived gloss layer."
+        description="Build physically isolated 17th-18th c. Spanish/Latin -> Plain-Chinese derived gloss layer (Schema v2.0.0)."
     )
     parser.add_argument(
         "--output-dir",
@@ -1054,12 +1259,14 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     args = parser.parse_args(argv)
     result = build_all(output_dir=args.output_dir, book_filter=args.books)
     for b in result["books"]:
-        cb = b["confidence_breakdown"]
+        tb = b["tier_breakdown"]
         print(
             f"[GLOSS] {b['book_id']:<22} recs={b['total_western_records']:>6} "
-            f"hz={cb['hanzi_anchored']:>5} ex={cb['lexicon_exact']:>5} "
-            f"tok={cb['token_gloss']:>5} str={cb['structural']:>5} "
-            f"sem={b['semantic_gloss_coverage_pct']:>6.2f}% size={b['output_bytes']:>9} B"
+            f"uniq={b['unique_record_ids']:>6} dup={b['duplicate_record_ids']} "
+            f"cand={tb['candidate_phrase_unverified']:>4} hint={tb['lexical_hint_only']:>5} "
+            f"hz={tb['hanzi_parallel_unverified']:>5} mis={tb['hanzi_spanish_mismatch_flagged']:>2} "
+            f"str={tb['structural_only']:>5} unk={tb['unknown']:>5} "
+            f"hint_cov={b['hint_coverage_pct_not_accuracy']:>6.2f}%"
         )
     print(f"[GLOSS] Manifest -> {result['manifest']}")
     print(f"[GLOSS] README   -> {result['readme']}")

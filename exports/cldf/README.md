@@ -1,6 +1,12 @@
 # CLDF 1.2 Export — `minnan-spanish-corpus` (1592–1838)
 
-This directory contains a deterministic, Frictionless CSVW / **CLDF 1.2 Wordlist** package derived read-only from the 19 sealed historical sources indexed in `corpus_index/corpus_manifest.json` and joined non-destructively with `docs/qa_cross_audit/wave8_overlay_patches.jsonl`.
+This directory contains a deterministic, Frictionless CSVW / **CLDF 1.2 Wordlist** package derived read-only from the 19 sealed historical sources indexed in `corpus_index/corpus_manifest.json` and joined non-destructively with exact-record-bound Wave 8 overlays (`docs/qa_cross_audit/wave8_overlay_patches.jsonl`).
+
+## Validation & Scope Boundaries (A19)
+
+- **Internal Python Validation Only (NOT yet `pycldf validate`)**: This CLDF 1.2 package has passed internal Python CSVW schema and referential-integrity unit tests (`tests/test_cldf_tei_export.py`), but **has NOT yet been validated with external `pycldf validate`**.
+- **Sibling TEI P5 Export Status**: The companion `exports/tei/` XML files are **XML well-formed (`ElementTree`) only and have NOT been validated against Relax NG `tei_all.rng`**; `01_DHS_Hispanico_Sinicum.xml` is **representative-folio indexed only** (not full-book TEI), and archival page image versions are not permanently bound.
+- **Exact-Record Overlay Binding (A02)**: Only `EXACT_UNIQUE_BOUND` Wave 8 patches (315 bound) are eligible for attachment; `AMBIGUOUS_UNBOUND` patches (24 refused) are strictly excluded (zero ambiguous overlays). Wave 8 patches are AI visual-crop annotations (`ai_visual_crop_unverified_by_human_expert`) and have not yet undergone final human-expert sign-off.
 
 ## Files
 
@@ -27,7 +33,7 @@ This directory contains a deterministic, Frictionless CSVW / **CLDF 1.2 Wordlist
 
 - `Form` **always** retains the sealed diplomatic raw-ink transcription verbatim.
 - `Overlay_Form` and `Overlay_Patch_ID` are populated only when a Wave 8 visually verified patch applies (`docs/qa_cross_audit/wave8_overlay_patches.jsonl`), leaving `Form` untouched.
-- `Verdict_Status` breakdown across `forms.csv`: `CORRECTED`: 121, `VERIFIED_ILLEGIBLE`: 3, `VERIFIED_VARIANT`: 38, `raw`: 90246.
+- `Verdict_Status` breakdown across `forms.csv`: `CORRECTED`: 115, `VERIFIED_ILLEGIBLE`: 3, `VERIFIED_VARIANT`: 31, `raw`: 90259.
 
 ## Regeneration Command
 

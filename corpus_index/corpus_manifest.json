@@ -7,9 +7,15 @@
   "total_source_files": 1130,
   "total_pages_indexed": 5753,
   "total_records_indexed": 107308,
+  "unique_record_ids": 107308,
+  "record_id_collisions": 0,
   "overlay_file": "docs/qa_cross_audit/wave8_overlay_patches.jsonl",
   "overlay_patch_count": 339,
-  "total_overlaid_records": 342,
+  "overlay_exact_unique_bound": 315,
+  "overlay_ambiguous_unbound": 24,
+  "overlay_attached_patches": 315,
+  "overlay_refused_patches": 24,
+  "total_overlaid_records": 314,
   "section_taxonomy_file": "docs/qa_cross_audit/section_type_taxonomy.json",
   "canonical_section_counts": {
     "FRONT_MATTER": 6532,
@@ -42,10 +48,14 @@
     "tailo_fuzzy_normalization": true,
     "derived_gloss_layer": {
       "manifest_file": "derived_layers/spanish_latin_zh_glosses/GLOSS_LAYER_MANIFEST.json",
-      "schema_version": "1.0.0",
+      "schema_version": "2.0.0",
       "books_covered": 12,
       "total_western_records": 52304,
-      "semantic_gloss_coverage_pct": 78.72
+      "verification_status": "machine_unverified",
+      "human_verified_count": 0,
+      "candidate_translation_count": 159,
+      "lexical_hint_count": 38764,
+      "hint_coverage_pct_not_accuracy": 77.32
     },
     "export_formats": [
       "xlsx",
@@ -106,7 +116,7 @@
       "file_count": 3,
       "pages_indexed": 122,
       "records_indexed": 1370,
-      "overlaid_records": 8,
+      "overlaid_records": 5,
       "canonical_section_counts": {
         "FRONT_MATTER": 1,
         "BODY_LEXICON": 0,
@@ -138,7 +148,7 @@
       "file_count": 1,
       "pages_indexed": 10,
       "records_indexed": 555,
-      "overlaid_records": 7,
+      "overlaid_records": 2,
       "canonical_section_counts": {
         "FRONT_MATTER": 3,
         "BODY_LEXICON": 0,
@@ -170,7 +180,7 @@
       "file_count": 3,
       "pages_indexed": 169,
       "records_indexed": 1077,
-      "overlaid_records": 18,
+      "overlaid_records": 15,
       "canonical_section_counts": {
         "FRONT_MATTER": 0,
         "BODY_LEXICON": 810,
@@ -202,7 +212,7 @@
       "file_count": 2,
       "pages_indexed": 178,
       "records_indexed": 1039,
-      "overlaid_records": 21,
+      "overlaid_records": 19,
       "canonical_section_counts": {
         "FRONT_MATTER": 0,
         "BODY_LEXICON": 884,
@@ -281,7 +291,7 @@
       "file_count": 1,
       "pages_indexed": 164,
       "records_indexed": 1748,
-      "overlaid_records": 22,
+      "overlaid_records": 20,
       "canonical_section_counts": {
         "FRONT_MATTER": 31,
         "BODY_LEXICON": 0,
@@ -379,7 +389,7 @@
       "file_count": 1,
       "pages_indexed": 677,
       "records_indexed": 6273,
-      "overlaid_records": 62,
+      "overlaid_records": 60,
       "canonical_section_counts": {
         "FRONT_MATTER": 384,
         "BODY_LEXICON": 0,
@@ -459,10 +469,10 @@
     },
     {
       "book_id": "B06_AUST_Tomo216",
-      "title": "Vocabulario Chino-Español del dialecto de Emuy (AUST Tomo 216)",
+      "title": "Vocabulario de la Lengua Española y China (AUST Libros Tomo 216, 20p sample; cf. Döhla 2025 VLEC Libros 216 [214 bis])",
       "year": 1650,
       "year_display": "17th-19th c.",
-      "language_scope": "Hokkien-Spanish",
+      "language_scope": "Spanish-Hokkien",
       "aliases": [
         "B06",
         "AUST_Tomo216"
@@ -476,7 +486,7 @@
       "file_count": 1,
       "pages_indexed": 20,
       "records_indexed": 2006,
-      "overlaid_records": 14,
+      "overlaid_records": 7,
       "canonical_section_counts": {
         "FRONT_MATTER": 16,
         "BODY_LEXICON": 1981,
@@ -572,7 +582,7 @@
       "file_count": 1,
       "pages_indexed": 251,
       "records_indexed": 14582,
-      "overlaid_records": 41,
+      "overlaid_records": 40,
       "canonical_section_counts": {
         "FRONT_MATTER": 0,
         "BODY_LEXICON": 7939,
@@ -604,7 +614,7 @@
       "file_count": 1,
       "pages_indexed": 612,
       "records_indexed": 7179,
-      "overlaid_records": 27,
+      "overlaid_records": 26,
       "canonical_section_counts": {
         "FRONT_MATTER": 6,
         "BODY_LEXICON": 7171,
@@ -636,7 +646,7 @@
       "file_count": 1,
       "pages_indexed": 147,
       "records_indexed": 7110,
-      "overlaid_records": 7,
+      "overlaid_records": 5,
       "canonical_section_counts": {
         "FRONT_MATTER": 63,
         "BODY_LEXICON": 0,

@@ -1,90 +1,108 @@
-# minnan-spanish-corpus · Early Minnan–Spanish Bilingual Historical Document Corpus
+# minnan-spanish-corpus · Early Minnan–Spanish Historical Corpus Workspace (1592–1838)
 
-> The Chinese README ([README.md](README.md)) is canonical. This is an active work-in-progress corpus: pipeline sealing and automated gate passage (`[PASS]`) verify structural integrity and orthographic rules, but do not substitute for full page-by-page philological collation. The 22 sources count registered PDF files (3,139 physical page positions across 9 document lines), not 22 independent books.
+> The Chinese README ([README.md](README.md)) is canonical.
 
 [简体中文](README.md) | [English](README.en.md) | [Español](README.es.md)
 
-This repository brings together legacy drafts, layered data and sealed blind-read records for 22 registered source PDFs concerning early Hokkien–Spanish language contact. It is intended for finding material, comparing readings and continuing collation. These outputs come from different stages of work and have not all undergone independent philological review.
+This repository organizes **19 archival/corpus units** (1592–1838) related to early Hokkien (Southern Min) and Late-Ming / Early-Qing Mandarin—dictionaries, grammars, catechisms, Chinese–Spanish translations, and Manila Sangley manuscripts—indexing **5,753 digital page positions / 107,308 unique-ID machine-readable records** (`0` ID collisions).
 
-**Docs**: [Historical Background](docs/HISTORICAL_BACKGROUND.md) · [Methodology](docs/METHODOLOGY.md) · [Significance](docs/SIGNIFICANCE.md) · [Data Schema](docs/DATA_SCHEMA.md) · [Project History](docs/PROJECT_HISTORY.md) · [Engineering Lessons](docs/LESSONS.md) · [Usage](docs/USAGE.en.md) · [Changelog](CHANGELOG.md)
+> **Corpus-Unit Scope Note (A21)**: The **19 archival/corpus units** are **not** 19 independent complete books. They include 3 partial public samples (`B05` 10 pp., `B06` 20 pp., `AUST Tomo 211` 10 pp.), Bayer's *Museum Sinicum* indexed as 2 volumes (`v1`/`v2`), Francisco Díaz's dictionary indexed as 2 manuscript copies (Leiden `Acad. 229` and Kraków/former-Berlin `Berol. Ms. sin. 13`, `SBB PPN3358707539`), the 14 HAB Wolfenbüttel manuscripts grouped as 1 unit, and `B03` (1593 *Doctrina Christiana*, transcribed from the 1951 UST photographic facsimile; authorship debated).
+
+**Important Boundaries Before Use**:
+- Diplomatic transcriptions are **AI vision-assisted working texts** paired with **339 localized visual-crop overlay patches** (`315` exact-unique-bound to `314` records; `24` ambiguous patches refused automatic attachment; all marked `ai_visual_crop_unverified_by_human_expert`). They **do not replace archival originals or human critical editions** (see [Scope & Limits](docs/SCOPE_AND_LIMITS.md)).
+- The derived gloss layer (`derived_layers/spanish_latin_zh_glosses/`, `52,304` unique records) provides **machine-unverified lexical hints only** (`human_verified_count=0`), NOT human-verified translations.
+- Open-format export boundaries (A19): **CLDF 1.2** (`exports/cldf/`, `90,408` forms) passes internal Python tests only and **has not yet been run through `pycldf validate`**; **TEI P5 XML** (`exports/tei/`, 20 files) is XML well-formed only and **has not yet been validated against Relax NG `tei_all.rng`**, with `01_DHS` exported as representative-folio indexed only and archival image versions not permanently bound.
+- Original 16th–19th c. texts are in the public domain, but modern facsimiles and library scans are copyright-restricted and **are NOT distributed in this repository**.
+- Working papers in `docs/papers/` and thematic datasets are **work-in-progress research drafts**, have **not** undergone external peer review, and are not published journal articles.
+
+**Independent Audit & Remediation Governance (2026-12-31)**:
+- [Independent Evidence Review (A01–A21, frozen original)](docs/papers/AUDIT_20261231_INDEPENDENT_EVIDENCE_REVIEW.md)
+- [A01–A21 Remediation Matrix](docs/papers/REMEDIATION_MATRIX_A01_A21_20261231.md)
+- [Human Expert Verification Queue](docs/papers/EXPERT_VERIFICATION_QUEUE_20261231.md)
+- [External Reference & Shelfmark Verification Ledger (158 entries)](docs/papers/REFERENCE_VERIFICATION_LEDGER_20261231.md)
 
 ---
 
-## 1. What Is Studied
+## 1. Repository Layout
 
-Between ca. 1590 and 1700, Dominican friars in Manila—working closely with Sangley Chinese interpreters and scribes—recorded the Zhangzhou-based dialect of Hokkien (Southern Min, *lengua Chio Chiu*) in Golden Age Spanish orthography to evangelize and communicate with the overseas Chinese community, leaving dictionaries, grammars, catechisms, apologetic treatises, translations, and secular manuscripts. The project organizes **22 registered source PDFs: 3,139 physical page positions across 9 document lines**. PDF page positions are not original folio numbers or a count of fully collated pages:
+Browse readable texts in **`reading_editions/`**; query sealed machine-readable JSONLs in **`literature/workspace_*/`** or via **`literature/tools/corpus_search.py`**.
 
-| Line | Work | Holding Institution & Shelfmark | PDF Pages |
-| --- | --- | --- | ---: |
-| 1 | *Dictionario Hispanico Sinicum* (Spanish–Chinese/Hokkien dictionary) | UST Archives, Manila (Libros 215, 2 PDFs) | 1,140 |
-| 2 | *Arte de la Lengua Chio Chiu* (Zhangzhou Hokkien grammar, ca. 1620) | CRAI Univ. of Barcelona, Ms. 1027 | 122 |
-| 3 | *Manila Chinese Manuscripts*, vols. 1–14 | HAB Wolfenbüttel, 91.2 Extrav. 01–14 | 461 |
-| 4 | *Beng Sim Po Cam* (*Espejo rico del claro corazón*, trans. Juan Cobo, O.P.) | Biblioteca Nacional de España, MSS/6040 | 315 |
-| 5 | *Apología de la verdadera religión* (*Shilu* 《無極天主正教真傳實錄》, 1593 woodblock) | Biblioteca Nacional de España, R/33396 | 164 |
-| 6 | Chinese–Spanish dictionary, Paris copy | Bibliothèque nationale de France, Chinois 9276 | 178 |
-| 7 | Chinese–Spanish dictionary, Rome copy | Biblioteca Angelica, Mss. Fondo Antico 60 | 169 |
-| 8 | *Xinkan Liaoshi Zhengjiao Bianlan* (bilingual catechism) | Österreichische Nationalbibliothek, Sin 282-A | 580 |
-| 9 | Zhangzhou catechism & *Arte Sangley* fragments | UST Archives, Manila, Tomo 211 | 10 |
+```text
+minnan-spanish-corpus/
+├── reading_editions/            # Human-readable Markdown editions for all 19 corpus units
+├── literature/
+│   ├── workspace_m1_dhs306/     # Sealed DHS pp. 835–1140 diplomatic base
+│   ├── workspace_m2_dhs834/     # Sealed DHS pp. 0030–0834 blind-read base & supplementary layer
+│   ├── workspace_p2_*/          # Core 8 units (Mingxin, Shilu, Bianlan, Angelica/BnF, UB 1027, HAB 14 vols, Tomo 211)
+│   ├── workspace_ext_*/         # Extended 10 units (B03 Doctrina, B02 Gewu, B05–B12) diplomatic JSONLs
+│   └── tools/                   # CLI search, local offline workbench, CLDF/TEI & paper export tools
+├── derived_layers/              # Isolated derived layer: 52,304 machine-unverified lexical hints (raw ink untouched)
+├── docs/
+│   ├── qa_cross_audit/          # Wave 8 overlay patches (315 exact-bound / 24 refused) & binding audit
+│   ├── comparative_editions/    # Parallel collations (COMP_01 Angelica×BnF, COMP_02 Díaz, COMP_03 Manila Trilogy)
+│   ├── empirical_audits/        # Quantitative audit working drafts (AUDIT_01–04)
+│   ├── thematic_databases/      # Derived thematic datasets (DB_01–04)
+│   ├── papers/                  # Five working papers, audit ledgers, claim_audits/, submission_packages/
+│   └── bibliography_indices/    # Reference indices & missing-book acquisition logs
+├── exports/                     # CLDF 1.2 (not pycldf-validated) & TEI P5 XML (not tei_all.rng-validated)
+├── corpus_index/                # Master index (corpus_manifest.json) & record_id migration map
+├── tests/                       # Automated regression tests (including A01–A21 checks)
+├── archive/                     # Historical handoffs and process archives
+└── architect_gatekeeper.py      # Immutable DHS structural integrity gatekeeper
+```
 
-## 2. Method (Summary)
+---
 
-Transcription and interpretation are separate tasks. The M2 blind-read protocol (v3.1, `WITHOUT_PRIOR_DRAFT`) requires reading 300 dpi page slices without consulting legacy drafts. Modern phonological expectations must not be used to rewrite historical spellings. Earlier reference-assisted drafts remain available, but are not retrospectively treated as independent blind readings.
+## 2. 19 Archival / Corpus Units (`reading_editions/` × Sealed JSONLs)
 
-For DHS, the four source columns contain Spanish headwords (`L`), Chinese characters (`H`), Hokkien romanization (`M`) and Mandarin readings (`R`). Historical phonological reconstructions and modern MOE Tâi-lô comparisons are stored separately from these observations. Deterministic conversion makes a procedure repeatable; it does not by itself establish the correct reading or historical sound value. The DHS layout is not a template for every source. See the [data schema](docs/DATA_SCHEMA.md) for the six stored layers (`layer_0` to `layer_5`).
+| # | Date | Corpus Unit | Holding Shelfmark & Scope Note | Pages | Reading Edition | Sealed Diplomatic Base |
+| :---: | :---: | --- | --- | ---: | --- | --- |
+| 01 | c. 1592 | *Beng Sim Po Cam* (*Mingxin Baojian*) | BNE MSS/6040 | 315 | [01_明心宝鉴.md](reading_editions/01_1592_明心宝鉴_Mingxin_Baojian.md) | [diplomatic_17_BNE_MSS6040.jsonl](literature/workspace_p2_cobo_mingxin/diplomatic_17_BNE_MSS6040.jsonl) |
+| 02 | 1593 | *Doctrina Christiana* (`B03`, 1951 UST facsimile) | BAV Riserva V.73 (authorship debated) | 62 | [02_B03_基督教教义.md](reading_editions/02_1593_B03_基督教教义_Doctrina_Christiana.md) | [B03_Doctrina_1593_full.jsonl](literature/workspace_ext_b03_doctrina1593/B03_Doctrina_1593_full.jsonl) |
+| 03 | 1593 | *Shilu* (*Apología de la verdadera religión*) | BNE R/33396 | 164 | [03_真传实录.md](reading_editions/03_1593_无极天主正教真传实录_Shilu.md) | [diplomatic_18_BNE_R33396.jsonl](literature/workspace_p2_cobo_shilu/diplomatic_18_BNE_R33396.jsonl) |
+| 04 | 1604 | *Dictionarium Sino-Hispanicum* (Rome copy) | Biblioteca Angelica, Ang. lat. 60 | 169 | [04_罗马安杰利卡辞典.md](reading_editions/04_1604_罗马安杰利卡辞典_Angelica_Ms60.md) | [workspace_p2_angelica60/](literature/workspace_p2_angelica60/) |
+| 05 | 1604 | *Dictionarium Sino-Hispanicum* (Paris copy) | BnF Chinois 9276 | 178 | [05_巴黎国家图书馆辞典.md](reading_editions/05_1604_巴黎国家图书馆辞典_BnF_Chinois9276.md) | [workspace_p2_bnf9276/](literature/workspace_p2_bnf9276/) |
+| 06 | 1606 | *Memorial de la vida christiana* (*Bianlan*) | ÖNB Sin 282-A (incl. 2 calibration pp.) | 559 | [06_正教便览.md](reading_editions/06_1606_新刊僚氏正教便览_Bianlan.md) | [diplomatic_21_ONB_Sin282A_131DA152.jsonl](literature/workspace_p2_onb_bianlan/diplomatic_21_ONB_Sin282A_131DA152.jsonl) |
+| 07 | 1607 | *Símbolo de la fe* (*Gewu Qiongli Bianlan*, `B02`) | ÖNB Sin 267-A (`101F7281`) | 677 | [07_B02_格物穷理便览.md](reading_editions/07_1607_B02_新刊格物穷理便览_Gewu.md) | [diplomatic_B02_ONB_101F7281_677p.jsonl](literature/workspace_ext_b02_gewu/diplomatic_B02_ONB_101F7281_677p.jsonl) |
+| 08 | c. 1620 | *Arte de la lengua chio chiu* (Barcelona MS) | UB CRAI Ms. 1027 | 122 | [08_巴塞罗那闽南语语法.md](reading_editions/08_1620_巴塞罗那闽南语语法_UB_Ms1027.md) | [workspace_p2_ub1027/](literature/workspace_p2_ub1027/) |
+| 09 | c. 1626–1646 | *Dictionario Hispánico Sinicum* (DHS) | AUST Libros Tomo 215 (older lit.: 1626–1642) | 1,103 | [09_西班牙华语辞典_DHS.md](reading_editions/09_1626_西班牙华语辞典_DHS.md) | [workspace_m2_dhs834/](literature/workspace_m2_dhs834/) |
+| 10 | c. 1600s | *Manila Chinese Manuscripts*, vols. 1–14 | HAB 91.2 Extrav 01–14 (14 vols = 1 unit) | 461 | [10_HAB唐人手稿14册.md](reading_editions/10_1600s_沃尔芬比特尔唐人手稿14册_HAB_14vols.md) | [workspace_p2_hab/](literature/workspace_p2_hab/) |
+| 11 | comp. 1643 | *Vocabulario de letra china* (Díaz, Leiden `B09`) | Leiden Acad. 229 (1 of 2 copies) | 251 | [11_B09_迪亚斯莱顿本.md](reading_editions/11_1643_B09_迪亚斯官话辞典_莱顿本_Diaz_Leiden.md) | [diplomatic_B09_Diaz_1643_Leiden_251p.jsonl](literature/workspace_ext_b09_diaz_leiden/diplomatic_B09_Diaz_1643_Leiden_251p.jsonl) |
+| 12 | late 17c copy | *Vocabulario de letra china* (Díaz, Kraków/Berlin `B09`) | Berol. Ms. sin. 13 (`SBB PPN3358707539`) | 612 | [12_B09_迪亚斯柏林本.md](reading_editions/12_1643_B09_迪亚斯官话辞典_柏林本_Diaz_SBB.md) | [diplomatic_B09_Diaz_1643_SBB_612p.jsonl](literature/workspace_ext_b09_diaz_sbb/diplomatic_B09_Diaz_1643_SBB_612p.jsonl) |
+| 13 | 1703 | *Arte de la lengua Mandarina* (Varo `B10`) | BSB `bsb00074389` (Canton 1703) | 147 | [13_B10_万济国官话语法.md](reading_editions/13_1703_B10_万济国官话语法_Varo_1703.md) | [diplomatic_B10_Varo_1703_147p.jsonl](literature/workspace_ext_b10_varo1703/diplomatic_B10_Varo_1703_147p.jsonl) |
+| 14 | c. 1716 | *Cathecismo / Arte Sangley* fragments | AUST Tomo 211 (10-page public sample) | 10 | [14_马尼拉闽南语语法残本.md](reading_editions/14_1716_马尼拉闽南语语法残本_AUST_Tomo211.md) | [workspace_p2_aust211/](literature/workspace_p2_aust211/) |
+| 15 | 17–19c | *Vocabulario Español–Chino* sample (`B05`, ES→NAN) | AUST Tomo 214 Bis (10-page sample; see A21) | 10 | [15_B05_厦门话西汉辞典样页.md](reading_editions/15_1700s_B05_厦门话西汉辞典样页_AUST_Tomo214Bis.md) | [diplomatic_B05_AUST_Tomo214Bis_10p.jsonl](literature/workspace_ext_b05_aust214bis/diplomatic_B05_AUST_Tomo214Bis_10p.jsonl) |
+| 16 | 17–19c | *Vocabulario Español–Chino N.º 1.º* (`B06`, ES→NAN) | AUST Tomo 216 (20-page sample; `Libros 216 [214 bis]` pending) | 20 | [16_B06_闽粤汉西辞典样页.md](reading_editions/16_1700s_B06_闽粤汉西辞典样页_AUST_Tomo216.md) | [diplomatic_B06_AUST_Tomo216_20p.jsonl](literature/workspace_ext_b06_aust216/diplomatic_B06_AUST_Tomo216_20p.jsonl) |
+| 17 | 1730 | *Museum Sinicum*, Vol. 1 (Bayer `B08`) | St. Petersburg 1730 v1 (1 of 2 vols) | 402 | [17_B08_拜尔博物志卷一.md](reading_editions/17_1730_B08_拜尔中国博物志_卷一_Bayer_v1.md) | [diplomatic_B08_Bayer_1730_v1_402p.jsonl](literature/workspace_ext_b08_bayer1730/diplomatic_B08_Bayer_1730_v1_402p.jsonl) |
+| 18 | 1730 | *Museum Sinicum*, Vol. 2 (Bayer `B08`) | St. Petersburg 1730 v2 (2 of 2 vols) | 410 | [18_B08_拜尔博物志卷二.md](reading_editions/18_1730_B08_拜尔中国博物志_卷二_Bayer_v2.md) | [diplomatic_B08_Bayer_1730_v2_410p.jsonl](literature/workspace_ext_b08_bayer1730/diplomatic_B08_Bayer_1730_v2_410p.jsonl) |
+| 19 | 1838 | *Vocabulary of the Hok-këen Dialect* (Dyer `B12`) | Malacca 1838 Print | 81 | [19_B12_戴尔漳州话词汇.md](reading_editions/19_1838_B12_戴尔漳州话词汇_Dyer_1838.md) | [diplomatic_B12_Dyer_1838_81p.jsonl](literature/workspace_ext_b12_dyer1838/diplomatic_B12_Dyer_1838_81p.jsonl) |
 
-SHA-256 hashes register sealed blind-read pages (`LOCKED_BEFORE_COLLATION`). The immutable `architect_gatekeeper.py` checks the orthographic, tone-code (`T00–T07 / T99`) and integrity conditions it implements, including `Counter`-based anti-template thresholds. Passing those checks does not replace collation. The [methodology](docs/METHODOLOGY.md) explains the procedure and its limits.
+---
 
-## 3. Why It Matters
-
-The documents offer material for comparing characters and early Zhangzhou-based Hokkien spellings, and for studying the Manila Sangley community, Chinese–Western translation and Catholic Chinese printing. Juan Cobo's *Beng Sim Po Cam*, for example, is the earliest known translation of a Chinese classic into a European language. Dictionaries and secular manuscripts record other settings of language use; their interpretation requires attention to each work's history and witnesses.
-
-The wider aim is to explore how computational and generative methods can support Minnan historical research. That means defining sources and questions, identifying patterns worth investigating, comparing evidence, testing explanations and leaving the final judgment to researchers. Transcription and collation provide the basis for this work, not a substitute for it. The [significance document](docs/SIGNIFICANCE.md) distinguishes existing outputs from the full research workflow still under development; the [historical background](docs/HISTORICAL_BACKGROUND.md) introduces the sources' setting.
-
-## 4. Repository Map
-
-| Path | Contents |
-| --- | --- |
-| `literature/workspace_m1_dhs306/` | Frozen M1 zone for dictionary pp. 835–1140 (5,762-entry master + 14 disambiguated batch packages; see scope note in [DATA_SCHEMA.md](docs/DATA_SCHEMA.md)) |
-| `literature/workspace_m2_dhs834/` | Sealed M2 blind-read pages (pp. 0030–0834 + 140 gap-fill pages in pp. 0845–1140), SHA-256 manifest, non-lexicographic page register, and collation queue |
-| `literature/baseline_all22_extracted/` | Legacy baseline drafts for all 22 sources (732 Markdown working files) |
-| `literature/evidence_ledger/` | Four separated evidence ledgers (unresolved glyphs, unproven phonology, uncertain glosses, pending operations; see [LEDGERS.md](docs/LEDGERS.md)) |
-| `literature/tools/` | Deterministic engines: tile slicing (`column_slicer.py`), 17c orthographic sanitization & phonology (`hokkien_17c_converter.py`), Spanish abbreviation expansion (`spanish_17c_expander.py`), and M2 pipeline (`zcode_m2_pipeline.py`) |
-| `architect_gatekeeper.py` | Immutable acceptance gate (anti-fabrication and anti-template verifier) |
-| `.zcode/workflow-drafts/` | Blind-read construction and audit workflow scripts |
-| `literature/source22_actual_mapping.json` | Inventory of all 22 source PDFs, SHA-256 anchors, and transfer metadata |
-
-> Source PDFs and scanned page tiles are **not** distributed in this repository for copyright reasons; all corpus coordinates reference original PDF page numbers.
-
-## 5. Getting Started
-
-For reading and citation, begin with the [usage guide](docs/USAGE.en.md) or the [Agent guide](docs/AGENT_GUIDE.md); no script execution is needed. The commands below are for maintainers. Slicing creates local files and requires lawful access to the source PDF and authorization for that work.
+## 3. Common Commands
 
 ```bash
-python architect_gatekeeper.py                              # verify integrity of all sealed data
-python literature/tools/zcode_m2_pipeline.py status         # check dictionary-line progress
-python literature/tools/zcode_m2_pipeline.py slice --start 845 --end 849   # rebuild tiles from local source PDF
+# 1. CLI search (Hanzi variant-aware, Tâi-lô lookup, optional unverified gloss hints)
+python literature/tools/corpus_search.py --hanzi 妈祖 --hanzi-fuzzy
+python literature/tools/corpus_search.py --tailo khit --year-range 1592-1650
+python literature/tools/corpus_search.py --gloss Dios --source 17_BNE_MSS6040 --with-gloss
+
+# 2. Rebuild index, CLDF/TEI exports, or paper submission packages
+python literature/tools/corpus_search.py --build
+python literature/tools/export_cldf_tei.py
+python literature/tools/export_papers_submission.py
+
+# 3. Run integrity gatekeeper & unit tests
+python architect_gatekeeper.py
+python -X utf8 -m unittest discover -s tests
 ```
 
-Schemas, the three-step transcription protocol, and the collation queue:
-**[docs/USAGE.en.md](docs/USAGE.en.md)** ([中文](docs/USAGE.md) / [Español](docs/USAGE.es.md)).
+More docs: [Usage](docs/USAGE.en.md) · [Data Schema](docs/DATA_SCHEMA.md) · [Methodology](docs/METHODOLOGY.md) · [Changelog](CHANGELOG.md).
 
-## 6. Current Status
+---
 
-Gap-fill complete (2026-11-12): M2 blind-read sealing now covers the full dictionary line — pp. 0030–0834 (797 lexicographic pages / 15,417 entries) plus the 140 gap-fill pages of pp. 0845–1140 (2,733 entries), totaling **937 sealed pages / 18,150 entries**; final gate PASS; 8 modern publisher pages excluded by registration. The project has entered **manual philological collation** (queue: 884 pages — 671 high / 213 medium — see `COLLATION_QUEUE.json`; a further 1,810 mechanical-defect findings were transferred to the collation line). For the full construction history and the forensic resolution of the 140-page gap mystery, see **[docs/PROJECT_HISTORY.md](docs/PROJECT_HISTORY.md)** and **[docs/LESSONS.md](docs/LESSONS.md)**.
+## 4. Principles, License & Citation
 
-## 7. Rights & License
-
-* Original transcriptions, code, and documentation in this repository: **[CC BY-NC-SA 4.0](LICENSE)** — attribution, **non-commercial**, share-alike.
-* Modern facsimile and photographic editions of the 22 documents remain the property of their holding libraries and publishers (collection facsimile © National Tsing Hua University Press) and are not redistributed here; the underlying 17th-century manuscript texts are in the public domain.
-
-## 8. Citation
-
-```bibtex
-@misc{minnan_spanish_corpus_2026,
-  title  = {minnan-spanish-corpus: blind-read corpus and tooling for 22 early Minnan--Spanish bilingual historical document sources},
-  author = {Minnan Historical Documents Working Group},
-  year   = {2026},
-  url    = {https://github.com/laubeing-droid/minnan-spanish-corpus},
-  note   = {CC BY-NC-SA 4.0; source scans excluded for copyright reasons}
-}
-```
+- **Diplomatic separation**: Sealed raw-ink JSONLs are never mutated; localized patches reside in [`docs/qa_cross_audit/wave8_overlay_patches.jsonl`](docs/qa_cross_audit/wave8_overlay_patches.jsonl) (`315` exact-bound / `24` refused; see [`OVERLAY_BINDING_AUDIT_20261231.md`](docs/qa_cross_audit/OVERLAY_BINDING_AUDIT_20261231.md)).
+- **Explicit lacunae**: Illegible ink is marked `□` without speculative filling (e.g., `B03`'s 7 facsimile-visible lacunae on `f.11v`/`f.30v` are queued in [`B03_VATICAN_SPOT_CHECK_LIST.md`](literature/workspace_ext_b03_doctrina1593/B03_VATICAN_SPOT_CHECK_LIST.md)).
+- **License & Citation**: Original transcriptions, code, and docs are licensed under **[CC BY-NC-SA 4.0](LICENSE)**; modern facsimiles remain with their rights holders and are not redistributed here. See [`CITATION.cff`](CITATION.cff), [`.zenodo.json`](.zenodo.json), and [`exports/cldf/sources.bib`](exports/cldf/sources.bib).

@@ -6,7 +6,7 @@
 
 ## 摘要
 
-羅馬安吉利卡圖書館藏《華語–西班牙語辭典》（*Dictionarium Sino-Hispanicum*, Ang. lat. 60，1604 年攜返羅馬，169 物理頁，1,077 條）與巴黎法國國家圖書館平行本（BnF Chinois 9276，178 物理頁，1,039 條），是現存最早記錄早期馬尼拉閩南語的西文手稿辭典姊妹見證。由於巴黎本在傳抄時系統性刪去漢字，學界長期難以將其納入精確的歷史音韻與詞彙比較。本文採用非破壞性外交底本結合兩輪高解析度原墨複核之校勘架構，對二本執行全卷 1:1 計算對齊，並置入 c. 1600–1838 年七大獨立早期閩南語辭書體系（17,896 條規範詞頭）與 1592–1838 年歷史句法語料中考察。對齊結果產出 1,080 校勘行，成功配對 1,036 組，以層級隔離的外部索引模式（stand-off semantic anchor）為巴黎本 99.71%（1,036/1,039）原始條目建立漢字對照，並證實巴黎本經兩輪原墨複核後實際零新增獨立詞目，兩本真實原墨歧異僅餘 13 組（1.25%）。譜系考辨方面，巴黎本於羅馬本訛作 *Qhú lu.*（「乞尔」，羅馬 p.80 r3）處保存正確入聲韻尾 *Qhít lu.*（巴黎 p.90 r3），且於羅馬 p.78 r9 墨團塗銷處留存 *Bo quig.*；依校勘學分離性錯誤（*Trennfehler*）原則，不諳閩南語的歐洲抄手無從由訛形反推入聲正解，故可排除巴黎本直抄羅馬現本之舊說，確立二本平行出自現佚共同祖本 $\omega$ 之雙枝譜系。正字法與音韻計量顯示，1604 年文本處於耶穌會早期記音階段：日母與從母文讀合流作 *tz-*（31 行，15 詞形），同書日母核心診斷字已呈 *tz-*（16）與口語邊音 *l-*（16）對半之文白分層；*x-* 僅 11 行（4 詞形），其中記 /s/ 的 8 詞例實屬單一高頻詞素「相」（*Xío*）反覆出現，而補錄頁（p.147）改以 *x-* 記喉擦音 /h/（魚 *xu*、火 *xue*）。將羅馬、巴黎二本合併為單一系統發育節點後，1604 雙生本詞頭有 66.20%（662/1,000）與其餘六大獨立文獻重疊，涵蓋全庫六體系核心詞 2/2（100.0%）與五體系核心詞 22/26（84.62%），同時保存早於 1620 年《漳州話語法》十餘年的「做年」「伊」「共」「度／乞」口語虛詞及馬尼拉澗內（*Parian*）多語親屬、商貿與訴訟語彙，為釐清該辭典「宿霧著錄」與「馬尼拉語層」之間的歷史成書脈絡提供直接內證。
+羅馬安吉利卡圖書館藏《華語–西班牙語辭典》（*Dictionarium Sino-Hispanicum*, Ang. lat. 60，1604 年攜返羅馬，169 物理頁，1,077 條）與巴黎法國國家圖書館平行本（BnF Chinois 9276，178 物理頁，1,039 條），是現存最早記錄早期馬尼拉閩南語的西文手稿辭典姊妹見證。由於巴黎本在傳抄時系統性刪去漢字，學界長期難以將其納入精確的歷史音韻與詞彙比較。本文採用非破壞性外交底本結合兩輪 AI 輔助高解析度原墨裁片覆層（尚待人類專家原墨終核）之校勘架構，對二本執行全卷 1:1 計算對齊，並置入 c. 1600–1838 年七組去重複早期閩南語辭書語料單元（17,896 條規範詞頭）與 1592–1838 年歷史句法語料中考察。對齊統一重建版（`COMP_01` Round-2）產出 1,080 校勘行，包含 1,036 組嚴格 1:1 配對（佔巴黎本原始條目 99.71%）及 3 條顯式 `1:N` 拆行／錯欄續行，以層級隔離的外部索引模式（stand-off semantic anchor）為巴黎本 100.00%（1,039/1,039）原始條目建立漢字對照，並證實巴黎本未新增獨立於羅馬本之外的詞目。在嚴格唯一鍵綁定規則下，雙生本合計掛載 34 條精確綁定覆層（另有 2 條因原始舊值空白拒絕自動掛載），1,036 組嚴格配對中歸為高一致對者 1,021 組（98.55%）、低閾值篩選歧異 15 組（1.45%）；本文特別指出，15 組低閾值歧異僅屬自動篩選子集而非全卷真實原墨歧異總數，高一致對內部仍有 241 組（23.60%）存在規範化後記音或釋義差異（含關鍵譜系見證 `C01-0676` 與 `C01-0526`）。譜系考辨方面，在機讀轉錄與裁片檢視中，巴黎本於羅馬本訛作 *Qhú lu.*（「乞尔」，羅馬 p.80 r3）處保存符合閩南語古入聲之 *Qhít lu.*（巴黎 p.90 r3），且於羅馬 p.78 r9 墨團塗銷處留存 *Bo quig.*；雖然不能完全排除懂閩南語之中間校抄者介入或參照羅馬同書他處 4 處 `Qhit`/`qhít` 條目補正之替代模型，但在現有證據下，二本平行出自現佚共同祖本 $\omega$ 仍為較簡約的工作譜系假說（待原墨實物與人類古文字專家核定）。正字法與音韻計量顯示，1604 年文本處於耶穌會早期記音階段：日母與從母文讀合流作 *tz-*（31 行，15 詞形），同書日母核心診斷字已呈 *tz-*（16）與口語邊音 *l-*（16）對半之文白分層；*x-* 僅 11 行（4 詞形），其中記 /s/ 的 8 詞例實屬單一高頻詞素「相」（*Xío*）反覆出現，而補錄頁（p.147）改以 *x-* 記喉擦音 /h/（魚 *xu*、火 *xue*）。將羅馬、巴黎二本合併為單一系統發育節點後，1604 雙生本詞頭有 66.20%（662/1,000）與其餘六組獨立文獻重疊，涵蓋全庫六體系核心詞 2/2（100.0%）與五體系核心詞 22/26（84.62%），同時保存早於 1620 年《漳州話語法》十餘年的「做年」「伊」「共」「度／乞」口語虛詞及馬尼拉澗內（*Parian*）多語親屬、商貿與訴訟語彙，為釐清該辭典「宿霧著錄」與「馬尼拉語層」之間的歷史成書脈絡提供重要內證線索。
 
 **關鍵詞**：《華語–西班牙語辭典》；安吉利卡圖書館 Ms. 60；法國國家圖書館 Chinois 9276；平行文本錨定；分離性錯誤；早期馬尼拉閩南語；傳教士辭書學
 
@@ -14,7 +14,7 @@
 
 ## Abstract
 
-The twin manuscripts of Pedro Chirino's *Dictionarium Sino-Hispanicum*, preserved in Rome (Biblioteca Angelica Ang. lat. 60, brought to Rome in 1604; 169 physical pages, 1,077 entries with Chinese characters) and Paris (Bibliothèque nationale de France Chinois 9276; 178 physical pages, 1,039 entries systematically stripped of Chinese characters), represent the earliest surviving European–Hokkien bilingual manuscript lexicon. Because the Paris copy omits sinographs, it has remained largely peripheral to quantitative phonological and lexical studies. Applying a non-destructive diplomatic transcription model coupled with two stages of high-resolution ink verification, this study performs a full 1:1 computational collation of the two witnesses and evaluates them within a seven-system diachronic Hokkien lexical database spanning c. 1600–1838 (17,896 canonical headwords) alongside a 1592–1838 historical syntax corpus. Alignment produces 1,080 collation rows and 1,036 matched pairs, linking Rome sinographs as a stand-off indexical layer to 99.71% (1,036/1,039) of raw Paris entries while demonstrating that Paris introduces zero independent lexical headwords; after second-stage ink verification removes eight transcription artifacts, only 13 genuine manuscript divergences (1.25%) remain. Stemmatically, although irreversible cursive misreadings (*tío* > *ho*, *m̃* > *ni/sín*, *Sec.* > *See*, *hoo,* > *koco*) confirm that the Paris scribe lacked knowledge of Chinese characters and Hokkien phonology, Paris preserves the historically accurate checked coda *Qhít lu.* ("give to you", p.90 r3) where Rome errs with *Qhú lu.* (p.80 r3), as well as intact *Bo quig.* where Rome p.78 r9 is obliterated in dark ink. Under the Lachmannian principle of separative errors (*Trennfehler*), a scribe ignorant of Hokkien could not reconstruct *Qhít* from *Qhú*; direct unidirectional copying from Rome is therefore refuted in favor of parallel descent from a lost shared archetype $\omega$. Orthographic analysis further distinguishes missionary-order conventions from linear sound change: the 1604 Jesuit notation employs *tz-* (31 rows, 15 types) for literary Middle Chinese *ri*-initial and merged *cong*-initial [dz] alongside an even colloquial *l-* stratum (*tz-* 16 vs. *l-* 16), whereas *x-* occurs in only 11 rows (4 types), with all eight /s/ tokens repeating the single morpheme *Xío* (相) and supplemental folio p.147 shifting to *x-* for /h/ (*xu* 魚, *xue* 火). Collapsing the twin manuscripts into a single phylogenetic node eliminates sister-copy double-counting: 66.20% (662/1,000) of Rome headwords (66.23%, 661/998 for anchored Paris) overlap with at least one of the six non-sister Hokkien corpora, capturing 2/2 (100.0%) of six-system core vocabulary and 22/26 (84.62%) of five-system core vocabulary. Finally, internal Manila *Parian* terminology and Luzon Tagalog kinship glosses (*Caca*, *Bonso*) qualify the traditional Cebu compilation narrative and support a multi-layered Manila–Cebu textual formation.
+The twin manuscripts of Pedro Chirino's *Dictionarium Sino-Hispanicum*, preserved in Rome (Biblioteca Angelica Ang. lat. 60, brought to Rome in 1604; 169 physical pages, 1,077 entries with Chinese characters) and Paris (Bibliothèque nationale de France Chinois 9276; 178 physical pages, 1,039 entries systematically stripped of Chinese characters), represent the earliest surviving European–Hokkien bilingual manuscript lexicon. Because the Paris copy omits sinographs, it has remained largely peripheral to quantitative phonological and lexical studies. Applying a non-destructive diplomatic transcription model coupled with an AI-assisted visual-crop overlay layer (unverified by human paleographers), this working study performs a full computational collation of the two witnesses and evaluates them within a seven-unit diachronic Hokkien lexical database spanning c. 1600–1838 (17,896 canonical headwords) alongside a 1592–1838 historical syntax corpus. The unified Round-2 collation (`COMP_01`) produces 1,080 rows: 1,036 strict 1:1 matched pairs (99.71% of 1,039 raw Paris entries) plus 3 explicit 1:N line-split or OCR-column-split continuations, anchoring 100.00% (1,039/1,039) of raw Paris entries to Rome sinographs as a stand-off indexical layer while demonstrating zero independent Paris-only lexical headwords. Under strict unique-key binding, 34 exact-bound overlays are applied and 2 ambiguous patches with empty old text are refused, yielding 1,021 high-agreement pairs (98.55%) and 15 low-threshold screening divergences (1.45%). Crucially, those 15 low-threshold cases are only a screening subset, not the total count of manuscript divergences: 241 of the 1,021 high-agreement pairs (23.60%) still exhibit non-identical normalized strings, including the key stemmatic witnesses `C01-0676` (*Qhú lu.* vs. *Qhít lu.*) and `C01-0526` (*Sombrero.* vs. *Sonbrerero.*). Stemmatically, while cursive misreadings (*tío* > *ho*, *m̃* > *ni/sín*, *Sec.* > *See*, *hoo,* > *koco*) indicate that the actual copying hand lacked proficiency in Hanzi and Hokkien (distinct from commissioning or later European annotation), Paris preserves the checked coda *Qhít lu.* ("give to you", p.90 r3) where Rome has *Qhú lu.* (p.80 r3) and *Bo quig.* where Rome p.78 r9 is obliterated. Although alternative transmission scenarios cannot be logically excluded (such as a Hokkien-literate intermediate corrector or cross-referencing four Rome-internal *Qhit*/*qhít* attestations), parallel descent from a lost shared archetype $\omega$ stands as a parsimonious working stemmatic hypothesis pending specialist ink verification. Orthographic analysis further distinguishes missionary-order conventions from linear sound change: the 1604 Jesuit notation employs *tz-* (31 rows, 15 types) for literary Middle Chinese *ri*-initial and merged *cong*-initial [dz] alongside an even colloquial *l-* stratum (*tz-* 16 vs. *l-* 16), whereas *x-* occurs in only 11 rows (4 types), with all eight /s/ tokens repeating the single morpheme *Xío* (相) and supplemental folio p.147 shifting to *x-* for /h/ (*xu* 魚, *xue* 火). Collapsing the twin manuscripts into a single phylogenetic node eliminates sister-copy double-counting: 66.20% (662/1,000) of Rome headwords (66.23%, 661/998 for anchored Paris) overlap with at least one of the six non-sister Hokkien corpus units, capturing 2/2 (100.0%) of six-system core vocabulary and 22/26 (84.62%) of five-system core vocabulary. Finally, internal Manila *Parian* terminology and Luzon Tagalog kinship glosses (*Caca*, *Bonso*) qualify the traditional Cebu compilation narrative and support a working hypothesis of multi-layered Manila–Cebu textual formation.
 
 **Keywords**: *Dictionarium Sino-Hispanicum*; Biblioteca Angelica Ms. 60; BnF Chinois 9276; stand-off anchoring; separative error; Early Manila Hokkien; missionary lexicography
 
@@ -28,7 +28,7 @@ The twin manuscripts of Pedro Chirino's *Dictionarium Sino-Hispanicum*, preserve
 
 就檔案著錄而言，羅馬安吉利卡圖書館創館人安傑洛・洛卡（Angelo Rocca, 1545–1620）於 1608 年刊行的館藏書目已載錄「*dictionario Sinohispanico manuscripto*」（Rocca 1608: 86；Sciarra 2022: 259–260），即今羅馬安吉利卡圖書館拉丁手稿部所藏 Ang. lat. 60（封底舊籤作 Mss. Fondo Antico 60，舊架號 A - 6 - 19；Narducci 1893: 21–22；本文簡稱「羅馬本」或 Ang. 60，共 169 物理頁）。另一方面，巴黎法國國家圖書館東方手稿部藏有一部逐條平行的無漢字抄本 Chinois 9276（RELiCTA 著錄號 19952；本文簡稱「巴黎本」或 BnF 9276，共 178 物理頁）。學界業已釐清，這對閩南語手稿與道明會士狄奧（Francisco Díaz, O.P.）於 1640–1642 年在巴丹編纂的官話辭典分屬不同修會、方言與年代，不可混為一談（van der Loon 1967: 96；高田時雄 2009）。
 
-然而，既有研究對這對雙生手稿的考察仍留有若干關鍵未竟之處。龍彼得（van der Loon 1967: 98）最先在《亞洲大觀》中實錄巴黎本正文 83 頁、無漢字，並舉 *no*「二」、*pee*「八」為例，但未逐行對校羅馬本，無法系統揭示兩本異同。Masini（2000: 62–63）從羅馬本漢字書體的微觀變化，推斷手稿背後至少有兩位華人書手參與。高田時雄（2009: 663–671）詳考奇里諾 1595–1599 年在宿霧習華語之經過與 1604 年攜稿獻呈洛卡的史實，同時對比羅馬、巴黎二本之刪字現象與若干拼寫特徵。Klöter（2011: 56–66; 2024: 21–36）與 Klöter & Döhla（2023: 153–158）進一步將奇里諾辭典置於十七世紀菲律賓閩南語三大辭書體系中定位：馬尼拉聖多瑪斯大學檔案館藏《西班牙–華語辭典》（*Dictionario Hispanico Sinicum*，簡稱 DHS，c. 1626–1642）採西班牙語文學家內布里哈（Antonio de Nebrija）的西語字母序架構；大英圖書館藏《漳州話詞彙》（*Bocabulario de lengua sangleya*, BL Add. 25317, c. 1617）偏向卡萊皮諾（Ambrogio Calepino）式詞彙論述與例句體（Lee, Klöter & Chen 2023: ix–x；Döhla 2024/2025）；唯獨奇里諾辭典承襲明代閩南本土蒙學「雜字」類書格式，以「漢字、羅馬字記音、西班牙語釋義」三層格網編排，後半部再綴以生活、商貿與詞訟口語短句。近年國立清華大學出版社推出羅馬本全彩影印本並附雅保多（Ubaldo Iaccarino）詳盡導讀（李毓中等 2022: 3–24），洪惟仁（2014/2015）、連金發（Lien 2023, 2024）、楊素梅（2025）與鄭縈、連金發、李毓中（2025）亦分別就其方言底層、西語咝音演變及雜字體例展開專題研討，吳潔（2021）則以博士論文對稍晚的 DHS 音系作出全面描寫。
+然而，既有研究對這對雙生手稿的考察仍留有若干關鍵未竟之處。龍彼得（van der Loon 1967: 98）最先在《亞洲大觀》中實錄巴黎本正文 83 頁、無漢字，並舉 *no*「二」、*pee*「八」為例，但未逐行對校羅馬本，無法系統揭示兩本異同。Masini（2000: 62–63）從羅馬本漢字書體的微觀變化，推斷手稿背後至少有兩位華人書手參與。高田時雄（2009: 663–671）詳考奇里諾 1595–1599 年在宿霧習華語之經過與 1604 年攜稿獻呈洛卡的史實，同時對比羅馬、巴黎二本之刪字現象與若干拼寫特徵。Klöter（2011: 56–66; 2024: 21–36）與 Klöter & Döhla（2023: 153–158）進一步將奇里諾辭典置於十七世紀菲律賓閩南語三大辭書體系中定位：馬尼拉聖多瑪斯大學檔案館藏《西班牙–華語辭典》（*Dictionario Hispanico Sinicum*，簡稱 DHS，c. 1626–1646，舊說 c. 1626–1642；參 Döhla 2024/2025）採西班牙語文學家內布里哈（Antonio de Nebrija）的西語字母序架構；大英圖書館藏《漳州話詞彙》（*Bocabulario de lengua sangleya*, BL Add. 25317, c. 1617）偏向卡萊皮諾（Ambrogio Calepino）式詞彙論述與例句體（Lee, Klöter & Chen 2023: ix–x；Döhla 2024/2025）；唯獨奇里諾辭典承襲明代閩南本土蒙學「雜字」類書格式，以「漢字、羅馬字記音、西班牙語釋義」三層格網編排，後半部再綴以生活、商貿與詞訟口語短句。近年國立清華大學出版社推出羅馬本全彩影印本並附雅保多（Ubaldo Iaccarino）詳盡導讀（李毓中等 2022: 3–24），洪惟仁（2014/2015）、連金發（Lien 2023, 2024）、楊素梅（2025）與鄭縈、連金發、李毓中（2025）亦分別就其方言底層、西語咝音演變及雜字體例展開專題研討，吳潔（2021）則以博士論文對稍晚的 DHS 音系作出全面描寫。
 
 上述成果多聚焦於羅馬本單本，對巴黎本的系統性全卷校勘、兩本的嚴格譜系檢定以及 1604 文本在跨世紀閩南語辭書群中的去重複量化定位，迄未完成。成書地理歸屬亦存明顯張力：依據奇里諾《菲律賓群島紀事》（Chirino 1604: 59–60）自述，學界慣稱該辭典係其於 1595–1599 年在宿霧（Cebú）藉華人教師之助編纂（高田時雄 2009；雅保多 2022）。但檢視手稿內部語料卻可見，卷首水部明載馬尼拉華人聚落「澗」（*Can. Casas sobre agua. Parian.*），後半部詳錄馬尼拉殖民海關稅制（「報餉」「漏餉」「抽分」*Alcavala*）與西班牙法庭訴訟，且親屬稱謂釋義反覆援引呂宋他加祿語（Tagalog）稱謂 *Caca*（兄）與 *Bonso*（幼弟），而非宿霧地區通行的米沙鄢語（宿霧語幼弟作 *kinamanghuran*）。這組外證著錄與文本內證之間的落差，提示奇里諾手稿未必是在宿霧從零獨立編創，更可能歷經「明代閩南華人雜字底本、馬尼拉雙語工作簿添注、奇里諾在菲期間（含馬尼拉與宿霧）取得增補並攜返羅馬」的多層沉積，其中明代閩南華人編者與雙語協作者在部類編排、字形取捨與訓讀對譯上扮演了不可忽視的主體角色（參第四節詳論）。
 
@@ -42,7 +42,7 @@ The twin manuscripts of Pedro Chirino's *Dictionarium Sino-Hispanicum*, preserve
 
 在計算檢索層面，巴黎本缺乏漢字確實引發三重實務困境：其一，1604 年拼寫尚未建立聲調符號，且喉塞入聲（*-ʔ*）零寫韻尾，使 *Bei.*（買／賣）、*Chin.*（秤／升／盡）、*Cau.*（猴／狗／九）、*Thou.*（土／兔／度）脫離漢字後難以歸併；其二，當巴黎本出現 *Cuí ene.*、*Lau sua*、*koco*、*lvan* 等異常拼形時，若無漢字對照，極易將抄手筆誤誤判為方言變體；其三，跨世紀歷時語料庫需要統一漢字詞頭，無字本無法直接與他書對接。
 
-然而，從西方古典校勘學（Lachmannian stemmatology）與新文獻學（New Philology）視角檢視，將見證甲（羅馬本）的文字符號系統直接投射至見證乙（巴黎本），潛藏製造「混染合成文本」（*contaminatio*）與抹除乙本獨立語義漂移的風險。例如羅馬本 *Preguntale.*（「問伊」，p.82 r7）在巴黎本變作 *Pregunto te.*（p.92 r7），羅馬本 *no gastes tp̃õ*（「莫挨延」，p.152 r4）在巴黎本變作 *no gaſto tp̃õ*（p.164 r4），羅馬本 *Qhú lu.*（p.80 r3）在巴黎本作 *Qhít lu.*（p.90 r3）。為此，本文確立「層級隔離與語義漂移標記原則」（stand-off semantic anchoring with drift flags），借鑑 TEI 文本編碼標準之 `<app>` / `<rdg>` 離線標記架構（Scholger et al. 2025）：羅馬本漢字僅作為外部關聯索引層，絕非巴黎本之「復原原文」；巴黎本所有原墨記音與釋義異文悉數獨立保存，凡發生語法、詞彙或語義實質位移之條目均標注漂移旗標；且在跨書詞頻計量中，二本合併為單一系統發育節點，杜絕姊妹本重複計數。
+然而，從西方古典校勘學（Lachmannian stemmatology）與新文獻學（New Philology）視角檢視，將見證甲（羅馬本）的文字符號系統直接投射至見證乙（巴黎本），潛藏製造「混染合成文本」（*contaminatio*）與抹除乙本獨立語義漂移的風險。例如羅馬本 *Preguntale.*（「問伊」，p.82 r7）在巴黎本變作 *Pregunto te.*（p.92 r7），羅馬本 *no gastes tp̃õ*（「莫挨延」，p.152 r4）在巴黎本變作 *no gaſto tp̃õ*（p.164 r4），羅馬本 *Qhú lu.*（p.80 r3）在巴黎本作 *Qhít lu.*（p.90 r3）。為此，本文確立「層級隔離與語義漂移標記原則」（stand-off semantic anchoring with drift flags），在概念上借鑑 TEI 文本編碼標準之 `<app>` / `<rdg>` 離線標記架構（Scholger et al. 2025a, 2025b；注意本文資料尚未執行正式 TEI 模式驗證）：羅馬本漢字僅作為外部關聯索引層，絕非巴黎本之「復原原文」；巴黎本所有原墨記音與釋義異文悉數獨立保存，凡發生語法、詞彙或語義實質位移之條目均標注漂移旗標；且在跨書詞頻計量中，二本合併為單一系統發育節點，杜絕姊妹本重複計數。
 
 本文以下分四部分展開：第二節交代全本 1:1 計算對齊的形式化規格、兩輪高解析度原墨複核結果及獨有項解剖；第三節以分離性錯誤重塑共同祖本 $\omega$ 雙枝譜系，並對雙本古文字學差異、跨修會 *tz-*/*x-*/*j-* 正字法體系與巴黎本歐洲校訂批注層作計量與假設檢驗；第四節在去重複七大獨立文獻座標中重新評估 1604 雙生本的歷時地位，並以對校與核墨所獲新知剖析早期口語虛詞與馬尼拉多語社會史詞彙；第五節總結發現、研究限制與跨資料庫接軌方向。
 
@@ -59,103 +59,107 @@ The twin manuscripts of Pedro Chirino's *Dictionarium Sino-Hispanicum*, preserve
 
 針對兩本全數 1,077 與 1,039 條原始轉錄條目，本研究設計全局 1:1 序列對齊模型，其形式化規格如下：
 
-- **輸入正規化**：對每條羅馬字記音 $r$ 與西語釋義 $g$ 執行大小寫摺疊、變音附標剝離與標點濾除，得標準化字串 $\tilde{r}$、$\tilde{g}$，並以序列匹配相似度函數 $S(a, b) = \frac{2M}{|a|+|b|} \in [0,1]$（即最長公共連續子序列相似度）度量兩條目之記音相似度 $S_{\text{rom}}$ 與釋義相似度 $S_{\text{gloss}}$。
+- **輸入正規化與相似度演算法**：對每條羅馬字記音 $r$ 與西語釋義 $g$ 執行 Unicode NFD 分解、變音附標（Mn 類別）剝離、大小寫摺疊與標點濾除，得標準化字串 $\tilde{r}$、$\tilde{g}$。兩字串之相似度採用 Python 標準庫 `difflib.SequenceMatcher(None, norm_a, norm_b).ratio()` 計算，其精確公式為 $S(a, b) = \frac{2M}{|a|+|b|} \in [0,1]$，其中 $M$ 為 `get_matching_blocks()` 返回之**所有非重疊匹配塊（all non-overlapping matching blocks）長度總和**（並非「最長公共連續子序列」長度），據此分別算得記音相似度 $S_{\text{rom}}$ 與釋義相似度 $S_{\text{gloss}}$。
 - **動態規劃目標函數與空位罰分**：將羅馬本序列 $A = (a_1, \dots, a_{1077})$ 與巴黎本序列 $B = (b_1, \dots, b_{1039})$ 依主題分塊執行 Needleman–Wunsch 全局序列比對。配對得分結合記音相似度、釋義相似度與相對版位距離罰項；對羅馬本空白記音純漢字格設置專屬低空位罰分，使其自動導向單獨出列而不強行吸附鄰近巴黎條目。
-- **四類配對狀態之精確截斷閾值**：在 1,036 組配對中，依實證分佈界定精確判別閾值：若 $S_{\text{rom}} \ge 0.72$ 且（$S_{\text{gloss}} \ge 0.65$ 或雙本釋義皆空），歸為「高一致對」；若 $S_{\text{rom}} < 0.72$ 且釋義達標或為空，歸為「記音歧異對」；若 $S_{\text{rom}} \ge 0.72$ 且 $S_{\text{gloss}} < 0.65$，歸為「釋義歧異對」；若兩項均低於閾值，歸為「雙重歧異對」。
-- **非單調置換獨立檢驗**：為避免因動態規劃本身具單調約束而造成「跨頁倒序為 0」之循環論證，研究額外對所有未配對之有音條目（2 條羅馬獨有、3 條初版巴黎獨有）以及全部 21 組低相似度配對執行無位置限制的全卷交叉檢索。結果確認：全卷無任何跨頁置換或重新按字母排序的詞條，所有 1,036 組配對在羅馬與巴黎序號上均為零逆序（inversions = 0），從而獨立證實二本次序嚴格單調平行。
+- **四類配對狀態之精確截斷閾值與篩選邊界**：在 1,036 組嚴格 1:1 配對中，依實證分佈界定自動分類閾值：若 $S_{\text{rom}} \ge 0.72$ 且（$S_{\text{gloss}} \ge 0.65$ 或雙本釋義皆空），歸為「高一致對」（`MATCHED_HIGH_AGREEMENT`）；若 $S_{\text{rom}} < 0.72$ 且釋義達標或為空，歸為「低閾值記音歧異對」（`MATCHED_ROM_DIVERGENCE`）；若 $S_{\text{rom}} \ge 0.72$ 且 $S_{\text{gloss}} < 0.65$，歸為「低閾值釋義歧異對」（`MATCHED_GLOSS_DIVERGENCE`）；若兩項均低於閾值，歸為「低閾值雙重歧異對」（`MATCHED_BOTH_DIVERGENCE`）。必須嚴正聲明：上述閾值僅構成自動篩選子集，**15 組低閾值歧異絕不等同於全卷真實原墨歧異總數**。在統一重建版 1,021 組「高一致對」內部，仍有 **241 組（23.60%）** 規範化後的記音或釋義字串並非完全相同（標記為 `ink_divergence_within_high_agreement = true`），其中即包含對譜系考辨至為關鍵的兩組條目：`C01-0676`「乞尔」（羅馬 `Qhú lu.` 對巴黎 `Qhít lu.`，$S_{\text{rom}} = 0.7692 \ge 0.72$）與 `C01-0526`「帽匠」（羅馬 `Sombrero.` 對巴黎 `Sonbrerero.`，$S_{\text{gloss}} = 0.7778 \ge 0.65$）。
+- **非單調置換獨立檢驗**：為避免因動態規劃本身具單調約束而造成「跨頁倒序為 0」之循環論證，研究額外對所有未配對之有音條目（2 條羅馬獨有、3 條原初版 `BNF_ONLY` 續行）以及低相似度配對執行無位置限制的全卷交叉檢索。結果確認：全卷無任何跨頁置換或重新按字母排序的詞條，所有 1,036 組嚴格 1:1 配對在羅馬與巴黎序號上均為零逆序（inversions = 0），從而獨立證實二本在機器底本次序上嚴格單調平行。
 
-為確保校勘表與原墨複核數據版本完全一致，表 1 並列呈現「第一輪原墨複核整合版（含 12 條雙本補丁）」與「第二輪原墨複核定本（合併全部 36 條雙本補丁）」之精確對照統計。
+為確保論文數據與機讀總表（`COMP_01_ANGELICA_VS_BNF.json`）維持 100% 單一真相源，表 1 並列呈現「第一輪基準版（含 12 條覆層）」與「Round-2 統一重建版（含 34 條精確綁定覆層、拒掛 2 條空舊值模糊補丁及 3 條顯式 `1:N` 拆行映射）」之精確對照統計。
 
-**表 1：羅馬 Ang. 60 與巴黎 BnF 9276 全卷平行對齊統計總表（第一輪基準 vs. 第二輪原墨複核定本）**
+**表 1：羅馬 Ang. 60 與巴黎 BnF 9276 全卷平行對齊統計總表（第一輪基準 vs. Round-2 統一重建版）**
 
-| 校勘類別 | 雜字部 | 會話部 | 第一輪基準合計（佔比） | 第二輪定本合計（佔比） | 兩輪差異與結構說明 |
+| 校勘類別 | 雜字部 | 會話部 | 第一輪基準合計（佔比） | Round-2 統一重建版合計（佔比） | 兩輪差異與結構說明 |
 | --- | ---: | ---: | ---: | ---: | --- |
-| 羅馬本 Ang. 60 條目總數 | 810 | 267 | 1,077 | 1,077 | 正文 83 頁；潔淨正文漢字 1,910 字 |
-| 巴黎本 BnF 9276 條目總數 | 777 | 262 | 1,039 | 1,039 | 正文 82 頁；原稿無漢字（0 字） |
-| 平行校勘總行數 | 812 | 268 | 1,080 | 1,079（含 2 組 1:2 拆行） | 100% 覆蓋雙本全部原始條目 |
-| 成功配對平行組數 | 775 | 261 | 1,036（巴黎 99.71%） | 1,036（巴黎有效詞目 100%） | 100% 配對項獲外部漢字索引錨定 |
-| 　其中：高一致對（$S_{\text{rom}} \ge 0.72, S_{\text{gloss}} \ge 0.65$） | 767 | 248 | 1,015（97.97%） | **1,023（98.75%）** | 第二輪清除 8 組 OCR 偽歧異後併入高一致 |
-| 　其中：記音歧異對（$S_{\text{rom}} < 0.72$） | 6 | 7 | 13（1.25%） | **9（0.87%）** | 鉎、病、言、火 4 組經核墨確認原墨一致 |
-| 　其中：釋義歧異對（$S_{\text{gloss}} < 0.65$） | 1 | 6 | 7（0.68%） | **3（0.29%）** | 是乜人、做案、作狀、莫挨延 4 組回歸一致 |
-| 　其中：雙重歧異對 | 1 | 0 | 1（0.10%） | **1（0.10%）** | 僅餘「雨」（*hoo,* / *llovẽ* vs. *koco*） |
+| 羅馬本 Ang. 60 條目總數（唯一 ID） | 810 | 267 | 1,077 | **1,077** | 正文 83 頁；潔淨正文漢字 1,910 字；0 撞車 ID |
+| 巴黎本 BnF 9276 條目總數（唯一 ID） | 777 | 262 | 1,039 | **1,039** | 正文 82 頁；原稿無漢字（0 字）；0 撞車 ID |
+| 平行校勘總行數 | 812 | 268 | 1,080 | **1,080** | `1:1` 1,033 行 + `1:N_line_split` 6 行（3 母 3 子）+ `unpaired` 41 行 |
+| 嚴格 1:1 配對組數 | 775 | 261 | 1,036（巴黎 99.71%） | **1,036（巴黎 99.71%）** | 100% 獲外部漢字索引錨定 |
+| 顯式 `1:N` 拆行／錯欄續行數 | 2 | 1 | 3（初版標 `BNF_ONLY`） | **3（`1:N_line_split` 子行）** | `C01-0858`→`C01-0828`、`C01-1015`→`C01-1010`、`C01-1080`→`C01-1079` |
+| 巴黎本獲羅馬漢字錨定總條數 | 777 | 262 | 1,036（99.71%） | **1,039（100.00%）** | **0 獨立巴黎詞目**（詳 §2.2 結構解剖） |
+| 　其中：高一致對（`MATCHED_HIGH_AGREEMENT`） | 770 | 251 | 1,015（97.97%） | **1,021（98.55%）** | **內含 241 組（23.60%）高一致組內文本差異**（含 `C01-0676`、`C01-0526`） |
+| 　其中：低閾值記音歧異（$S_{\text{rom}} < 0.72$） | 3 | 7 | 13（1.25%） | **10（0.97%）** | 僅屬篩選子集；含 `C01-1005`（`W8-140` 拒掛） |
+| 　其中：低閾值釋義歧異（$S_{\text{gloss}} < 0.65$） | 1 | 3 | 7（0.68%） | **4（0.39%）** | 僅屬篩選子集；含 `C01-0944`（`W8-139` 拒掛） |
+| 　其中：低閾值雙重歧異（`MATCHED_BOTH_DIVERGENCE`） | 1 | 0 | 1（0.10%） | **1（0.10%）** | `C01-1014`「雨」（*hoo,* / *llovẽ* vs. *koco*） |
+| 　其中：低閾值篩選歧異小計 | 5 | 10 | 21（2.03%） | **15（1.45%）** | 非全卷真實原墨歧異總數（尚須併觀高一致組內 241 組差異） |
 | 　其中：跨頁／跨行倒序 | 0 | 0 | 0 | **0** | 經無約束全局檢索驗證無置換 |
-| 羅馬本獨有條目 | 35 | 6 | 41 | **41** | 39 條無記音純漢字格＋2 條有記音條目 |
-| 巴黎本表面獨有 / 1:2 拆分映射 | 2 | 1 | 3（初版表層） | **0 獨立詞目**（2 拆行，1 錯欄消除） | 詳 §2.2 結構解剖 |
+| 羅馬本獨有條目（`ANGELICA_ONLY`） | 35 | 6 | 41 | **41** | 39 條無記音純漢字格＋2 條有記音條目（`C01-1036`, `C01-1073`） |
+| Wave 8A+8B 覆層掛載與拒掛 | – | – | 12 條掛載 | **34 條精確掛載 / 2 條拒掛** | 均屬 `ai_visual_crop_unverified_by_human_expert`；拒掛 `W8-139`, `W8-140` |
 
 ### 2.2 獨有條目與拆行現象解剖：巴黎本「零新增獨立詞目」實證
 
 逐條核檢 41 條羅馬獨有項與 3 條初版巴黎表面獨有項，其結構性質完全明朗：
 
 1. **羅馬本 41 條獨有項**：其中 39 條為無記音、無釋義之純漢字未注格，分別見於雜字部 p.41 r5（「鳥之」）、p.143 r6–r10（「車、耳、頭、玉、陳」5 字）、p.145 r1–r20（20 字部首表「目」至「草」）、p.147（9 個未注部首「足、虫、走、月、手、衣、絲、金、土」），以及會話部 p.118 r12（「鑄銅」）、p.120 r4（「掘窟」）、p.134 r1/r5（「辣」「渇」）。此 39 格在羅馬本即未填寫拉丁字母，故去漢字化之巴黎本自然從缺；它同時是羅馬本「先抄漢字格網、後填西文音義」雙階段物質生產流程的直接物證。餘下僅 2 條具記音之羅馬獨有項：其一為對校號 1036「絞 *ca* / *tormᵗᵒ*」（羅馬 p.150 r5），核對原墨可見巴黎抄手將 *ca* 誤併入次行「吊」（巴黎 p.162 r5 *Ca tiao*），並將刑訊注 *tormᵗᵒ* 誤移至「柴脚拘」（p.162 r7）；其二為對校號 1073「去看乙了亦未 *qhu qhoa líao a bue*」（羅馬 p.162 r5，無釋義），是全本唯一確由巴黎抄手整行脫漏的有音詞條。
-2. **巴黎本初版 3 條表面獨有項**：經兩輪原墨複核後全數消解。對校號 1015（巴黎 p.158 r5 僅餘 *boca.*）證實為初版光學辨識將第 3 欄 *boca.* 與第 4 欄 *ſĭncor.* 錯欄拆裂（原墨 *boca.* 下即為「口」之 *huy.*，*mano.* 下即為「病」之 *ſĭncor.*），修正後該偽獨有行直接歸併回「口」與「病」。另外兩條則屬巴黎本版面拆行，在定本中改歸為 1:2 拆分映射（split alignment）：對校號 858（巴黎 p.124 r5 *Chue\** / *Buscar.*）與緊鄰下格 p.124 r6 *Laí goa qhoa.*（*venga yo uer*）合為羅馬 p.114 r5 單條「尋来我看 *Chue laí goa qhoa*」（對校號 828）；對校號 1080（巴黎 p.176 r7 *Diao ya bue.*）承接前一行對校號 1079（*Lu muy y cua ay xoa chïy*），二行拼合即羅馬末條 p.164 r6「尔問伊看要若錢了亦未 *lu muy y cua ay zoa. chiy. diao ya bue.*」。
+2. **巴黎本初版 3 條表面獨有項（Round-2 顯式 `1:N` 映射）**：在統一重建版 `COMP_01` 中，原本標作 `BNF_ONLY` 的 3 行均保留於 1,080 行總表內，但顯式改標為 `1:N_line_split` 子行並指向對應羅馬母條，使巴黎本 1,039/1,039（100.00%）全數獲漢字錨定且獨立巴黎詞目為 0。其中 `C01-1015`（巴黎 p.158 r5 僅餘 *boca.*，狀態 `MATCHED_COLUMN_SPLIT_OCR_ARTIFACT`）證實為初版光學辨識將第 3 欄 *boca.* 與第 4 欄 *ſĭncor.* 錯欄拆裂，在統一表中顯式關聯至母行 `C01-1010`（「口」，巴黎 p.158 r6 *huy.* / *boca.*，由 `W8-002` 訂正）。另外兩條屬巴黎本版面拆行（狀態 `MATCHED_LINE_SPLIT_CONTINUATION`）：`C01-0858`（巴黎 p.124 r5 *Chue\** / *Buscar.*）與緊鄰下格 p.124 r6 *Laí goa qhoa.*（*venga yo uer*）共同對應羅馬 p.114 r5 單條「尋来我看 *Chue laí goa qhoa*」（母行 `C01-0828`）；`C01-1080`（巴黎 p.176 r7 *Diao ya bue.*）承接前一行 `C01-1079`（*Lu muy y cua ay xoa chïy*），二行拼合即羅馬末條 p.164 r6「尔問伊看要若錢了亦未 *lu muy y cua ay zoa. chiy. diao ya bue.*」。
 
-由此可見，巴黎本 1,039 條原始記錄中未曾增補任何一條獨立於羅馬本系統之外的新詞彙。
+由此可見，在現行外交底本與統一對校表架構下，巴黎本 1,039 條原始記錄未增補任何一條獨立於羅馬本系統之外的新詞彙。
 
-### 2.3 兩輪非破壞性高解析度原墨複核：分離技術雜訊與真實異文
+### 2.3 兩輪非破壞性 AI 輔助原墨裁片覆層：分離技術雜訊與唯一綁定原則
 
-為杜絕以甲本強改乙本或將光學辨識誤差誤作歷史異文，本研究堅持外交底本唯讀封存（原始轉錄檔零改動），所有訂正以獨立覆蓋層（overlay）形式記載，並遵循「原墨唯一權威」三分類：轉錄誤識原墨者標為「轉錄誤識修訂」；原墨確為抄手異寫或版式差異者標為「抄手真異文」；原稿遭塗銷、裁損或污損難辨者標為「原墨殘損」。
+為杜絕以甲本強改乙本或將光學辨識誤差誤作歷史異文，本研究堅持外交底本唯讀封存（原始轉錄檔零改動），所有訂正以獨立覆蓋層（overlay）形式記載，並遵循三分類：轉錄誤識原墨者標為 `CORRECTED`（轉錄誤識修訂）；原墨確為抄手異寫或版式差異者標為 `VERIFIED_VARIANT`（抄手異文）；原稿遭塗銷、裁損或污損難辨者標為 `VERIFIED_ILLEGIBLE`（原墨殘損）。必須明確交代的是，本輪覆層裁定與抽檢均屬 **AI 輔助視覺裁片判讀**（機讀欄位標註為 `adjudicator_source: ai_visual_crop_unverified_by_human_expert`），**尚未經人類歷史語言學或古文字學專家逐行目驗原圖簽收**，故不得視作人工金標準。
 
-在整個早期閩南語手稿群的兩輪原墨複核中（總計 339 條覆蓋層裁定，並於每輪抽取 12 張高解析度局部原墨裁圖進行雙盲獨立質檢，兩輪盲測 24/24 一致率 100.0%，其中直接抽檢自羅馬與巴黎雙生本者共 4 處：巴黎 p.148 *lvan*、羅馬 p.78 塗銷墨團、羅馬 p.3 *Sĕe*、巴黎 p.166 *tai*，4/4 全數通過），專涉羅馬、巴黎雙生本之原墨裁定合計 36 條：第一輪 12 條（羅馬 9、巴黎 3：修訂 7、真異文 4、殘損 1），第二輪針對第一輪殘留之 21 組表面歧異與西語古文書縮寫疑難追加 24 條（羅馬 6、巴黎 18：修訂 12、真異文 11、殘損 1）。合計羅馬本 15 條（修訂 7、真異文 6、殘損 2），巴黎本 21 條（修訂 12、真異文 9、殘損 0）。表 2 精選其中具代表性的 18 項原墨裁定。
+在整個早期閩南語手稿群的兩輪裁片覆核中，專涉羅馬、巴黎雙生本之覆層候選原為 36 條；在實施嚴格的唯一鍵綁定審計（每條補丁須具唯一 `target_record_id` 與非空 `old_text` 驗證，杜絕同頁模糊掛載）後，Round-2 統一重建版實際精確掛載（`EXACT_UNIQUE_BOUND`）**34 條**：羅馬本 15 條（修訂 7、真異文 6、殘損 2），巴黎本 19 條（修訂 10、真異文 9、殘損 0），合計修訂 17 條、真異文 15 條、殘損 2 條。另有 **2 條**巴黎本補丁因原始轉錄欄位為空（`old_text = ""`）而被系統拒絕自動掛載（`AMBIGUOUS_UNBOUND`）：`W8-139`（巴黎 p.144 `spanish_gloss` `"" -> "sí"`，對應 `C01-0944`「是乜人」）與 `W8-140`（巴黎 p.158 `romanization_raw` `"" -> "sĭncor."`，對應 `C01-1005`「病」），兩條目前保留於拒掛審計日誌，待人工指定唯一記錄鍵並目驗原圖後處置，因此 `C01-0944` 與 `C01-1005` 在統一版中仍維持列於 15 組低閾值篩選歧異內。表 2 精選其中具代表性的 18 項精確綁定覆層紀錄。
 
-**表 2：兩輪高解析度原墨複核代表性裁定簡表（精選 18 項／雙生本合計 36 項）**
+**表 2：Wave 8A+8B 精確綁定 AI 輔助裁片覆層代表性紀錄簡表（精選 18 項／實際掛載 34 項，尚待人類專家核定）**
 
-| 複核階段 | 見證本與頁行 | 對校號與詞目 | 原轉寫 → 核墨讀法 | 裁定類別 | 古文字學原墨依據與校勘意義 |
+| 複核階段 | 見證本與頁行 | 對校號與詞目 | 原轉寫 → 裁片覆層讀法 | 裁定類別 | 視覺裁片依據與校勘意義（AI 輔助，待人核） |
 | :---: | --- | --- | --- | :---: | --- |
-| 第一輪 | 巴黎 p.148 r9 | #958 乱 | *Svan* → *lvan* | 誤識修訂 | 原墨首字母為草體小寫 *l* 非 *S*；巴黎抄手誤讀 *loam* 作 *lvan* |
-| 第一／二輪 | 巴黎 p.158 r1, r6 | #1005 病 / #1015 口 | *sĭncor.* 與 *boca.* 復位 | 誤識修訂 | 第 3 欄 *boca.* 下為 *huy.*，第 4 欄 *mano.* 下為 *ſĭncor.*；消除錯欄 |
-| 第一輪 | 羅馬 p.112 r1 | 咳 *Mascar.* | *Sou* → *Pom* | 誤識修訂 | 花體大寫 *P* 與左格 *Perdido* 同形，與巴黎 p.122 *Pom* 一致 |
-| 第一輪 | 羅馬 p.42 r4 | #370 父 | *Pee* → *Pœ* | 誤識修訂 | 原墨為 *o+e* 合體 *Pœ*（同巴黎 p.52 *Pœ.*），初版受鄰格「伯 *Pee*」干擾 |
-| 第一輪 | 羅馬 p.78 r9 | #669 莫吉 | *Bo [墨迹不明]*（維持） | 原墨殘損 | 三倍放大確見「吉」左側遭濃墨塗銷；巴黎 p.88 r9 完好保留 *Bo quig.* |
-| 第一／二輪 | 羅馬 p.147 r3, r19 | #1006 魚 / #1023 火 | *hu* → *xu* / *hue* → *xue* | 誤識修訂 | 羅馬 p.147 補錄頁兩字俱見交叉 *x*，與巴黎 p.158 *xu*、*xue/* 吻合 |
-| 第一／二輪 | 羅馬 p.152 r4 / 巴黎 p.164 r4 | #1044 莫挨延 | 羅馬 *tp̃õ* 確認 / 巴黎 *1 ps.* → *tp̃õ* | 真異文 / 修訂 | 二本俱見西語 *tiempo* 縮寫 *tp̃õ*；動詞則羅馬作 *no gastes*、巴黎作 *no gaſto* |
+| 第一輪 | 巴黎 p.148 r9 | #958 乱 | *Svan* → *lvan* | 誤識修訂 | 裁片首字母似草體小寫 *l* 非 *S*；巴黎抄手疑誤讀 *loam* 作 *lvan* |
+| 第一輪 | 巴黎 p.158 r6 | #1010 口（`W8-002`） | *sĭncor.* → *boca.* | 誤識修訂 | 第 3 欄 *boca.* 歸位至 `C01-1010`；第 4 欄空舊值補丁 `W8-140` 依規拒掛 |
+| 第一輪 | 羅馬 p.112 r1 | #812 咳 *Mascar.* | *Sou* → *Pom* | 誤識修訂 | 花體大寫 *P* 與左格 *Perdido* 同形，與巴黎 p.122 *Pom* 一致 |
+| 第一輪 | 羅馬 p.42 r4 | #370 父 | *Pee* → *Pœ* | 誤識修訂 | 裁片呈 *o+e* 合體 *Pœ*（同巴黎 p.52 *Pœ.*），初版疑受鄰格「伯 *Pee*」干擾 |
+| 第一輪 | 羅馬 p.78 r9 | #669 莫吉 | *Bo [墨迹不明]*（維持） | 原墨殘損 | 放大裁片見「吉」左側遭濃墨塗銷；巴黎 p.88 r9 留存 *Bo quig.* |
+| 第一／二輪 | 羅馬 p.147 r3, r19 | #1006 魚 / #1023 火 | *hu* → *xu* / *hue* → *xue* | 誤識修訂 | 羅馬 p.147 補錄頁兩字裁片俱見交叉 *x*，與巴黎 p.158 *xu*、*xue/* 吻合 |
+| 第一／二輪 | 羅馬 p.152 r4 / 巴黎 p.164 r4 | #1044 莫挨延 | 羅馬 *tp̃õ* 維持 / 巴黎 *1 ps.* → *tp̃õ* | 真異文 / 修訂 | 二本俱見西語 *tiempo* 縮寫 *tp̃õ*；動詞則羅馬作 *no gastes*、巴黎作 *no gaſto* |
 | 第一輪 | 巴黎 p.170 r3 | #1060 賣衣裳 | *\*vgti* → *\*vsti* | 誤識修訂 | 長 *ſ* 與 *t* 連筆（*\*vsti do* 附注 *\* f. l. vestido.*），排除 *ſ/g* 誤識 |
-| 第二輪 | 羅馬 p.3 r8 | #8 鉎 | *Sĕa* → *Sĕe* | 誤識修訂 | 正面墨跡確為閉口 *e*（同巴黎 p.10 *Sĕe*），紙背透印致初版誤作 *a* |
+| 第二輪 | 羅馬 p.3 r8 | #8 鉎 | *Sĕa* → *Sĕe* | 誤識修訂 | 正面墨跡似閉口 *e*（同巴黎 p.10 *Sĕe*），紙背透印疑致初版誤作 *a* |
 | 第二輪 | 羅馬 p.54 r3 | #475 億 | *100 Veses 100[墨迹不明]* | 原墨殘損 | 羅馬右葉邊物理裁切切去末位數字；巴黎 p.64 r3 僅錄首行 *100000.* |
-| 第二輪 | 巴黎 p.66 r5 | #497 熟 | *See*（維持） | 抄手異文 | 巴黎原墨確書雙閉口 *ee*，抄手將 *Sec.* 末 *c* 誤摹作 *e* |
-| 第二輪 | 巴黎 p.124 r8 | #830 逃避 | *To phía* → *To phía / ciaru.* | 誤識修訂 | 原墨下方另有 *ciaru.*，抄手將 *cíam.* 末 *-m.* 誤拆為 *-ru.* |
-| 第二輪 | 巴黎 p.132 r5 | #871 幾過 | *Cuí ene.*（維持） | 抄手異文 | 原墨清晰寫作 *ene.*，誤讀草體 *cue*（*c→e* 兼 *u→n* 雙重誤鈔） |
-| 第二輪 | 巴黎 p.136 r11 | #895 留宿 | *Lau sua*（維持） | 抄手異文 | 抄手將草體 *hia* 誤摹為長豎 *ſ* 加 *ua*（*ſua*） |
-| 第二輪 | 巴黎 p.158 r9 | #1014 雨 | *koco*（維持） | 抄手異文 | 棕色原墨清晰寫作 *koco*，由草體 *hoo,* 誤形衍生 |
-| 第二輪 | 羅馬 p.148 r6 / 巴黎 p.160 r6 | #1030 做案 | *[墨迹不明]* → *puesto* / *pueglo.* → *puesto.* | 誤識修訂 | 雙本原墨皆為西語 *pueſto*；巴黎 *ſt* 連筆遭初版誤作 *gl* |
+| 第二輪 | 巴黎 p.66 r5 | #497 熟 | *See*（維持） | 抄手異文 | 巴黎裁片作雙閉口 *ee*，疑抄手將 *Sec.* 末 *c* 誤摹作 *e* |
+| 第二輪 | 巴黎 p.124 r8 | #830 逃避 | *To phía* → *To phía / ciaru.* | 誤識修訂 | 裁片下方另見 *ciaru.*，疑抄手將 *cíam.* 末 *-m.* 誤拆為 *-ru.* |
+| 第二輪 | 巴黎 p.132 r5 | #871 幾過 | *Cuí ene.*（維持） | 抄手異文 | 裁片清晰寫作 *ene.*，疑誤讀草體 *cue*（*c→e* 兼 *u→n* 雙重誤鈔） |
+| 第二輪 | 巴黎 p.136 r11 | #895 留宿 | *Lau sua*（維持） | 抄手異文 | 疑抄手將草體 *hia* 誤摹為長豎 *ſ* 加 *ua*（*ſua*） |
+| 第二輪 | 巴黎 p.158 r9 | #1014 雨 | *koco*（維持） | 抄手異文 | 棕色原墨裁片作 *koco*，疑由草體 *hoo,* 誤形衍生 |
+| 第二輪 | 羅馬 p.148 r6 / 巴黎 p.160 r6 | #1030 做案 | *[墨迹不明]* → *puesto* / *pueglo.* → *puesto.* | 誤識修訂 | 雙本裁片皆似西語 *pueſto*；巴黎 *ſt* 連筆遭初版誤作 *gl* |
 | 第二輪 | 巴黎 p.162 r1 | #1032 作狀 | *ono pet.* → *pet.ᵒⁿ* | 誤識修訂 | 上標花體 *-on* 縮寫（*petición*），與羅馬 p.150 r1 *petᵒⁿ* 一致 |
-| 第二輪 | 巴黎 p.166 r6 | #1052 待伊来 | *tai*（維持） | 抄手異文 | 原稿 *tai* 下確為空白（抄漏淡墨 *i lai*），且將 *espera* 誤鈔作 *upera* |
+| 第二輪 | 巴黎 p.166 r6 | #1052 待伊来 | *tai*（維持） | 抄手異文 | 裁片 *tai* 下為空白（疑抄漏淡墨 *i lai*），且 *espera* 抄作 *upera* |
 
-第二輪高解析度原墨複核改變了對兩本表層差異的整體評估：第一輪殘留的 21 組表面歧異中，有 8 組（38.1%；若計入「攪擾」釋義 *ostornar* → *ostoruar* 與「口」錯欄，逾 10 處個別欄位）源於紙背透印、*ſt* 連筆誤認、上標縮寫扁平化或鄰欄錯位等轉錄雜訊。排除這層技術誤差後，雙本真實原墨歧異收束為 13 組（佔 1,036 組配對之 1.25%），為後續譜系判定提供了純淨的證據基礎。
+應用 34 條精確綁定覆層後，低閾值篩選歧異自第一輪的 21 組收斂為 **15 組**（佔 1,036 組嚴格配對之 1.45%：10 組低閾值記音歧異、4 組低閾值釋義歧異、1 組雙重歧異）。然而，如 §2.1 所嚴正界定，這 15 組只是設定相似度截斷線後的篩選子集，並不代表全卷僅有 15 處真實差異：在 1,021 組高一致對內部，仍有 **241 組（23.60%）** 存在規範化後不完全相同的原墨字串（包含 `C01-0676` 與 `C01-0526`），所有高一致組內異文與低閾值歧異均須留待人類古文字學者逐條核墨終審。
 
 ---
 
 ## 三、鈔本譜系考辨、古文字學計量與跨修會正字法定位
 
-### 3.1 分離性錯誤（*Trennfehler*）與共同祖本 $\omega$ 雙枝譜系
+### 3.1 候選分離性錯誤與共同祖本 $\omega$ 雙枝譜系假說（待專業核定）
 
-既有研究多籠統推斷巴黎本 BnF 9276 係晚出於羅馬本 Ang. 60 之無漢字衍鈔（高田時雄 2009；Klöter 2024）。然而，將全卷兩輪原墨核對所得的正、反兩組校勘證據並置檢驗，即可發現「巴黎本直接單向抄自羅馬現本」之說在邏輯上難以成立。
+既有研究多籠統推斷巴黎本 BnF 9276 係晚出於羅馬本 Ang. 60 之無漢字衍鈔（高田時雄 2009；Klöter 2024）。將全卷機器對校所得的正、反兩組候選校勘證據並置檢驗，可對「巴黎本直接單向抄自羅馬現本」之說提出重要質疑，並建構較為簡約的共同祖本 $\omega$ 工作假說；惟必須先行說明，下文三組核心譜系見證均係在機讀外交轉錄與 AI 輔助視覺裁片中核得，尚待人類古文字專家親驗兩館原墨，且亦存在無法在純邏輯上徹底排除之替代傳抄模型，故本節結論定性為**工作譜系假說（待專業核定）**，而非終局性邏輯證偽。
 
-一方面，巴黎本確有大批方向不可逆的「無漢字連筆誤鈔」，充分表明巴黎抄手既不識漢字，亦不諳閩南語音系：
+一方面，巴黎本確有大批方向傾向不可逆的「連筆形訛」，顯示實際執行逐頁謄錄的執筆書吏在很大程度上不諳閩南語音系（且該本系統性略去漢字）；但對巴黎抄手知識背景之評估，須審慎區分抄寫任務（依委託要求略去漢字）、委託人意圖、可能存在的多手分工與後世歐洲校讀批注層，不宜籠統斷言參與巴黎本生成的所有人員皆對漢字與閩南語一無所知：
 
 1. **情態虛詞「着」（*tío*）系統誤鈔為 *ho*（5 例）**：在後半部會話短句中，極高頻的「着」（*tio̍h*）記作 *tío*，巴黎抄手至少在 5 處將連筆 *ti* 誤認作單字母 *h*：#784「尔着認」（羅馬 p.104 r4 *lu tió tzín.* → 巴黎 p.114 r4 *Lu hó tzín.*）、#1059「我算不着度我再算」（羅馬 p.158 r2 *m̃ tío* → 巴黎 p.170 r2 *m̃ ho*）、#1062「帯着伊貧今讓伊罷」（羅馬 p.158 r5 *Toa tío* → 巴黎 p.170 r5 *Toa ho*）、#1064「尔着共我做對頭」（羅馬 p.160 r2 *lu tío ... tuí thau* → 巴黎 p.172 r2 *Lu ho ... hú thau*，連 *tuí* 亦誤作 *hú*）與 #1065「尔着盡心為我」（羅馬 p.160 r3 *lu tío* → 巴黎 p.172 r3 *lu ho*）；另於 #753（羅馬 p.94 r7）將 *tío* 抄作 *lú*。
-2. **成音節鼻音否定詞 *m̃* 拆讀為 *ni / ní / sín*（3 例）**：羅馬 p.152 r5「尔乜事不共我說」*m̃* → 巴黎 p.164 r5 *sín*（#1045）；羅馬 p.154 r1「大小心不公平」*m̃* → 巴黎 p.166 r1 *ní*（#1047）；羅馬 p.154 r5「不是我个是他人个」*m̃* → 巴黎 p.166 r5 *ni*（#1051）。不諳閩南語的歐洲抄手將帶波浪號的單獨音節 *m̃* 拆寫為 *n* 加 *i*。
-3. **其餘原墨確證之單向形訛**：羅馬 *Sec.*（熟，*se̍k*）對巴黎 *See*（#497）；*Cuí cue*（幾過，*kuí kuè*）對巴黎 *Cuí ene.*（#871）；*hoo,*（雨，*hōo*）對巴黎 *koco*（#1014）；*loam*（乱，*luān*）對巴黎 *lvan*（#958）；*cíam.*（逃避之潛／避）對巴黎 *ciaru.*（#830）；*í cho ní ta*（「伊做年呾」）對巴黎 *í cho uí ta*（#1069）；*Dar Barato en juego.*（「賞」）對巴黎 *Par Barato enprego.*（羅馬 p.118／巴黎 p.128）。
+2. **成音節鼻音否定詞 *m̃* 拆讀為 *ni / ní / sín*（3 例）**：羅馬 p.152 r5「尔乜事不共我說」*m̃* → 巴黎 p.164 r5 *sín*（#1045）；羅馬 p.154 r1「大小心不公平」*m̃* → 巴黎 p.166 r1 *ní*（#1047）；羅馬 p.154 r5「不是我个是他人个」*m̃* → 巴黎 p.166 r5 *ni*（#1051）。執筆書吏疑將帶波浪號的單獨音節 *m̃* 拆寫為 *n* 加 *i*。
+3. **其餘機讀底本與裁片所見單向形訛**：羅馬 *Sec.*（熟，*se̍k*）對巴黎 *See*（#497）；*Cuí cue*（幾過，*kuí kuè*）對巴黎 *Cuí ene.*（#871）；*hoo,*（雨，*hōo*）對巴黎 *koco*（#1014）；*loam*（乱，*luān*）對巴黎 *lvan*（#958）；*cíam.*（逃避之潛／避）對巴黎 *ciaru.*（#830）；*í cho ní ta*（「伊做年呾」）對巴黎 *í cho uí ta*（#1069）；*Dar Barato en juego.*（「賞」）對巴黎 *Par Barato enprego.*（羅馬 p.118／巴黎 p.128）。
 
-但另一方面，全卷比對同時浮現三項反向證據，其中最關鍵者乃羅馬本對校號 676「乞尔」（*Para tí.*）之實質訛誤：
+但另一方面，全卷比對同時浮現三項反向候選證據，其中最核心者乃對校號 `C01-0676`「乞尔」（*Para tí.*）之異文（注意此條在自動相似度評分中 $S_{\text{rom}} = 0.7692 \ge 0.72$，落於高一致組內 241 組差異之中）：
 
-- **決定性分離性錯誤（*Trennfehler*）與抄寫階層辨析**：在羅馬 p.80 r3，與格短語「乞尔」記作 ***Qhú lu.***，脫落入聲塞尾 *-t* 且元音訛作 *u*（對照同書 p.68 單字「乞」作 *Qhit.*、p.158「乞人罰」作 *qhít lang huar*，且緊鄰下一行 p.80 r4「虧我」亦將 *Qhuí goa.* 誤抄為 *Qhú goa.*，足證此屬抄寫筆誤而非編者口音）；巴黎本 p.90 r3 卻清晰保存符合閩南語古入聲 *khit4* 的正解 ***Qhít lu.***。須將歐洲書籍史上的「委託人」與「執筆人」加以區分：下令複製此部遠東語彙的委託者（如耶穌會同僚、巴黎王家圖書館藏家或早期漢學者）固然高度關注該文獻，但實際逐頁謄錄的執筆書吏顯然既不識漢字，亦不諳閩南語（致全卷刪去漢字並頻現 *tío→ho*、*hoo,→koco*、*m̃→ni/sín* 等純字形連筆死誤）。依據古典校勘學與傳統漢學譜系校勘基本原則（Maas 1958: §42–43；陳垣 1934/1997），若見證 B 在見證 A 發生無從憑通識猜補之實質訛誤處保存正解，則 B 不太可能直接出自 A。誠然，若假設羅馬本在 p.78 塗銷之前曾先由另一位通曉閩南語的助手轉抄校改為中間本、再由不諳閩南語之歐洲書吏轉錄成巴黎現本，理論上亦可解釋 *Qhú → Qhít* 之回正；惟該假說須額外預設一層無文獻證據的中間校抄環節，故就奧卡姆簡約原則而言，雙本平行出自共同祖本 $\omega$ 仍為目前最簡明之譜系推論。
-- **兩項輔助時間與文本旁證**：其一，對校號 669「莫吉」（*No es menester.*）在羅馬 p.78 r9 遭濃墨重塗致第二音節殘損（*Bo [墨迹不明]*），巴黎 p.88 r9 卻完好保留 ***Bo quig.***；其二，對校號 526「帽匠」在羅馬 p.60 r1 西語釋義誤作 *Sombrero.*（「帽子」），巴黎 p.70 r1 則正確作 ***Sonbrerero.***（「製帽匠」）。後者容或可由熟悉西語的抄手憑語感校正，前者亦可解釋為抄寫早於羅馬塗銷，但唯有 *Qhú lu.* 對 *Qhít lu.* 涉及漢語方言入聲知識，無法以西語語感猜校，構成證偽「巴黎直抄羅馬現本」的決定性分離性錯誤。
+- **候選分離性錯誤（*Trennfehler*）與替代傳抄模型辨析**：在羅馬 p.80 r3，與格短語「乞尔」於轉錄底本記作 ***Qhú lu.***，脫落入聲塞尾 *-t* 且元音作 *u*（緊鄰下一行 p.80 r4「虧我」亦作 *Qhú goa.*）；巴黎本 p.90 r3 則保存符合閩南語古入聲 *khit4* 之 ***Qhít lu.***。若依古典校勘學與傳統漢學譜系原則（Maas 1958: §42–43；陳垣 1934/1997），當實際執筆的歐洲抄手不諳閩南語時，極難憑空由訛形 *Qhú* 反推出古入聲正解 *Qhít*。然而，此項對立**並不能構成純邏輯上的絕對證偽**，至少存在兩類須明文列出的替代解釋模型：（一）**懂閩南語之中間校抄者模型**：若羅馬本在 p.78 r9 塗銷之前，曾先由一位通曉閩南語的傳教士或華人助手抄錄並順手回正 *Qhú → Qhít* 成中間本，其後再由不諳閩南語之歐洲書吏轉錄成巴黎現本，則巴黎本仍可間接源自羅馬本；（二）**羅馬本內部互參模型**：實核羅馬本全卷機讀底本可知，羅馬本他處尚保存 **4 處** `Qhit`/`qhít` 用例，包括 `C01-0591`（p.68 r11「乞 *Qhit.*」）、`C01-0949`（p.136 r3「今乞你抵去 *ta qhít lu tu qhu*」）、`C01-1060`（p.158 r3 `qhít lang huar`）與 `C01-1061`（p.158 r4 `lai qhít lang huar`）；一位極具細心或熟讀前文的中間校抄者，理論上亦可能據同書內部的 `Qhit`/`qhít lu` 校改 p.80 r3 之 `Qhú lu.`。惟上述兩類替代模型均須額外預設無現存檔案證據之中間校抄環節，故就奧卡姆簡約原則而言，雙本平行出自現佚共同祖本 $\omega$ 屬目前最簡明之譜系假說。
+- **兩項輔助時間與文本旁證**：其一，對校號 `C01-0669`「莫吉」（*No es menester.*）在羅馬 p.78 r9 遭濃墨重塗致第二音節殘損（*Bo [墨迹不明]*，`W8-008`），巴黎 p.88 r9 則完好保留 ***Bo quig.***（此項可解釋為祖本完好，亦可解釋為抄出早於羅馬本塗銷）；其二，對校號 `C01-0526`「帽匠」在羅馬 p.60 r1 西語釋義作 *Sombrero.*（「帽子」），巴黎 p.70 r1 作 ***Sonbrerero.***（「製帽匠」，$S_{\text{gloss}} = 0.7778$，同屬高一致組內異文；此項亦可由熟悉西語的抄手憑語感修訂）。
 
-合觀正反證據，二本之間最簡約且無邏輯矛盾的譜系關係，並非巴黎本單向抄自羅馬現本，而是**平行源自一部現佚之共同祖本 $\omega$**（成書約 1599–1604 年，具完整漢字、完好 *Bo quig.*、正確入聲 *Qhít lu.* 與 *Sonbrerero.*）：
+合觀正反證據與替代模型，在不作過度邏輯證偽的前提下，本文提出**平行源自現佚共同祖本 $\omega$ 之雙枝工作假說**（成書約 1599–1604 年，具完整漢字、完好 *Bo quig.*、入聲 *Qhít lu.* 與 *Sonbrerero.*），以供後續實物水印鑑定與人類古文字專家核墨檢驗：
 
 ```text
-               [佚失共同祖本 ω (c. 1599–1604)]
+          [工作譜系假說：佚失共同祖本 ω (c. 1599–1604)]
          (具完整漢字、Qhít lu.、Bo quig.、Sonbrerero.)
                       /                    \
                      /                      \
      [羅馬本 Ang. lat. 60]            [巴黎本 BnF Chinois 9276]
-   (1604 獻呈洛卡；保留漢字與         (或經中間無字本；系統去漢字化；
-    39 未注格；偶生 Qhú lu.、          保留 ω 之 Qhít lu.、Bo quig.；
-    Sombrero. 訛誤，後於 p.78          增補歐洲校讀批注，並生大量
-    r9 遭濃墨塗銷)                     tío→ho、m̃→ni、koco 等連筆誤鈔)
+   (1604 獻呈洛卡；保留漢字與         (或經中間抄本；系統去漢字化；
+    39 未注格；見 Qhú lu.、            保留 Qhít lu.、Bo quig.；
+    Sombrero. 異形，後於 p.78          附歐洲校讀批注，並生多處
+    r9 遭濃墨塗銷)                     tío→ho、m̃→ni、koco 等連筆形訛)
+   [註：尚不能邏輯排除「經懂閩南語／互參同書 Qhit 之中間校本轉抄」之替代模型]
 ```
 
-此一雙枝譜系模型既保留了巴黎本作為無漢字衍生抄本的古文字學事實，又合理闡釋了為何巴黎本偶能校正羅馬本之入聲訛誤與塗銷缺文，從根本上消弭了舊說的內在矛盾。
+此一工作譜系模型一方面保留了巴黎本作為無漢字衍生抄本的古文字學觀察，另一方面也為巴黎本保存 *Qhít lu.* 與 *Bo quig.* 提供了最簡約的解釋框架，其最終定案仍繫於兩館實體原件之紙墨、水印與原墨筆跡專業核定。
 
 ### 3.2 雙本古文字學與基礎音韻之量化檢驗
 
@@ -167,10 +171,10 @@ The twin manuscripts of Pedro Chirino's *Dictionarium Sino-Hispanicum*, preserve
 
 | 觀測維度 | 羅馬本 Ang. 60（*k/n* 與比例） | 巴黎本 BnF 9276（*k/n* 與比例） | 統計檢定（雙尾 *p* 值）與古文字學詮釋 |
 | --- | :---: | :---: | --- |
-| 平行配對記音逐字一致 | – | – | 499/1,036（48.17%）完全逐字一致 |
-| 忽略大小寫／附標／標點後一致 | – | – | 另 401/1,036（38.71%）一致，合計 900/1,036（86.87%）主幹相同 |
-| 條目末尾句點（.）分佈 | 雙本皆有 584/1,036；僅羅馬 71/1,036（6.85%） | 僅巴黎 **167/1,036（16.12%）** | McNemar $\chi^2_{\text{cc}} = 37.92, p = 4.31 \times 10^{-10}$；巴黎系統性補加收尾句點 |
-| 非 ASCII 附標／合體字條目數 | 464/1,036（44.79%） | 472/1,036（45.56%） | McNemar 精確 $p = 0.5543$（羅馬獨有 66、巴黎獨有 74；無顯著差異） |
+| 平行配對記音逐字一致 | – | – | 501/1,036（48.36%）完全逐字一致（Round-2 統一版） |
+| 忽略大小寫／附標／標點後一致 | – | – | 另 407/1,036（39.29%）一致，合計 908/1,036（87.64%）主幹相同 |
+| 條目末尾句點（.）分佈 | 雙本皆有 585/1,036；僅羅馬 70/1,036（6.76%） | 僅巴黎 **167/1,036（16.12%）** | McNemar $\chi^2_{\text{cc}} = 38.89$，精確 $p = 2.54 \times 10^{-10}$；巴黎系統性補加收尾句點 |
+| 非 ASCII 附標／合體字條目數 | 464/1,036（44.79%） | 471/1,036（45.46%） | McNemar 精確 $p = 0.6110$（羅馬獨有 66、巴黎獨有 73；無顯著差異） |
 | 軟音符 *ç / Ç*（cedilla）條目數 | 31/1,036（全本 32/1,930 音節） | 25/1,036（全本 26/1,922 音節） | 共見 23、僅羅馬 8、僅巴黎 2；McNemar 精確 $p = 0.1094$（未達顯著） |
 | 唇音濁塞 vs. 鼻音 *b : m* | 89/120（74.17%） | 87/118（73.73%） | Fisher 精確 $p = 1.000$；明母口元音前去鼻化完全穩定 |
 | 舌尖邊音 vs. 鼻音 *l : n* | 138/168（82.14%） | 137/170（80.59%） | Fisher 精確 $p = 0.7804$；巴黎因 *u/n* 與 *m̃→ni* 誤鈔使 *n* 多 3 例 |
@@ -184,7 +188,7 @@ The twin manuscripts of Pedro Chirino's *Dictionarium Sino-Hispanicum*, preserve
 | 塞尾 *-t* 之 *-r* 拼法比例 | 4/61（6.56%） | 9/61（14.75%） | 全本 Fisher 精確 $p = 0.2399$；成對 McNemar $p = 0.2500$（**未達顯著**） |
 | 純口語喉塞入聲（*-h/-ʔ*）零尾率 | 42/43（97.67%）；*-h* 0/43（0.00%） | 全本 *-h* 0/1,922（0.00%） | 西式體系零寫 *-h*，如「拿 *Diá.*」「提來 *The Lai.*」 |
 
-表 3 的假設檢定修正了一項易生誤讀的小樣本表象。在全卷統計中，巴黎本 *-t/-r* 韻尾作 *-r* 的比例（9/61 = 14.75%）在表面倍數上看似為羅馬本（4/61 = 6.56%）的兩倍有餘；然而，無論以全本雙尾 Fisher 精確檢定（$p = 0.2399$），抑或以嚴格對應音節對之精確 McNemar 檢定（共 62 對：雙作 *-t* 55 對、雙作 *-r* 4 對、羅馬 *-t* 而巴黎 *-r* 僅 3 對［#693 *quítit/quitír*、#764 *huat/huar*、#773 *tat/tar*］、反向 0 對，$p = 0.2500$），兩者均遠未達到常規統計顯著水準。況且巴黎抄手屢見行草筆畫誤認（如 *ti→h*、*c→e*、*m→ru*），僅有的 3 例 *-t → -r* 完全可能是無橫劃或淡橫劃末筆 *t* 遭視覺誤讀為 *r* 所致，故不應將此微小波動誇大為巴黎本獨立聽辨並預示 1626 年 DHS 閃音化趨勢之音韻證據。相對地，巴黎本於條目末尾補加句點則具極強統計顯著性（$p = 4.31 \times 10^{-10}$），確屬抄手系統性的書寫整理習慣。
+表 3 的假設檢定修正了一項易生誤讀的小樣本表象。在全卷統計中，巴黎本 *-t/-r* 韻尾作 *-r* 的比例（9/61 = 14.75%）在表面倍數上看似為羅馬本（4/61 = 6.56%）的兩倍有餘；然而，無論以全本雙尾 Fisher 精確檢定（$p = 0.2399$），抑或以嚴格對應音節對之精確 McNemar 檢定（共 62 對：雙作 *-t* 55 對、雙作 *-r* 4 對、羅馬 *-t* 而巴黎 *-r* 僅 3 對［#693 *quítit/quitír*、#764 *huat/huar*、#773 *tat/tar*］、反向 0 對，$p = 0.2500$），兩者均遠未達到常規統計顯著水準。況且巴黎抄手屢見行草筆畫誤認（如 *ti→h*、*c→e*、*m→ru*），僅有的 3 例 *-t → -r* 完全可能是無橫劃或淡橫劃末筆 *t* 遭視覺誤讀為 *r* 所致，故不應將此微小波動誇大為巴黎本獨立聽辨並預示 1626 年 DHS 閃音化趨勢之音韻證據。相對地，巴黎本於條目末尾補加句點則具極強統計顯著性（$p = 2.54 \times 10^{-10}$），確屬抄手系統性的書寫整理習慣。
 
 其餘四項古文字學特徵亦堪留意。第一，雙本閩南語記音 *f-* 嚴格為 0，*ſ/f* 混形僅見於西語釋義（如 #498「真珠」*Aljofar.* → *Alsotar.*、#441 *Alfombra* → *Altombra.* 及原墨復原之 *pueſto*、*\*vsti*），與稍晚之 UB Ms. 1027、AUST 214 Bis 及拜耳 1730 年本構成五部獨立文獻零 /f/ 之共同旁證，亦可佐證吳潔（2021）對 DHS 唇齒擦音非閩南本土音位之判斷。第二，在 131 組字母主幹有異的配對中，純 *u/n* 互換見 7 組（如 *Sue./Sne.*、*chíu/\*chín*、*ní/uí*），*m/n* 互換見 5 組（*Chiem/Chien.*、*Quím/Quín*、*Çha cam/can.*、*Thum/Thun.*、*mo tzíam/tzían*）；羅馬本本身已零星呈現 *-ng → -n* 前化（p.56「銅鼓 *Tan cou.*」、p.116「証見 *Chín qui.*」），呼應吳潔（2021: 132–133）指出明末漳州方言已有零星 *-n/-ng* 混讀之論。第三，雙本保留西語舊式軟音符 *ç-*（羅馬 32 音節、巴黎 26 音節），羅馬可錨定 27 例中有 21/27（77.8%）記 *ts/tsh*（如「銭 *Çhi.*」「蛇 *Çhoá*」「柴 *Çha*」），3/27 記 *s*（如「三 *Ça*」），折射十七世紀初西語咝音大調整的過渡面貌（Lien 2024: 37–54）。第四，雙本帶附標音節佔 25.13%（485/1,930）與 26.80%（515/1,922），幾全為銳音符 *´*（羅馬 439、巴黎 438）；將羅馬本銳音符與甘為霖《廈門音新字典》（Campbell 1913）七調交叉核對，可見其均勻散落於各調（1 調 52、2 調 32、3 調 29、4 調 21、5 調 45、7 調 54、8 調 35），證實 1604 文本沿用西語重音標記習慣，尚未建立聲調符號體系。
 
@@ -204,11 +208,11 @@ The twin manuscripts of Pedro Chirino's *Dictionarium Sino-Hispanicum*, preserve
    - **記 /h/ 佔 2 詞形、2 詞例（補錄頁層次）**：落於羅馬 p.147（巴黎 p.158）部首補錄頁之 #1006「魚 *xu*」與 #1023「火 *xue*」。前文主體頁已將二字分別記作 *Hu.*（p.16）與 *Hue*（p.9），唯獨 p.147 補錄頁改以 *x-* 記喉擦音 /h/（呼應十七世紀西班牙語 *x* 由 [ʃ] 向軟腭清擦音 [x] 軟化之新音值）。此一拼寫斷層恰與該頁另有 9 個未注部首、且 Masini（2000: 62–63）推定羅馬本存有不同華人抄手與補筆層次之觀察相呼應。
    - **記 [dz] 僅 1 詞形、1 詞例（巴黎本末頁）**：#1079「尔問伊看要若錢了亦未」末頁羅馬作 *zoa.*（「若」，日母），巴黎 p.176 r6 抄作 *xoa*。
 
-3. **跨修會與跨世紀三階段正字法體系比較（增補 c. 1617 大英本參照）**：早期西式文獻以 *x-* 記 [dz]（van der Loon 1967: 115；Klöter 2011）並非自 1604 年即一以貫之。然而，從 1604 年的 *tz-*、十七世紀一〇至四〇年代的 *x-* 到 1838 年的 *j-*，不宜簡化為單一語音系統內部的線性年代演進，而應定性為**不同傳教修會與母語記音社群之間的制度分流與跨世紀體系替換**：耶穌會奇里諾本（1604）以 *tz-* 記 [dz] 且尚未建立聲調符；馬尼拉道明會語言團隊則自 c. 1617 年大英圖書館藏《漳州話詞彙》（BL Add. 25317，據 Klöter 2011; Lee, Klöter & Chen 2023; Döhla 2024/2025 既有考證，該書已採用道明會 *x-* 記 [dz]、*-g* 為主記 *-k* 並施行系統聲調標記）經 c. 1620 年《漳州話語法》（UB Ms. 1027，*x-* 105/107 = 98.13% 對應現代台羅 *j-*）至 c. 1626–1642 年 DHS（*x-* 327/456 = 71.71% 對應 *j-*）建立趨於定型的道明會正字法規範；直至十九世紀，英國新教傳教士麥都思與臺約爾（Dyer 1838）改以英語語音框架全面轉用 *j-*、*-k*、顯式 *-h* 與數字聲調（表 4）。（因大英圖書館 c. 1617 本目前尚未完成全卷機讀數位化對校，故表 4 依據已刊文獻著錄其正字法定性座標，未強行納入第四節七大機讀詞庫計量。）
+3. **跨修會與跨世紀三階段正字法體系比較（增補 c. 1617 大英本參照）**：早期西式文獻以 *x-* 記 [dz]（van der Loon 1967: 115；Klöter 2011）並非自 1604 年即一以貫之。然而，從 1604 年的 *tz-*、十七世紀一〇至四〇年代的 *x-* 到 1838 年的 *j-*，不宜簡化為單一語音系統內部的線性年代演進，而應定性為**不同傳教修會與母語記音社群之間的制度分流與跨世紀體系替換**：耶穌會奇里諾本（1604）以 *tz-* 記 [dz] 且尚未建立聲調符；馬尼拉道明會語言團隊則自 c. 1617 年大英圖書館藏《漳州話詞彙》（BL Add. 25317，據 Klöter 2011; Lee, Klöter & Chen 2023; Döhla 2024/2025 既有考證，該書已採用道明會 *x-* 記 [dz]、*-g* 為主記 *-k* 並施行系統聲調標記）經 c. 1620 年《漳州話語法》（UB Ms. 1027，*x-* 105/107 = 98.13% 對應現代台羅 *j-*）至 c. 1626–1646 年 DHS（舊說 1626–1642；*x-* 327/456 = 71.71% 對應 *j-*）建立趨於定型的道明會正字法規範；直至十九世紀，英國新教傳教士麥都思與臺約爾（Dyer 1838）改以英語語音框架全面轉用 *j-*、*-k*、顯式 *-h* 與數字聲調（表 4）。（因大英圖書館 c. 1617 本目前尚未完成全卷機讀數位化對校，故表 4 依據已刊文獻著錄其正字法定性座標，未強行納入第四節七大機讀詞庫計量。）
 
 **表 4：1604–1838 跨修會與跨世紀閩南語關鍵正字法體系對照表**
 
-| 正字法與聲韻項目 | 1604 Ang. 60 / BnF 9276（耶穌會早期） | c. 1617 BL Add. 25317（道明會詞彙；據已刊研究） | c. 1620 UB Ms. 1027（道明會語法） | c. 1626–42 DHS（道明會大辭典） | 1838 Dyer（英系新教詞彙） |
+| 正字法與聲韻項目 | 1604 Ang. 60 / BnF 9276（耶穌會早期） | c. 1617 BL Add. 25317（道明會詞彙；據已刊研究） | c. 1620 UB Ms. 1027（道明會語法） | c. 1626–46 DHS（道明會大辭典） | 1838 Dyer（英系新教詞彙） |
 | --- | :---: | :---: | :---: | :---: | :---: |
 | **日母 [dz] 主拼** | ***tz-***（31 行 / 15 詞形；*x-* 僅 4 詞形） | ***x-***（道明會體系已啟用） | ***x-***（105/107 = 98.13% 對台羅 *j-*） | ***x-***（327/456 = 71.71% 對台羅 *j-*） | ***j-***（67 例；*x-* = 0） |
 | **精莊章清塞擦音** | *ch-* 兼舊式 *ç-*（32 / 26 音節） | *ch-*（送氣附標漸具） | *ch-*（*ç-* = 0） | *ch-*（*ç-* 偶存 74 例） | *ch-*（294）vs. *tsh-*（612，分送氣） |
@@ -219,7 +223,7 @@ The twin manuscripts of Pedro Chirino's *Dictionarium Sino-Hispanicum*, preserve
 
 ### 3.4 西班牙語釋義漂移、古文書縮寫與巴黎本之歐洲校讀批注層
 
-在 1,036 組配對的西班牙語（兼拉丁語）釋義中，逐字完全一致者 586 組（56.56%），忽略大小寫、附標、換行斜線與句點後一致者達 915 組（88.32%）。其餘 121 組差異與巴黎本特有的批注標記，顯示巴黎抄手及後世歐洲讀者不限於機械謄錄，亦介入了詞彙現代化、釋義改寫與語文學式校讀：
+在 1,036 組嚴格 1:1 配對的西班牙語（兼拉丁語）釋義中（Round-2 統一版），逐字完全一致者 586 組（56.56%），忽略大小寫、附標、換行斜線與句點後一致者達 920 組（88.80%）。其餘 116 組差異與巴黎本特有的批注標記，顯示巴黎抄手及後世歐洲讀者不限於機械謄錄，亦介入了詞彙現代化、釋義改寫與語文學式校讀：
 
 1. **巴黎本的歐洲語文學批注與星號系統（29 條）**：全卷統計顯示，巴黎本共有 29 條在記音或釋義中帶有星號（*）或括號注記，集中於後半部短語（#689 至 #1062）。最引人注目者有四處：#1060（巴黎 p.170 r3「賣衣裳」）於長 *ſ* 連筆詞 *\*vsti do* 下方，存有抄手或後世歐洲讀者所加拉丁文語文學式校勘批注 ***\* f. l. vestido.***（*forte legendum vestido*，「或當讀作 *vestido*」）；#858（p.124 r5）於 *Chue\** 天頭加注 *\* 1. v. Chue.*；#777（p.112 r6「漏餉」）於羅馬 *Defrauda al regístro.* 處作 *Depanda (fr) al registro.*，夾入疑似法語或校勘標記 *(fr)*；#402（p.54 r16「賈」）於 *Mercader.* 下另補 *Apenta.*。此類 *forte legendum* 校讀慣例屬典型歐洲早期現代語文學家或館藏閱覽者之整理痕跡，直接證實巴黎本在歐洲典藏場域中曾受實際檢閱與校訂。
 2. **詞彙現代化與語法位移（需加設語義漂移旗標）**：#709「無貨」羅馬 p.84 r12 作 *No haver ropa*，巴黎 p.94 r12 改用近代西班牙語領屬動詞 ***No tener ropa.***；#865「教我呾唐人話」羅馬 *en Sino o chino palabra*，巴黎改譯 *enchino de hõbre palabras*；#1070「做狀去告伊」羅馬 *fue Pedir le*，巴黎作 *pres Pedir le.*。另有若干人稱或句法位移：#692「問伊」羅馬 *Preguntale.* 變為巴黎 *Pregunto te.*（賓語由第三人稱轉第二人稱）；#1044「莫挨延」羅馬 *no gastes tp̃õ* 變為巴黎 *no gaſto tp̃õ*；巴黎本亦屢省羅馬本之雙行附注（如 #182「霜」刪 *yelo.*、#475「億」刪次行、#1053 刪重譯）。依 §1.2 確立之層級隔離原則，上述條目在跨本索引資料庫中一律標注語義漂移旗標，防止羅馬漢字錨點遮蔽巴黎本在歐洲接受史中獨自發生的語義重釋。
@@ -234,7 +238,7 @@ The twin manuscripts of Pedro Chirino's *Dictionarium Sino-Hispanicum*, preserve
 欲客觀衡估 1604 雙生本在早期閩南語辭書史中的詞彙份量，必須避免將實質重合的羅馬本與巴黎本在跨書頻率統計中重複計作「兩部獨立文獻」（系統發育非獨立性偏差，phylogenetic non-independence）。本節所據跨文獻歷時辭典資料庫涵蓋 c. 1600–1838 年（跨度 238 年）之八部早期閩南語核心底本，共收 17,896 條唯一規範繁體詞頭（採保守繁體歸併並保留原稿異體字）。在正式統計前，須先交代兩項口徑細節：
 
 1. **1,077 → 1,000（羅馬）與 1,036 → 998（巴黎）之去重漏斗**：羅馬本 1,077 原始條目剔除 39 條無記音純漢字未注格後餘 1,038 條；經保守繁體歸併與重見詞頭合併（計減去 38 條重複詞目，如兩見之「明日」「魚」「火」等），得 1,000 條唯一規範詞頭。巴黎本 1,036 條獲漢字錨定之條目經相同歸併規則減去 38 條重複項，得 998 條規範詞頭（較羅馬僅缺「絞」與「去看乙了亦未」2 條）。
-2. **合併雙生本為單一系統發育節點**：若誤將羅馬與巴黎分計為兩書，兩本互見會憑空製造 337 條僅見於雙生本自身的「偽兩書詞」，並賦予雙生本每條詞彙 +1 書的人為紅利。將 1604 羅馬–巴黎雙生本合併為單一節點「1604 奇里諾雙生體系」後，全庫由八部底本收斂為**七大獨立語料體系**（1604 雙生體系、HAB 卷 12–13、UB Ms. 1027、DHS、AUST 1679–1720 殘卷、Bayer 1730、Dyer 1838），全庫見於兩大以上獨立體系之跨書核心詞實為 **1,761 / 17,896（9.84%）**（而非未去重複時之 2,098 條／11.72%）。
+2. **合併雙生本為單一系統發育節點**：若誤將羅馬與巴黎分計為兩書，兩本互見會憑空製造 337 條僅見於雙生本自身的「偽兩書詞」，並賦予雙生本每條詞彙 +1 書的人為紅利。將 1604 羅馬–巴黎雙生本合併為單一節點「1604 奇里諾雙生體系」後，全庫由八部底本收斂為**七組去重複語料體系**（1604 雙生體系、HAB 卷 12–13、UB Ms. 1027、DHS、AUST 1679–1720 殘卷樣本、Bayer 1730、Dyer 1838；須說明 AUST 殘卷組含 10 至 20 頁局部樣本且 `T214Bis`/`T216` 存在館號重疊，參參考文獻一第 8 條），全庫見於兩組以上獨立體系之跨書核心詞實為 **1,761 / 17,896（9.84%）**（而非未去重複時之 2,098 條／11.72%）。
 
 表 5 呈現去重複後 1604 雙生本與其餘六大獨立文獻之實測重疊矩陣。
 
@@ -242,7 +246,7 @@ The twin manuscripts of Pedro Chirino's *Dictionarium Sino-Hispanicum*, preserve
 
 | 外部獨立文獻體系 | 年代 | 該體系規範詞頭數 | 與羅馬本重疊數（佔 1,000 條比例） | 與錨定巴黎本重疊數（佔 998 條比例） | 歷時延續定位 |
 | --- | :---: | ---: | ---: | ---: | --- |
-| 馬尼拉《西班牙–華語辭典》（DHS） | c. 1626–42 | 15,798 | **601（60.10%）** | **600（60.12%）** | 逾六成 1604 詞頭延續至二十餘年後道明會巨著 |
+| 馬尼拉《西班牙–華語辭典》（DHS） | c. 1626–46 | 15,798 | **601（60.10%）** | **600（60.12%）** | 逾六成 1604 詞頭延續至二十餘年後道明會巨著 |
 | 《菲律賓唐人手稿》卷 12–13（HAB） | c. 1600–20s | 1,247 | **301（30.10%）** | **301（30.16%）** | 三成詞頭與民間唐人漢字音譯商貿會話重合 |
 | 《漳州話語法》（UB Ms. 1027） | c. 1620 | 1,019 | **84（8.40%）** | **83（8.32%）** | 集中於核心代詞、數詞、虛詞與基礎量詞 |
 | 臺約爾《漳州話詞彙》（Dyer） | 1838 | 385 | **44（4.40%）** | **44（4.41%）** | 跨越 234 年延續至十九世紀麻六甲漳州口語印本 |
@@ -257,7 +261,7 @@ The twin manuscripts of Pedro Chirino's *Dictionarium Sino-Hispanicum*, preserve
 
 **表 6：1604 羅馬本與後續核心閩南語文獻之六大方言診斷音類量化比較（附精確分母）**
 
-| 方言診斷音類 | Ang. 60（1604） | UB Ms. 1027（c. 1620） | DHS（c. 1626–42） | 甘字典廈門參照（1913） | 方言譜系歸屬 |
+| 方言診斷音類 | Ang. 60（1604） | UB Ms. 1027（c. 1620） | DHS（c. 1626–46） | 甘字典廈門參照（1913） | 方言譜系歸屬 |
 | --- | :---: | :---: | :---: | :---: | --- |
 | **梗攝白讀**（平/病/生/青）：漳 *-eⁿ* vs. 廈 *-iⁿ* | *e* 17/18（94.4%）；*i* 1/18 | *e* 23/26（88.5%）；*i* 3/26 | *e* 281/290（96.9%）；*i* 9/290 | 主 *-iⁿ* | 漳州音系 |
 | **陽／養攝白讀**（張/羊/想/香）：漳 *-ioⁿ* vs. 廈 *-iuⁿ* | *io* 14/14（100.0%）；*iu* 0 | *io* 9/9（100.0%）；*iu* 0 | *io* 112/114（98.2%）；*iu* 2/114 | *ioⁿ* 0 : *iuⁿ* 111 | 漳廈核心分界 |
@@ -266,11 +270,11 @@ The twin manuscripts of Pedro Chirino's *Dictionarium Sino-Hispanicum*, preserve
 | **魚／虞韻**（魚/豬/汝/去/書）：漳北海腔 *-u* vs. 漳城 *-i* | *u* 23/24（95.8%）；*i* 1/24 | *u* 57/58（98.3%）；*i* 1/58 | *u* 255/272（93.8%）；*i* 17/272 | 廈門多 *-u*／文 *-i* | 漳北海港腔底層 |
 | **日母診斷字**（日/入/人/仁/二/熱/肉/耳等） | *tz-* 16、*l-* 16、*n-* 2、*z-* 2（餘 5，*n*=41） | *x-* 84、*l-* 41、*n-* 37 | *x-* 244、*l-* 227、*n-* 13 | 廈門 *j-*／白 *l-* | [dz] 與 *l-* 文白並存 |
 
-表 6 證實，1604 雙生本與 c. 1620 *UB Ms. 1027*、c. 1626–1642 *DHS* 在音韻底層上同屬明末漳州府北部海港腔（海澄月港、龍溪、角美一線；洪惟仁 2014/2015），兼有少許漳南／潮屬異讀（吳潔 2021；楊素梅 2025），且較 DHS 更早完整保留 *-ou* 模韻與耶穌會 *tz-* 日母文讀拼寫。
+表 6 證實，1604 雙生本與 c. 1620 *UB Ms. 1027*、c. 1626–1646 *DHS* 在音韻底層上同屬明末漳州府北部海港腔（海澄月港、龍溪、角美一線；洪惟仁 2014/2015），兼有少許漳南／潮屬異讀（吳潔 2021；楊素梅 2025），且較 DHS 更早完整保留 *-ou* 模韻與耶穌會 *tz-* 日母文讀拼寫。
 
-### 4.2 經雙本對校與原墨複核解鎖的早期口語虛詞與歷史句法標本
+### 4.2 經雙本對校與原墨裁片覆核標定的早期口語虛詞與歷史句法標本
 
-將檢索視野擴展至另設的 **1592–1838 年十四部歷史句法語料**（跨度 246 年，上起 1592 年高母羨《明心寶鑑》［Cobo c. 1592］與 1606 年《新刊僚氏正教便覽》，下迄 1838 年臺約爾詞彙），1604 雙生本因後半部保留大量日常商貿與訴訟短句，其口語虛詞層早於 c. 1620 年《漳州話語法》十餘年。更重要的是，雙本平行對校與高解析度原墨複核直接修正並鎖定了多項關鍵句法例證的讀法：
+將檢索視野擴展至另設的 **1592–1838 年十四部歷史句法機讀語料**（跨度 246 年，上起 1592 年高母羨《明心寶鑑》［Cobo c. 1592］與 1606 年《新刊僚氏正教便覽》，下迄 1838 年臺約爾詞彙；須說明本機讀比對係基於外交轉錄字面檢索，尚未納入 1593 年《基督教教義》［`BAV Riserva.V.73`／1951 年 UST 影印本］所見更早「乞」字候選例，所有句法功能斷代仍待歷史語法專家複核），1604 雙生本因後半部保留大量日常商貿與訴訟短句，其口語虛詞層早於 c. 1620 年《漳州話語法》十餘年。更重要的是，雙本平行對校與視覺裁片檢核協助標定了多項關鍵句法例證的讀法：
 
 1. **給予「度」（*thou*）與多功能「乞」（*qhit*）之同頁最小對立（受益於巴黎本保留入聲 *-t*）**：在現代閩南語以「予」（*hōo*）統攝給予、與格、使役與被動之前，1604 雙生本於羅馬 p.80 r2–r3（巴黎 p.90 r2–r3）緊鄰並置 #675「度尔 *Thou lu.*」（*Darte.*，「給你」）與 #676「乞尔」（*Para tí.*，「為了你／與格」）。若僅讀羅馬本，#676 記作訛形 *Qhú lu.*，易生音義疑義；經雙本對校後，巴黎本 *Qhít lu.* 恰好補全「乞」字之入聲 *-t* 尾。在長句中，「度」續表實義給予與容許（#948「我那有我度你」、#1059「我算不着度我再算」），而「乞」已全面擴展至抵償／使役（#949「你前日有欠我个今乞你抵去 *ta qhít lu tu qhu*」，同句並見早期動詞前實然完成體「有＋VP」*u qhiam*）及遭受被動（#1060「伊說叫無錢可乞人罰要去賣衣裳 *bo chí thang qhít lang huar*」，原墨複核同步訂正該條巴黎本 *\*vsti do* 與 *\* f. l. vestido.*；#1061「来乞人罰 *lai qhít lang huar*」*Castigar.*），早於 1620 年《漳州話語法》證實「乞」字被動式業已成熟。
 2. **方式與指代疑問詞：「做年」「安落」「乜」「値」與「零啥／零安怎」斷代律**：在 1592–1730 年間的十四部歷史文獻中，現代常見之「啥」（*siánn*）與「安怎」（*án-tsuánn*）均嚴格為 0（直至 1838 年臺約爾始見 *an-tshoⁿá / an-tshöⁿá*）。1604 雙生本則記錄早期漳州方式疑問詞「做年」（*cho ní / çho ni*，#1054「做年尔欲無还人」、#1069「伊做年呾 *í cho ní ta*」；巴黎於 #1069 將 *ní* 誤作 *uí*，唯賴羅馬漢字錨定始辨其訛）及寒暄問詞「安落」（#765「你即久安落不 *lu chía cu uã lo m̃.*」*Aora como sta?*），並高頻使用「乜／是乜／乜事／乜物」（羅馬 8 見）、「値時／値處／値人」（羅馬 11 見）及「若干／幾多」（#727「幾多錢 *Zoa cheí chí.*」以文言「幾多」訓讀口語 *zoa cheí*）。
@@ -287,7 +291,7 @@ The twin manuscripts of Pedro Chirino's *Dictionarium Sino-Hispanicum*, preserve
 | **疑問虛詞** | #1054 | p.156 r2 / p.168 r2 | 做年尔欲無还人 | *çho ni lu ai bo huan lang* | *cho ni lu ai bo huan Lang* | 早期漳州方式疑問詞「做年」（*tsuè-nî*）與借貸催討語境 |
 | **疑問虛詞** | #765 | p.100 r1 / p.110 r1 | 你即久安落不 | *lu chía cu uã lo m̃.* (*Aora como sta?*) | *Lu chía cu uă lo m̃.* (*Aora como esta?*) | 早期口語問候「即久安落不」（*tsiah-kú an-lo̍h m̄*） |
 | **共介詞** | #754 | p.94 r8 / p.104 r8 | 我共尔買 | *Goa cang lu beí.* (*Comprar.*) | *Goa cang lu beí.* (*Comprar.*) | 早期「共」來源格（向你購買），早於 1620 年語法論述 |
-| **度／乞對舉** | #675 / #676 | p.80 r2–3 / p.90 r2–3 | 度尔 / 乞尔 | *Thou lu.* (*Darte.*) / *Qhú lu.* (*Para tí.*) | *Thou lu.* (*Dar te.*) / *Qhít lu.* (*Para ti.*) | 同頁最小對立；巴黎本 *Qhít lu.* 校正羅馬訛形並構成譜系分離性錯誤 |
+| **度／乞對舉** | #675 / #676 | p.80 r2–3 / p.90 r2–3 | 度尔 / 乞尔 | *Thou lu.* (*Darte.*) / *Qhú lu.* (*Para tí.*) | *Thou lu.* (*Dar te.*) / *Qhít lu.* (*Para ti.*) | 同頁最小對立；巴黎本 *Qhít lu.* 為共同祖本假說之核心候選異文（待原墨核定） |
 | **乞被動** | #1060 | p.158 r3 / p.170 r3 | 伊說叫無錢可乞人罰要去賣衣裳 | *í sue quío bo chí thang qhít lang huar bue qhu beí uí chíu* (*...ir vender vestido*) | *í sue quío bo chí tang qhít lang huar bue qhu bei í chío* (*...ir vender \*vsti do*) | 1604 完整遭受被動「乞人罰」；原墨複核訂正 *\*vsti* 及歐洲批注 *\* f. l. vestido.* |
 | **多語親屬** | #370 / #375 | p.42 r4, r9 / p.52 r4, r9 | 父 / 伯 | *Pœ* (*Padre.*) / *Pee* (*fr major pris.*) | *Pœ.* (*Padre.*) / *Pee.* (*fr. mayor prĩs.*) | 原墨複核訂正羅馬 *Pee→Pœ*（*pē*）；以拉丁文 *frater major patris* 界定輩分 |
 | **多語親屬** | #373 / #374 | p.42 r7–8 / p.52 r7–8 | 兄 / 弟 | *Hĩá* (*Ermano mayor. / Caca*) / *Síotí* (*Menor. / Bonso*) | *Hĩá.* (*... / Caca.*) / *Sĭotí.* (*... / Bonso*) | 直接嵌入呂宋他加祿語長幼稱謂 *Caca*（兄姊）與 *Bonso*（幼弟） |
@@ -310,29 +314,29 @@ The twin manuscripts of Pedro Chirino's *Dictionarium Sino-Hispanicum*, preserve
 
 ### 5.1 核心實證發現
 
-本文對羅馬安吉利卡圖書館 Ang. lat. 60 與巴黎法國國家圖書館 Chinois 9276 執行全卷 1:1 計算校勘、兩輪非破壞性原墨複核及去重複跨世紀歷時比較，得出四方面修訂與推進：
+本文對羅馬安吉利卡圖書館 Ang. lat. 60 與巴黎法國國家圖書館 Chinois 9276 執行全卷 1:1 計算校勘、兩輪非破壞性 AI 輔助裁片覆層校對及去重複跨世紀歷時比較，得出四方面修訂與推進：
 
-第一，在文獻校勘與資料架構上，全本 1,080 行對齊配對 1,036 組，以層級隔離的外部索引模式（stand-off semantic anchor）為巴黎本 99.71%（有效非拆行詞目 100%）建立漢字對應，同時以語義漂移旗標保護巴黎本獨立之詞彙與語法變動，避免文本混染（*contaminatio*）。第二輪原墨複核清除 8 組表層 OCR 偽歧異與 1 處錯欄偽獨有項，證實巴黎本未新增任何獨立詞彙，且兩本真實原墨歧異收斂為 13 組（1.25%）。
+第一，在文獻校勘與資料架構上，Round-2 統一重建版總計 1,080 行，包含 1,036 組嚴格 1:1 配對（佔巴黎本 99.71%）及 3 條顯式 `1:N` 拆行／錯欄續行，以層級隔離的外部索引模式（stand-off semantic anchor）為巴黎本 100.00%（1,039/1,039）原始條目建立漢字對應且確認零新增獨立詞目，同時以語義漂移旗標保護巴黎本獨立之詞彙與語法變動，避免文本混染（*contaminatio*）。在嚴格唯一鍵綁定規則下，34 條精確綁定覆層將低閾值篩選歧異收斂為 15 組（1.45%；另有 2 條空舊值補丁拒掛），但本文明確揭示 1,021 組高一致對內部仍有 241 組（23.60%）存在規範化後文本差異，強調閾值分類僅作篩選而非全卷原墨差異總數。
 
-第二，在鈔本譜系與歐洲書籍史上，本文以羅馬本訛作 *Qhú lu.* 而巴黎本保存古入聲正解 *Qhít lu.*（對校號 676）構成拉赫曼式分離性錯誤（*Trennfehler*），佐以羅馬 p.78 r9 塗銷墨團對巴黎完好 *Bo quig.*，邏輯證偽了「巴黎本直接單向抄自羅馬現本」之說，確立二本平行出自現佚共同祖本 $\omega$（c. 1599–1604）之雙枝譜系。同時，羅馬本 39 條無記音純漢字格反映「先寫漢字格網、後填西文音義」的雙階段物質生產，而巴黎本「去漢字化」及全卷 29 處星號／批注（含 *\* f. l. vestido.*）則展現其在歐洲典藏與閱讀場域中之受眾轉譯與語文學式校讀痕跡。
+第二，在鈔本譜系與歐洲書籍史上，本文指出羅馬本記作 *Qhú lu.* 而巴黎本保存古入聲形 *Qhít lu.*（`C01-0676`），佐以羅馬 p.78 r9 塗銷墨團對巴黎 *Bo quig.*（`C01-0669`）與 `Sombrero.` 對 `Sonbrerero.`（`C01-0526`）。在坦承不能邏輯排除「懂閩南語之中間校抄者」或「參照羅馬同書他處 4 處 `Qhit`/`qhít` 補正」兩類替代模型的前提下，二本平行出自現佚共同祖本 $\omega$（c. 1599–1604）構成目前最簡約的工作譜系假說（待人類古文字專家核墨定案）。同時，羅馬本 39 條無記音純漢字格反映「先寫漢字格網、後填西文音義」的雙階段物質生產，而巴黎本「去漢字化」及全卷 29 處星號／批注（含 *\* f. l. vestido.*）則展現其在歐洲典藏與閱讀場域中之受眾轉譯與語文學式校讀痕跡。
 
-第三，在音韻與正字法計量上，精確分母與假設檢驗顯示，巴黎本末尾補加句點具統計顯著性（$p = 4.31 \times 10^{-10}$），而 *-t → -r* 僅差 3 對（McNemar $p = 0.2500$、全本 Fisher $p = 0.2399$），未達顯著，宜視作抄手行草筆畫誤讀而非音變先聲。日母與從母文讀 *tz-*（31 行，15 詞形）與同書日母半數口語邊音 *l-*（16 : 16）並存，證明 1604 年漳北海港腔（92.6%–100% 六項診斷吻合）已具成熟文白層次；*x-* 僅 4 詞形（11 行），記 /s/ 者實為單詞素「相」（*Xío*）重複 8 次，補錄頁 p.147 則改以 *x-* 記 /h/（魚 *xu*、火 *xue*）。對照 c. 1617 大英本、c. 1620 巴塞隆納語法、c. 1626–1642 DHS 與 1838 臺約爾本可知，*tz-*、*x-*、*j-* 之分首先反映耶穌會、道明會與英國新教三套不同修會與母語正字法傳統之替換。
+第三，在音韻與正字法計量上，精確分母與假設檢驗顯示，巴黎本末尾補加句點具統計顯著性（$p = 2.54 \times 10^{-10}$），而 *-t → -r* 僅差 3 對（McNemar $p = 0.2500$、全本 Fisher $p = 0.2399$），未達顯著，宜視作抄手行草筆畫誤讀而非音變先聲。日母與從母文讀 *tz-*（31 行，15 詞形）與同書日母半數口語邊音 *l-*（16 : 16）並存，顯示 1604 年漳北海港腔（92.6%–100% 六項診斷吻合）已具成熟文白層次；*x-* 僅 4 詞形（11 行），記 /s/ 者實為單詞素「相」（*Xío*）重複 8 次，補錄頁 p.147 則改以 *x-* 記 /h/（魚 *xu*、火 *xue*）。對照 c. 1617 大英本、c. 1620 巴塞隆納語法、c. 1626–1646 DHS 與 1838 臺約爾本可知，*tz-*、*x-*、*j-* 之分首先反映耶穌會、道明會與英國新教三套不同修會與母語正字法傳統之替換。
 
-第四，在歷時定位與成書史上，將雙生本合併為單一系統發育節點以消除重複計數後，1604 文本仍有 66.20%（662/1,000）詞頭與其餘六大獨立文獻重疊，涵蓋六體系核心詞 2/2（100.0%）與五體系核心詞 22/26（84.62%）。經雙本對校與原墨複核解鎖的「度／乞」最小對立、「做年」「伊」「共」早期虛詞，以及馬尼拉「澗內」（*Parian*）與呂宋他加祿語親屬釋義（*Caca*、*Bonso*），共同指向「馬尼拉多語雜字底本與宿霧增補層積」之複合編纂歷程。
+第四，在歷時定位與成書史上，將雙生本合併為單一系統發育節點以消除重複計數後，1604 文本仍有 66.20%（662/1,000）詞頭與其餘六組獨立語料單元重疊，涵蓋六體系核心詞 2/2（100.0%）與五體系核心詞 22/26（84.62%）。經雙本對校標定的「度／乞」最小對立、「做年」「伊」「共」早期虛詞，以及馬尼拉「澗內」（*Parian*）與呂宋他加祿語親屬釋義（*Caca*、*Bonso*），共同支持「馬尼拉多語雜字底本與宿霧增補層積」之複合編纂工作假說。
 
 ### 5.2 研究限制與未來展望
 
-本文仍有三項明確邊界須待後續研究推進：第一，巴黎本 BnF Chinois 9276 尚未經實物紙張水印、筆跡分層與裝幀鑑定，該實體抄本在歐洲之確切抄寫年代、流傳途徑（究係於羅馬抑或巴黎謄錄）及是否存在通曉閩南語之中間轉抄環節，仍待檔案原件目驗補證；第二，大英圖書館 c. 1617 年《漳州話詞彙》（BL Add. 25317）目前僅據既有已刊文獻納入表 4 正字法定性對照，尚未以機讀全本納入七體系跨書詞頻庫；第三，本文高解析度原墨複核聚焦於全卷異常、歧異與縮寫難點（雙生本 36 條，含 4 處雙盲抽檢全數通過），未來宜對 1,080 行全表另行開展 10% 以上隨機雙人獨立人工評核（報告精確度、召回率與評分者間信度 $\kappa$），進一步鞏固自動化對齊基線。
+本文仍有四項明確邊界須待後續研究推進：第一，巴黎本 BnF Chinois 9276 尚未經實物紙張水印、筆跡分層與裝幀鑑定，該實體抄本在歐洲之確切抄寫年代、流傳途徑（究係於羅馬抑或巴黎謄錄）及是否存在通曉閩南語之中間轉抄環節，仍待檔案原件目驗補證；第二，大英圖書館 c. 1617 年《漳州話詞彙》（BL Add. 25317）目前僅據既有已刊文獻納入表 4 正字法定性對照，尚未以機讀全本納入七體系跨書詞頻庫；第三，本文 34 條精確綁定覆層（另 2 條拒掛）與抽檢均屬 AI 輔助視覺裁片判讀（`ai_visual_crop_unverified_by_human_expert`），尚未經過歷史語言學與古文字學人類專家逐條核對原圖，未來須對關鍵譜系異文、241 組高一致組內差異及全表抽樣開展獨立人工雙人評核（報告精確度、召回率與評分者間信度 $\kappa$）；第四，本文引用之部分次級文獻僅完成書目元數據核查，投稿前尚須逐頁覆核引述原文與頁碼。
 
-在國際數位人文互操作層面，本文建立的「非破壞性外交底本＋外部漢字索引＋語義漂移旗標＋高精原墨覆蓋層」資料模型，可直接對接法國國家研究署 ChEDiL 計畫（ANR-23-CE27-0008）與 Early Manila Hokkien（EMHo）之 TEI `<app>` / `<rdg>` 編碼規範（Scholger et al. 2025），為早期中歐多語手稿的開放校勘與量化音韻史研究提供可重現、可稽核之基礎架構。
+在國際數位人文互操作層面，本文建立的「非破壞性外交底本＋外部漢字索引＋語義漂移旗標＋精確綁定覆蓋層」資料模型，在概念上與法國國家研究署 ChEDiL 計畫（ANR-23-CE27-0008）及 Early Manila Hokkien（EMHo）之 TEI `<app>` / `<rdg>` 編碼架構具映射探索潛力（Scholger et al. 2025a, 2025b, 2026）；惟須明確說明，本資料集目前**尚未完成**正式 TEI Relax NG 模式驗證，亦**未執行**與 EMHo 或 ChEDiL 之實質互操作導入測試，尚不構成已確立之系統兼容或正式合作關係。
 
 ---
 
 ## 資料開放與研究輔助聲明（Data Availability & AI-Assisted Research Disclosure）
 
-本研究之全部定量統計、假設檢驗與文本校勘均直接取自非版權限制之歷史手稿與早期印本數位化影像及對應外交轉錄檔，未納入任何受現代版權保護之現代校注教師層。去識別化之 1,080 行羅馬–巴黎平行對校總表（機讀欄位編碼為 `C01-0001` 至 `C01-1080`，對應本文表內對校號 #1 至 #1080）、36 條雙生本高解析度原墨覆蓋層裁定紀錄，以及 c. 1600–1838 年七大獨立體系歷時詞彙重疊檢索檔，均已整理為結構化 JSON／JSONL／CSV 格式，擬隨論文發表同步釋出於開放學術資料倉儲以供同行獨立複核與重現。
+本研究之全部定量統計、假設檢驗與文本校勘均直接取自非版權限制之歷史手稿與早期印本數位化影像及對應外交轉錄檔，未納入任何受現代版權保護之現代校注教師層。去識別化之 1,080 行 Round-2 統一版羅馬–巴黎平行對校總表（`COMP_01_ANGELICA_VS_BNF.json`，機讀欄位編碼為 `C01-0001` 至 `C01-1080`）、34 條精確綁定覆蓋層與 2 條拒掛補丁審計日誌，以及 c. 1600–1838 年七組語料單元歷時詞彙重疊檢索檔，均已整理為結構化 JSON／JSONL／CSV 格式，供後續學術獨立核查與重現。
 
-在研究與撰稿過程中，作者運用大型語言模型及自動化程式腳本輔助早期手稿光學辨識初稿生成、序列對齊程式撰寫、假設檢驗計算與部分文字潤飾。所有涉及論文論證之歷史原墨讀法（含 36 條覆蓋層裁定及全部代表詞例）、古文字學判讀、文獻引據、譜系論斷與統計數值，均經作者對照原始數位影像與底本機讀檔案逐一核驗並承擔完全學術責任。
+**工作稿性質與 AI 輔助誠實披露**：本稿為 **AI 輔助工作稿（AI-assisted working draft）**，**尚未經過任何外部第三方同行評議（NOT externally peer-reviewed）**，亦**尚未完成歷史語言學、閩南語音韻史或西班牙古文書學人類專家之逐行原墨核定（NOT line-by-line verified by human experts）**。倉庫中留存的既有審稿檢核紀錄僅屬內部自動化一致性評估，不得視作第三方同行評議。在研究與撰稿過程中，作者運用大型語言模型及自動化腳本生成外交轉錄初稿、執行 34 條視覺裁片覆層判讀（標記為 `ai_visual_crop_unverified_by_human_expert`）、撰寫序列對齊與統計檢驗程式並輔助草擬與修訂文本。作者對研究框架與階段性發布決定負責；凡涉及歷史原墨讀法、譜系假說、歷史音韻與句法斷代之學術論斷，均屬待專業核定之候選結論，須在正式投稿前交由具備相關領域專長之人類學者對照館藏原圖獨立核定。
 
 ---
 
@@ -343,11 +347,11 @@ The twin manuscripts of Pedro Chirino's *Dictionarium Sino-Hispanicum*, preserve
 1. **Biblioteca Angelica（羅馬安吉利卡圖書館）**：Ang. lat. 60（封底標籤 Mss. Fondo Antico 60，舊架號 A - 6 - 19），Pedro Chirino, S.J., *Dictionarium Sino-Hispanicum*（1604 年攜返羅馬，169 物理頁；全彩影印本見李毓中等主編 2022）。
 2. **Bibliothèque nationale de France（巴黎法國國家圖書館）**：Chinois 9276，Pedro Chirino, S.J., *Dictionarium Sino-Hispanicum*（無漢字平行抄本，178 物理頁；著錄於 RELiCTA Record 19952）。
 3. **Biblioteca Nacional de España（馬德里西班牙國家圖書館）**：MSS/6040，Juan Cobo, O.P.（高母羨）譯，*Libro chino intitulado Beng Sim Po Cam, que quiere decir Espejo rico del claro corazón*（《明心寶鑑》西班牙文對譯手稿，c. 1592）。
-4. **Österreichische Nationalbibliothek（維也納奧地利國家圖書館）**：Sin. 282-A，《新刊僚氏正教便覽》（*Doctrina Christiana en letra y lengua china*，馬尼拉木刻本，1606 年；現代影印本見國立清華大學出版社 2024 年《閩南–西班牙歷史文獻叢刊六》）。
+4. **Österreichische Nationalbibliothek（維也納奧地利國家圖書館）**：Sin. 282-A，Domingo de Nieva, O.P.（黎尼媽），《新刊僚氏正教便覽》（*Memorial de la vida christiana en lengua china*，馬尼拉木刻本，1606 年；現代影印本見國立清華大學出版社 2024 年《閩南–西班牙歷史文獻叢刊六》）。
 5. **Herzog August Bibliothek（沃爾芬比特爾奧古斯特公爵圖書館）**：Cod. Guelf. 91.2 Extrav.，第 12–13 冊（《菲律賓唐人手稿》，c. 1600–1620s）。
 6. **British Library（大英圖書館）**：Add. 25317，*Bocabulario de lengua sangleya por las letraz de el A.B.C.*（《漳州話詞彙》，c. 1617；影印本見 Lee, Klöter & Chen 2023）。
 7. **Universitat de Barcelona（巴塞隆納大學圖書館）**：Ms. 1027，*Arte de la Lengua Chio Chiu*（《漳州話語法》，c. 1620）。
-8. **Archivo de la Universidad de Santo Tomás（馬尼拉聖多瑪斯大學檔案館）**：Libros 215（*Dictionario Hispanico Sinicum*，c. 1626–1642）、Tomo 211（c. 1716–1720）、Tomo 214 Bis（1679／18 世紀）、Tomo 216（17–18 世紀）。
+8. **Archivo de la Universidad de Santo Tomás（馬尼拉聖多瑪斯大學檔案館）**：Libros 215（*Dictionario Hispanico Sinicum*，c. 1626–1646，舊說 c. 1626–1642；參 Döhla 2024/2025）、Tomo 211（c. 1716–1720，10 頁公開殘葉）、Tomo 214 Bis 與 Tomo 216（本倉樣本扉頁均為西–閩詞表 *Vocabulario de la Lengua Española y China N.º 1.º*；Döhla 2024/2025 著錄為 `Libros 216 [214 bis]`，兩件對應關係待館方原目終核）。
 9. **Bayer, Theophilus Siegfried (1730)**：*Museum Sinicum*, Tomus I（內收 *Grammatica Linguae Sinicae Popularis in Provincia Chin Cheu*, pp. 135–167），Petropoli。
 10. **Dyer, Samuel（臺約爾, 1838）**：*A Vocabulary of the Hok-këèn Dialect as Spoken in the County of Tsheang-tshew*（《漳州話詞彙與聲調論》），Malacca / Singapore。
 11. **Campbell, William（甘為霖, 1913）**：*A Dictionary of the Amoy Vernacular Spoken throughout the Prefectures of Chin-Chiu, Chiang-Chiu and Formosa*（《廈門音新字典》），Tainan: Taiwan Church Press。
@@ -364,7 +368,7 @@ The twin manuscripts of Pedro Chirino's *Dictionarium Sino-Hispanicum*, preserve
 19. **李毓中、陳宗仁、José Luis Caño Ortigosa、石文誠、Regalado T. José、吳昕泉主編（2022）**：《閩南–西班牙歷史文獻叢刊四：華語–西班牙語辭典》（連金發、張淑英、鄭縈審訂；附雅保多［Ubaldo Iaccarino］撰導讀，頁 3–24 / pp. iii–xxiii），新竹／臺南：國立清華大學出版社／國立臺灣歷史博物館。
 20. **鄭縈、連金發、李毓中（2025）**：〈十六、十七世紀海內外閩南語雜字收錄詞彙的比較〉，《清華學報》新 55 卷第 4 期（2025 年 12 月），頁 763–793（DOI: 10.6503/THJCS.202512_55(4).0005）。
 21. **楊素梅（2025）**：〈奇里諾《華語–西班牙語辭典》的音韻與編寫系統研究〉，收於 *IACL-31 Book of Abstracts*（威尼斯大學），p. 104。
-22. **Döhla, Hans-Jörg (2024/2025)**："The *Bocabulario de la Lengua Sangleya por las Letraz de el A.B.C.* (Manila, ca. 1617): Structure, contents, function." *Historiographia Linguistica* (John Benjamins).
+22. **Döhla, Hans-Jörg (2024/2025)**："The *Bocabulario de la Lengua Sangleya por las Letraz de el A.B.C.* (Manila, ca. 1617): Structure, contents, function." *Historiographia Linguistica* 51(1–3): 206–251. DOI: 10.1075/hl.00170.doh.
 23. **José, Regalado Trota (2022)**："Baybay, baybayin, Binondo, and the Parian: Documents on the Evolution of the Mestizo Sangley." *Philippiniana Sacra* 57(172): 91–134.
 24. **Klöter, Henning (2011)**：*The Language of the Sangleys: A Chinese Vernacular in Missionary Sources of the Seventeenth Century*. Leiden: Brill (Sinica Leidensia 98).
 25. **Klöter, Henning (2024)**："Sinoperipheral Writing and Early Written Hokkien: Reflections and Hypotheses." In David Holm (ed.), *Vernacular Chinese-Character Manuscripts from East and Southeast Asia*, Berlin/Boston: De Gruyter, pp. 21–36 (DOI: 10.1515/9783111382746).
@@ -374,7 +378,9 @@ The twin manuscripts of Pedro Chirino's *Dictionarium Sino-Hispanicum*, preserve
 29. **Lien, Chinfa（連金發, 2024）**："A Glimpse of Sibilant Shift in Early Modern Spanish in Seventeenth-century Manuscripts through the Lens of Hokkien Sinographs." In David Holm (ed.), *Vernacular Chinese-Character Manuscripts from East and Southeast Asia*, Berlin/Boston: De Gruyter, pp. 37–54 (DOI: 10.1515/9783111382746).
 30. **Maas, Paul (1958)**：*Textual Criticism* (trans. Barbara Flower). Oxford: Clarendon Press.
 31. **Masini, Federico (2000)**："Materiali lessicografici sulla lingua cinese redatti dagli occidentali fra '500 e '600: i dialetti del Fujian." *Cina* 28: 53–79.
-32. **Scholger, Martina, Elisabeth Steiner, Sabrina Strutz, Melanie Frauendorfer, Hans-Jörg Döhla, & Henning Klöter (2025)**：*Early Manila Hokkien: digitizing and analyzing a 17th-century Chinese-Spanish dictionary* (DH2025, Lisbon). DOI: 10.5281/zenodo.16023787.
-33. **Sciarra, Elisabetta (2022)**：*Breve storia del fondo manoscritto della Biblioteca Angelica*, Roma: Biblioteca Angelica, pp. 251–281.
-34. **van der Loon, Piet (1966)**："The Manila Incunabula and Early Hokkien Studies, Part 1." *Asia Major* NS 12(1): 1–43.
-35. **van der Loon, Piet (1967)**："The Manila Incunabula and Early Hokkien Studies, Part 2." *Asia Major* NS 13(1–2): 95–186.
+32. **Scholger, Martina, Elisabeth Steiner, Sabrina Strutz, & Melanie Frauendorfer (2025a)**：*Early Manila Hokkien: digitizing and analyzing a 17th-century Chinese-Spanish dictionary* (DH2025, Lisbon). DOI: 10.5281/zenodo.16023787.
+33. **Scholger, Martina, Elisabeth Steiner, Sabrina Strutz, & Melanie Frauendorfer (2025b)**：*Early Manila Hokkien (EMHo) TEI Encoding Report* (TEI 2025). DOI: 10.5281/zenodo.17152918.
+34. **Scholger, Martina, Elisabeth Steiner, Sabrina Strutz, Melanie Frauendorfer, Hans-Jörg Döhla, & Henning Klöter (2026)**：*Early Manila Hokkien: digitizing and analyzing a 17th-century Chinese-Spanish dictionary*, in *DH2025 Book of Abstracts*. DOI: 10.5281/zenodo.19494802.
+35. **Sciarra, Elisabetta (2022)**：*Breve storia del fondo manoscritto della Biblioteca Angelica*, Roma: Biblioteca Angelica, pp. 251–281.
+36. **van der Loon, Piet (1966)**："The Manila Incunabula and Early Hokkien Studies, Part 1." *Asia Major* NS 12(1): 1–43.
+37. **van der Loon, Piet (1967)**："The Manila Incunabula and Early Hokkien Studies, Part 2." *Asia Major* NS 13(1–2): 95–186.

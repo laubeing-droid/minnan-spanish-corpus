@@ -42,7 +42,7 @@
             <publisher>CRAI Biblioteca de Fons Antic, Universitat de Barcelona</publisher>
             <idno type="shelfmark">Ms. 1027</idno>
             <idno type="corpus-sha256">ea6c10c1926ac2bb8bcd8ea4c27fa6b51ae9a9dde106e539477dffd8c17bf62c</idno>
-            <extent>122 pages; 1370 records; 8 overlaid records</extent>
+            <extent>122 pages; 1370 records; 5 overlaid records</extent>
             <note type="material">Manuscript grammar of Zhangzhou Hokkien</note>
             <ptr type="tei-document" target="02_UB_Ms1027.xml" />
           </bibl>
@@ -54,7 +54,7 @@
             <publisher>Archivo de la Universidad de Santo Tom\'as (AUST), Manila</publisher>
             <idno type="shelfmark">Folletos, Tomo 211</idno>
             <idno type="corpus-sha256">32138f57ff9cf1dac70138ca1809e065a244aab9946a453b5cb07976190682bf</idno>
-            <extent>10 pages; 555 records; 7 overlaid records</extent>
+            <extent>10 pages; 555 records; 2 overlaid records</extent>
             <note type="material">Manuscript fragments (catechism and grammar leaves)</note>
             <ptr type="tei-document" target="22_AUST_Tomo211.xml" />
           </bibl>
@@ -66,7 +66,7 @@
             <publisher>Biblioteca Angelica, Rome</publisher>
             <idno type="shelfmark">Mss. Fondo Antico 60</idno>
             <idno type="corpus-sha256">f12d5f9bbe1d24c5257a417d2fb503b6efa240d4965b16a8f6cf94ce5ab1e6c7</idno>
-            <extent>169 pages; 1077 records; 18 overlaid records</extent>
+            <extent>169 pages; 1077 records; 15 overlaid records</extent>
             <note type="material">Manuscript Hokkien-Spanish vocabulary with Hanzi</note>
             <ptr type="tei-document" target="20_Angelica_Ms60.xml" />
           </bibl>
@@ -78,7 +78,7 @@
             <publisher>Biblioth\`eque nationale de France, Paris</publisher>
             <idno type="shelfmark">Chinois 9276</idno>
             <idno type="corpus-sha256">1cf692123b28240dae05f47c4651eeb7e4823986c084f7a3a823fe52cdd39d71</idno>
-            <extent>178 pages; 1039 records; 21 overlaid records</extent>
+            <extent>178 pages; 1039 records; 19 overlaid records</extent>
             <note type="material">Manuscript Hokkien-Spanish vocabulary (romanization and Spanish glosses)</note>
             <ptr type="tei-document" target="19_BnF_Chinois9276.xml" />
           </bibl>
@@ -102,7 +102,7 @@
             <publisher>Biblioteca Nacional de Espa\~na (BNE), Madrid</publisher>
             <idno type="shelfmark">R/33396</idno>
             <idno type="corpus-sha256">a0a4039faf3f72b642c6368c484a002a6100efd365067ef9a54e1da030fa574f</idno>
-            <extent>164 pages; 1748 records; 22 overlaid records</extent>
+            <extent>164 pages; 1748 records; 20 overlaid records</extent>
             <note type="material">Xylographic woodblock print (Pedro de Vera press)</note>
             <ptr type="tei-document" target="18_BNE_R33396.xml" />
           </bibl>
@@ -138,7 +138,7 @@
             <publisher>\"Osterreichische Nationalbibliothek (\"ONB), Vienna</publisher>
             <idno type="shelfmark">101.F.7281</idno>
             <idno type="corpus-sha256">58d9ef5468b4e2c94b68184066e4f7e78fcf9bb912a997272aec8268a304f9ac</idno>
-            <extent>677 pages; 6273 records; 62 overlaid records</extent>
+            <extent>677 pages; 6273 records; 60 overlaid records</extent>
             <note type="material">Xylographic woodblock print (Pedro de Vera press)</note>
             <ptr type="tei-document" target="B02_ONB_101F7281.xml" />
           </bibl>
@@ -167,15 +167,15 @@
             <ptr type="tei-document" target="B05_AUST_Tomo214Bis.xml" />
           </bibl>
           <bibl xml:id="src_aust216" n="B06_AUST_Tomo216" subtype="full">
-            <title>Vocabulario Chino-Español del dialecto de Emuy (AUST Tomo 216)</title>
+            <title>Vocabulario de la Lengua Española y China (AUST Libros Tomo 216, 20p sample; cf. Döhla 2025 VLEC Libros 216 [214 bis])</title>
             <author>Dominican Missionaries in Fujian and Manila</author>
             <date when="1650">17th-19th c.</date>
             <pubPlace>Manila / Fujian</pubPlace>
             <publisher>Archivo de la Universidad de Santo Tom\'as (AUST), Manila</publisher>
-            <idno type="shelfmark">Tomo 216</idno>
+            <idno type="shelfmark">Libros, Tomo 216</idno>
             <idno type="corpus-sha256">6535d7983331a1bdb5ea78c908b38a969db7e92e6da38744f10d32b35408b6d1</idno>
-            <extent>20 pages; 2006 records; 14 overlaid records</extent>
-            <note type="material">Manuscript Hokkien-Spanish romanized vocabulary</note>
+            <extent>20 pages; 2006 records; 7 overlaid records</extent>
+            <note type="material">Manuscript Spanish-Hokkien romanized vocabulary (20p sample)</note>
             <ptr type="tei-document" target="B06_AUST_Tomo216.xml" />
           </bibl>
           <bibl xml:id="src_bayer1730v1" n="B08_Bayer_1730_v1" subtype="full">
@@ -210,7 +210,7 @@
             <publisher>Leiden University Libraries</publisher>
             <idno type="shelfmark">Acad. 229</idno>
             <idno type="corpus-sha256">6f242c668c324a52d6bc3a2bad9d673339af14efd98ebea6d517d3745ed5230d</idno>
-            <extent>251 pages; 14582 records; 41 overlaid records</extent>
+            <extent>251 pages; 14582 records; 40 overlaid records</extent>
             <note type="material">Manuscript Mandarin-Spanish dictionary</note>
             <ptr type="tei-document" target="B09_Diaz_1643_Leiden.xml" />
           </bibl>
@@ -222,7 +222,7 @@
             <publisher>Staatsbibliothek zu Berlin -- Preu{\ss}ischer Kulturbesitz</publisher>
             <idno type="shelfmark">Ms. Sin. 13 (PPN3358707539)</idno>
             <idno type="corpus-sha256">5ec3e01adba62b4c3054c1f21f9c51c2885a44123d2ecee1f73d8edccfa6505a</idno>
-            <extent>612 pages; 7179 records; 27 overlaid records</extent>
+            <extent>612 pages; 7179 records; 26 overlaid records</extent>
             <note type="material">Manuscript Mandarin-Spanish dictionary with Neo-Latin interlinear glosses</note>
             <ptr type="tei-document" target="B09_Diaz_1643_SBB.xml" />
           </bibl>
@@ -234,7 +234,7 @@
             <publisher>Canton Woodblock Edition (ed. Pedro de la Pi\~nuela)</publisher>
             <idno type="shelfmark">Canton 1703 Print</idno>
             <idno type="corpus-sha256">e14d128406fd0621863ebcbbea73293950da2e9eafeca9c9931faa94b1241549</idno>
-            <extent>147 pages; 7110 records; 7 overlaid records</extent>
+            <extent>147 pages; 7110 records; 5 overlaid records</extent>
             <note type="material">Xylographic woodblock print grammar of Guanhua Mandarin</note>
             <ptr type="tei-document" target="B10_Varo_1703.xml" />
           </bibl>
